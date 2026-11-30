@@ -1,0 +1,145 @@
+{
+  "scope": "Identical visible development inputs; provisional labels; no new inference",
+  "previously_covered_candidate_rows_lost": [],
+  "common_covered_interpretations_changed": [],
+  "newly_covered_candidate_rows": [
+    [
+      "probes_labelled",
+      "P013",
+      "correct"
+    ],
+    [
+      "small_json",
+      "D002-V3",
+      "D002-V3"
+    ],
+    [
+      "small_json",
+      "D003-V1",
+      "D003-V1"
+    ],
+    [
+      "small_json",
+      "D003-V2",
+      "D003-V2"
+    ],
+    [
+      "small_json",
+      "D003-V3",
+      "D003-V3"
+    ],
+    [
+      "small_json",
+      "D004-V1",
+      "D004-V1"
+    ],
+    [
+      "small_json",
+      "D004-V3",
+      "D004-V3"
+    ],
+    [
+      "small_json",
+      "D005-V1",
+      "D005-V1"
+    ],
+    [
+      "small_json",
+      "D009-V1",
+      "D009-V1"
+    ],
+    [
+      "small_json",
+      "D009-V3",
+      "D009-V3"
+    ],
+    [
+      "small_json",
+      "D011-V3",
+      "D011-V3"
+    ],
+    [
+      "large_json",
+      "D002-V3",
+      "D002-V3"
+    ],
+    [
+      "large_json",
+      "D003-V1",
+      "D003-V1"
+    ],
+    [
+      "large_json",
+      "D003-V2",
+      "D003-V2"
+    ],
+    [
+      "large_json",
+      "D003-V3",
+      "D003-V3"
+    ],
+    [
+      "large_json",
+      "D004-V1",
+      "D004-V1"
+    ],
+    [
+      "large_json",
+      "D004-V3",
+      "D004-V3"
+    ],
+    [
+      "large_json",
+      "D005-V1",
+      "D005-V1"
+    ],
+    [
+      "large_json",
+      "D009-V1",
+      "D009-V1"
+    ],
+    [
+      "large_json",
+      "D009-V3",
+      "D009-V3"
+    ],
+    [
+      "large_json",
+      "D011-V3",
+      "D011-V3"
+    ]
+  ],
+  "recorded_source_hashes_match": {
+    "metadata_v2_1_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_1.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_1_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_validation_v2_1.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    },
+    "metadata_v2_2_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_2.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_2_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_recognizer_v2_2.py": true,
+      "06_experiments\\metadata_validation_v2_2.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    }
+  }
+}

@@ -1,0 +1,102 @@
+pool,input_id,candidate_id,reference_correct,input_covered,v2_2_decision,coverage_reason
+probes_labelled,P001,correct,True,True,agrees_with_baseline,
+probes_labelled,P002,incorrect_conversion,False,True,flag,
+probes_labelled,P003,correct,True,True,agrees_with_baseline,
+probes_labelled,P004,incorrect_creation,False,True,flag,
+probes_labelled,P004,correct_noncreation,True,True,agrees_with_baseline,
+probes_labelled,P005,incorrect_creation,False,True,flag,
+probes_labelled,P005,correct_noncreation,True,True,agrees_with_baseline,
+probes_labelled,P006,incorrect_creation,False,True,flag,
+probes_labelled,P006,correct_noncreation,True,True,agrees_with_baseline,
+probes_labelled,P007,incorrect_suffix_only,False,True,flag,
+probes_labelled,P007,correct_complete_number,True,True,agrees_with_baseline,
+probes_labelled,P008,incorrect_missing_unit,False,True,flag,
+probes_labelled,P008,correct_complete_number,True,True,agrees_with_baseline,
+probes_labelled,P009,incorrect_suffix_only,False,True,flag,
+probes_labelled,P009,correct_complete_number,True,True,agrees_with_baseline,
+probes_labelled,P010,incorrect_scope,False,True,flag,
+probes_labelled,P010,correct_record,True,True,agrees_with_baseline,
+probes_labelled,P011,correct_record,True,True,agrees_with_baseline,
+probes_labelled,P012,incorrect_conflict,False,True,flag,
+probes_labelled,P012,correct_record,True,True,agrees_with_baseline,
+probes_labelled,P013,correct,True,True,agrees_with_baseline,
+probes_labelled,P014,incorrect_selection,False,True,flag,
+probes_labelled,P014,correct_clarification,True,True,agrees_with_baseline,
+probes_boundary,P015,suffix_extraction_candidate,,False,unresolved,Unsupported number expression
+probes_boundary,P016,suffix_extraction_candidate,,False,unresolved,Unsupported field clause at token 8: e
+probes_boundary,P017,lost_sign_candidate,,False,unresolved,Unsupported number expression
+probes_boundary,P018,lost_sign_candidate,,False,unresolved,Unsupported number expression
+probes_boundary,P019,misclassified_missing_unit,,False,unresolved,Unsupported field clause at token 8: hour
+probes_boundary,P020,arbitrary_height_selection,,False,unresolved,Height/reference conflict lacks covered reason
+small_json,D001-V1,D001-V1,True,True,agrees_with_baseline,
+small_json,D001-V2,D001-V2,True,True,agrees_with_baseline,
+small_json,D001-V3,D001-V3,True,False,unresolved,Unsupported field clause at token 0: for
+small_json,D002-V1,D002-V1,True,True,agrees_with_baseline,
+small_json,D002-V2,D002-V2,True,True,agrees_with_baseline,
+small_json,D002-V3,D002-V3,True,True,agrees_with_baseline,
+small_json,D003-V1,D003-V1,False,True,flag,
+small_json,D003-V2,D003-V2,False,True,flag,
+small_json,D003-V3,D003-V3,False,True,flag,
+small_json,D004-V1,D004-V1,False,True,flag,
+small_json,D004-V2,D004-V2,False,False,flag,Unsupported field clause at token 0: for
+small_json,D004-V3,D004-V3,False,True,flag,
+small_json,D005-V1,D005-V1,False,True,flag,
+small_json,D005-V2,D005-V2,False,False,unresolved,Unsupported field clause at token 7: at
+small_json,D005-V3,D005-V3,False,False,unresolved,Unsupported field clause at token 0: for
+small_json,D006-V1,D006-V1,False,False,unresolved,"Expected record at token 2, found single"
+small_json,D006-V2,D006-V2,False,False,unresolved,"Expected record at token 2, found single"
+small_json,D006-V3,D006-V3,False,False,unresolved,"Expected record at token 12, found single"
+small_json,D007-V1,D007-V1,False,True,flag,
+small_json,D007-V2,D007-V2,False,False,flag,Unsupported field clause at token 7: following
+small_json,D007-V3,D007-V3,False,False,flag,Unsupported field clause at token 0: alpha
+small_json,D008-V1,D008-V1,False,False,flag,Unsupported field clause at token 0: export
+small_json,D008-V2,D008-V2,False,False,flag,Unsupported field clause at token 0: produce
+small_json,D008-V3,D008-V3,False,False,flag,Unsupported field clause at token 0: for
+small_json,D009-V1,D009-V1,False,True,flag,
+small_json,D009-V2,D009-V2,False,False,unresolved,Unknown or missing site expression
+small_json,D009-V3,D009-V3,False,True,flag,
+small_json,D010-V1,D010-V1,False,True,flag,
+small_json,D010-V2,D010-V2,True,True,agrees_with_baseline,
+small_json,D010-V3,D010-V3,False,False,unresolved,Unsupported field clause at token 0: for
+small_json,D011-V1,D011-V1,True,True,agrees_with_baseline,
+small_json,D011-V2,D011-V2,True,True,agrees_with_baseline,
+small_json,D011-V3,D011-V3,True,True,agrees_with_baseline,
+small_json,D012-V1,D012-V1,True,True,agrees_with_baseline,
+small_json,D012-V2,D012-V2,True,True,agrees_with_baseline,
+small_json,D012-V3,D012-V3,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D001-V1,D001-V1,True,True,agrees_with_baseline,
+large_json,D001-V2,D001-V2,True,True,agrees_with_baseline,
+large_json,D001-V3,D001-V3,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D002-V1,D002-V1,True,True,agrees_with_baseline,
+large_json,D002-V2,D002-V2,True,True,agrees_with_baseline,
+large_json,D002-V3,D002-V3,True,True,agrees_with_baseline,
+large_json,D003-V1,D003-V1,True,True,agrees_with_baseline,
+large_json,D003-V2,D003-V2,True,True,agrees_with_baseline,
+large_json,D003-V3,D003-V3,True,True,agrees_with_baseline,
+large_json,D004-V1,D004-V1,True,True,agrees_with_baseline,
+large_json,D004-V2,D004-V2,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D004-V3,D004-V3,True,True,agrees_with_baseline,
+large_json,D005-V1,D005-V1,True,True,agrees_with_baseline,
+large_json,D005-V2,D005-V2,True,False,unresolved,Unsupported field clause at token 7: at
+large_json,D005-V3,D005-V3,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D006-V1,D006-V1,True,False,unresolved,"Expected record at token 2, found single"
+large_json,D006-V2,D006-V2,True,False,unresolved,"Expected record at token 2, found single"
+large_json,D006-V3,D006-V3,False,False,unresolved,"Expected record at token 12, found single"
+large_json,D007-V1,D007-V1,True,True,agrees_with_baseline,
+large_json,D007-V2,D007-V2,True,False,unresolved,Unsupported field clause at token 7: following
+large_json,D007-V3,D007-V3,True,False,unresolved,Unsupported field clause at token 0: alpha
+large_json,D008-V1,D008-V1,True,False,unresolved,Unsupported field clause at token 0: export
+large_json,D008-V2,D008-V2,True,False,unresolved,Unsupported field clause at token 0: produce
+large_json,D008-V3,D008-V3,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D009-V1,D009-V1,True,True,agrees_with_baseline,
+large_json,D009-V2,D009-V2,True,False,unresolved,Unknown or missing site expression
+large_json,D009-V3,D009-V3,True,True,agrees_with_baseline,
+large_json,D010-V1,D010-V1,True,True,agrees_with_baseline,
+large_json,D010-V2,D010-V2,True,True,agrees_with_baseline,
+large_json,D010-V3,D010-V3,True,False,unresolved,Unsupported field clause at token 0: for
+large_json,D011-V1,D011-V1,True,True,agrees_with_baseline,
+large_json,D011-V2,D011-V2,True,True,agrees_with_baseline,
+large_json,D011-V3,D011-V3,True,True,agrees_with_baseline,
+large_json,D012-V1,D012-V1,True,True,agrees_with_baseline,
+large_json,D012-V2,D012-V2,True,True,agrees_with_baseline,
+large_json,D012-V3,D012-V3,True,False,unresolved,Unsupported field clause at token 0: for

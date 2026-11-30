@@ -56,6 +56,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `metadata_recognizer_v2.py` and `metadata_validation_v2.py` implement the declared bounded v2.0 subset. A separately specified double-negation correction is in the `_v2_1.py` versions. The corresponding `evaluate_metadata_v2*.py` scripts refuse overwrite and replay 101 saved/authored candidates across four baselines without new model inference; both runs and source snapshots are retained. `test_metadata_v2_1.py` contains the expanded eleven-check suite. `report_metadata_v2.py` verifies both source snapshots and generates Part 13, its compact audit and the trade-off graph. Probe fixes come with a large original-data coverage loss, explicitly reported; this is not a general correctness or novel-method claim.
 
-## Overall evidence limitations
+## Compositional coverage extension
+
+`metadata_recognizer_v2_2.py` extends the frozen v2.1 primitives with clause ordering, a declared record heading and checked omission/equivalence annotations. The v2.2 specification precedes the new versioned 101-candidate replay. `test_metadata_v2_2.py` has nineteen development checks. `evaluate_metadata_v2_2.py` snapshots its parent dependency as well as current modules and refuses overwrite. `report_metadata_v2_2.py` verifies sources and creates the version comparison, remaining-gap CSV, Part 14 and graph without new inference. Original coverage improves to 21/36 while fifteen inputs remain unsupported; results are explicitly development-only.
+
+## Overall interpretation limits
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

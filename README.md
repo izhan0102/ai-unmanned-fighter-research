@@ -25,6 +25,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Originality screen and contribution gate](UFA_Research/03_notes/part_12_originality_screen_and_contribution_gate.md)
 - [Validator v2 design gate](UFA_Research/00_admin/validator_v2_design_gate.md)
 - [Versioned checker fixes and coverage regression](UFA_Research/03_notes/part_13_versioned_checker_and_coverage.md)
+- [Compositional coverage recovery](UFA_Research/03_notes/part_14_compositional_coverage_recovery.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 

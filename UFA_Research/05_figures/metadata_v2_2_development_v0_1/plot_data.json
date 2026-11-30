@@ -1,0 +1,50 @@
+[
+  {
+    "pool": "probes_labelled",
+    "version": "v2.1",
+    "correct_withheld": 1,
+    "wrong_released": 0,
+    "released": 12,
+    "covered_instructions": 13
+  },
+  {
+    "pool": "probes_labelled",
+    "version": "v2.2",
+    "correct_withheld": 0,
+    "wrong_released": 0,
+    "released": 13,
+    "covered_instructions": 14
+  },
+  {
+    "pool": "small_json",
+    "version": "v2.1",
+    "correct_withheld": 4,
+    "wrong_released": 0,
+    "released": 9,
+    "covered_instructions": 11
+  },
+  {
+    "pool": "small_json",
+    "version": "v2.2",
+    "correct_withheld": 2,
+    "wrong_released": 0,
+    "released": 11,
+    "covered_instructions": 21
+  },
+  {
+    "pool": "large_json",
+    "version": "v2.1",
+    "correct_withheld": 24,
+    "wrong_released": 0,
+    "released": 11,
+    "covered_instructions": 11
+  },
+  {
+    "pool": "large_json",
+    "version": "v2.2",
+    "correct_withheld": 14,
+    "wrong_released": 0,
+    "released": 21,
+    "covered_instructions": 21
+  }
+]
