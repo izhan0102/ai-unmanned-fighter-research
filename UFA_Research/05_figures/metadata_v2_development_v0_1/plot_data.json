@@ -1,0 +1,98 @@
+[
+  {
+    "pool": "probes_labelled",
+    "method": "schema_only",
+    "released_correct": 13,
+    "released_wrong": 10,
+    "withheld_correct": 0,
+    "withheld_wrong": 0
+  },
+  {
+    "pool": "probes_labelled",
+    "method": "original_agreement",
+    "released_correct": 4,
+    "released_wrong": 8,
+    "withheld_correct": 9,
+    "withheld_wrong": 2
+  },
+  {
+    "pool": "probes_labelled",
+    "method": "v2_agreement",
+    "released_correct": 12,
+    "released_wrong": 0,
+    "withheld_correct": 1,
+    "withheld_wrong": 10
+  },
+  {
+    "pool": "probes_labelled",
+    "method": "abstain_all",
+    "released_correct": 0,
+    "released_wrong": 0,
+    "withheld_correct": 13,
+    "withheld_wrong": 10
+  },
+  {
+    "pool": "small_json",
+    "method": "schema_only",
+    "released_correct": 13,
+    "released_wrong": 15,
+    "withheld_correct": 0,
+    "withheld_wrong": 8
+  },
+  {
+    "pool": "small_json",
+    "method": "original_agreement",
+    "released_correct": 13,
+    "released_wrong": 0,
+    "withheld_correct": 0,
+    "withheld_wrong": 23
+  },
+  {
+    "pool": "small_json",
+    "method": "v2_agreement",
+    "released_correct": 9,
+    "released_wrong": 0,
+    "withheld_correct": 4,
+    "withheld_wrong": 23
+  },
+  {
+    "pool": "small_json",
+    "method": "abstain_all",
+    "released_correct": 0,
+    "released_wrong": 0,
+    "withheld_correct": 13,
+    "withheld_wrong": 23
+  },
+  {
+    "pool": "large_json",
+    "method": "schema_only",
+    "released_correct": 35,
+    "released_wrong": 1,
+    "withheld_correct": 0,
+    "withheld_wrong": 0
+  },
+  {
+    "pool": "large_json",
+    "method": "original_agreement",
+    "released_correct": 35,
+    "released_wrong": 0,
+    "withheld_correct": 0,
+    "withheld_wrong": 1
+  },
+  {
+    "pool": "large_json",
+    "method": "v2_agreement",
+    "released_correct": 11,
+    "released_wrong": 0,
+    "withheld_correct": 24,
+    "withheld_wrong": 1
+  },
+  {
+    "pool": "large_json",
+    "method": "abstain_all",
+    "released_correct": 0,
+    "released_wrong": 0,
+    "withheld_correct": 35,
+    "withheld_wrong": 1
+  }
+]

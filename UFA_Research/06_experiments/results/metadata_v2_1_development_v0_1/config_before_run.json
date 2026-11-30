@@ -1,0 +1,19 @@
+{
+  "new_inference": false,
+  "scope": "Visible development fixtures; provisional or construction-authored meanings",
+  "source_sha256": {
+    "06_experiments\\evaluate_metadata_v2_1.py": "25df04a5790dc5abd90764e83ecabedd0fd69a0dacd802450662a9c9c976cbf5",
+    "04_data\\validator_probes_v0_1\\probe_cases.jsonl": "bd5947dbbfa97fb207c3bab9e9161d83573a7d4975d6a23503843cb170730779",
+    "04_data\\development_pilot_v0_1\\inputs.jsonl": "173be604318f10946945adad933bcfd4fcc06a6fc9edfd581d92d419ff1bc62f",
+    "04_data\\development_pilot_v0_1\\references.jsonl": "01c03b9bd780e91547cfef6d7dfbd84578d683032df48b548967b01d5f91d5e4",
+    "00_admin\\metadata_recognizer_v2_spec.md": "b1a0cfc07d4907a32b503f89f8134776c0d51d87aafdf2cbb343c9c2271e68b1",
+    "00_admin\\metadata_recognizer_v2_1_spec.md": "acc8e1880a02aea57b59285facd3eba6090c08e934f706c23c1d1be2cf24e3a0",
+    "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": "7ff310b379244510ea74d2a50930debb9ed89019f725d55e296ccac4e2b164e0",
+    "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": "074de4a00f24a3f4c4622249b086a78c659de350e66163113b2eb14e720e5e58",
+    "06_experiments\\metadata_recognizer_v2_1.py": "f184e94aac1ec869619cd94d1eea033e2d023d20f03ca7ed4ce64d83d1009934",
+    "06_experiments\\metadata_validation_v2_1.py": "4d78547be43da6a3626ccb0ccc1f5d0ec6e0d39d9942efe4e6fe7027869d1a8a",
+    "06_experiments\\metadata_parser.py": "a55e8edfe4219aa546ce15dd51714202625869193c0f68625c43b8a0ce0bc06a",
+    "06_experiments\\metadata_validation.py": "fa0bee036bbdd33ab95cf1f0697b169a3d4214de5954535c1d74af3493d86ab5",
+    "06_experiments\\pilot_scoring.py": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e"
+  }
+}

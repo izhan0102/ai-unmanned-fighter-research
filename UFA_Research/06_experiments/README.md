@@ -52,6 +52,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `00_admin/build_validator_probes.py` authors a fixed set of 20 white-box development cases and 29 hand-authored candidate responses; six cases have no forced reference label because of contract boundaries. `run_validator_probes.py` replays the unchanged validator and preserves source snapshots, refusing overwrite. `report_validator_probes.py` verifies recorded hashes and regenerates Part 11 and its graph from saved replay counts. This is not a model experiment or unseen evaluation. The original implementation and prior experiment evidence remain unchanged.
 
-## Overall interpretation limits
+## Versioned full-consumption development baseline
+
+`metadata_recognizer_v2.py` and `metadata_validation_v2.py` implement the declared bounded v2.0 subset. A separately specified double-negation correction is in the `_v2_1.py` versions. The corresponding `evaluate_metadata_v2*.py` scripts refuse overwrite and replay 101 saved/authored candidates across four baselines without new model inference; both runs and source snapshots are retained. `test_metadata_v2_1.py` contains the expanded eleven-check suite. `report_metadata_v2.py` verifies both source snapshots and generates Part 13, its compact audit and the trade-off graph. Probe fixes come with a large original-data coverage loss, explicitly reported; this is not a general correctness or novel-method claim.
+
+## Overall evidence limitations
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

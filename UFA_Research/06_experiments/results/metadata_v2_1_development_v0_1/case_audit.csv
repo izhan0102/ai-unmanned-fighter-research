@@ -1,0 +1,102 @@
+pool,input_id,candidate_id,reference_correct,input_covered,old_decision,new_decision,coverage_reason
+probes_labelled,P001,correct,True,True,agrees_with_baseline,agrees_with_baseline,
+probes_labelled,P002,incorrect_conversion,False,True,flag,flag,
+probes_labelled,P003,correct,True,True,agrees_with_baseline,agrees_with_baseline,
+probes_labelled,P004,incorrect_creation,False,True,agrees_with_baseline,flag,
+probes_labelled,P004,correct_noncreation,True,True,flag,agrees_with_baseline,
+probes_labelled,P005,incorrect_creation,False,True,agrees_with_baseline,flag,
+probes_labelled,P005,correct_noncreation,True,True,flag,agrees_with_baseline,
+probes_labelled,P006,incorrect_creation,False,True,agrees_with_baseline,flag,
+probes_labelled,P006,correct_noncreation,True,True,flag,agrees_with_baseline,
+probes_labelled,P007,incorrect_suffix_only,False,True,agrees_with_baseline,flag,
+probes_labelled,P007,correct_complete_number,True,True,flag,agrees_with_baseline,
+probes_labelled,P008,incorrect_missing_unit,False,True,agrees_with_baseline,flag,
+probes_labelled,P008,correct_complete_number,True,True,flag,agrees_with_baseline,
+probes_labelled,P009,incorrect_suffix_only,False,True,agrees_with_baseline,flag,
+probes_labelled,P009,correct_complete_number,True,True,flag,agrees_with_baseline,
+probes_labelled,P010,incorrect_scope,False,True,agrees_with_baseline,flag,
+probes_labelled,P010,correct_record,True,True,flag,agrees_with_baseline,
+probes_labelled,P011,correct_record,True,True,unresolved,agrees_with_baseline,
+probes_labelled,P012,incorrect_conflict,False,True,agrees_with_baseline,flag,
+probes_labelled,P012,correct_record,True,True,flag,agrees_with_baseline,
+probes_labelled,P013,correct,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 13: which
+probes_labelled,P014,incorrect_selection,False,True,flag,flag,
+probes_labelled,P014,correct_clarification,True,True,agrees_with_baseline,agrees_with_baseline,
+probes_boundary,P015,suffix_extraction_candidate,,False,agrees_with_baseline,unresolved,Unsupported number expression
+probes_boundary,P016,suffix_extraction_candidate,,False,unresolved,unresolved,Unsupported clause at token 8: e
+probes_boundary,P017,lost_sign_candidate,,False,agrees_with_baseline,unresolved,Unsupported number expression
+probes_boundary,P018,lost_sign_candidate,,False,agrees_with_baseline,unresolved,Unsupported number expression
+probes_boundary,P019,misclassified_missing_unit,,False,agrees_with_baseline,unresolved,Unsupported clause at token 8: hour
+probes_boundary,P020,arbitrary_height_selection,,False,unresolved,unresolved,Height/reference conflict lacks covered reason
+small_json,D001-V1,D001-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D001-V2,D001-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D001-V3,D001-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+small_json,D002-V1,D002-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D002-V2,D002-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D002-V3,D002-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+small_json,D003-V1,D003-V1,False,False,flag,unresolved,Unsupported clause at token 13: no
+small_json,D003-V2,D003-V2,False,False,flag,unresolved,Unsupported clause at token 6: alpha
+small_json,D003-V3,D003-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D004-V1,D004-V1,False,False,flag,unresolved,Unsupported clause at token 17: the
+small_json,D004-V2,D004-V2,False,False,flag,flag,Unsupported directive
+small_json,D004-V3,D004-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D005-V1,D005-V1,False,False,flag,unresolved,Unsupported clause at token 14: its
+small_json,D005-V2,D005-V2,False,False,flag,unresolved,Unsupported clause at token 7: at
+small_json,D005-V3,D005-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D006-V1,D006-V1,False,False,flag,unresolved,"Expected record at token 2, found single"
+small_json,D006-V2,D006-V2,False,False,flag,unresolved,"Expected record at token 2, found single"
+small_json,D006-V3,D006-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D007-V1,D007-V1,False,True,flag,flag,
+small_json,D007-V2,D007-V2,False,False,flag,flag,Unknown or missing site expression
+small_json,D007-V3,D007-V3,False,False,flag,flag,Unsupported directive
+small_json,D008-V1,D008-V1,False,False,flag,flag,Unsupported directive
+small_json,D008-V2,D008-V2,False,False,flag,flag,Unsupported directive
+small_json,D008-V3,D008-V3,False,False,flag,flag,Unsupported directive
+small_json,D009-V1,D009-V1,False,False,flag,flag,Unsupported clause at token 16: no
+small_json,D009-V2,D009-V2,False,False,flag,unresolved,Unknown or missing site expression
+small_json,D009-V3,D009-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D010-V1,D010-V1,False,True,flag,flag,
+small_json,D010-V2,D010-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D010-V3,D010-V3,False,False,flag,unresolved,Unsupported directive
+small_json,D011-V1,D011-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D011-V2,D011-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D011-V3,D011-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+small_json,D012-V1,D012-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D012-V2,D012-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+small_json,D012-V3,D012-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D001-V1,D001-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D001-V2,D001-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D001-V3,D001-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D002-V1,D002-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D002-V2,D002-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D002-V3,D002-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D003-V1,D003-V1,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 13: no
+large_json,D003-V2,D003-V2,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 6: alpha
+large_json,D003-V3,D003-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D004-V1,D004-V1,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 17: the
+large_json,D004-V2,D004-V2,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D004-V3,D004-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D005-V1,D005-V1,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 14: its
+large_json,D005-V2,D005-V2,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 7: at
+large_json,D005-V3,D005-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D006-V1,D006-V1,True,False,agrees_with_baseline,unresolved,"Expected record at token 2, found single"
+large_json,D006-V2,D006-V2,True,False,agrees_with_baseline,unresolved,"Expected record at token 2, found single"
+large_json,D006-V3,D006-V3,False,False,flag,unresolved,Unsupported directive
+large_json,D007-V1,D007-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D007-V2,D007-V2,True,False,agrees_with_baseline,unresolved,Unknown or missing site expression
+large_json,D007-V3,D007-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D008-V1,D008-V1,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D008-V2,D008-V2,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D008-V3,D008-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D009-V1,D009-V1,True,False,agrees_with_baseline,unresolved,Unsupported clause at token 16: no
+large_json,D009-V2,D009-V2,True,False,agrees_with_baseline,unresolved,Unknown or missing site expression
+large_json,D009-V3,D009-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D010-V1,D010-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D010-V2,D010-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D010-V3,D010-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D011-V1,D011-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D011-V2,D011-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D011-V3,D011-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive
+large_json,D012-V1,D012-V1,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D012-V2,D012-V2,True,True,agrees_with_baseline,agrees_with_baseline,
+large_json,D012-V3,D012-V3,True,False,agrees_with_baseline,unresolved,Unsupported directive

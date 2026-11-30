@@ -24,6 +24,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Validator blind spots from targeted probes](UFA_Research/03_notes/part_11_validator_blind_spots.md)
 - [Originality screen and contribution gate](UFA_Research/03_notes/part_12_originality_screen_and_contribution_gate.md)
 - [Validator v2 design gate](UFA_Research/00_admin/validator_v2_design_gate.md)
+- [Versioned checker fixes and coverage regression](UFA_Research/03_notes/part_13_versioned_checker_and_coverage.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
@@ -34,6 +35,8 @@ In a separate follow-up, enforcing JSON-object syntax yields 36/36 parseable JSO
 The approved Qwen3-4B-Instruct-2507 Q4_K_M configuration subsequently matches 35/36 provisional references, with 36/36 contract-valid responses and median local response time 29.702 seconds. It runs with weight repacking disabled after a separately retained memory-limited feasibility attempt. One explicit site-conflict case remains wrong. These configuration differences do not isolate a size effect; cases and labels remain development-only and provisional.
 
 Targeted probes then expose weaknesses in the original validator: eight false agreements and eight false flags among 23 hand-authored candidates with provisional labels, plus six separately unlabelled boundary candidates. These are 29 candidates across 20 deliberately constructed development cases, not model error rates or unseen performance. The original implementation and prior results are retained unchanged.
+
+A separately versioned recognizer fixes the targeted probe failures at the same observed 12/23 candidate releases, but its narrow grammar recognises only 11/36 original instructions. It withholds 24 of the 4B model's 35 correct responses. I preserve this coverage regression and both v2 development iterations; these results do not establish an overall method improvement or novelty.
 
 ## Evidence and reproduction
 
