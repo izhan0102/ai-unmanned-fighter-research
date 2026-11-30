@@ -22,6 +22,8 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Observed larger-model feasibility attempts](UFA_Research/03_notes/larger_model_feasibility_results.md)
 - [Measured larger-model comparison](UFA_Research/03_notes/part_10_larger_model_comparison.md)
 - [Validator blind spots from targeted probes](UFA_Research/03_notes/part_11_validator_blind_spots.md)
+- [Originality screen and contribution gate](UFA_Research/03_notes/part_12_originality_screen_and_contribution_gate.md)
+- [Validator v2 design gate](UFA_Research/00_admin/validator_v2_design_gate.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 

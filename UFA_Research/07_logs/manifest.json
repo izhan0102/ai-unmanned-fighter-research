@@ -112,6 +112,11 @@
       "sha256": "b13b7b7e9e5127a134bb113aa8fb15b11f9e16c705a715135d8b01649fee38a7"
     },
     {
+      "path": "00_admin\\validator_v2_design_gate.md",
+      "bytes": 3537,
+      "sha256": "37ff69eff797da7406103366cf42906a44cee313dd8718ad78bfc45c7c7fd844"
+    },
+    {
       "path": "01_sources\\original\\Unmanned-Fighter-Aircraft-(UFA)-Sagar-25-.pdf",
       "bytes": 289463,
       "sha256": "74f266c1557ad9c326938d61422b72d2444b5af16d48716a784e04a00e56807b"
@@ -887,6 +892,11 @@
       "sha256": "0cb1a249b80719e8cec56df30211d08dfef244633918ae48a8dad4f63fd8c75e"
     },
     {
+      "path": "03_notes\\part_12_originality_screen_and_contribution_gate.md",
+      "bytes": 8091,
+      "sha256": "84d3c6f4904634d31f677c9900b66756e72cca3967480d8261a47a669b66bcb7"
+    },
+    {
       "path": "04_data\\development_pilot_v0_1\\contrastive_pairs.json",
       "bytes": 213,
       "sha256": "4bf1670403df07a4ddebca388cd5eeab6489ca473419e4bc0a14c7896b34f720"
@@ -915,6 +925,11 @@
       "path": "04_data\\development_pilot_v0_1\\task_contract.md",
       "bytes": 3551,
       "sha256": "0513bf6edaf88e6d5e5572a24331a8eb284f16e4e6b226553dc90f18e8364411"
+    },
+    {
+      "path": "04_data\\novelty_screen_v0_1.json",
+      "bytes": 3631,
+      "sha256": "279e3b973831ae0deef4b01d1a92ff92a311f2d976c5e8eeb5acb803cfa218b3"
     },
     {
       "path": "04_data\\part_02_claim_ledger.csv",
@@ -968,8 +983,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 11655,
-      "sha256": "3e3a41f38b3dcfab36acdc9583a6a01d02e88d45d0d23fd0abf0df4d87e61260"
+      "bytes": 13905,
+      "sha256": "0f20d4b42723c8ce832ec10d5ed775b43f16cd8491ee053ce8460d877f602def"
     },
     {
       "path": "04_data\\validator_probes_v0_1\\probe_cases.jsonl",
@@ -1605,6 +1620,11 @@
       "path": "07_logs\\part_11_work_log.md",
       "bytes": 1474,
       "sha256": "4f6484f15b3da99cad1357c63e11f8e1022be73a70678a78e0bfc8e8247e6bda"
+    },
+    {
+      "path": "07_logs\\part_12_work_log.md",
+      "bytes": 1379,
+      "sha256": "412a0786e65aa18f774433a2d0842ab399027838db6aef6ba85f99a6e416f37b"
     },
     {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
