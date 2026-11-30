@@ -1,0 +1,13 @@
+# JSON-only development condition, fixed before execution
+
+Date: 30 November 2026. This is a follow-up to the observed unconstrained pilot, not an independent preregistration or a held-out study. I have already seen the development outputs and references.
+
+I ask whether runtime-enforced JSON syntax removes the observed Markdown-fence failures, and whether incorrect interpretation remains. I use the identical model, weights, runtime, 36 instructions, system contract, order, sampling parameters, context, response cap, CPU thread count and strict scorer from Part 6. The only intended request change is `response_format: {"type": "json_object"}`. I do not impose the task schema, statuses, field values, answer-dependent constraints or semantic corrections. JSON syntax alone cannot establish correct meaning.
+
+The pinned runtime documents this parameter in its [server documentation](https://github.com/ggml-org/llama.cpp/blob/2924a0e26/tools/server/README.md#post-v1chatcompletions-openai-compatible-chat-completions-api). I use the plain JSON-object option, not a JSON schema. Runtime support and actual outputs must be checked; a request parameter alone is not evidence of compliance.
+
+I will make one sequential pass with no retry, repair or prompt change. I retain errors, truncations and malformed outputs in the denominator. I stop if startup fails; I do not silently replace the runtime. Results go to a new `qwen06b_json_development_v0_1` directory. The earlier run remains unchanged. Configuration and source hashes are saved before inference; reference labels are opened only after response generation by the runner.
+
+Primary measures: strict format validity, status agreement and full-response agreement with provisional references, each out of all 36 cases; all-variants-correct clusters out of 12. Secondary descriptive measures: paired case transitions, incorrect record acceptance among contract-valid responses, local request times and process peak working set. Invalid responses are not classified as safe. I will compare against both the original strict output and its explicitly post-hoc outer-fence diagnostic without treating them as independent samples. No significance test or confidence interval is planned for this constructed development set.
+
+Latency differences may include order, thermal and background-load effects because runs are sequential on an uncontrolled desktop. I will not infer a causal speed benefit, deployment readiness, general model superiority or aircraft performance. The independent-label review and unseen test distribution remain unresolved. This experiment tests a bounded interpretation interface; it does not resolve aircraft-development limitations.

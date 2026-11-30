@@ -1,0 +1,10 @@
+{
+  "matplotlib": "3.11.2",
+  "source_sha256": {
+    "06_experiments\\results\\qwen06b_development_v0_1\\predictions.jsonl": "53e64b7abd54f70688a35482d864ce6b9ce783628f15f0524d68865241151f9f",
+    "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": "7ff310b379244510ea74d2a50930debb9ed89019f725d55e296ccac4e2b164e0",
+    "06_experiments\\results\\qwen06b_json_development_v0_1\\summary.json": "3c006f3aff1fcf141a6b4127ece903501c1a64fc54bcc5a3f178eb9c550ab384",
+    "04_data\\development_pilot_v0_1\\references.jsonl": "01c03b9bd780e91547cfef6d7dfbd84578d683032df48b548967b01d5f91d5e4",
+    "06_experiments\\compare_json_condition.py": "5603d4b1880538870a4408b34de8ca63e476f6805a893389676f32f840c0cec7"
+  }
+}

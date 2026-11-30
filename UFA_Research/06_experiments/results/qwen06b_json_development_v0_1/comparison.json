@@ -1,0 +1,61 @@
+{
+  "scope": "Constructed development cases, provisional labels; not independent or held-out",
+  "recorded_source_hashes_match": {
+    "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+    "04_data\\development_pilot_v0_1\\task_contract.md": true,
+    "06_experiments\\run_json_model_pilot.py": true,
+    "06_experiments\\pilot_scoring.py": true,
+    "00_admin\\json_output_condition_v0_1.md": true
+  },
+  "old_raw_json_object_count": 0,
+  "new_raw_json_object_count": 36,
+  "scheduled_examples": 36,
+  "old_strict": {
+    "format_valid_count": 0,
+    "status_correct_count": 0,
+    "semantic_correct_count": 0,
+    "incorrect_record_acceptance_count": 0,
+    "unnecessary_nonrecord_count": 0,
+    "record_field_error_count": 0,
+    "scheduled_examples": 36,
+    "received_predictions": 36,
+    "runtime_or_missing_failures": 0,
+    "source_case_clusters": 12,
+    "all_variants_correct_clusters": 0,
+    "scope": "Development-only; provisional references; not held-out or operational performance"
+  },
+  "old_posthoc_fence_diagnostic": {
+    "format_valid_count": 28,
+    "status_correct_count": 16,
+    "semantic_correct_count": 13,
+    "incorrect_record_acceptance_count": 12,
+    "unnecessary_nonrecord_count": 0,
+    "record_field_error_count": 2,
+    "scheduled_examples": 36,
+    "received_predictions": 36,
+    "runtime_or_missing_failures": 0,
+    "source_case_clusters": 12,
+    "all_variants_correct_clusters": 4,
+    "scope": "Development-only; provisional references; not held-out or operational performance"
+  },
+  "new_json_only_strict": {
+    "format_valid_count": 28,
+    "status_correct_count": 16,
+    "semantic_correct_count": 13,
+    "incorrect_record_acceptance_count": 12,
+    "unnecessary_nonrecord_count": 0,
+    "record_field_error_count": 2,
+    "scheduled_examples": 36,
+    "received_predictions": 36,
+    "runtime_or_missing_failures": 0,
+    "source_case_clusters": 12,
+    "all_variants_correct_clusters": 4,
+    "scope": "Development-only; provisional references; not held-out or operational performance"
+  },
+  "paired_against_old_posthoc": {
+    "both_correct": 13,
+    "new_only_correct": 0,
+    "old_posthoc_only_correct": 0,
+    "neither_correct": 23
+  }
+}

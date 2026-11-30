@@ -15,9 +15,12 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Semantic review and development pilot](UFA_Research/03_notes/part_05_semantic_review_and_pilot.md)
 - [Development fixtures and task contract](UFA_Research/04_data/development_pilot_v0_1/README.md)
 - [First measured development pilot](UFA_Research/03_notes/part_06_measured_development_pilot.md)
+- [Separate JSON-only follow-up](UFA_Research/03_notes/part_07_json_output_condition.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
 I have constructed 36 development-only metadata examples in 12 source-case groups and measured a conventional parser and one local Qwen3-0.6B Q8 configuration. The parser matches all 36 provisional references. The model's strict responses all violate the JSON-only contract; a separately labelled outer-fence diagnostic matches 13 of 36 references. These are development results, not independently validated or held-out performance.
+
+In a separate follow-up, enforcing JSON-object syntax yields 36/36 parseable JSON objects, 28/36 task-contract-valid responses and 13/36 full-reference matches. The same cases pass as in the earlier fence-removal diagnostic. This setting fixes the raw syntax obstacle in this pass without improving full-response reference agreement.
 
 ## Evidence and reproduction
 
