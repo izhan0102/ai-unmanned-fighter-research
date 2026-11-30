@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-01",
+  "scope": "Visible development replay with common-author provisional references",
+  "new_model_inference": false,
+  "source_sha256": "bcd1d331978e449f5d5c8bfcfdafad19f5310ce71abf4b5f1ce7fd856fdc1544",
+  "source_code_hashes": {
+    "metadata_recognizer_v2_4.py": "ec6c367754882e076da5411f359bb86aa256f1d745e69b6da2dbbfa773bdc1f7",
+    "metadata_validation_v2_4.py": "9e0785eeb109d5c470e438db9e754b9daef41f8f20820b4fe648de7bf31710e2",
+    "pilot_scoring.py": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e"
+  },
+  "results": {
+    "small_json": {
+      "total": 36,
+      "recognizer_covered": 27,
+      "recognizer_reference_correct": 27,
+      "checked_model_released": 13,
+      "checked_model_released_reference_correct": 13,
+      "model_correct_outside_recognizer": 0
+    },
+    "large_json": {
+      "total": 36,
+      "recognizer_covered": 27,
+      "recognizer_reference_correct": 27,
+      "checked_model_released": 26,
+      "checked_model_released_reference_correct": 26,
+      "model_correct_outside_recognizer": 9
+    }
+  },
+  "traces": [
+    {
+      "pool": "small_json",
+      "input_id": "D001-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D001-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D001-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D002-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D002-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D002-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D003-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D003-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D003-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D004-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D004-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D004-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D005-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D005-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D005-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D006-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D006-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D006-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D007-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D007-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D007-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D008-V1",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D008-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D008-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D009-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D009-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D009-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D010-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D010-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D010-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D011-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D011-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D011-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D012-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D012-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "small_json",
+      "input_id": "D012-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D001-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D001-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D001-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D002-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D002-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D002-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D003-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D003-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D003-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D004-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D004-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D004-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D005-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D005-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D005-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D006-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D006-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D006-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": false,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D007-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D007-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D007-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D008-V1",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D008-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D008-V3",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D009-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D009-V2",
+      "covered": false,
+      "recognizer_reference_correct": null,
+      "model_reference_correct": true,
+      "checked_model_released": false
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D009-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D010-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D010-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D010-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D011-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D011-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D011-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D012-V1",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D012-V2",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    },
+    {
+      "pool": "large_json",
+      "input_id": "D012-V3",
+      "covered": true,
+      "recognizer_reference_correct": true,
+      "model_reference_correct": true,
+      "checked_model_released": true
+    }
+  ],
+  "interpretation": "Checked-model acceptance cannot exceed recognizer coverage; no LLM benefit established here"
+}

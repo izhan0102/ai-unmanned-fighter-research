@@ -6,6 +6,9 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [Current methods comparison and originality limits](UFA_Research/03_notes/part_18_closest_methods_review.md)
+- [Recognizer-only baseline and claim audit](UFA_Research/03_notes/part_19_architecture_and_claim_audit.md)
+- [Research extension before compilation](UFA_Research/00_admin/part_20_research_decision_protocol.md)
 - [Research archive](UFA_Research/README.md)
 - [Initial evidence map](UFA_Research/03_notes/part_01_evidence_map.md)
 - [Four-document critical review](UFA_Research/03_notes/part_02_four_paper_review.md)
@@ -49,6 +52,8 @@ The relational-site extension reaches 27/36 original inputs and interprets the k
 The source-frozen v2.4 candidate also passes a finite construction stress run: 390 construction-labelled inputs agree, 120 boundary inputs remain unresolved, and 1,290 supplied wrong candidate mutations are flagged while 390 correct candidates are retained. These synthetic constructions and mutations reflect known grammar/failure types and common authorship. The result does not establish independent natural-language validation, population risk, a novel method or an LLM benefit.
 
 ## Evidence and reproduction
+
+The latest audit does not establish a novel method or an LLM benefit. On the 36 visible development instructions, recognizer-only interpretation supplies 27 reference-matching answers, versus 26 released by the checked 4B configuration. Because the current checker requires the recognizer's complete interpretation, it cannot extend released coverage beyond that recognizer. I retain this negative finding and defer compilation while investigating a more defensible research question. See the current claim ledger and research protocol above.
 
 I retain original papers, page-labelled extractions, source records, and file hashes under `UFA_Research`. Published numerical results remain attributed to their sources. Planning calculations are labelled as theoretical and include their generating scripts. I will add experimental graphs only when the underlying measurements exist.
 

@@ -1,0 +1,12 @@
+{
+  "repository": "castorini/transformers-selective",
+  "url": "https://github.com/castorini/transformers-selective",
+  "retrieved_utc": "2026-11-30T18:43:12.123605+00:00",
+  "default_branch": "main",
+  "commit": "bca98167614db7f167ea9f9c6ffd6e31d15a9909",
+  "license": null,
+  "readme_path": "README.md",
+  "readme_sha": "6dc144031cb6efb8738d5af45242f78cd01e3e54",
+  "readme_download_url": "https://raw.githubusercontent.com/castorini/transformers-selective/main/README.md",
+  "status": "Metadata verified; implementation not executed or experimentally reproduced"
+}

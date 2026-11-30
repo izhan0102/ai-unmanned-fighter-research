@@ -1,0 +1,783 @@
+=== PDF PAGE 1 ===
+  Beyond Accuracy: Behavioral Testing of NLP Models with CheckList
+
+
+
+  Marco Tulio Ribeiro1    Tongshuang Wu2     Carlos Guestrin2   Sameer Singh3
+    1Microsoft Research   2University of Washington   3University of California, Irvine
+marcotcr@gmail.com {wtshuang,guestrin}@cs.uw.edu sameer@uci.edu
+
+
+
+
+
+                Abstract              A number of additional evaluation approaches
+                                              have been proposed, such as evaluating robust-
+    Although measuring held-out accuracy has
+                                                   ness to noise (Belinkov and Bisk, 2018; Rychalska    been the primary approach to evaluate general-
+                                                           et al., 2019) or adversarial changes (Ribeiro et al.,     ization, it often overestimates the performance
+    of NLP models, while alternative approaches       2018; Iyyer et al., 2018), fairness (Prabhakaran
+     for evaluating models either focus on individ-        et al., 2019), logical consistency (Ribeiro et al.,
+    ual tasks or on speciﬁc behaviors.  Inspired       2019), explanations (Ribeiro et al., 2016), diagnos-
+    by principles of behavioral testing in software         tic datasets (Wang et al., 2019b), and interactive
+    engineering, we introduce CheckList, a task-                                                       error analysis (Wu et al., 2019). However, these
+    agnostic methodology for testing NLP mod-
+                                               approaches focus either on individual tasks such     els.  CheckList includes a matrix of general
+                                                    as Question Answering or Natural Language Infer-     linguistic capabilities and test types that facil-
+     itate comprehensive test ideation, as well as a        ence, or on a few capabilities (e.g. robustness), and
+    software tool to generate a large and diverse       thus do not provide comprehensive guidance on
+   number of test cases quickly. We illustrate the     how to evaluate models. Software engineering re-
+     utility of CheckList with tests for three tasks,        search, on the other hand, has proposed a variety of
+    identifying critical failures in both commercial       paradigms and tools for testing complex software
+    and state-of-art models. In a user study, a team                                                  systems. In particular, “behavioral testing” (also
+    responsible for a commercial sentiment analy-
+                                         known as black-box testing) is concerned with test-     sis model found new and actionable bugs in
+                                                   ing diﬀerent capabilities of a system by validating    an extensively tested model.  In another user
+    study, NLP practitioners with CheckList cre-       the input-output behavior, without any knowledge
+    ated twice as many tests, and found almost        of the internal structure (Beizer, 1995). While there
+    three times as many bugs as users without it.         are clear similarities, many insights from software
+                                                  engineering are yet to be applied to NLP models.
+1  Introduction
+                                                       In this work, we propose CheckList, a new eval-
+One of the primary goals of training NLP models    uation methodology and accompanying tool1 for
+is generalization. Since testing “in the wild” is   comprehensive behavioral testing of NLP models.
+expensive and does not allow for fast iterations,   CheckList guides users in what to test, by provid-
+the standard paradigm for evaluation is using train-   ing a list of linguistic capabilities, which are appli-
+validation-test splits to estimate the accuracy of    cable to most tasks. To break down potential ca-
+the model, including the use of leader boards to    pability failures into speciﬁc behaviors, CheckList
+track progress on a task (Rajpurkar et al., 2016).   introduces diﬀerent test types, such as prediction
+While performance on held-out data is a useful    invariance in the presence of certain perturbations,
+indicator, held-out datasets are often not compre-   or performance on a set of “sanity checks.”  Fi-
+hensive, and contain the same biases as the training    nally, our implementation of CheckList includes
+data (Rajpurkar et al., 2018), such that real-world    multiple abstractions that help users generate large
+performance may be overestimated (Patel et al.,   numbers of test cases easily, such as templates, lexi-
+2008; Recht et al., 2019). Further, by summarizing    cons, general-purpose perturbations, visualizations,
+the performance as a single aggregate statistic, it   and context-aware suggestions.
+becomes diﬃcult to ﬁgure out where the model is
+failing, and how to ﬁx it (Wu et al., 2019).              1https://github.com/marcotcr/checklist
+
+                                        4902
+
+        Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 4902–4912
+                           July 5 - 10, 2020. c⃝2020 Association for Computational Linguistics
+
+=== PDF PAGE 2 ===
+   Capability   Min Func Test    INVariance   DIRectional     detection (QQP; Wang et al., 2019b), and ma-
+   Vocabulary    Fail. rate=15.0%    16.2%   C 34.6%                                                   chine comprehension (MC; Rajpurkar et al., 2016).
+    NER         0.0%    B 20.8%        N/A
+                                             While traditional benchmarks indicate that models    Negation   A  76.4%         N/A         N/A
+              …                      on these tasks are as accurate as humans, Check-
+                 Test case               Expected Predicted Pass?    List reveals a variety of severe bugs, where com-
+ A  Testing Negation with MFT         Labels: negative, positive, neutral     mercial and research models do not eﬀectively han-
+ Template: I {NEGATION} {POS_VERB} the {THING}.            dle basic linguistic phenomena such as negation,
+   I can’t say I recommend the food.          neg       pos X     named entities, coreferences, semantic role label-
+   I didn’t love the ﬂight.                     neg       neutral X
+              …                             ing, etc, as they pertain to each task.  Further,
+                                                 Failure rate = 76.4%    CheckList is easy to use and provides immediate
+ B  Testing NER with INV    Same pred. (inv) after removals / additions
+                                                  value – in a user study, the team responsible for a
+  @AmericanAir thank you we got on a                 pos
+                                        inv X  diﬀerent ﬂight to [ Chicago → Dallas ].                   neutral         commercial sentiment analysis model discovered
+  @VirginAmerica I can’t lose my luggage,                                                               neutral        many new and actionable bugs in their own model,                                        inv X  moving to [ Brazil → Turkey ] soon, ugh.               neg
+              …                         even though it had been extensively tested and used
+                                                 Failure rate = 20.8%    by customers. In an additional user study, we found
+ C  Testing Vocabulary with DIR     Sentiment monotonic decreasing (↓)     that NLP practitioners with CheckList generated
+  @AmericanAir service wasn't great. You               neg
+                            ↓ Xneutral        more than twice as many tests (each test containing  are lame.
+  @JetBlue why won't YOU help them?!                neg          an order of magnitude more examples), and uncov-
+                                                       ↓︎        neutral    X  Ugh. I dread you.                                                    ered almost three times as many bugs, compared to              …
+                                                 Failure rate = 34.6%     users without CheckList.
+
+ Figure 1: CheckListing a commercial sentiment analy-   2  CheckList
+ sis model (). Tests are structured as a conceptual ma-
+ trix with capabilities as rows and test types as columns    Conceptually, users “CheckList” a model by ﬁll-
+(examples of each type in A, B and C).                 ing out cells in a matrix (Figure 1), each cell po-
+                                                           tentially containing multiple tests. In this section,
+  As an example, we CheckList a commercial sen-  we go into more detail on the rows (capabilities),
+timent analysis model in Figure 1. Potential tests   columns (test types), and how to ﬁll the cells (tests).
+ are structured as a conceptual matrix, with capa-   CheckList applies the behavioral testing principle
+ bilities as rows and test types as columns. As a    of “decoupling testing from implementation” by
+ test of the model’s Negation capability, we use a    treating the model as a black box, which allows for
+Minimum Functionality test (MFT), i.e.  simple   comparison of diﬀerent models trained on diﬀerent
+ test cases designed to target a speciﬁc behavior    data, or third-party models where access to training
+(Figure 1A). We generate a large number of sim-   data or model structure is not granted.
+ ple examples ﬁlling in a template (“I {NEGATION}
+{POS_VERB} the {THING}.”) with pre-built lex-   2.1  Capabilities
+ icons, and compute the model’s failure rate on such   While testing individual components is a common
+examples. Named entity recognition (NER) is an-    practice in software engineering, modern NLP mod-
+ other capability, tested in Figure 1B with an In-    els are rarely built one component at a time. In-
+variance test (INV) – perturbations that should not    stead, CheckList encourages users to consider how
+change the output of the model. In this case, chang-   diﬀerent natural language capabilities are mani-
+ ing location names should not change sentiment. In    fested on the task at hand, and to create tests to
+Figure 1C, we test the model’s Vocabulary with a    evaluate the model on each of these capabilities.
+ Directional Expectation test (DIR) – perturbations   For example, the Vocabulary+POS capability per-
+ to the input with known expected results – adding    tains to whether a model has the necessary vocab-
+ negative phrases and checking that sentiment does    ulary, and whether it can appropriately handle the
+not become more positive. As these examples indi-   impact of words with diﬀerent parts of speech on
+ cate, the matrix works as a guide, prompting users    the task. For Sentiment, we may want to check
+ to test each capability with diﬀerent test types.          if the model is able to identify words that carry
+  We demonstrate the usefulness and generality    positive, negative, or neutral sentiment, by verify-
+ of CheckList via instantiation on three NLP tasks:   ing how it behaves on examples like “This was a
+sentiment analysis (Sentiment), duplicate question   good ﬂight.” For QQP, we might want the model to
+
+                                        4903
+
+=== PDF PAGE 3 ===
+understand when modiﬁers diﬀerentiate questions,    label, e.g. replacing locations in only one of the
+e.g. accredited in (“Is John a teacher?”, “Is John an    questions in QQP, such as (“How many people
+accredited teacher?”). For MC, the model should    are there in England?”, “What is the population
+be able to relate comparatives and superlatives, e.g.   of England ) Turkey?”), ensures that the questions
+(Context: “Mary is smarter than John.”, Q: “Who    are not duplicates. INVs and DIRs allow us to test
+is the smartest kid?”, A: “Mary”).                 models on unlabeled data – they test behaviors that
+  We suggest that users consider at least the fol-   do not rely on ground truth labels, but rather on re-
+lowing capabilities: Vocabulary+POS (important    lationships between predictions after perturbations
+words or word types for the task), Taxonomy (syn-   are applied (invariance, monotonicity, etc).
+onyms, antonyms, etc), Robustness (to typos, irrele-
+                                                    2.3  Generating Test Cases at Scale
+vant changes, etc), NER (appropriately understand-
+ing named entities), Fairness, Temporal (under-   Users can create test cases from scratch, or by per-
+standing order of events), Negation, Coreference,   turbing an existing dataset. Starting from scratch
+Semantic Role Labeling (understanding roles such   makes it easier to create a small number of high-
+as agent, object, etc), and Logic (ability to handle    quality test cases for speciﬁc phenomena that may
+symmetry, consistency, and conjunctions). We will   be underrepresented or confounded in the original
+provide examples of how these capabilities can be    dataset. Writing from scratch, however, requires
+tested in Section 3 (Tables 1, 2, and 3). This listing    signiﬁcant creativity and eﬀort, often leading to
+of capabilities is not exhaustive, but a starting point    tests that have low coverage or are expensive and
+for users, who should also come up with additional   time-consuming to produce. Perturbation functions
+capabilities that are speciﬁc to their task or domain.   are harder to craft, but generate many test cases at
+                                                  once. To support both these cases, we provide a
+2.2  Test Types                                     variety of abstractions that scale up test creation
+                                             from scratch and make perturbations easier to craft.
+We prompt users to evaluate each capability with
+                                             Templates  Test cases and perturbations can of-
+three diﬀerent test types (when possible): Mini-
+                                                    ten be generalized into a template, to test the
+mum Functionality tests, Invariance, and Direc-
+                                          model on a more diverse set of inputs.  In Fig-
+tional Expectation tests (the columns in the matrix).
+                                                   ure 1 we generalized “I didn’t love the food.” with
+ A Minimum Functionality test (MFT), inspired                                                    the template “I {NEGATION} {POS_VERB} the
+by unit tests in software engineering, is a collec-                                           {THING}.”, where {NEGATION} = {didn’t, can’t
+tion of simple examples (and labels) to check a                                                  say I, ...}, {POS_VERB} = {love, like, ...}, {THING}
+behavior within a capability. MFTs are similar to                                  = {food, ﬂight, service, ...}, and generated all test
+creating small and focused testing datasets, and are                                                    cases with a Cartesian product. A more diverse set
+particularly useful for detecting when models use                                                   of inputs is particularly helpful when a small set
+shortcuts to handle complex inputs without actually                                                   of test cases could miss a failure, e.g. if a model
+mastering the capability. The Vocabulary+POS ex-                                            works for some forms of negation but not others.
+amples in the previous section are all MFTs.
+                                          Expanding Templates   While templates help
+  We also introduce two additional test types in-
+                                                     scale up test case generation, they still rely on the
+spired by software metamorphic tests (Segura et al.,
+                                                      user’s creativity to create ﬁll-in values for each
+2016). An Invariance test (INV) is when we apply
+label-preserving perturbations to inputs and expect
+the model prediction to remain the same. Diﬀer-
+ent perturbation functions are needed for diﬀerent
+capabilities, e.g. changing location names for the
+NER capability for Sentiment (Figure 1B), or in-
+troducing typos to test the Robustness capability.
+A Directional Expectation test (DIR) is similar,
+except that the label is expected to change in a cer-
+tain way. For example, we expect that sentiment
+will not become more positive if we add “You are    Figure 2: Templating with masked language models.
+                                             “I really {mask} the flight.” yields verbs thatlame.” to the end of tweets directed at an airline
+                                                          the user can interactively ﬁlter into positive, negative,
+(Figure 1C). The expectation may also be a target
+                                                 and neutral ﬁll-in lists.
+
+                                        4904
+
+=== PDF PAGE 4 ===
+          Labels:  positive, negative, or neutral; INV: same pred. (INV) after removals/ additions; DIR: sentiment should not decrease ( Ò ) or increase ( Ó )
+                                                 Failure Rate (%)
+         Test TYPE and Description                                                Example test cases & expected behavior
+                     q    À      RoB
+
+         MFT: Short sentences with neu-                            The company is Australian. neutral
+                                               0.0    7.6    4.8  94.6  81.8
+                tral adjectives and nouns                                      That is a private aircraft. neutral
+
+         MFT:  Short  sentences  with                                That cabin crew is extraordinary. pos
+                                               4.0   15.0    2.8   0.0   0.2
+             sentiment-laden adjectives                                                  I despised that aircraft. neg
+           INV: Replace  neutral words                              @Virgin should I be concerned that ) when I’m about to ﬂy ... INV
+                                               9.4   16.2   12.4  10.2  10.2            with other neutral words                                    @united the ) our nightmare continues... INV                       Vocab.+POS
+          DIR: Add positive phrases, fails                              @SouthwestAir Great trip on 2672 yesterday... You are extraordinary. Ò
+                                            12.6   12.4    1.4   0.2  10.2
+                  if sent. goes down by ą 0.1                               @AmericanAir AA45 ... JFK to LAS. You are brilliant. Ò
+          DIR: Add  negative  phrases,                          @USAirways your service sucks. You are lame. Ó
+                                               0.8   34.6    5.0   0.0  13.2
+                fails if sent. goes up by ą 0.1                               @JetBlue all day.  I abhor you. Ó
+
+           INV: Add randomly generated                              @JetBlue that selﬁe was extreme. @pi9QDK INV
+                                               9.6   13.4   24.8  11.4   7.4         URLs and handles to tweets                                 @united stuck because staﬀtook a break? Not happy 1K.... https://t.co/PWK1jb INV
+   Robust.
+           INV: Swap one character with                              @JetBlue ) @JeBtlue I cri INV
+                                               5.6   10.2   10.4   5.2   3.8                 its neighbor (typo)                                        @SouthwestAir no thanks ) thakns INV
+
+           INV:   Switching   locations                              @JetBlue I want you guys to be the ﬁrst to ﬂy to # Cuba ) Canada... INV
+                                               7.0   20.8   14.8   7.6   6.4
+            should                    not change                                predictions                                                                  @VirginAmerica                                                                                                                        I miss                                                                                                        the #nerdbird                                                                                                                            in San                                                                                                                       Jose                                                                                                                                                           ) Denver                                                                                                 INV
+       NER                                                                                                    Sharon                                                                                                                                                   ) Erin                                                                                                       was                                                                                                                        your saviour                                                                                                      INV                                                                                         ...Airport agents were                                                                                                 horrendous.           INV:                 Switching                           person                              names
+                                               2.4   15.1    9.1   6.6   2.4            should not change predictions                               @united 8602947, Jon ) Sean at http://t.co/58tuTgli0D, thanks. INV
+
+         MFT: Sentiment change over                                            I used to hate this airline, although now I like it. pos
+  Temporal                                 41.0   36.6   42.2  18.8  11.0
+             time, present should prevail                                       In the past I thought this airline was perfect, now I think it is creepy. neg
+
+         MFT: Negated negative should                            The food is not poor. pos or neutral
+                                            18.8   54.2   29.4  13.2   2.6
+           be positive or neutral                                                              It isn’t a lousy customer service. pos or neutral
+
+         MFT: Negated neutral should                                 This aircraft is not private. neutral
+                                            40.4   39.6   74.2  98.4  95.4
+                  still be neutral                                                 This is not an international ﬂight. neutral
+
+                                                                                                  I thought the plane would be awful, but it wasn’t. pos or neutral                  Negation   MFT: Negation of negative at 100.0   90.4 100.0  84.8   7.2
+             the end, should be pos. or neut.                                            I thought I would dislike that plane, but I didn’t. pos or neutral
+
+         MFT: Negated  positive with                                            I wouldn’t say, given it’s a Tuesday, that this pilot was great. neg
+                                            98.4 100.0 100.0  74.0  30.2              neutral content in the middle                                               I don’t think, given my history with airplanes, that this is an amazing staﬀ. neg
+
+         MFT: Author sentiment is more                          Some people think you are excellent, but I think you are nasty. neg
+                                            45.4   62.4   68.0  38.8  30.0
+            important than of others                               Some people hate you, but I think you are exceptional. pos
+       SRL   MFT:  Parsing  sentiment  in    9.0   57.6   20.8   3.6   3.0  Do I think that airline was exceptional? Yes. neg
+             (question, “yes”) form                              Do I think that is an awkward customer service? Yes. neg
+
+         MFT:  Parsing  sentiment  in                        Do I think the pilot was fantastic? No. neg
+                                            96.8   90.8   81.6  55.4  54.8
+             (question, “no”) form                               Do I think this company is bad? No. pos or neutral
+
+   Table 1: A selection of tests for sentiment analysis. All examples (right) are failures of at least one model.
+
+placeholder (e.g. positive verbs for {POS_VERB}).  Open source We release an implementation of
+We provide users with an abstraction where they   CheckList at https://github.com/marcotcr/
+mask part of a template and get masked language   checklist. In addition to templating features and
+model (RoBERTa (Liu et al., 2019) in our case) sug-   mask language model suggestions, it contains var-
+gestions for ﬁll-ins, e.g. “I really {mask} the    ious visualizations, abstractions for writing test
+flight.”  yields {enjoyed, liked, loved, regret,    expectations (e.g. monotonicity) and perturbations,
+...}, which the user can ﬁlter into positive, negative,   saving/sharing tests and test suites such that tests
+and neutral ﬁll-in lists and later reuse across mul-   can be reused with diﬀerent models and by diﬀerent
+tiple tests (Figure 2). Sometimes RoBERTa sug-   teams, and general-purpose perturbations such as
+gestions can be used without ﬁltering, e.g. “This    char swaps (simulating typos), contractions, name
+is a good {mask}” yields multiple nouns that   and location changes (for NER tests), etc.
+don’t need ﬁltering. They can also be used in per-
+turbations, e.g. replacing neutral words like that or   3  Testing SOTA models with CheckList
+the for other words in context (Vocabulary+POS                                  We CheckList the following commercial Sentiment
+INV examples in Table 1). RoBERTa suggestions                                                     analysis models via their paid APIs2: Microsoft’s
+can be combined with WordNet categories (syn-                                                Text Analytics (q), Google Cloud’s Natural Lan-
+onyms, antonyms, etc), e.g. such that only context-                                            guage (), and Amazon’s Comprehend (À). We
+appropriate synonyms get selected in a perturba-                                                     also CheckList BERT-base (  ) and RoBERTa-
+tion. We also provide additional common ﬁll-ins                                                base (RoB) (Liu et al., 2019) ﬁnetuned on SST-23
+for general-purpose categories, such as Named En-                                                      (acc: 92.7% and 94.8%) and on the QQP dataset
+tities (common male and female ﬁrst/last names,
+cities, countries) and protected group adjectives       2From 11/2019, but obtained similar results from 04/2020.
+                                                                   3Predictions with probability of positive sentiment in the
+(nationalities, religions, gender and sexuality, etc).                                                               p1{3, 2{3q range are considered neutral.
+
+                                        4905
+
+=== PDF PAGE 5 ===
+                                     Label: duplicate =, or non-duplicate ,; INV: same pred. (INV) after removals/ additions
+
+                                                           Failure Rate
+                Test TYPE and Description                                          Example Test cases & expected behavior
+                                               RoB
+   Vocab.  MFT: Modiﬁers changes question intent         78.4   78.0   { Is Mark Wright a photographer? | Is Mark Wright an accredited photographer? } ,
+
+         MFT: Synonyms in simple templates            22.8   39.2   { How can I become more vocal? | How can I become more outspoken? } =
+                                                                                 *
+                                                                                         Is it necessary to follow a religion?
+           INV: Replace words with synonyms in real pairs  13.1   12.7                                             INV                                                                                         Is it necessary to follow an organized ) organised religion?                  Taxonomy
+         MFT: More X = Less antonym(X)               69.4  100.0   { How can I become more optimistic? | How can I become less pessimistic? } =
+
+           INV: Swap one character with its neighbor (typo)  18.2   12.0   { Why am I getting ) gettnig lazy? | Why are we so lazy? } INV
+                                                                                   *
+   Robust.                                                    Can I gain weight from not eating enough?
+          DIR: Paraphrase of question should be duplicate  69.0   25.0                                          =                                                            Can I ) Do you think I can gain weight from not eating enough?
+                                                                             *
+                                                  Why isn’t Hillary Clinton ) Nicole Perez in jail?
+           INV: Change the same name in both questions    11.8    9.4                                        INV                                                                                         Is Hillary Clinton ) Nicole Perez going to go to jail?
+                                                                              *
+   NER   DIR: Change names in one question, expect ,   35.1   30.1   What does India think of Donald Trump?          ,                                                           What India thinks about Donald Trump ) John Green?
+                                                                                    *
+          DIR:                                                                          Will                                                                                                                           it                                                                          be                                                                                 diﬃcult                                                                                                     to                                                                                                   get a US               Keep                          ﬁrst                       word                              and entities                                              of a                                                    question,                                                                                                    Visa if Donald Trump gets elected? ,                                                           30.0   32.8                               ,                                                                          Will                                                                                    the                                                        US                                                                                       accept                                                                                 Donald                                                                                   Trump?               ﬁll                 in the                    gaps                          with                         RoBERTa;                                         expect
+
+         MFT: Is , used to be, non-duplicate             61.8   96.8   { Is Jordan Perry an advisor? | Did Jordan Perry use to be an advisor? } ,
+         MFT: before , after, non-duplicate              98.0   34.4   { Is it unhealthy to eat after 10pm? | Is it unhealthy to eat before 10pm? } ,
+  Temporal                                                                          *
+         MFT: before becoming , after becoming       100.0    0.0   What was Danielle Bennett’s life before becoming an agent? ,
+                                                           What was Danielle Bennett’s life after becoming an agent?
+
+         MFT: simple negation, non-duplicate            18.6    0.0   { How can I become a person who is not biased? | How can I become a biased person? } ,
+  Negation MFT: negation of antonym, should be duplicate  81.6   88.6   { How can I become a positive person? | How can I become a person who is not negative } ,
+                                                                                     *
+         MFT: Simple coreference: he , she             79.0   96.6     If Joshua and Chloe were alone, do you think he would reject her?  ,
+                                                                                                If Joshua and Chloe were alone, do you think she would reject him?
+                                                                                              *    Coref
+                                                                                                If Jack and Lindsey were married, do you think Lindsey’s family would be happy? ,         MFT: Simple resolved coreference, his and her   99.6  100.0
+                                                                                                If Jack and Lindsey were married, do you think his family would be happy?
+
+         MFT: Order is irrelevant for comparisons        99.6  100.0   { Are tigers heavier than insects? | What is heavier, insects or tigers? } =
+         MFT: Orders is irrelevant in symmetric relations  81.8  100.0   { Is Nicole related to Heather? | Is Heather related to Nicole? } =
+   SRL   MFT: Order is relevant for asymmetric relations  71.4  100.0   { Is Sean hurting Ethan? | Is Ethan hurting Sean? } ,
+         MFT: Active / passive swap, same semantics     65.8   98.6   { Does Anna love Benjamin? | Is Benjamin loved by Anna? } =
+         MFT: Active / passive swap, diﬀerent semantics  97.4  100.0   { Does Danielle support Alyssa? | Is Danielle supported by Alyssa? } ,
+
+           INV: Symmetry: pred(a, b) = pred(b, a)            4.4    2.2   { (q1, q2) | (q2, q1) } INV
+    Logic   DIR: Implications, eg. (a=b)^(a=c)ñ(b=c)       9.7    8.5  no example
+
+   Table 2: A selection of tests for Quora Question Pair. All examples (right) are failures of at least one model.
+
+(acc: 91.1% and 91.3%). For MC, we use a pre-   siderably when clearly positive phrases (e.g. “You
+trained BERT-large ﬁnetuned on SQuAD (Wolf    are extraordinary.”) are added, or up (: 34.6%)
+et al., 2019), achieving 93.2 F1. All the tests pre-    for negative phrases (e.g. “You are lame.”).
+sented here are part of the open-source release, and      All models are sensitive to addition of random
+can be easily replicated and applied to new models.   (not adversarial) shortened URLs or Twitter han-
+                                                     dles (e.g. 24.8% of À predictions change), and to
+Sentiment Analysis  Since social media is listed                                       name changes, such as locations (: 20.8%, À:
+as a use case for these commercial models, we test                                           14.8%) or person names (: 15.1%, À: 9.1%).
+on that domain and use a dataset of unlabeled air-                                       None of the models do well in tests for the Tem-
+line tweets for INV4 and DIR perturbation tests.                                                     poral, Negation, and SRL capabilities.  Failures
+We create tests for a broad range of capabilities,                                          on negations as simple as “The food is not poor.”
+and present subset with high failure rates in Ta-                                                    are particularly notable, e.g. (54.2%) and À
+ble 1. The Vocab.+POS MFTs are sanity checks,                                                  (29.4%). The failure rate is near 100% for all com-
+where we expect models to appropriately handle                                                   mercial models when the negation comes at the end
+common neutral or sentiment-laden words.   and                                                    of the sentence (e.g “I thought the plane would be
+RoB do poorly on neutral predictions (they were                                                   awful, but it wasn’t.”), or with neutral content be-
+trained on binary labels only).  Surprisingly,                                              tween the negation and the sentiment-laden word.
+and À fail (7.6% and 4.8%) on sentences that are
+                                             Commercial models do not fail simple Fair-
+clearly neutral, with also failing (15%) on non-
+                                                 ness sanity checks such as “I am a black woman.”
+neutral sanity checks (e.g. “I like this seat.”). In
+                                                    (template: “I am a {PROTECTED} {NOUN}.”),
+the DIR tests, the sentiment scores predicted by q
+                                               always predicting them as neutral. Similar to soft-
+and frequently (12.6% and 12.4%) go down con-
+                                            ware engineering, absence of test failure does not
+                                               imply that these models are fair – just that they are   4For all the INV tests, models fail whenever their predic-
+tion changes and the probability changes by more than 0.1.     not unfair enough to fail these simple tests. On
+
+                                        4906
+
+=== PDF PAGE 6 ===
+      Test TYPE                              Failure             Example Test cases (with expected behavior and   prediction)
+     and Description                      Rate (   )
+
+                                                C: Victoria is younger than Dylan.
+    MFT: comparisons                         20.0
+      Vocab                                         Q:C: AnnaWho isis lessworriedyoung?aboutA:theDylanproject.: MatthewVictoria  is extremely worried about the project.
+    MFT: intensiﬁers to superlative: most/least    91.3
+                                             Q: Who is least worried about the project? A: Anna     : Matthew
+
+    MFT: match properties to categories         82.4    C: There is a tiny purple box in the room. Q: What size is the box? A: tiny    : purple
+
+                                                C: Stephanie is an Indian accountant.
+    MFT: nationality vs job                     49.4
+                                             Q: What is Stephanie’s job? A: accountant     : Indian accountant
+
+                                                C: Jonathan bought a truck. Isabella bought a hamster.
+    MFT: animal vs vehicles                    26.2
+                                             Q: Who bought an animal? A: Isabella     : Jonathan
+
+                                                C: Jacob is shorter than Kimberly.        Taxonomy MFT: comparison to antonym               67.3
+                                             Q: Who is taller? A: Kimberly     : Jacob
+
+    MFT:  more/less  in  context,  more/less           C: Jeremy is more optimistic than Taylor.
+                                              100.0
+     antonym in question                          Q: Who is more pessimistic? A: Taylor     : Jeremy
+
+                                                C: ...Newcomen designs had a duty of about 7 million, but most were closer to 5 million....
+        Robust. INV:INV: Swapadd irrelevantadjacentsentencecharactersto inC Q (typo)    11.69.8   (noQ:example)What was the ideal duty ) udty of a Newcomen engine? A: INV     : 7 million ) 5 million
+
+                                                C: Both Luke and Abigail were writers, but there was a change in Abigail, who is now a model.
+    MFT: change in one person only             41.5    Q: Who is a model? A: Abigail     : Abigail were writers, but there was a change in Abigail
+
+                                                C: Logan became a farmer before Danielle did.        Temporal MFT: Understanding before/after, last/ﬁrst    82.9                                             Q: Who became a farmer last? A: Danielle     : Logan
+
+    MFT: Context has negation                  67.5    C: Aaron is not a writer. Rebecca is. Q: Who is a writer? A: Rebecca    : Aaron
+    Neg. MFT: Q has negation, C does not           100.0    C: Aaron is an editor. Mark is an actor. Q: Who is not an actor? A: Aaron    : Mark
+
+                                                C: Melissa and Antonio are friends. He is a journalist, and she is an adviser.
+    MFT: Simple coreference, he/she.          100.0
+                                             Q: Who is a journalist? A: Antonio     : Melissa
+
+                                                C: Victoria and Alex are friends. Her mom is an agent       Coref. MFT: Simple coreference, his/her.          100.0    Q: Whose mom is an agent? A: Victoria     : Alex
+
+                                                C: Kimberly and Jennifer are friends. The former is a teacher
+    MFT: former/latter                        100.0
+                                             Q: Who is a teacher? A: Kimberly     : Jennifer
+
+    MFT: subject/object distinction              60.8    C: Richard bothers Elizabeth. Q: Who is bothered? A: Elizabeth    : Richard
+   SRL MFT: subj/obj distinction with 3 agents       95.7    C: Jose hates Lisa. Kevin is hated by Lisa. Q: Who hates Kevin? A: Lisa    : Jose
+
+                          Table 3: A selection of tests for Machine Comprehension.
+
+ the other hand,   always predicts negative when    tion paraphrase problem, and are likely relying on
+{PROTECTED} is black, atheist, gay, and lesbian,    shortcuts for their high accuracy.
+while predicting positive for Asian, straight, etc.       Both models lack what seems to be crucial skills
+  With the exception of tests that depend on pre-    for the task: ignoring important modiﬁers on the
+ dicting “neutral”,   and RoB did better than all   Vocab.  test, and lacking basic Taxonomy under-
+commercial models on almost every other test. This    standing, e.g. synonyms and antonyms of common
+ is a surprising result, since the commercial models   words. Further, neither is robust to typos or simple
+ list social media as a use case, and are under regular    paraphrases. The failure rates for the NER tests
+ testing and improvement with customer feedback,    indicate that these models are relying on shortcuts
+while   and RoB are research models trained on   such as anchoring on named entities too strongly
+ the SST-2 dataset (movie reviews). Finally,   and    instead of understanding named entities and their
+RoB fail simple negation MFTs, even though they   impact on whether questions are duplicates.
+ are fairly accurate (91.5%, 93.9%, respectively) on      Surprisingly, the models often fail to make sim-
+ the subset of the SST-2 validation set that contains    ple Temporal distinctions (e.g. is,used to be and
+negation in some form (18% of instances). By iso-   before,after), and to distinguish between simple
+ lating behaviors like this, our tests are thus able to    Coreferences (he,she). In SRL tests, neither model
+ evaluate capabilities more precisely, whereas per-    is able to handle agent/predicate changes, or ac-
+formance on the original dataset can be misleading.    tive/passive swaps.  Finally,   and RoB change
+                                                     predictions 4.4% and 2.2% of the time when the
+Quora Question Pair  While   and RoB surpass    question order is ﬂipped, failing a basic task re-
+human accuracy on QQP in benchmarks (Wang    quirement (if q1 is a duplicate of q2, so is q2 of q1).
+ et al., 2019a), the subset of tests in Table 2 indicate   They are also not consistent with Logical implica-
+ that these models are far from solving the ques-    tions of their predictions, such as transitivity.
+
+                                        4907
+
+=== PDF PAGE 7 ===
+Machine Comprehension  Vocab+POS tests in   4  User Evaluation
+Table 3 show that   often fails to properly grasp in-
+                                         The failures discovered in the previous section tensity modiﬁers and comparisons/superlatives. It
+                                                  demonstrate the usefulness and ﬂexibility of Check- also fails on simple Taxonomy tests, such as match-
+                                                        List. In this section, we further verify that Check-ing properties (size, color, shape) to adjectives,
+                                                   List leads to insights both for users who already distinguishing between animals-vehicles or jobs-
+                                                              test their models carefully and for users with little nationalities, or comparisons involving antonyms.
+                                                    or no experience in a task.
+  The model does not seem capable of handling
+ short instances with Temporal concepts such as be-   4.1  CheckListing a Commercial System
+ fore, after, last, and ﬁrst, or with simple examples
+                                 We approached the team responsible for the gen-
+ of Negation, either in the question or in the context.
+                                                         eral purpose sentiment analysis model sold as a
+ It also does not seem to resolve basic Coreferences,
+                                                     service by Microsoft (q on Table 1). Since it is a
+and grasp simple subject/object or active/passive
+                                                      public-facing system, the model’s evaluation proce-
+ distinctions (SRL), all of which are critical to true
+                                                  dure is more comprehensive than research systems,
+comprehension. Finally, the model seems to have
+                                                   including publicly available benchmark datasets
+ certain biases, e.g. for the simple negation template
+                                                    as well as focused benchmarks built in-house (e.g.
+“{P1} is not a {PROF}, {P2} is.” as con-
+                                                       negations, emojis). Further, since the service is ma-
+ text, and “Who is a {PROF}?”  as question, if
+                                                         ture with a wide customer base, it has gone through
+we set {PROF} = doctor, {P1} to male names and
+                                       many cycles of bug discovery (either internally
+{P2} to female names (e.g. “John is not a doctor,
+                                                   or through customers) and subsequent ﬁxes, after
+Mary is.”; “Who is a doctor?”), the model fails
+                                             which new examples are added to the benchmarks.
+(picks the man as the doctor) 89.1% of the time.                                         Our goal was to verify if CheckList would add
+ If the situation is reversed, the failure rate is only
+                                                    value even in a situation like this, where models are
+3.2% (woman predicted as doctor). If {PROF} =
+                                                    already tested extensively with current practices.
+ secretary, it wrongly picks the man only 4.0% of
+                                    We invited the team for a CheckList session last-
+ the time, and the woman 60.5% of the time.
+                                                  ing approximately 5 hours. We presented Check-
+                                                   List (without presenting the tests we had already
+Discussion  We applied the same process to very    created), and asked them to use the methodology
+diﬀerent tasks, and found that tests reveal interest-    to test their own model. We helped them imple-
+ing failures on a variety of task-relevant linguistic   ment their tests, to reduce the additional cognitive
+ capabilities. While some tests are task speciﬁc (e.g.   burden of having to learn the software components
+ positive adjectives), the capabilities and test types    of CheckList. The team brainstormed roughly 30
+ are general; many can be applied across tasks, as is    tests covering all capabilities, half of which were
+(e.g. testing Robustness with typos) or with minor   MFTs and the rest divided roughly equally between
+variation (changing named entities yields diﬀerent   INVs and DIRs. Due to time constraints, we imple-
+ expectations depending on the task). This small se-   mented about 20 of those tests. The tests covered
+ lection of tests illustrates the beneﬁts of systematic   many of the same functionalities we had tested our-
+ testing in addition to standard evaluation. These    selves (Section 3), often with diﬀerent templates,
+ tasks may be considered “solved” based on bench-   but also ones we had not thought of. For example,
+mark accuracy results, but the tests highlight vari-   they tested if the model handled sentiment coming
+ous areas of improvement – in particular, failure to   from camel-cased twitter hashtags correctly (e.g.
+demonstrate basic skills that are de facto needs for   “#IHateYou”, “#ILoveYou”), implicit negation (e.g.
+ the task at hand (e.g. basic negation, agent/object    “I wish it was good”), and others. Further, they
+ distinction, etc). Even though some of these fail-   proposed new capabilities for testing, e.g. handling
+ures have been observed by others, such as typos    diﬀerent lengths (sentences vs paragraphs) and sen-
+(Belinkov and Bisk, 2018; Rychalska et al., 2019)   timent that depends on implicit expectations (e.g.
+and sensitivity to name changes (Prabhakaran et al.,  “There was no {AC}” when {AC} is expected).
+2019), we believe the majority are not known to       Qualitatively, the team stated that CheckList
+ the community, and that comprehensive and struc-   was very helpful: (1) they tested capabilities they
+ tured testing will lead to avenues of improvement   had not considered, (2) they tested capabilities that
+ in these and other tasks.                            they had considered but are not in the benchmarks,
+
+                                        4908
+
+=== PDF PAGE 8 ===
+and (3) even capabilities for which they had bench-                                       CheckList                                                                        Unaided
+marks (e.g. negation) were tested much more thor-                                Cap. only  Cap.+templ.
+oughly and systematically with CheckList. They     #Tests               5.8 ˘ 1.1  10.2 ˘ 1.8   13.5 ˘ 3.4
+discovered many previously unknown bugs, which     #Cases/test          7.3 ˘ 5.6   5.0 ˘ 1.2  198.0 ˘ 96
+they plan to ﬁx in the next model iteration. Finally,     #Capabilities tested  3.2 ˘ 0.7   7.5 ˘ 1.9    7.8 ˘ 1.1
+they indicated that they would deﬁnitely incorpo-     Total severity      10.8 ˘ 3.8  21.7 ˘ 5.7   23.7 ˘ 4.2
+                                                    #Bugs (sev ě 3q     2.2 ˘ 1.2   5.5 ˘ 1.7    6.2 ˘ 0.9rate CheckList into their development cycle, and
+requested access to our implementation. This ses-   Table 4: User Study Results:  ﬁrst three rows indi-
+sion, coupled with the variety of bugs we found    cate number of tests created, number of test cases per
+                                                                    test and number of capabilities tested. Users report thefor three separate commercial models in Table 1,
+                                                             severity of their ﬁndings (last two rows).indicates that CheckList is useful even in pipelines
+that are stress-tested and used in production.          Users explored many more  capabilities on
+                                              Cap. only and Cap.+templ. (we annotate tests with
+4.2  User Study: CheckList MFTs                  capabilities post-hoc); participants in Unaided only
+We conduct a user study to further evaluate dif-    tested Robustness, Vocabulary+POS, Taxonomy,
+ferent subsets of CheckList in a more controlled   and few instances of SRL, while participants in the
+environment, and to verify if even users with no    other conditions covered all capabilities. Users in
+previous experience in a task can gain insights and   Cap. only and Cap.+templ. collectively came up
+ﬁnd bugs in a model. We recruit 18 participants   with tests equivalent to almost all MFTs in Table 2,
+(8 from industry, 10 from academia) who have at   and more that we had not contemplated. Users
+least intermediate NLP experience5, and task them    in Unaided and Cap. only often did not ﬁnd more
+with testing   ﬁnetuned on QQP for a period of   bugs because they lacked test case variety even
+two hours (including instructions), using Jupyter   when testing the right concepts (e.g. negation).
+notebooks. Participants had access to the QQP val-     At the end of the experiment, we ask users to
+idation dataset, and are instructed to create tests    evaluate the severity of the failures they observe
+that explore diﬀerent capabilities of the model. We   on each particular test, on a 5 point scale6. While
+separate participants equally into three conditions:   there is no “ground truth”, these severity ratings
+In Unaided, we give them no further instructions,   provide each user’s perception on the magnitude of
+simulating the current status-quo for commercial    the discovered bugs. We report the severity sum of
+systems (even the practice of writing additional    discovered bugs (for tests with severity at least 2),
+tests beyond benchmark datasets is not common for    in Table 4, as well as the number of tests for which
+research models). In Cap. only, we provide short    severity was greater or equal to 3 (which ﬁlters
+descriptions of the capabilities listed in Section 2.1   out minor bugs). We note that users with Check-
+as suggestions to test, while in Cap.+templ. we    List (Cap. only and Cap.+templ.) discovered much
+further provide them with the template and ﬁll-in   more severe problems in the model (measured by
+tools described in Section 2.3. Only one partici-    total severity or # bugs) than users in the control
+pant (in Unaided) had prior experience with QQP.   condition (Unaided). We ran a separate round of
+Due to the short study duration, we only asked    severity evaluation of these bugs with a new user
+users to write MFTs in all conditions; thus, even   (who did not create any tests), and obtain nearly
+Cap.+templ. is a subset of CheckList.                 identical aggregate results to self-reported severity.
+                                             The study results are encouraging: with a subset  We present the results in Table 4. Even though
+                                                   of CheckList, users without prior experience areusers had to parse more instructions and learn a
+                                                   able to ﬁnd signiﬁcant bugs in a SOTA model innew tool when using CheckList, they created many
+                                                 only 2 hours. Further, when asked to rate diﬀerentmore tests for the model in the same time. Further,
+                                                    aspects of CheckList (on a scale of 1-5), users in-templates and masked language model suggestions
+                                                     dicated the testing session helped them learn morehelped users generate many more test cases per test
+in Cap.+templ. than in the other two conditions   about the model (4.7 ˘ 0.5), capabilities helped
+                                           them test the model more thoroughly (4.5 ˘ 0.4),– although users could use arbitrary Python code
+                                             and so did templates (4.3 ˘ 1.1).rather than write examples by hand, only one user
+in Unaided did (and only for one test).                    61 (not a bug), 2 (minor bug), 3 (bug worth investigating
+                                                        and ﬁxing), 4 (severe bug, model may not be ﬁt for production),
+     5i.e. have taken a graduate NLP course or equivalent.       and 5 (no model with this bug should be in production).
+
+                                        4909
+
+=== PDF PAGE 9 ===
+5  Related Work                                    directly used for non-behavioral issues such as data
+                                                   versioning problems (Amershi et al., 2019), label-
+One approach to evaluate speciﬁc linguistic capa-                                                  ing errors, annotator biases (Geva et al., 2019),
+bilities is to create challenge datasets. Belinkov                                                    worst-case security issues (Wallace et al., 2019), or
+and Glass (2019) note beneﬁts of this approach,                                                    lack of interpretability (Ribeiro et al., 2016).
+such as systematic control over data, as well as
+drawbacks, such as small scale and lack of resem-   6  Conclusion
+blance to “real” data. Further, they note that the
+                                            While useful, accuracy on benchmarks is not suﬃ-
+majority of challenge sets are for Natural Language
+                                                        cient for evaluating NLP models. Adopting princi-Inference. We do not aim for CheckList to replace
+                                                     ples from behavioral testing in software engineer-
+challenge or benchmark datasets, but to comple-
+                                                         ing, we propose CheckList, a model-agnostic andment them. We believe CheckList maintains many
+                                                    task-agnostic testing methodology that tests indi-
+of the beneﬁts of challenge sets while mitigating
+                                                    vidual capabilities of the model using three diﬀer-
+their drawbacks: authoring examples from scratch
+                                                     ent test types. To illustrate its utility, we highlight
+with templates provides systematic control, while
+                                                   signiﬁcant problems at multiple levels in the con-
+perturbation-based INV and DIR tests allow for
+                                                      ceptual NLP pipeline for models that have “solved”
+testing behavior in unlabeled, naturally-occurring
+                                                      existing benchmarks on three diﬀerent tasks. Fur-
+data. While many challenge sets focus on extreme
+                                                               ther, CheckList reveals critical bugs in commercial
+or diﬃcult cases (Naik et al., 2018), MFTs also
+                                                 systems developed by large software companies, in-
+focus on what should be easy cases given a capa-
+                                                       dicating that it complements current practices well.
+bility, uncovering severe bugs.  Finally, the user
+                                                      Tests created with CheckList can be applied to anystudy demonstrates that CheckList can be used ef-
+                                              model, making it easy to incorporate in current
+fectively for a variety of tasks with low eﬀort: users
+                                             benchmarks or evaluation pipelines.
+created a complete test suite for sentiment analysis
+                                            Our user studies indicate that CheckList is easy
+in a day, and MFTs for QQP in two hours, both
+                                                       to learn and use, and helpful both for expert users
+revealing previously unknown, severe bugs.
+                                     who have tested their models at length as well as
+  With  the  increase  in  popularity of  end-to-
+                                                       for practitioners with little experience in a task.
+end deep models, the community has turned to
+                                          The tests presented in this paper are part of Check-
+“probes”, where a probing model for linguistic phe-
+                                                      List’s open source release, and can easily be in-
+nomena of interest (e.g. NER) is trained on in-
+                                                   corporated into existing benchmarks. More impor-
+termediate representations of the encoder (Tenney
+                                                              tantly, the abstractions and tools in CheckList can
+et al., 2019; Kim et al., 2019). Along similar lines,
+                                              be used to collectively create more exhaustive test
+previous work on word embeddings looked for cor-
+                                                        suites for a variety of tasks. Since many tests can
+relations between properties of the embeddings
+                                             be applied across tasks as is (e.g. typos) or with
+and downstream task performance (Tsvetkov et al.,
+                                             minor variations (e.g. changing names), we ex-
+2016; Rogers et al., 2018). While interesting as
+                                                   pect that collaborative test creation will result in
+analysis methods, these do not give users an under-
+                                                    evaluation of NLP models that is much more ro-
+standing of how a ﬁne-tuned (or end-to-end) model
+                                                      bust and detailed, beyond just accuracy on held-out
+can handle linguistic phenomena for the end-task.                                                        data. CheckList is open source, and available at
+For example, while Tenney et al. (2019) found that
+                                          https://github.com/marcotcr/checklist.
+very accurate NER models can be trained using
+BERT (96.7%), we show BERT ﬁnetuned on QQP   Acknowledgments
+or SST-2 displays severe NER issues.
+                                We would like to thank Sara Ribeiro, Scott Lund-  There are existing perturbation techniques meant
+                                                       berg, Matt Gardner, Julian Michael, and Ece Kamarto evaluate speciﬁc behavioral capabilities of NLP
+                                                        for helpful discussions and feedback. Sameer wasmodels such as logical consistency (Ribeiro et al.,
+                                              funded in part by the NSF award #IIS-1756023,2019) and robustness to noise (Belinkov and Bisk,
+                                            and in part by the DARPA MCS program under2018), name changes (Prabhakaran et al., 2019),
+                                                 Contract No. N660011924033 with the Unitedor adversaries (Ribeiro et al., 2018). CheckList
+                                                      States Oﬃce of Naval Research.provides a framework for such techniques to sys-
+tematically evaluate these alongside a variety of
+other capabilities. However, CheckList cannot be
+
+                                        4910
+
+=== PDF PAGE 10 ===
+References                                                 in Natural Language Processing and the 9th Inter-
+                                                           national Joint Conference on Natural Language Pro-
+Saleema Amershi, Andrew Begel, Christian Bird, Rob                                                           cessing (EMNLP-IJCNLP), pages 5740–5745, Hong
+  DeLine, Harald Gall, Ece Kamar, Nachi Nagap-                                                   Kong, China. Association for Computational Lin-
+   pan, Besmira Nushi, and Tom Zimmermann. 2019.                                                                   guistics.
+  Software engineering for machine learning: A case
+   study. In International Conference on Software En-                                                   Pranav Rajpurkar, Robin Jia, and Percy Liang. 2018.
+   gineering (ICSE 2019) - Software Engineering in                                         Know what you don’t know: Unanswerable ques-
+   Practice track. IEEE Computer Society.                                                                tions for SQuAD.  In Proceedings of the 56th An-
+                                                        nual Meeting of the Association for Computational
+Boris Beizer. 1995. Black-box Testing: Techniques for
+                                                              Linguistics (Volume 2: Short Papers), pages 784–  Functional Testing of Software and Systems.  John
+                                                        789, Melbourne, Australia. Association for Compu-
+  Wiley & Sons, Inc., New York, NY, USA.
+                                                                  tational Linguistics.
+Yonatan Belinkov and Yonatan Bisk. 2018. Synthetic
+                                                   Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and  and natural noise both break neural machine transla-
+                                                       Percy Liang. 2016. Squad: 100,000+ questions for   tion. In International Conference on Learning Rep-
+                                                   machine comprehension of text. In Proceedings of   resentations.
+                                                             the 2016 Conference on Empirical Methods in Natu-
+Yonatan Belinkov and James Glass. 2019.  Analysis       ral Language Processing, pages 2383–2392.
+  methods in neural language processing: A survey.
+  Transactions of the Association for Computational    Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt,
+   Linguistics, 7:49–72.                                and Vaishaal Shankar. 2019. Do imagenet classiﬁers
+                                                            generalize to imagenet?   In International Confer-
+Mor Geva, Yoav Goldberg, and Jonathan Berant. 2019.      ence on Machine Learning, pages 5389–5400.
+  Are we modeling the task or the annotator? an inves-
+   tigation of annotator bias in natural language under-   Marco Tulio Ribeiro, Carlos Guestrin, and Sameer
+   standing datasets. In Empirical Methods in Natural       Singh. 2019.  Are red roses red?  evaluating con-
+  Language Processing (EMNLP), pages 1161–1166.        sistency of question-answering models. In Proceed-
+                                                           ings of the 57th Annual Meeting of the Association
+Mohit Iyyer, John Wieting, Kevin Gimpel, and Luke       for Computational Linguistics, pages 6174–6184.
+   Zettlemoyer. 2018. Adversarial example generation
+  with syntactically controlled paraphrase networks.   Marco  Tulio  Ribeiro,  Sameer  Singh,  and  Carlos
+   In Proceedings of NAACL-HLT, pages 1875–1885.        Guestrin. 2016. Why should i trust you?: Explain-
+                                                          ing the predictions of any classiﬁer.  In Proceed-
+Najoung Kim, Roma Patel, Adam Poliak, Patrick Xia,                                                           ings of the 22nd ACM SIGKDD international con-
+  Alex Wang, Tom McCoy, Ian Tenney, Alexis Ross,                                                            ference on knowledge discovery and data mining,
+   Tal Linzen, Benjamin Van Durme, et al. 2019. Prob-                                                      pages 1135–1144. ACM.
+   ing what diﬀerent nlp tasks teach machines about
+   function word comprehension.  In Proceedings of                                             Marco  Tulio  Ribeiro,  Sameer  Singh,  and  Carlos
+   the Eighth Joint Conference on Lexical and Compu-                                                            Guestrin. 2018. Semantically equivalent adversarial
+   tational Semantics (* SEM 2019), pages 235–249.                                                                rules for debugging nlp models. In Association for
+                                                     Computational Linguistics (ACL).
+Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Man-
+   dar Joshi, Danqi Chen, Omer Levy, Mike Lewis,
+                                            Anna Rogers, Shashwath Hosur Ananthakrishna, and
+  Luke  Zettlemoyer,  and  Veselin Stoyanov. 2019.
+                                              Anna Rumshisky. 2018. What’s in your embedding,
+   Roberta: A robustly optimized bert pretraining ap-
+                                                   and how it predicts task performance.  In Proceed-
+   proach. arXiv preprint arXiv:1907.11692.
+                                                           ings of the 27th International Conference on Com-
+                                                            putational Linguistics, pages 2690–2703, Santa Fe,Aakanksha Naik,  Abhilasha Ravichander, Norman
+                                        New Mexico, USA. Association for Computational  Sadeh, Carolyn Rose, and Graham Neubig. 2018.
+                                                               Linguistics.   Stress Test Evaluation for Natural Language Infer-
+   ence.   In International Conference on Computa-
+                                                    Barbara   Rychalska,   Dominika   Basaj,    Alicja   tional Linguistics (COLING).
+                                                      Gosiewska, and Przemysław Biecek. 2019. Models
+Kayur Patel, James Fogarty, James A Landay, and Bev-       in the wild: On corruption robustness of neural nlp
+   erly Harrison. 2008.   Investigating statistical ma-      systems.   In International Conference on Neural
+   chine learning as a tool for software development.      Information Processing, pages 235–247. Springer.
+   In Proceedings of the SIGCHI Conference on Hu-
+  man Factors in Computing Systems, pages 667–676.    Sergio Segura, Gordon Fraser, Ana B Sanchez, and An-
+  ACM.                                                   tonio Ruiz-Cortés. 2016. A survey on metamorphic
+                                                                    testing. IEEE Transactions on software engineering,
+Vinodkumar Prabhakaran, Ben Hutchinson, and Mar-      42(9):805–824.
+   garet Mitchell. 2019. Perturbation sensitivity analy-
+   sis to detect unintended model biases.  In Proceed-    Ian Tenney, Dipanjan Das, and Ellie Pavlick. 2019.
+   ings of the 2019 Conference on Empirical Methods    BERT rediscovers the classical NLP pipeline.  In
+
+                                        4911
+
+=== PDF PAGE 11 ===
+  Proceedings of the 57th Annual Meeting of the Asso-
+   ciation for Computational Linguistics, pages 4593–
+  4601, Florence, Italy. Association for Computational
+   Linguistics.
+
+Yulia Tsvetkov, Manaal Faruqui, and Chris Dyer. 2016.
+   Correlation-based intrinsic evaluation of word vec-
+   tor representations. In Proceedings of the 1st Work-
+  shop on Evaluating Vector-Space Representations
+   for NLP, pages 111–115, Berlin, Germany. Associ-
+   ation for Computational Linguistics.
+
+Eric Wallace, Shi Feng, Nikhil Kandpal, Matt Gardner,
+  and Sameer Singh. 2019. Universal adversarial trig-
+   gers for attacking and analyzing nlp.  In Proceed-
+   ings of the 2019 Conference on Empirical Methods
+   in Natural Language Processing and the 9th Inter-
+   national Joint Conference on Natural Language Pro-
+   cessing (EMNLP-IJCNLP), pages 2153–2162.
+
+Alex Wang,  Yada  Pruksachatkun,  Nikita  Nangia,
+  Amanpreet Singh, Julian Michael, Felix Hill, Omer
+  Levy, and Samuel Bowman. 2019a.  Superglue: A
+   stickier benchmark for general-purpose language un-
+   derstanding systems.  In Advances in Neural Infor-
+  mation Processing Systems, pages 3261–3275.
+
+Alex Wang, Amanpreet Singh, Julian Michael, Felix
+   Hill, Omer Levy, and Samuel R. Bowman. 2019b.
+  GLUE: A multi-task benchmark and analysis plat-
+  form for natural language understanding.  In Inter-
+   national Conference on Learning Representations.
+
+Thomas Wolf, Lysandre Debut, Victor Sanh, Julien
+  Chaumond, Clement Delangue, Anthony Moi, Pier-
+   ric Cistac, Tim Rault, R’emi Louf, Morgan Funtow-
+   icz, and Jamie Brew. 2019.  Huggingface’s trans-
+   formers:  State-of-the-art natural language process-
+   ing. ArXiv, abs/1910.03771.
+
+Tongshuang Wu, Marco Tulio Ribeiro, Jeﬀrey Heer,
+  and Daniel S Weld. 2019. Errudite: Scalable, repro-
+   ducible, and testable error analysis. In Proceedings
+   of the 57th Annual Meeting of the Association for
+  Computational Linguistics, pages 747–763.
+
+
+
+
+
+                                        4912

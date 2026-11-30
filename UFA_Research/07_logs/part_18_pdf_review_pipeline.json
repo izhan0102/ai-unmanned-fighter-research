@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "pypdf": "7.2.0",
+  "fonttools": "4.69.1",
+  "poppler_executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\native\\poppler\\Library\\bin\\pdftoppm.EXE",
+  "rendered_pages": [
+    "UFA_Research\\02_extractions\\methods_review_pages\\P18_page_03.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P18_page_05.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P19_page_05.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P19_page_07.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P20_page_04.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P20_page_08.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P21_page_03.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P21_page_05.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P22_page_04.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P22_page_13.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P23_page_04.png",
+    "UFA_Research\\02_extractions\\methods_review_pages\\P23_page_06.png"
+  ],
+  "reading_scope": "Targeted body, methods, results and selected appendices; not every reference or appendix page read"
+}

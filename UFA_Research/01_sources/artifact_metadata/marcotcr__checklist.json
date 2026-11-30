@@ -1,0 +1,18 @@
+{
+  "repository": "marcotcr/checklist",
+  "url": "https://github.com/marcotcr/checklist",
+  "retrieved_utc": "2026-11-30T18:43:11.520068+00:00",
+  "default_branch": "master",
+  "commit": "4e6e5e33a26f30c20ed602b2050f6c73e123cc23",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "readme_path": "README.md",
+  "readme_sha": "f401f6bcfad152bf73eb8fe8103666b53d79c814",
+  "readme_download_url": "https://raw.githubusercontent.com/marcotcr/checklist/master/README.md",
+  "status": "Metadata verified; implementation not executed or experimentally reproduced"
+}

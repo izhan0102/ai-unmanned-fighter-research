@@ -1,0 +1,1119 @@
+=== PDF PAGE 1 ===
+  Calibrated Interpretation: Confidence Estimation in Semantic Parsing
+
+
+
+                    Elias Stengel-Eskin               Benjamin Van Durme
+             Johns Hopkins University, USA        Johns Hopkins University, USA
+                 elias@jhu.edu                vandurme@jhu.edu
+
+
+
+
+
+                Abstract                         tasks, the model generates a sequence of deci-
+                                                        sions, with each subsequent decision dependent
+    Sequence generation models are increasingly      on the input and the previous decisions. For ex-
+    being used to translate natural language into       ample, text generation models typically predict
+    programs, i.e., to perform executable semantic       sequences of words one at a time, with each new
+    parsing. The fact that semantic parsing aims                                          word conditioned on the previous outputs. Al-
+    to predict programs that can lead to executed
+                                              though calibration has been measured in some text
+    actions in the real world motivates developing
+                                                   generation tasks like machine translation (Kumar    safe systems. This in turn makes measuring
+    calibration—a central component to safety—      and Sarawagi, 2019; Wang et al., 2020), deter-
+    particularly important. We investigate the cal-       mining the accuracy of generated text sequences
+    ibration of popular generation models across       can be challenging, making calibration—the rela-
+    four popular semantic parsing datasets, finding        tionship between accuracy and confidence—hard
+     that it varies across models and datasets. We                                                       to estimate. As sequence generation models, es-
+    then analyze factors associated with calibra-
+                                                      pecially large language models, play a role in a
+    tion error and release new confidence-based
+                                             growing variety of tasks, measuring their calibra-    challenge splits of two parsing datasets. To
+                                                       tion has become extremely important.     facilitate the inclusion of calibration in seman-
+     tic parsing evaluations, we release a library for        The task of executable semantic parsing, where
+    computing calibration metrics.1                   a model predicts an executable program from a
+                                                      natural language instruction, is often modeled as
+                                                a sequence generation task. Such parsing mod-1  Introduction
+                                                          els are used in systems that interact with the real
+                                                     world, such as human–robot interfaces (Tellex et al.,When probabilistic models are used for decision-
+                                              2020) and digital assistants (Gupta et al., 2018;making or  interaction, we not only want the
+                                         Cheng et  al., 2020; Semantic Machines et  al.,model to be accurate but also to be calibrated,
+                                                  2020). Since actions in these domains—especiallymeaning that the probability the model assigns to
+                                                   physical domains—can have irreversible effects,a decision should roughly correspond to its like-
+                                                     the importance of ensuring model safety cannotlihood of being correct. For example, if a model
+                                             be understated. Thus, semantic parsing providestranslates a user instruction into a program for
+                                                a clear motivation for having a well-calibrateda robot, the confidence that the program accu-
+                                               sequence generation model: At low confidence,rately captures the person’s intent may inform
+                                     we may prefer for the system to defer action orwhether the robot executes the program. Because
+                                                    request clarification, while when confidence isof its importance to safety and usability, a large
+                                                     high, these actions may unnecessarily annoy a userbody of work has addressed calibration, with most
+                                            and make the system unusable. This reasoningresearch considering single-timestep  classifica-
+                                                presupposes that the model’s confidence is well-tion models (i.e., one output decision per input).
+                                                     correlated with its probability of success.However,  probabilistic models  are  also com-
+                                                    Simultaneously, the constrained and executablemonly applied to multi-timestep tasks. In these
+                                                   nature of semantic parses makes accuracy easier
+                                                       to measure. In many text-based sequence gen-   1Models/Analysis/Data: https://github.com/esteng
+/calibration miso,  Metric:  https://github.com    eration tasks like machine translation, summari-
+/esteng/calibration metric.                       zation, long-form question-answering (QA), and
+
+                                           1213
+
+
+            Transactions of the Association for Computational Linguistics, vol. 11, pp. 1213–1231, 2023. https://doi.org/10.1162/tacl a 00598
+                      Action Editor: Katrin Elisabeth Erk. Submission batch: 1/2023; Revision batch: 5/2023; Published 9/2023.
+                        c⃝2023 Association for Computational Linguistics. Distributed under a CC-BY 4.0 license.
+
+=== PDF PAGE 2 ===
+open-ended dialogue, evaluating the quality and    source library for computing calibration metrics
+correctness of a generation poses a variety of   and  plotting  confidence, compatible with  the
+challenges, often due to the fact that there are   Transformers library (Wolf et al., 2020).
+many ways of stating roughly the same propo-
+sition in language. Because calibration measures   2  Related Work
+the relationship between accuracy and confidence,
+                                                   2.1  Calibration in NLPour ability to measure calibration will only be as
+good as our ability to measure accuracy. In exe-   Given the utility of calibrated models in decision-
+cutable semantic parsing, the model generates a   making, a large body of research has focused on
+program (rather than text) with a more restricted    describing the calibration characteristics of dif-
+vocabulary and known syntactic rules. This gener-    ferent architectures and models, with some work
+ally limits the number of reasonable semantically    finding neural networks to be relatively well-
+equivalent outputs and makes quantifying accu-    calibrated (Niculescu-Mizil and Caruana, 2005;
+racy easier. Furthermore, the executable nature   Minderer  et  al., 2021; Carrell  et  al., 2022)—
+of the programs allows us to measure accuracy    including neural encoders pre-trained on text data
+via denotation (i.e., the result of program execu-    (Desai and Durrett, 2020)—and other research in-
+tion) rather than form. These factors make it an    dicating they are not (Guo et al., 2017; Wang et al.,
+ideal domain for benchmarking the calibration of   2020; Si et al., 2022). These mixed results pre-
+sequence generation models.                       clude drawing general conclusions about neu-
+  In  Section  4, we conduct what  is  to our    ral models’ calibration, and motivate studies like
+knowledge the first large-scale investigation of    ours documenting the calibration characteristics
+calibration in sequence generation models as ap-    of standard models.
+plied to semantic parsing tasks. We examine a      Past work has examined a variety of classi-
+variety of commonly used models and measure    fication problems, often focusing on binary or
+their  calibration across four popular semantic    multi-class classification (Naeini et al., 2015; Guo
+parsing datasets drawn from two different do-    et al., 2017; Minderer et al., 2021; Khojah et al.,
+mains: task-oriented dialogue (TOD) and text-to-    2022). Some papers have addressed sequential
+SQL. We first document the model’s calibration   NLP tasks: For example, Jagannatha and Yu (2020)
+profiles, asking how well-calibrated modern se-    address calibration in structured prediction tasks.
+mantic parsing systems are; this includes a large   More related to our sequence generation setting,
+pre-trained model queried in a few-shot setting,   Kumar and Sarawagi (2019) and Wang et  al.
+as well as more traditional fine-tuned models. Us-   (2020) examine calibration in machine transla-
+ing qualitative and quantitative metrics, we find    tion, both finding models to be over-confident.
+that most TOD models are already fairly well-   Measuring calibration in translation tasks is lim-
+calibrated. However, the same models are poorly    ited by the metrics used, which are noisy proxies
+calibrated on text-to-SQL datasets. In Section 5,    for accuracy and have well-documented limita-
+we analyze various factors implicated in calibra-                                                       tions (Callison-Burch et al., 2006; Mathur et al.,
+tion, attempting to shed light on the differences                                                  2020). In semantic parsing specifically, past work
+documented in Section 4. We first find that da-                                                has focused on improving confidence estimation
+taset size does not account for the difference in                                                       for certain parsers. Dong et al. (2018) propose
+calibration between TOD and SQL models. Us-                                                a confidence estimation method based on model
+ing measures of input and program difficulty, we                                            and input features. Similarly, Chen et al. (2022)
+then explore the relationship between difficulty                                                   introduce  an  additional  confidence-estimation
+and calibration, finding that for SQL programs,                                           model for semantic parses. In our work, we extract
+the difficulty of the input and output are associ-                                                 confidence scores from the same model used for
+ated with poor calibration. Finally, we find that on                                                      parsing, and focus on analyzing calibration rather
+TOD datasets, each model’s low-confidence ex-                                                  than improving it.
+amples are challenging for other models; this leads
+us to propose two confidence-based challenge   Calibration in LLMs We focus on calibration
+datasets. Because of calibration’s importance to    in pre-trained large language models (LLMs),
+semantic parsing specifically—and sequence gen-   which has also been addressed in other lines of
+eration tasks generally—we introduce an open-   work, first by Mielke et al. (2022), who examine
+
+
+                                       1214
+
+=== PDF PAGE 3 ===
+Dataset        Train    Dev     Test          Example Input               Example Output
+
+SMCalFlow  108, 753  12, 271  13, 496  Do I have anything going on  (Yield (> (size
+                                            tonight?                 (QueryEventResponse.
+                                                        results(. . .))) 0L))
+
+TreeDST     121, 652  22, 910  22, 841   I want to book a flight to Paris  (plan (∧(Flight). . .
+                                                       (Flight.dest. . .)))
+
+Spider           7, 794     865    1, 034  What  are  the  numbers  of  SELECT flno FROM
+                                                    all  flights coming from Los  flight WHERE origin
+                                        Angeles?                = ‘‘Los Angeles’’
+
+CoSQL          6, 598     745    1, 007  How many people are named  SELECT ...AS T1 JOIN
+                                        Janessa?  | Do you mean the    . . . T2.first name =
+                                    number of people whose first  ‘‘Janessa’’
+                                  name is Janessa? | Yes
+
+Table 1: Number of train, validation, and test examples per dataset and example inputs and outputs.
+For SQL tasks, column and table names are also included in the input (these are omitted here for
+readability).
+
+
+calibration in large pre-trained dialogue models.    lems. Our experiments differ from theirs along a
+They focus on ‘‘linguistic calibration,’’ describ-   few axes. Firstly, although making claims about
+ing a guided generation method for introducing    the calibration of ‘‘language models’’ broadly,
+verbalized statements of uncertainty (e.g., ‘‘I be-   Kadavath et al. only consider a single pre-trained
+lieve’’, ‘‘I’m not sure, but...’’, ‘‘I am certain...’’)   model (of varying sizes) and a single program
+into QA responses. Our experiments use logit-    synthesis task; we consider several models across
+based numerical confidence estimates  instead.    four datasets. Furthermore, while we consider
+Similarly, Lin et al. (2022) analyze both logit-   both fine-tuned and few-shot models, Kadavath
+based and verbalized uncertainty in GPT-3. Si    et al. measure calibration only in a few-shot set-
+et al. (2023) examine LLM calibration through the    ting. While we obtain confidence estimates from
+lens of reliability, focusing on QA data and us-    the token probabilities, Kadavath et al. extract
+ing logit-based confidence estimation. Kadavath    their estimates via an additional prompt that asks
+et al. (2022) examine whether LLMs are well-    the model to label a predicted program or answer
+calibrated by measuring the probability an answer    as ‘‘True’’ or ‘‘False’’, where the confidence is
+is true. Finally, Zhou et al. (2023) examine how    taken to be P(True). This is a natural formula-
+teaching models to interpret and express certainty    tion for few-shot models, but is less compati-
+and uncertainty impacts calibration and perfor-    ble with fine-tuned models, which are far more
+mance. With the exception of Kadavath et  al.   common in practice. Note that Kadavath et al.’s
+(2022), these studies focus on single-prediction   method incurs roughly twice the cost of program
+classification settings: Mielke et al. (2022) exam-    generation, as the generated program must be re-
+ine TriviaQA questions (Joshi et al., 2017), Lin   encoded to obtain a confidence estimate.
+et al. (2022) use math questions, and both Zhou
+et al. (2023) and Si et al. (2023) consider multi-   3  Methods
+ple QA benchmarks including TriviaQA. While
+                                         Our first goal is to determine the typical calibra-studying these settings is valuable, our focus is
+                                                       tion characteristics of models applied to semanticon longer-form sequence generation, perhaps a
+                                                   parsing tasks. For this, we choose a range of stan-more typical use-case for LLMs.
+                                                dard semantic parsing tasks, datasets and models.  This divergence is also pointed out by Kadavath
+et al. (2022), who, in addition to several experi-
+                                                   3.1  Tasks and Datasets
+ments on QA benchmarks like MMLU (Hendrycks
+et al., 2021), include experiments on HumanEval    In  total, we examine four datasets across two
+code generation examples (Chen et al., 2021) and    tasks; statistics and examples of each are provided
+their own dataset of Python code generation prob-    in Table 1. All of the datasets we examine are
+
+
+                                       1215
+
+=== PDF PAGE 4 ===
+in English. Two are TOD parsing datasets: SM-   on the training data for each dataset in Table 1.2
+CalFlow (Semantic Machines et al., 2020) and  We  train seven models from two commonly
+TreeDST (Cheng et al., 2020).                    used semantic parsing paradigms: transductive
+  In the TOD task, a user engages in a dialogue   and sequence-to-sequence (seq2seq). Transductive
+with a digital assistant in order to achieve some   models (Zhang, 2020) treat the parsing problem
+goal, e.g., booking a flight or scheduling a meet-    as a sequence-to-graph task. While the executable
+ing. For each user turn, the agent predicts an   programs found in SMCalFlow and TreeDST are
+executable program and provides a response to    expressed as Lisp-like sequences, they also have
+the user based on the outcome of the program’s   an underlying execution graph. Rather than learn-
+execution; thus, the modeling task is to predict a    ing to generate the surface form, the transductive
+program from a user input and a dialogue history.   approach seeks to directly model the underlying
+As neither SMCalFlow nor TreeDST has an avail-    graph, predicting a sequence of nodes as well as
+able execution suite, we measure correctness by    labeled, directed edges. Zhang et al. (2019a) and
+exact match to the reference program. For both   Zhang et al. (2019b) introduced the MISO trans-
+TOD datasets, we use the preprocessed data from    ductive parsing framework for predicting directed
+Platanios et al. (2021), who converted TreeDST    acyclic graphs from text inputs. MISO combines
+into a format shared with SMCalFlow that re-   an encoder-decoder model for predicting nodes
+sembles Lisp, and use the SMCalFlow data splits    paired with a biaffine parser (Dozat and Manning,
+given by Roy et al. (2022).                       2017) for edge prediction. It features source and
+  Our second task is database querying. As in    target copy operations allowing special tokens
+TOD tasks, the modeling target is a program;    (such as names and numbers) to be copied from
+however, the program here is a SQL query that    the input and previously generated tokens to be
+can be executed against a database (DB) to re-    re-generated (in the case of re-entrancy in the ex-
+turn an answer. Crucially, this text-to-SQL task    ecution graph). This kind of model represents an
+differs from the TOD task in that the programs    ‘‘engineering-heavy’’ approach where inductive
+are highly dependent on the structure of the exe-    bias for parsing is encoded in the model archi-
+cution environment. The DB’s schema influences    tecture. We take MISO as an example of this
+the program and changes depending on the DB    class, motivated by its application across a variety
+being used. For the text-to-SQL task, we con-    of semantic parsing tasks (Zhang et al., 2019a,b;
+sider two popular datasets: Spider (Yu  et  al.,    Stengel-Eskin et al., 2020, 2021, 2022; Li et al.,
+2018) and CoSQL (Yu et al., 2019). Both datasets    2021). We use Stengel-Eskin et al.’s (2022) best
+contain queries over a shared set of 200 DBs; how-   model, which has a RoBERTa (Liu et al., 2019)
+ever, while Spider queries are single-turn, CoSQL   encoder and contains 127 million (M) parameters.
+queries are multi-turn dialogues between a user     The seq2seq paradigm instead directly models
+and an agent. For SQL, we do have access to an    the output sequence. While predicting the syntac-
+execution engine, allowing us to measure both ex-     tic nuances of a parse (e.g., generating the correct
+ecution accuracy and exact-match accuracy. Here   number of closing parentheses) can be challeng-
+also, we use the splits and preprocessing scripts    ing, seq2seq models are better able to leverage
+from Roy et al. (2022).                              large pre-trained Transformers, often enabling
+                                           them to outperform methods with stronger induc-
+3.2  Models                                           tive biases, like MISO. We use the BenchCLAMP
+                                            framework (Roy et al., 2022) to finetune seq2seq
+Given our goal of benchmarking the calibration                                            models for all TOD and SQL datasets; specifi-
+characteristics of different approaches commonly                                                          cally, we examine the T5 (Raffel et al., 2020) and
+in use in semantic parsing, we measure calibration                                BART (Lewis et al., 2020) architectures, both of
+via two extant modeling paradigms: fine-tuning                                            which have frequently been applied to semantic
+and in-context learning (ICL).                                                   parsing benchmarks (Shaw et al., 2021; Scholak
+                                                           et al., 2021; Desai and Aly, 2021; Banerjee et al.,
+Fine-tuning  In the fine-tuning paradigm, we
+take a model pre-trained with a self-supervised                                                              2Excepting MISO, for which only part of text encoder
+objective on text or code data and continue to train      is pre-trained and the rest of the model  is trained from
+it (i.e., fine-tune it) using a supervised objective     scratch.
+
+
+                                       1216
+
+=== PDF PAGE 5 ===
+2022). Both are large encoder-decoder Transform-    et al., 2022), which is available through the Trans-
+ers (Vaswani et  al., 2017) pre-trained on text   formers  library (Wolf  et  al., 2020). Codegen
+data with self-supervised objectives. Since SQL   models are also auto-regressive GPT-style mod-
+is used in many open-source applications (unlike    els pre-trained on code, with strong performance
+SMCalFlow and TreeDST), code scraped from    across code generation tasks; we explore 4 model
+the web is likely to contain examples of it; thus,    sizes: 350M parameters, 2B, 6B, and 16B.
+for Spider and CoSQL, we also examine Code-T5     For each test example, we construct a prompt
+(Wang et al., 2021), a T5 architecture pre-trained   by retrieving 5 similar training examples and con-
+on large amounts of web-scraped code. As MISO    catenating them into the context.3 We follow Roy
+is not commonly used in text-to-SQL tasks, we    et al. (2022) and use a BM25 retriever (Robertson
+choose to omit  it in our SQL experiments. We   and Zaragoza, 2009) over the full training set,
+examine T5-small (60M parameters), T5-base   indexed by the input utterance. Examples are or-
+(220M), T5-large (770M), BART-base (139M),   dered by similarity, with the most similar example
+and BART-large (406M), as well as Code-T5-    appearing last (i.e., immediately before the test
+base (220M). Note that while BenchCLAMP al-    input).
+lows for constrained decoding according to a
+context-free grammar, restricting the model to   Input Representation  In TOD  datasets  like
+producing only valid parses, we choose to de-   SMCalFlow and TreeDST, the user communi-
+code in an unconstrained fashion. Because the    cates with the agent over the course of a dialogue;
+constrained decoding process intervenes on the   we follow previous work in using the previous
+output logit space, zeroing out invalid continua-    dialogue turn as input if available. Thus, each dat-
+tions and renormalizing, it could affect the mod-    apoint consists of an input X = (U0, A0, U1) and
+el’s calibration characteristics.                   an output program P, where U0 is the previous
+                                                   user utterance (if it exists), A0 is an automatically
+In-Context Learning  The ICL paradigm in-    generated agent response to the previous utterance,
+stead uses a model that has only been trained with   and U1 is the current user utterance. Similarly, for
+a self-supervised objective. Brown et al. (2020)   CoSQL we include the previous dialogue turn in
+find that a sufficiently large model pre-trained    the input (if available). Correctly predicting a SQL
+on text data can perform many tasks after being   program relies on knowledge of the DB schema;
+shown a few examples, without any updates to    to inform the model of the schema, we follow
+the gradients. This has been extensively explored    past work in concatenating schema information
+in the semantic parsing domain, where grammar-   (column and table names) into the input.
+constrained decoding has been combined with
+ICL, allowing models to predict dataset-specific                                            Confidence Estimation  The models used (ex-
+programs from only a few retrieved examples                                                   cept for MISO) predict subword tokens, rather
+(Shin et al., 2021; Shin and Van Durme, 2022; Roy                                                  than the whitespace-delimited tokens of a pro-
+et al., 2022). Following this paradigm, for a given                                          gramming language. For example, the SQL token
+test query, we retrieve a set of relevant input-                                    SELECT is split into 3 subwords by the BART
+output examples from the training data and con-                                                     tokenizer; in other words, the model will produce
+catenate them into the model’s input, or prompt,                                           3 probabilities for this single program token. We
+as instructive examples. The model then predicts                                                   estimate program token confidence by first obtain-
+a parse, constrained by the grammar of the do-                                                  ing estimates for subwords and then aggregating.
+main language. Past work in ICL for semantic                                    When measuring token-level accuracy, we also
+parsing has used OpenAI’s Codex model (Chen                                                use program tokens rather than subwords.
+et al., 2021), a LLM based on the GPT architec-                                        To estimate subword-level confidence, we use
+ture and trained on web-scraped text and code.                                                     the baseline estimator introduced by Hendrycks
+However, in addition to being costly, Codex was
+recently slated for removal from the OpenAI’s       3The number of examples was chosen in light of hardware
+public API. To ensure our results are not affected   memory limitations when running the largest models. Simi-
+                                                                           larly, all billion-parameter models were run at half precision,
+by similar decision in the future, we instead opt
+                                                      and memory constraints precluded running constrained de-
+to use open-source publicly released models for    coding on the 16B model, so we do not provide sequence-level
+our ICL experiments. We use Codegen (Nijkamp     accuracies for this model.
+
+
+                                       1217
+
+=== PDF PAGE 6 ===
+and Gimpel (2016), which is robust across many     is a hyperparameter. However, Ding et al. (2020)
+tasks (Varshney et al., 2022). More specifically,    find that a fixed binning approach used in ECE
+we take the maximum probability across the output   can be suboptimal. Intuitively, because confidence
+vocabulary at each timestep. We then aggregate    scores are often distributed non-uniformly, a fixed
+the probabilities across subwords of a given token    binning strategy may result in bins containing
+using min. Intuitively, a prediction is only as   few samples, leading to high-variance accuracy
+good as  its weakest link. Given a sufficiently    estimates within these bins. In general, there is a
+long sequence of subwords, aggregation methods    tradeoff between introducing many small bins
+like mean may obscure low-confidence decisions.    (estimating accuracy with high variance) and
+In practice, using mean pooling on subwords    maintaining a few large bins (estimating accuracy
+gives qualitatively similar results, as the number   with high bias). They instead introduce adaptive
+of subwords per whitespace token tends to be    binning, which correlates the number of samples
+small. However, in Section 4.4 we see that mean    in a bin with the bin’s range: In regions where
+leads to high ECE on sequence-level calibration,    confidence estimates are sparse, adaptive binning
+indicating that min may be the better overall    introduces more bins, such that a smaller range is
+choice.                                         covered by each bin (reducing bias), while when
+                                                    estimates are dense, adaptive binning includes
+3.3  Metrics                                   fewer bins, reducing the variance of the estimate.
+                                         The number of samples for each bin is given by
+For TOD and SQL datasets, we evaluate our mod-             Zα/2                                    n = 0.25                                                                                     ϵ    2, where Zα/2 is the standard nor-
+els’ semantic parsing ability using exact match                                           mal distribution’s Z-score, 1−α is the confidence
+accuracy (EM), where a prediction is considered                                                          interval, and ϵ is a small positive value included
+correct  it  it exactly matches the reference pro-                                                       for numerical stability.4
+gram. This can be quite strict and lead to false                                           The expected calibration error is the difference
+negatives; for example, the snippet x > 0 AND                                             between the average accuracy of each bin and its
+x < 5 is logically identical to the snippet x < 5                                                   confidence, weighted by the size of the bin. Let
+AND x > 0 but would result in an EM score of    ˆZ be the model’s distribution over the output vo-
+0. In the case of SQL, we could mitigate this by                                                  cabulary V, and let ˆC = max ˆZ, ˆY = argmax ˆZ.
+executing programs against the provided DBs and                                                Let Y be the true class indices and define a bi-
+comparing the result of the execution to the ref-                                                nary accuracy vector A s.t. ai = δ(ˆyi, yi). After
+erence result. This metric is perhaps too lenient,                                                 binning ˆY into N bins B, ECE(B) is defined as:
+and can result in false positives, e.g., if the gold
+program yields a null result, then any program                N           aj        cj
+                                                                                 |Bi| j∈Bi      j∈Biyielding a null result will be counted as correct,   ECE(B) = 100∗        −         (1)
+even if it does not correspond at all to the user’s                        i=1 N    |Bi|      |Bi|
+input. In light of this, Zhong et al. (2020) introduce
+                                                   In other words, ECE is the mean absolute errortest-suite accuracy, which executes each program
+                                             between each bin’s average confidence and aver-against a suite of test DBs optimized for high
+                                              age accuracy; we scale ECE by a factor of 100code coverage. A program is counted as correct if
+                                                       for readability. In addition to ECE, we qualita-it matches the gold program’s denotations on all
+                                                        tively analyze calibration by plotting the averageDBs in the suite. This reduces the false positive
+                                                accuracy against the bin confidence. To encouragerate and provides a much tighter upper-bound on
+                                                       calibration to be measured in semantic parsing, weperformance.
+                                                      release our metric and plotting library as a Python
+ We follow past work in using expected calibra-
+                                                 package.
+tion error (ECE) (Naeini et al., 2015; Guo et al.,
+2017) as our calibration metric. To compute ECE,   4  Benchmarking Calibration
+predictions are binned by the model’s confidence;
+since each prediction has an accuracy of either    Calibration can be measured at the token-level
+0 or 1, accuracies must be averaged across ex-    or the sequence-level. Sequence-level calibration
+amples falling in a confidence range to obtain an     is most relevant to safety; in a system using
+expected accuracy for a given confidence score. In       4Like Ding et al. (2020), we found that the metric is not
+its original formulation, the number of bins used     sensitive to changing hyperparameters.
+
+
+                                       1218
+
+=== PDF PAGE 7 ===
+Figure 1: Token-level model confidence and mean accuracy, binned by confidence across models (sorted by size)
+for TOD datasets. Point size reflects the number of tokens in the bin. Points above the line reflect overconfidence,
+while those below reflect underconfidence. Exact Match accuracy (EM, higher is better) and Expected Calibration
+Error (ECE, lower is better) are given. All models show relatively low ECE.
+
+
+
+
+
+           Figure 2: Token-level calibration curves for few-shot code models tested on SMCalFlow.
+
+
+an executable parsing model, the predicted pro-     ˆP. Note that this differs from the setting used for
+gram will be executed as a whole  (i.e., as a   computing EM accuracy in Figure 1, Figure 2,
+sequence). However, absent a (potentially expen-   and Figure 4, where we compare the gold pro-
+sive) external model, sequence-level confidence   gram P = y1, . . . , yT to the predicted program
+scores will be composed of token-level scores, just    ˆP = ˆy1, . . . , ˆyT . For sequence-level confidence,
+as sequences are composed of tokens. Moreover,   we use ˆP.
+token-level scores can reveal phenomena obscured
+by sequence-level scores. Rather than only mea-                                                   4.1  Task-oriented Dialogue Results
+suring the model’s accuracy and confidence on
+a whole sequence,  it may be more informative    Figure 1 shows the token-level calibration plots
+to examine on which types of tokens the model   and ECE scores for all fine-tuned models on TOD
+makes mistakes or has high calibration error. For    datasets. Note that in our plots, the model’s con-
+example, token-level confidence scores can allow    fidence is shown on the y-axis, and the accuracy
+us to examine which specific functions the model   on the x-axis. While this is non-standard, it leads
+is struggling on.                                      to a more natural interpretation of the plot w.r.t.
+  To measure token-level accuracy against a ref-    the line y = x: Points above the line are overcon-
+erence program at time t, all predicted tokens at    fident bins (confidence > accuracy); those under
+timesteps 1, . . . , t −1 must match the reference    the line are underconfident. The models are ranked
+program’s prefix; thus, we use teacher forcing,   by size. The size of each point is based on the log
+feeding the model the gold prefix up to the current    of the number of elements in that bin (following
+timestep. That is, when predicting the confidence   Mielke et al. [2022]); the largest bin for all models
+of token ˆyt, we use tokens y1, . . . , yt−1 taken from     is the most confident bin. This is consistent with
+the gold program P, not the predicted program    the Exact Match (EM) accuracy results reported
+
+
+                                       1219
+
+=== PDF PAGE 8 ===
+                                                         slightly lower than the ECE of the 6B model,
+                                                  suggesting that the trend could be U-shaped, a
+                                         phenomenon that has been documented in other
+                                                     large models (Wei et  al., 2022). Qualitatively
+                                            and quantitatively, the ICL calibration curves are
+                                               remarkably similar to the BART-large curve in
+                                                 Figure 1, despite the fact that BART-large  is
+                                                    fine-tuned on the training data. We qualitatively
+                                                 analyze the spikes seen in many BPE-based mod-Figure 3: Empirical trade-off between accuracy and
+calibration. Note that the y-axis is flipped (lower cal-    els like BART and Codegen in Section 5.1, finding
+ibration error is better). Several models exist at the    that they are driven by common syntactic tokens.
+Pareto front.
+                                                   4.3 SQL Results
+
+                                                 Figure 4 shows the token-level calibration char-
+in Figure 1; for a model to achieve high accuracy,
+                                                           acteristics of models fine-tuned on SQL data.
+all its output tokens must exactly match the ref-
+                                               Adaptive binning results in fewer bins here due to
+erence tokens on most programs,  i.e., the vast
+                                                     the smaller sizes of the SQL test sets. We see both
+majority of tokens must be predicted correctly.
+                                                        qualitatively and quantitatively that many of the
+ We note that all models are relatively well-
+                                          same models which were well-calibrated on TOD
+calibrated. For the T5 series, calibration improves
+                                                   data are poorly calibrated on SQL datasets. All
+with scale, while the opposite is true for BART. In
+                                            models are substantially over-confident, and the
+Figure 3, we plot the trade-off between accuracy
+                                                    trends between models here are different than in
+and calibration error for SMCalFlow models on
+                                                     the TOD setting. BART-large is better-calibrated
+the test set. Here, we observe a Pareto front, with
+                                                  than BART-base, which is the worst-calibrated
+BART models having higher accuracy but worse
+                                           on both datasets. We also see each model has
+ECE than comparable T5 models. Importantly,
+                                                  higher ECE on CoSQL than Spider; this may
+BART’s calibration curves are non-monotonic,
+                                             have to do with input complexity, since CoSQL
+which is particularly troubling. Given monotonic
+                                                                is multi-turn. We also note that the EM scores
+distortions (e.g., a sigmoid calibration curve), re-
+                                                       for SQL are generally quite low; this tracks with
+gression models can be fit to the validation set to
+                                                     past results finding that EM  is an excessively
+correct the calibration curve (Zadrozny and Elkan,
+                                                                strict metric for SQL (Zhong et al., 2020). We
+2002). Such correction is much harder to do for
+                                              found the execution accuracies for the models to
+non-monotonic distortions.
+                                             be in-line with those reported by Roy et al. (2022).
+4.2  Few-shot Calibration
+                                                   4.4  Sequence-level Calibration
+Figure 2 shows the calibration curves for ICL mod-
+els with 5 prompt examples on the SMCalFlow   The results in Figure 1 follow past calibration
+test set. First, we note that the exact-match results   work in using confidence estimates at the level
+here are obtained with constrained decoding, since    of individual classifications (i.e., tokens). How-
+without fine-tuning models are generally unable    ever, unlike many of the NLP tasks where cal-
+to produce syntactically-correct programs. How-    ibration has been explored in the past, the output
+ever, the token-level confidence scores are ob-    in semantic parsing is sequential,  i.e., a series
+tained without constraints (as in Section 4.1), so    of classifications, where each timestep is depen-
+the curves are comparable to those in Figure 1.    dent on the preceding decisions. Thus, to obtain
+Even with constraints, the exact match perfor-    sequence-level confidence  scores from token-
+mance of these models is lower than that of the    level scores, we need a method for aggregating
+fine-tuned models; however, they are shown only    token-level estimates. We explore two aggrega-
+five examples per input, while the fine-tuned mod-    tion functions: min and mean. These operate
+els are trained on over 100, 000 examples. The   over the token-level confidence scores generated
+ECE of the ICL models is higher than the ECE of    during decoding; note here the decoding takes
+finetuned models. While ECE increases initially    place without teacher-forcing, i.e., using the pre-
+with model scale, the ECE of the 16B model is    dicted program ˆP. Table 2 shows the ECE for
+
+
+                                       1220
+
+=== PDF PAGE 9 ===
+Figure 4: Token-level model confidence and accuracy for SQL datasets, binned by confidence across models and
+datasets. Unlike the models fine-tuned on TOD data (cf. Figure 1) models fine-tuned on SQL are poorly calibrated.
+
+
+Model       ECE (Min.)   ECE (Mean)      space, and that these spikes hold across models.
+                                                   In light of these differences and quirks, we con-
+MISO              5.57            5.49         duct additional analyses on factors associated with
+BART-large        6.23           16.85        model calibration.
+T5-large            8.29           18.01
+                                                   5.1  Qualitative Analysis
+Table 2: Sequence-level ECE for representative
+                                           Error Spikes  In Figure 1 (for BART-large) and
+models on SMCalFlow.
+                                                       in Figure 2 (for all models), we see a spike in
+                                                       calibration error in the higher-confidence region.
+sequence-level confidence scores with the two ag-   This spike generally becomes more pronounced
+gregation methods on the SMCalFlow dataset.    as the size of the model increases. Given that these
+Since min  is  typically  better,  especially on   models all share a tokenizer and that the spikes
+BART-large and T5-large, where mean results    are located in similar regions of the confidence
+in high over-confidence, we adopt min mov-    space, we hypothesize that they might be related
+ing forward. As mentioned in Section 3.2, mean    to the identity of the tokens in the bins. We isolate
+may result in high ECE because over a long se-    predictions in bins within each spike (i.e., bins
+quence, a single low-confidence prediction may be   with high confidence and lower accuracy, where
+‘‘washed out’’ by a sequence of high-confidence    the curve deviates from the y = x line.) We find
+predictions. This is especially true in program    that many of the tokens are shared between mod-
+prediction tasks, where syntactic constraints mean    els and datasets; while each bin for each dataset
+that many tokens can be easily predicted with   does contain ‘‘content’’ tokens  (e.g., function
+high confidence (most SQL programs begin with   names, value names),  all bins for  all models
+SELECT, etc.).                                    contain a large number of very frequent ‘‘syn-
+                                                            tactic’’ tokens (e.g., (,),=,>, etc.) shared by
+5  Discussion and Analysis                SMCalFlow and TreeDST. Given how common
+                                                    these tokens—especially parentheses—are in the
+In Section 4, we found that for a fixed dataset,   Lisp datasets,  it is likely that the error spikes
+different models have varying calibration char-    are driven by overconfidence on these syntactic
+acteristics, even when the models have similar    tokens.
+architectures and pre-training data. Similarly, we
+saw that the same models often differ between  Common Errors We find that most models are
+datasets, and especially differ between domains    over-confident; we can see over-confidence ei-
+(TOD vs. text-to-SQL). Finally, we found that    ther as a failure of confidence estimation (i.e., the
+some models show conspicuous spikes in cali-   model predicts a higher confidence value than is
+bration error in some regions of the confidence    appropriate) or a failure of prediction (i.e., the
+
+
+                                       1221
+
+=== PDF PAGE 10 ===
+model makes mistakes that lead to low accuracy).   model trained on a small amount of data  to
+Following the second interpretation, we exam-    also have high ECE. To test this, we trained a
+ine some common errors that models make on   T5-small model on the first 7, 794 examples in
+text-to-SQL and TOD datasets. For SQL datasets,    the SMCalFlow dataset—the same exact number
+we find that higher-confidence programs (> 0.5)    of training examples as are available for Spider.
+sometimes are semantically correct, but fail ac-  We find that the model’s ECE increases from 1.27
+cording to exact match because of a syntactic    to 2.40. While the ECE does increase, it is still
+difference. For example, some programs use single    far lower than the ECE on Spider (7.64), indicat-
+quotes rather than double quotes; while this does    ing that low dataset size is not the primary driver
+not affect the execution result, it counts as a failure    of poor calibration on text-to-SQL tasks.
+for exact-match accuracy. We discuss the short-
+                                                   5.3  Input and Output Difficultycomings of exact-match further in Section 5.4.
+In SMCalFlow, many high-confidence errors are   Having established that the difference in cali-
+due to mismatches in capitalization, and others    bration between TOD and text-to-SQL models
+are due to confusion between similar functions,   cannot be accounted for merely by dataset size,
+e.g., substituting AttendeeListHasRecip-   we explore other factors that could be associated
+ientConstraint for AttendeeListHas-   with poor  calibration.  Specifically, we exam-
+Recipient.                                       ine the difficulty of the input and output. For
+ We also see some errors due to ambiguous    the input, we examine out-of-distribution (OOD)
+examples, where the model predicts a valid in-    inputs, following past observations that models
+terpretation of the input which deviates from the    are typically over-confident on OOD inputs (Bui
+reference. For example, given the input ‘‘List   and Liu, 2023). We measure how OOD an input is
+the number of different series names and con-    via perplexity from an LSTM LM (Hochreiter and
+tents in the TV Channel table.’’, the BART-large   Schmidhuber, 1997). To exclude the possibility
+text-to-SQL model trained on Spider predicts the    of data leakage, we train this model from scratch,
+program:                                         without any pre-trained word embeddings. Inputs
+SELECT count ( DISTINCT                   are tokenized using BPE (Sennrich et al., 2016)
+series name ) , content FROM          and the train split is used to build a vocabulary.
+tv channel                       We autoregressively train 2-layer unidirectional
+which corresponds to the following valid parse   256-dimensional LSTMs on the training splits
+of the input: ‘‘[the number of different series    of SMCalFlow and Spider, using an Adam op-
+names] and [contents]...’’. The reference how-    timizer (Kingma and Ba, 2015) with a learning
+ever is:                                                 rate of 0.001.5 Training ends when the valida-
+SELECT count ( DISTINCT                    tion perplexity fails to decrease for 5 consecutive
+series name ) , count ( DISTINCT      epochs.
+content ) FROM tv channel;          We consider sequence-level confidence bins
+                                            from models shared between SMCalFlow andwhich corresponds to ‘‘[the number of different
+                                                 Spider (this excludes MISO and Code-T5). We[series names and contents]]...".
+                                           compute the average perplexity of the inputs in
+5.2  Data Size                                 each bin and plot the confidence and accuracy
+                                                     against the mean perplexity in Figure 5. In all
+Given the dramatic differences in calibration be-                                                      cases, we expect to see accuracy decreasing with
+tween Figure 1 and Figure 4, a natural question                                                      perplexity: Intuitively, as inputs become more
+to ask is why SQL models are so much less cal-                                   OOD, they become harder for the model to parse.
+ibrated. One simple hypothesis is dataset size:                                                                If models are robust to OOD inputs, the confi-
+Table 1 shows that the SQL datasets have between                                              dence should also decrease with perplexity, i.e.,
+14x and 18x less data available for fine-tuning                                                     the model should be ‘‘aware’’ of the fact that it
+than the TOD datasets. Could simply increasing                                                                is worse at predicting programs for OOD inputs.
+the size of the dataset fix the poor SQL calibra-
+tion seen in Figure 4?
+                                                5LSTMs were chosen over Transformers here because of
+   If calibration were a result primarily of the     the relatively small size of the data combined with the desire
+dataset size, we would expect an SMCalFlow     to train the model from scratch.
+
+
+                                       1222
+
+=== PDF PAGE 11 ===
+                                                      Figure 6: T5-large ECE by target program difficulty on
+                                                      Spider (as defined by Yu et al. [2018]).
+
+
+                                  SQL test set, the bins here are often sparse, in-
+                                                  troducing variance into the estimates. To account
+                                                       for this, we train and evaluate models using 3
+                                          random seeds and plot the average performance.
+                                             These results are described in Figure 6, where
+                                  ECE  generally  increases with  difficulty. The
+                                                    extra-hard programs have roughly twice the ECE
+Figure 5: Confidence and accuracy (y-axis) plotted by
+                                                   of easy programs. Notably, accuracy decreases
+perplexity of the input (x-axis).
+                                                   as programs get harder; the high ECE values for
+                                                  harder programs indicates that the model does
+                                                  not lower the confidence appropriately for theseOn SMCalFlow, accuracy is correlated with in-
+                                                programs.put perplexity, decreasing on more OOD inputs.
+Confidence decreases with perplexity at a simi-
+                                                   5.4  Execution Accuracy
+lar rate, indicating that the model has learned to
+identify OOD inputs and produce lower con-   Because SQL  is executable, we can addition-
+fidence values accordingly. That the slopes of    ally examine whether models are well-calibrated
+the two lines are very close aligns with the low   with respect to execution accuracy. This is espe-
+ECE seen on SMCalFlow across models: ac-    cially relevant in light of the results in Figure 4,
+curacy, confidence, and input perplexity are all    indicating that models are over-confident. Execu-
+‘‘coupled’’.                                           tion accuracy is typically more lenient than exact
+  For Spider, on the other hand, there is no such   match accuracy, which is prone to false nega-
+coupling. While accuracy  is weakly correlated    tives; a program may vary syntactically from a
+with perplexity, confidence is positively corre-    reference but still execute to the same result, i.e.,
+lated with perplexity. In other words, as inputs   have the same denotation.
+become more OOD, the model becomes more     Another more  lenient form  of accuracy  is
+over-confident in its predictions.6 This suggests   accuracy@k (Acc@k, which measures whether
+that the SQL models may not have learned to    the correct program is in the top k programs re-
+recognize OOD inputs.                             turned by the model after beam search. Intuitively,
+ We also consider output difficulty in the SQL     if there are two equally valid programs for a given
+domain, where use the difficulty labels provided    input, we would expect Acc@2 to capture both,
+by Yu et al. (2018), who classify SQL programs   while Acc@1 (i.e., standard EM accuracy) would
+into easy, medium, hard, and extra-hard depend-   only have a 50% chance of being correct. While
+ing on the types of functions they involve. We   Acc@k is more lenient, it is not a realistic met-
+use T5-large, which is the best-calibrated (and     ric, since in practice we always need to choose
+best-performing) model in Figure 4, and compute   one single program to execute.
+the sequence-level ECE for programs separated      Figure 7 shows Acc@k and the execution ac-
+out by difficulty-type. We do note here that, due   curacy for T5-base on the Spider test set. The
+to the relatively small number of programs in the    dotted line connects Acc@1 to execution accu-
+                                                      racy, showing the range. First, we note that while
+   6Note that for Spider, the two outlier points with high
+                                                                all bins are over-confident, the execution ac-
+average perplexity (> 10) contain many tokens not seen in
+training, like names of countries. Removing these outliers   curacy is generally better-calibrated (less over-
+does not have a qualitative impact on the results.             confident) than any of the Acc@k values. Note
+
+
+                                       1223
+
+=== PDF PAGE 12 ===
+                                         Model          HARD (SM)     HARD (Tr)
+
+                                  MISO           33.31%       18.58%
+                                           BART-large      18.54%       44.50%
+                                                  T5-large         23.15%       11.93%
+
+                                           Union           40.38%       50.50%
+
+                                               Table 3: Percentage of test examples labeled as
+                                           HARD by each model for SMCalFlow (SM) and
+                                        TreeDST (Tr).
+
+
+
+
+                                                           et al., 2018) but are based on confidence rather
+                                                  than accuracy.
+                                           The HARD subset contains the union of exam-
+                                                     ples for which the sequence-level confidence falls
+Figure 7: Execution accuracy and exact match accu-   below a threshold – all other examples are in
+racy@k. All accuracies result in over-confidence, but    EASY. The threshold for each dataset is chosen
+execution accuracy is generally the best-calibrated.      by computing the 25th percentile over all of the
+                                                    sequence-level probabilities across the three mod-
+                                                               els. This threshold is 0.86 for SMCalFlow and
+that the model’s training signal only provides    0.85 for TreeDST. The union is taken across the
+indirect information about execution accuracy,    three models, i.e., if any one model assigns an
+since the loss is computed against a single ref-   example a confidence below the threshold, the
+erence program (which ostensibly would execute   example is considered hard.
+correctly), not against a set of equivalent pro-      Table 3 shows the percentage of test data below
+grams. These results are promising: while the    the threshold for each model. Note that, becausethe
+T5-base model is very poorly-calibrated according   models do not all assign low confidence to the
+to exact match, it is not nearly as bad when con-   same examples, the union of examples exceeds
+sidering test-suite eecution accuracy, which has   25% of the data. Similarly, because the thresh-
+been demonstrated to be the more informative    old is computed using the aggregated data from
+metric (Zhong et al., 2020).                         across all 3 models,  it is possible for a single
+                                           model to have more than 25% HARD examples,
+                                                   as long as the average across  all 3 models  is5.5  Easy and Hard TOD Subsets
+                                         25%. For SMCalFlow, MISO contributes the most
+Figure 1 shows that for many of the TOD mod-   HARD examples, while for TreeDST, BART-large
+els we examine, token-level confidence is well-    contributes more.
+correlated with accuracy; in Table 2, using min      Table 4 shows the accuracy of each model
+to aggregate token-level confidence scores, we   on our subsets. We see much lower performance
+can obtain relatively low ECE at the sequence-    across all models on the HARD subset and much
+level as well, meaning we can predict (on aver-    higher performance on  EASY. MISO’s  perfor-
+age) how likely a test example is to be correct.   mance is lower than that of the other models;
+The ECE values in Table 2 tell us that the lower    the difference is larger than the performance dif-
+a model’s min confidence is, the more likely it    ference in Figure 1. This is partly due to MISO
+is to make a mistake. Since different models have    contributing a large percentage of low-confidence
+qualitatively different calibration curves, and may   examples to HARD (cf. Table 3)—low-confidence
+have complementary errors, we use an ensem-   examples are often more likely to be misclassified
+ble of three different models (MISO, T5-large,   (Hendrycks and Gimpel, 2016). We release our
+BART-large) to extract EASY and HARD splits of   HARD and EASY subsets for both SMCalFlow and
+high- and low-confidence programs. These splits   TreeDST, to act as challenge datasets for future
+follow in the spirit of adversarial filtering (Zellers   work.
+
+
+                                       1224
+
+=== PDF PAGE 13 ===
+Dataset        Model     HARD     EASY     6  Conclusion
+
+           MISO       53.43    96.05                                                 Broadly, our results show that calibration is a
+SMCalFlow   BART-L    62.66    96.15                                           complex phenomenon with a multitude of in-
+             T5-L        60.28    96.25                                                      fluences. On a single dataset, different models
+           MISO       80.32    94.42      vary in their calibration error; moreover, the same
+TreeDST     BART-L    84.97    98.67     model often varies drastically between different
+             T5-L        84.10    98.61       datasets, indicating that calibration is a function
+                                                   of both the model and the dataset. Taken together,
+Table 4: Exact match accuracy on the EASY and    these results point to the complexity of measur-
+HARD subsets for all models. L indicates ‘‘large’’    ing calibration, and suggest that care should be
+variant. All models perform significantly worse    taken when making claims about classes of mod-
+on HARD.                                                els based on evidence from a limited number
+                                                   of models or datasets. Given the utility of cali-
+                                                   brated models and the importance of calibration to
+5.6  Limitations                                                         safety, we advocate for considering calibration in
+Our study is limited by the models, datasets, and    the standard evaluation suite for semantic parsing
+languages we consider. Firstly, we examine only   models, and release our metric and visualization
+English datasets, limiting the impact of our re-    suite as a standalone package to facilitate these
+sults; future work may examine calibration across   comparisons.
+typologically diverse languages. Additionally, al-
+though we consider multiple datasets and models,
+                                      Acknowledgmentsour datasets are drawn from two domains and
+programming paradigms, and our models are lim-
+                               We would like to thank Zhengping Jiang, Anthony
+ited to Transformer-based architectures. While
+                                                           Platanios, Chenglei Si, Subhro Roy, Kate Sanders,
+these choices are representative of current stan-
+                                   Yu Su, Dan Klein, Matt Gardner, Anqi Liu, and
+dards in executable semantic parsing, we encour-
+                                                Daniel Khashabi for their feedback and point-
+age broader investigations spanning additional
+                                                            ers. We also thank the TACL reviewers and the
+models and datasets. Specifically, future work may
+                                               Action Editor, who provided valuable feedback.
+address programs that are interleaved into text-
+                                                           Elias Stengel-Eskin is supported by an NSF GRFP,
+based interactions. As sequence-models become
+                                            and this work was additionally supported by NSF
+integrated into chat-bot interfaces, increasing at-
+                                          #1749025.
+tention has been paid to augmenting these mod-
+els with ‘‘tools’’, i.e., the ability to call APIs by
+predicting short programs (Schick et al., 2023;
+                                          ReferencesMialon et  al., 2023). Examining calibration in
+these settings is particularly relevant. We exam-
+                                          Debayan Banerjee, Pranav Ajit Nair, Jivat Neet
+ine only the highest-resource settings and leave
+                                                  Kaur, Ricardo Usbeck, and Chris Biemann.
+examining how calibration profiles change with
+                                                  2022. Modern baselines for sparql semantic
+dataset size to future work.
+                                                        parsing. In Proceedings of the 45th Interna-
+ We are also limited in how we measure calibra-
+                                                          tional ACM SIGIR Conference on Research
+tion. ECE can be a brittle metric (Ovadia et al.,
+                                             and Development  in Information  Retrieval,
+2019; Si et al., 2022); we have tried to mitigate
+                                                 pages 2260–2265. https://doi.org/10
+this by using adaptive binning. However, there
+                                     .1145/3477495.3531841
+are still hyperparameters and design choices in-
+volved in measuring ECE, and raw ECE scores  Tom  Brown,  Benjamin Mann,  Nick  Ryder,
+can obscure a model’s true calibration character-     Melanie Subbiah, Jared D. Kaplan, Prafulla
+istics. We attempt to balance this using qualitative      Dhariwal, Arvind Neelakantan, Pranav Shyam,
+assessments. Similarly, while accuracy is easier      Girish  Sastry,  Amanda  Askell,  Sandhini
+to measure in semantic parsing than other text      Agarwal, Ariel Herbert-Voss, Gretchen Krueger,
+generation tasks, we have noted some of the short-    Tom Henighan, Rewon Child, Aditya Ramesh,
+comings of exact-match accuracy metrics.            Daniel M. Ziegler, Jeffrey Wu, Clemens Winter,
+
+
+                                       1225
+
+=== PDF PAGE 14 ===
+  Christopher Hesse, Mark Chen, Eric Sigler,   Jianpeng  Cheng,  Devang  Agrawal,   H´ector
+  Mateusz   Litwin,   Scott  Gray,  Benjamin      Mart´ınez  Alonso,  Shruti  Bhargava,  Joris
+  Chess, Jack Clark, Christopher Berner, Sam      Driesen, Federico Flego, Dain Kaplan, Dimitri
+  McCandlish, Alec Radford,  Ilya  Sutskever,      Kartsaklis,  Lin  Li,  Dhivya  Piraviperumal,
+  and Dario Amodei. 2020. Language models      Jason D. Williams, Hong Yu, Diarmuid  ´O.
+  are few-shot learners. Advances in Neural In-      S´eaghdha, and Anders Johannsen. 2020. Con-
+  formation Processing Systems, 33:1877–1901.      versational semantic parsing for dialog state
+                                                         tracking. In Proceedings of the 2020 Confer-
+Ha Manh Bui and Anqi Liu. 2023. Density-                                                 ence on Empirical Methods in Natural Lan-
+  softmax: Scalable and distance-aware uncer-                                              guage Processing (EMNLP), pages 8107–8117,
+   tainty estimation under distribution shifts. arXiv                                                     Online. Association for Computational Lin-
+  preprint arXiv:2302.06495.                                                             guistics. https://doi.org/10.18653/v1
+Chris  Callison-Burch,  Miles  Osborne,  and     /2020.emnlp-main.651
+  Philipp Koehn. 2006. Re-evaluating the role
+                                              Shrey Desai and Ahmed Aly. 2021. Diagnosing
+  of BLEU in machine translation research. In
+                                                     transformers in task-oriented semantic pars-
+  11th Conference of the European Chapter of
+                                                           ing. In Findings of the Association for Com-
+  the Association for Computational Linguistics,
+                                                      putational  Linguistics: ACL-IJCNLP  2021,
+  pages 249–256.
+                                                 pages 57–62. https://doi.org/10.18653
+Annabelle Carrell, Neil Mallinar, James Lucas,     /v1/2021.findings-acl.5
+  and Preetum Nakkiran. 2022. The calibration
+                                              Shrey Desai and Greg Durrett. 2020. Calibration
+  generalization gap. arXiv preprint arXiv:2210
+                                                      of pre-trained transformers. In Proceedings of
+  .01964.
+                                                       the 2020 Conference on Empirical Methods
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming       in Natural Language Processing (EMNLP),
+  Yuan, Henrique Ponde de Oliveira Pinto, Jared      pages 295–302. https://doi.org/10.18653
+  Kaplan, Harri Edwards, Yuri Burda, Nicholas     /v1/2020.emnlp-main.21
+  Joseph, Greg Brockman, Alex Ray, Raul Puri,
+                                       Yukun Ding, Jinglan  Liu,  Jinjun Xiong, and  Gretchen  Krueger,  Michael  Petrov,  Heidy
+                                             Yiyu Shi. 2020. Revisiting the evaluation of  Khlaaf, Girish Sastry, Pamela Mishkin, Brooke
+                                                       uncertainty estimation and its application to ex-  Chan, Scott Gray, Nick Ryder, Mikhail Pavlov,
+                                                      plore model complexity-uncertainty trade-off.  Alethea Power, Lukasz Kaiser, Mohammad
+                                                      In Proceedings of the IEEE/CVF Conference  Bavarian, Clemens  Winter,  Philippe  Tillet,
+                                             on Computer Vision and Pattern Recognition  Felipe  Petroski  Such,  Dave  Cummings,
+                                                Workshops, pages 4–5. https://doi.org  Matthias Plappert, Fotios Chantzis, Elizabeth
+                                     /10.1109/CVPRW50498.2020.00010  Barnes, Ariel Herbert-Voss, William Hebgen
+  Guss, Alex Nichol, Alex Paino, Nikolas Tezak,                                                Li Dong,  Chris  Quirk,  and  Mirella  Lapata.
+   Jie  Tang,  Igor  Babuschkin,  Suchir  Balaji,                                                  2018. Confidence modeling  for  neural  se-
+  Shantanu Jain, William Saunders, Christopher                                                 mantic parsing. In Proceedings of the 56th
+  Hesse, Andrew N.  Carr,  Jan  Leike,  Josh                                              Annual Meeting of the Association for Com-
+  Achiam, Vedant Misra, Evan Morikawa, Alec                                                      putational Linguistics (Volume 1: Long Pa-
+  Radford, Matthew Knight, Miles Brundage,                                                          pers), pages 743–753. https://doi.org
+  Mira Murati, Katie Mayer, Peter Welinder, Bob                                     /10.18653/v1/P18-1069
+  McGrew, Dario Amodei, Sam McCandlish,
+   Ilya Sutskever, and Wojciech Zaremba. 2021.   Timothy Dozat and Christopher D. Manning.
+  Evaluating large language models trained on      2017. Deep biaffine attention for neural depen-
+  code. arXiv preprint arXiv:2107.03374.           dency parsing. In 5th International Conference
+                                             on  Learning  Representations, ICLR  2017,
+Shijie Chen, Ziru Chen, Huan Sun, and Yu Su.                                                   Toulon, France, April 24–26, 2017, Confer-
+  2022. Error detection for interactive text-to-sql                                                 ence Track Proceedings. OpenReview.net.
+  semantic parsing. In Proceedings of the Second
+  Workshop on Interactive Learning for Natural   Chuan Guo, Geoff Pleiss, Yu Sun, and Kilian Q.
+  Language Processing.                            Weinberger. 2017. On calibration of modern
+
+
+                                       1226
+
+=== PDF PAGE 15 ===
+  neural  networks.  In  International  Confer-      Catherine Olsson, Sam Ringer, Dario Amodei,
+  ence on Machine Learning, pages 1321–1330.    Tom Brown, Jack  Clark, Nicholas  Joseph,
+  PMLR.                                  Ben Mann, Sam McCandlish,  Chris  Olah,
+                                              and Jared Kaplan. 2022. Language models
+Sonal Gupta, Rushin Shah, Mrinal Mohit, Anuj
+                                                     (mostly) know what they know. arXiv preprint
+  Kumar, and Mike Lewis. 2018. Semantic pars-
+                                                  arXiv:2207.05221.
+  ing for task oriented dialog using hierarchical
+   representations. In Proceedings of the 2018   Ranim Khojah, Alexander Berman, and Staffan
+  Conference on Empirical Methods in Natu-      Larsson. 2022. Evaluating n-best calibration
+   ral Language Processing, pages 2787–2792.      of natural language understanding for dialogue
+  https://doi.org/10.18653/v1/D18       systems. In Proceedings of the 23rd Annual
+  -1300                                       Meeting  of  the  Special  Interest Group on
+                                                  Discourse and Dialogue, pages 582–594.
+Dan Hendrycks, Collin Burns, Steven Basart,
+  Andy Zou, Mantas Mazeika, Dawn Song, and    Diederik P. Kingma and Jimmy Ba. 2015. Adam:
+  Jacob Steinhardt. 2021. Measuring massive mul-    A method for stochastic optimization. In 3rd
+   titask language understanding. In International      International Conference on Learning Repre-
+  Conference on Learning Representations.            sentations, ICLR 2015, San Diego, CA, USA,
+                                      May 7–9, 2015, Conference Track Proceedings.
+Dan Hendrycks and Kevin Gimpel. 2016. A base-
+   line  for  detecting  misclassified and  out-of-    Aviral  Kumar  and  Sunita  Sarawagi.  2019.
+   distribution examples in neural networks. arXiv      Calibration  of encoder decoder models  for
+  preprint arXiv:1610.02136.                         neural  machine  translation.  arXiv  preprint
+                                                  arXiv:1903.00802.Sepp Hochreiter and J¨urgen Schmidhuber. 1997.
+  Long short-term memory. Neural Computation,   Mike Lewis, Yinhan Liu, Naman Goyal, Marjan
+  9(8):1735–1780. https://doi.org/10.1162      Ghazvininejad, Abdelrahman Mohamed, Omer
+  /neco.1997.9.8.1735, PubMed: 9377276         Levy, Veselin Stoyanov, and Luke Zettlemoyer.
+                                                  2020. Bart: Denoising sequence-to-sequence
+Abhyuday  Jagannatha  and Hong  Yu.  2020.
+                                                         pre-training for natural language generation,
+  Calibrating structured output predictors for nat-
+                                                            translation, and comprehension. In Proceed-
+   ural language processing. In Proceedings of
+                                                      ings  of  the  58th  Annual  Meeting  of  the
+  the Association for Computational Linguistics
+                                                     Association  for  Computational  Linguistics,
+  Meeting, volume 2020, page 2078. NIH Pub-
+                                                 pages 7871–7880. https://doi.org/10
+   lic Access. https://doi.org/10.18653/v1
+                                     .18653/v1/2020.acl-main.703
+  /2020.acl-main.188, PubMed: 33612961
+                                        Zhuowan Li, Elias Stengel-Eskin, Yixiao Zhang,
+Mandar Joshi, Eunsol Choi, Daniel S. Weld, and
+                                              Cihang Xie, Quan Tran, Benjamin Van Durme,
+  Luke Zettlemoyer. 2017. Triviaqa: A  large
+                                              and Alan Yuille. 2021. Calibrating concepts
+  scale distantly supervised challenge dataset for
+                                              and operations: Towards symbolic reasoning
+  reading comprehension. In Proceedings of the
+                                             on real images. In Proceedings of the IEEE/  55th Annual Meeting of the Association for
+                                    CVF International Conference on Computer
+  Computational Linguistics, Vancouver, Canada.
+                                                     Vision (ICCV). https://doi.org/10.1109
+  Association  for  Computational  Linguistics.
+                                          /ICCV48922.2021.01464
+  https://doi.org/10.18653/v1/P17
+  -1147                                        Stephanie Lin, Jacob Hilton, and Owain Evans.
+                                                  2022. Teaching models to express their un-
+Saurav Kadavath, Tom Conerly, Amanda Askell,
+                                                          certainty in words. Transactions on Machine
+  Tom Henighan, Dawn Drain, Ethan  Perez,
+                                                 Learning Research.
+  Nicholas Schiefer, Zac Hatfield Dodds, Nova
+  DasSarma, Eli Tran-Johnson, Scott Johnston,   Yinhan Liu, Myle Ott, Naman Goyal, Jingfei
+  Sheer El-Showk, Andy Jones, Nelson Elhage,     Du, Mandar Joshi, Danqi Chen, Omer Levy,
+  Tristan Hume, Anna Chen, Yuntao Bai, Sam     Mike Lewis, Luke Zettlemoyer, and Veselin
+  Bowman, Stanislav Fort, Deep Ganguli, Danny      Stoyanov. 2019.  Roberta: A  robustly  opti-
+  Hernandez, Josh Jacobson, Jackson Kernion,     mized bert pretraining approach. arXiv preprint
+  Shauna Kravec, Liane Lovitt, Kamal Ndousse,      arXiv:1907.11692.
+
+
+                                       1227
+
+=== PDF PAGE 16 ===
+Nitika Mathur, Timothy Baldwin, and Trevor   Emmanouil Antonios  Platanios, Adam  Pauls,
+  Cohn. 2020. Tangled up in BLEU: Reeval-     Subhro  Roy,  Yuchen  Zhang,  Alexander
+  uating the evaluation of automatic machine      Kyte,  Alan  Guo, Sam  Thomson,  Jayant
+   translation evaluation metrics. arXiv preprint      Krishnamurthy, Jason Wolfe, Jacob Andreas,
+  arXiv:2006.06264. https://doi.org/10     and Dan Klein. 2021. Value-agnostic conversa-
+  .18653/v1/2020.acl-main.448              tional semantic parsing. In Proceedings of the
+                                                  59th Annual Meeting of the Association for
+Gr´egoire Mialon, Roberto Dess`ı, Maria Lomeli,
+                                                Computational Linguistics and the 11th Inter-
+  Christoforos  Nalmpantis,  Ram  Pasunuru,
+                                                      national Joint Conference on Natural Lan-
+  Roberta  Raileanu,  Baptiste  Rozi`ere, Timo
+                                              guage Processing (Volume 1: Long Papers),
+  Schick, Jane Dwivedi-Yu, Asli Celikyilmaz,
+                                                 pages  3666–3681,  Online.  Association  for
+   et al. 2023. Augmented language models: A
+                                                   Computational Linguistics. https://doi.org  survey. arXiv preprint arXiv:2302.07842.
+                                          /10.18653/v1/2021.acl-long.284
+Sabrina J. Mielke, Arthur Szlam, Emily Dinan,
+                                                Colin  Raffel, Noam  Shazeer, Adam  Roberts,  and Y-Lan Boureau. 2022. Reducing conversa-
+                                                   Katherine  Lee,  Sharan  Narang,  Michael   tional agents’ overconfidence through linguis-
+                                                Matena, Yanqi Zhou, Wei Li, and Peter J. Liu.   tic calibration. Transactions of the Association
+                                                  2020. Exploring the limits of transfer learning   for Computational  Linguistics, 10:857–872.
+                                                  with a unified text-to-text transformer. Journal  https://doi.org/10.1162/tacl a 00494
+                                                          of Machine Learning Research, 21(140):1–67.
+Matthias   Minderer,   Josip   Djolonga,  Rob
+                                              Stephen Robertson and Hugo Zaragoza. 2009. The  Romijnders,  Frances  Hubis, Xiaohua  Zhai,
+                                                          probabilistic relevance framework: Bm25 and  Neil Houlsby, Dustin Tran, and Mario Lucic.
+                                                 beyond. Foundations and TrendsR⃝in Infor-  2021.  Revisiting  the  calibration of modern
+                                                mation Retrieval, 3(4):333–389. https://  neural networks. Advances in Neural Informa-
+                                      doi.org/10.1561/1500000019   tion Processing Systems, 34:15682–15694.
+Mahdi Pakdaman Naeini, Gregory Cooper, and   Subhro  Roy, Sam Thomson,  Tongfei  Chen,
+  Milos Hauskrecht. 2015. Obtaining well cali-      Richard Shin, Adam Pauls, Jason Eisner, and
+  brated probabilities using bayesian binning. In     Benjamin Van Durme.  2022. Benchclamp:
+  Twenty-Ninth AAAI Conference on Artificial    A benchmark for evaluating language mod-
+   Intelligence. https://doi.org/10.1609       els on semantic parsing. arXiv preprint arXiv:
+  /aaai.v29i1.9602                           2206.10668.
+Alexandru Niculescu-Mizil and Rich Caruana.   Timo Schick, Jane Dwivedi-Yu, Roberto Dess`ı,
+  2005. Predicting good probabilities with su-      Roberta   Raileanu,  Maria  Lomeli,  Luke
+  pervised learning. In Proceedings of the 22nd      Zettlemoyer, Nicola Cancedda, and Thomas
+  International Conference on Machine Learn-      Scialom. 2023. Toolformer: Language models
+   ing, pages 625–632. https://doi.org/10     can teach themselves to use tools. arXiv pre-
+  .1145/1102351.1102430                       print arXiv:2302.04761.
+
+Erik Nijkamp, Bo Pang, Hiroaki Hayashi, Lifu Tu,    Torsten Scholak, Nathan Schucher, and Dzmitry
+  Huan Wang, Yingbo Zhou, Silvio Savarese,     Bahdanau. 2021. PICARD: Parsing incremen-
+  and  Caiming  Xiong.  2022.  Codegen: An       tally for constrained auto-regressive decoding
+  open  large language model  for code with     from language models. In Proceedings of the
+  multi-turn program synthesis. arXiv preprint     2021 Conference on Empirical Methods in Nat-
+  arXiv:2203.13474.                                 ural Language Processing, pages 9895–9901.
+                                                    Association  for  Computational  Linguistics.
+Yaniv Ovadia, Emily Fertig, Jie Ren, Zachary
+                                      https://doi.org/10.18653/v1/2021
+  Nado,  David  Sculley,  Sebastian  Nowozin,
+                                      .emnlp-main.779
+  Joshua Dillon, Balaji Lakshminarayanan, and
+  Jasper  Snoek.  2019. Can  you  trust  your   Semantic Machines, Jacob Andreas, John Bufe,
+  model’s uncertainty? Evaluating predictive un-     David Burkett, Charles Chen, Josh Clausman,
+   certainty  under  dataset  shift.  Advances  in      Jean Crawford, Kate Crim, Jordan DeLoach,
+  Neural Information Processing Systems, 32.       Leah Dorner, Jason Eisner, Hao Fang, Alan
+
+
+                                       1228
+
+=== PDF PAGE 17 ===
+  Guo, David Hall, Kristin Hayes, Kellie Hill,      the 2022 Conference of the North American
+  Diana Ho, Wendy Iwaszuk, Smriti Jha, Dan     Chapter of the Association for Computational
+  Klein, Jayant Krishnamurthy, Theo Lanman,      Linguistics: Human Language Technologies,
+  Percy  Liang,  Christopher  H.  Lin,   Ilya      pages 5417–5425. https://doi.org/10
+  Lintsbakh,  Andy  McGovern,   Aleksandr    .18653/v1/2022.naacl-main.396
+  Nisnevich, Adam Pauls, Dmitrij Petters, Brent
+                                               Chenglei   Si,  Zhe  Gan,  Zhengyuan  Yang,
+  Read, Dan Roth, Subhro Roy, Jesse Rusak,
+                                             Shuohang  Wang,  Jianfeng  Wang,  Jordan
+  Beth Short, Div Slomin, Ben Snyder, Stephon
+                                                 Boyd-Graber, and Lijuan Wang. 2023. Prompt-
+   Striplin, Yu  Su,  Zachary  Tellman, Sam
+                                                     ing GPT-3 to be reliable. International Con-
+  Thomson, Andrei Vorobev, Izabela Witoszko,
+                                                     ference on Learning Representations.
+  Jason Wolfe, Abby Wray, Yuchen Zhang,
+  and Alexander Zotov. 2020. Task-oriented di-   Chenglei Si, Chen Zhao, Sewon Min, and Jordan
+  alogue as dataflow synthesis. Transactions of      Boyd-Graber. 2022. Re-examining calibration:
+  the Association for Computational Linguistics,     The case of question answering. In Findings
+  8:556–571. https://doi.org/10.1162       of the Association for Computational Linguis-
+  /tacl_a_00333                                       tics: EMNLP 2022, pages 2814–2829, Abu
+                                                  Dhabi, United Arab Emirates. Association for
+Rico Sennrich, Barry Haddow, and Alexandra                                                 Computational Linguistics.
+  Birch. 2016. Neural machine  translation of
+                                                     Elias  Stengel-Eskin,  Kenton  Murray,  Sheng   rare words with subword units. In Proceedings
+                                                Zhang, Aaron Steven White, and Benjamin   of the 54th Annual Meeting of the Association
+                                        Van Durme. 2021. Joint universal syntactic and   for  Computational  Linguistics  (Volume  1:
+                                                  semantic parsing. Transactions of the Associa-  Long Papers), pages 1715–1725, Berlin, Germany.
+                                                          tion for Computational Linguistics. https://  Association  for  Computational  Linguistics.
+                                          doi.org/10.1162/tacl a 00396  https://doi.org/10.18653/v1/P16
+  -1162                                           Elias   Stengel-Eskin,  Emmanouil   Antonios
+                                                         Platanios, Adam Pauls, Sam Thomson, HaoPeter Shaw, Ming-Wei Chang, Panupong Pasupat,
+                                                  Fang, Benjamin Van Durme, Jason Eisner,  and Kristina Toutanova. 2021. Compositional
+                                              and Yu Su. 2022. When more data hurts: A  generalization and natural language variation:
+                                                       troubling quirk in developing broad-coverage  Can a semantic parsing approach handle both?
+                                                        natural language understanding systems. Pro-  In Proceedings  of  the  59th Annual Meet-
+                                                   ceedings of the 2022 Conference on Empirical  ing  of  the  Association  for  Computational
+                                             Methods  in  Natural  Language  Processing  Linguistics and the 11th International Joint
+                                           (EMNLP). https://doi.org/10.18653  Conference on Natural Language Processing
+                                      /v1/2022.emnlp-main.789  (Volume 1: Long Papers), pages 922–938, On-
+   line. Association for Computational Linguistics.    Elias Stengel-Eskin, Aaron Steven White, Sheng
+  https://doi.org/10.18653/v1/2021     Zhang, and Benjamin Van Durme. 2020. Uni-
+  .acl-long.75                                    versal decompositional semantic parsing. In
+                                                 Proceedings of the 58th Annual Meeting ofRichard Shin, Christopher Lin, Sam Thomson,
+                                                       the Association for Computational Linguistics,  Charles Chen  Jr., Subhro Roy, Emmanouil
+                                                 pages 8427–8439. https://doi.org/10  Antonios Platanios, Adam Pauls, Dan Klein,
+                                     .18653/v1/2020.acl-main.746  Jason Eisner, and Benjamin Van Durme. 2021.
+  Constrained language models yield few-shot    Stefanie Tellex, Nakul Gopalan, Hadas Kress-
+  semantic parsers. In Proceedings of the 2021      Gazit, and Cynthia Matuszek. 2020. Robots
+  Conference on Empirical Methods in Natu-       that use language. Annual Review of Control,
+   ral Language Processing, pages 7699–7715.      Robotics, and Autonomous Systems, 3:25–55.
+  https://doi.org/10.18653/v1/2021    https://doi.org/10.1146/annurev
+  .emnlp-main.608                     -control-101119-071628
+
+Richard Shin and Benjamin Van Durme. 2022.   Neeraj Varshney, Swaroop Mishra, and Chitta
+  Few-shot  semantic  parsing  with  language      Baral. 2022. Investigating selective prediction
+  models trained on code. In Proceedings of      approaches across several tasks in iid, ood, and
+
+
+                                       1229
+
+=== PDF PAGE 18 ===
+  adversarial settings. In Findings of the Associa-      cross-domain  natural language  interfaces  to
+   tion for Computational Linguistics: ACL 2022,      databases. In Proceedings of the 2019 Confer-
+  pages 1995–2002. https://doi.org/10      ence on Empirical Methods in Natural Lan-
+  .18653/v1/2022.findings-acl.158      guage Processing and the 9th International
+                                                        Joint Conference on Natural Language Pro-
+Ashish Vaswani, Noam Shazeer, Niki Parmar,
+                                                     cessing (EMNLP-IJCNLP), pages 1962–1979.
+  Jakob Uszkoreit, Llion Jones, Aidan N. Gomez,
+                                     https://doi.org/10.18653/v1/D19
+  Lukasz Kaiser, and Illia Polosukhin. 2017. At-
+                                     -1204
+  tention is all you need. In Advances in Neural
+  Information Processing Systems 30: Annual   Tao  Yu,  Rui  Zhang,  Kai  Yang,  Michihiro
+  Conference on Neural Information Process-     Yasunaga, Dongxu Wang, Zifan  Li, James
+  ing Systems 2017, December 4–9, 2017, Long     Ma, Irene Li, Qingning Yao, Shanelle Roman,
+  Beach, CA, USA, pages 5998–6008.                  Zilin  Zhang,  and  Dragomir  Radev.  2018.
+                                                      Spider: A large-scale human-labeled dataset forShuo Wang, Zhaopeng Tu, Shuming Shi, and
+                                             complex and cross-domain semantic parsing  Yang Liu. 2020. On the inference calibration
+                                              and text-to-sql task. In Proceedings of the 2018  of  neural machine  translation.  In Proceed-
+                                                 Conference on Empirical Methods in Natu-  ings  of  the  58th  Annual  Meeting  of  the
+                                                          ral Language Processing, pages 3911–3921.  Association  for  Computational  Linguistics,
+                                     https://doi.org/10.18653/v1/D18  pages 3070–3079. https://doi.org/10
+                                     -1425  .18653/v1/2020.acl-main.278
+
+Yue Wang, Weishi Wang,  Shafiq  Joty, and   Bianca  Zadrozny  and  Charles  Elkan.  2002.
+  Steven C. H. Hoi. 2021. Codet5: Identifier-      Transforming  classifier scores  into accurate
+  aware  unified  pre-trained  encoder-decoder      multiclass probability estimates. In Proceed-
+  models for code understanding and genera-      ings of the Eighth ACM SIGKDD International
+   tion. In Proceedings of the 2021 Conference on      Conference on Knowledge Discovery and Data
+  Empirical Methods in Natural Language Pro-      Mining, pages 694–699. https://doi.org
+   cessing, pages 8696–8708. https://doi.org     /10.1145/775047.775151
+  /10.18653/v1/2021.emnlp-main.685
+                                      Rowan Zellers, Yonatan Bisk, Roy Schwartz, and
+Jason Wei, Najoung Kim, Yi Tay, and Quoc      Yejin Choi. 2018. Swag: A large-scale ad-
+  V.  Le. 2022.  Inverse  scaling can become       versarial dataset for grounded commonsense
+  u-shaped. arXiv preprint arXiv:2211.02011.         inference. In Proceedings of the 2018 Con-
+                                                     ference on  Empirical Methods  in  Natural
+Thomas Wolf, Lysandre Debut, Victor Sanh,
+                                             Language Processing (EMNLP). https://
+  Julien Chaumond, Clement Delangue, Anthony
+                                        doi.org/10.18653/v1/D18-1009
+  Moi, Pierric Cistac, Tim Rault, R´emi Louf,
+  Morgan  Funtowicz,   et   al.  2020.  Trans-   Sheng  Zhang.  2020.  Transductive  Semantic
+  formers: State-of-the-art natural language pro-      Parsing. Ph.D.  thesis, The Johns Hopkins
+  cessing. In Proceedings of the 2020 conference      University.
+  on empirical methods in natural language pro-
+  cessing: System demonstrations, pages 38–45.   Sheng  Zhang,  Xutai  Ma,  Kevin  Duh,  and
+  https://doi.org/10.18653/v1/2020     Benjamin Van Durme. 2019a. AMR parsing
+  .emnlp-demos.6                               as  sequence-to-graph  transduction.  In  Pro-
+                                                   ceedings  of  the  57th  Annual  Meeting  of
+Tao Yu, Rui Zhang, Heyang Er, Suyi Li, Eric                                                       the Association for Computational Linguistics,
+  Xue, Bo Pang, Xi Victoria Lin, Yi Chern                                                 pages 80–94, Florence, Italy. Association for
+  Tan, Tianze Shi, Zihan Li, Youxuan Jiang,                                                 Computational  Linguistics. https://doi
+  Michihiro  Yasunaga,  Sungrok  Shim,  Tao                                     .org/10.18653/v1/P19-1009
+  Chen, Alexander Fabbri, Zifan Li, Luyao Chen,
+  Yuwen Zhang, Shreya Dixit, Vincent Zhang,   Sheng  Zhang,  Xutai  Ma,  Kevin  Duh,  and
+  Caiming  Xiong,  Richard  Socher,  Walter      Benjamin Van Durme. 2019b. Broad-coverage
+  Lasecki, and Dragomir Radev. 2019. Cosql:      semantic parsing as transduction. In Proceed-
+ A conversational text-to-sql challenge towards      ings  of the 2019 Conference on Empirical
+
+
+                                       1230
+
+=== PDF PAGE 19 ===
+  Methods in Natural Language Processing and      ence on Empirical Methods in Natural Lan-
+  the 9th International Joint Conference on Nat-     guage Processing (EMNLP), pages 396–411.
+  ural Language Processing (EMNLP-IJCNLP),    https://doi.org/10.18653/v1/2020
+  pages 3786–3798, Hong Kong, China. Associ-    .emnlp-main.29
+  ation for Computational Linguistics. https://
+                                                  Kaitlyn  Zhou, Dan  Jurafsky,  and  Tatsunori
+  doi.org/10.18653/v1/D19-1392
+                                                Hashimoto. 2023. Navigating the grey area:
+Ruiqi Zhong, Tao Yu, and Dan Klein. 2020. Se-      Expressions of overconfidence and uncertainty
+  mantic evaluation for text-to-sql with distilled       in language models. arXiv  preprint  arXiv:
+   test suites. In Proceedings of the 2020 Confer-      2302.13439.
+
+
+
+
+
+                                       1231

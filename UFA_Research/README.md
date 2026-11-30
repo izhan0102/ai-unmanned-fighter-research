@@ -1,5 +1,16 @@
 # UFA research workspace
 
+## Current research status — 1 December 2026
+
+Parts 18–20 supersede any optimistic interpretation of earlier development scores: novelty and an LLM benefit remain unestablished. The archive retains the earlier dated results without changing their measurements.
+
+- [Closest methods and source-reading scope](03_notes/part_18_closest_methods_review.md)
+- [Architecture and recognizer-only audit](03_notes/part_19_architecture_and_claim_audit.md)
+- [Claim-to-evidence ledger](04_data/current_claim_evidence_ledger.csv)
+- [Next research decision protocol](00_admin/part_20_research_decision_protocol.md)
+
+## Dated research progression
+
 Started: 30 November 2026 (Asia/Kolkata). Part 1: evidence and problem mapping. This is research support, not a drafted paper.
 
 Start with `03_notes/part_01_evidence_map.md`, then `03_notes/limitations_and_topics.md`.
@@ -18,10 +29,10 @@ Measured pilot: I subsequently ran the parser and one local Qwen3-0.6B Q8 CPU co
 
 - 00_admin: research protocol and reproducible acquisition script.
 - 01_sources/original: unchanged copy of the supplied PDF.
-- 01_sources/papers: downloaded papers P01-P03, P09-P11 and P13-P17, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
-- 02_extractions: page-labelled text and three rendered pages of the supplied PDF; downloaded-paper text.
+- 01_sources/papers: downloaded papers P01-P03, P09-P11 and P13-P23, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
+- 02_extractions: page-labelled text, supplied-document renders and selected closest-method page renders.
 - 03_notes: source audit, initial country comparison, limitations, and staged research agenda.
-- 04_data: source register, claim ledger and published aggregate-result transcriptions. No original experiment data yet.
+- 04_data: source register, claim ledgers, construction-defined fixtures and published aggregate-result transcriptions.
 - 05_figures: measured development comparison graph with numeric plot data and provenance.
 - 06_experiments: metadata-interpreter scripts, fixed configurations, raw outputs and development results; no aircraft experiments.
 - 07_logs: acquisition results, checksums, searches, and work log.

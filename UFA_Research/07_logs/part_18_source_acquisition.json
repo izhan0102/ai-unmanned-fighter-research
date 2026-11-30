@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-11-30T18:36:11.397905+00:00",
+  "sources": [
+    {
+      "id": "P18",
+      "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "bib_url": "https://aclanthology.org/2021.emnlp-main.779.bib",
+      "pages": 7,
+      "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
+      "status": "Archived and extracted; reading depth recorded separately"
+    },
+    {
+      "id": "P19",
+      "url": "https://arxiv.org/pdf/2201.11227v1",
+      "bib_url": null,
+      "pages": 19,
+      "sha256": "4827153776e49b328c65938fabd12939064ba791979a0e0136ef500add1f50e7",
+      "status": "Archived and extracted; reading depth recorded separately"
+    },
+    {
+      "id": "P20",
+      "url": "https://aclanthology.org/2020.acl-main.442.pdf",
+      "bib_url": "https://aclanthology.org/2020.acl-main.442.bib",
+      "pages": 11,
+      "sha256": "98d15d259acf15136feed5cd5d4921b60cf313704a629901d115fe910fdb00e1",
+      "status": "Archived and extracted; reading depth recorded separately"
+    },
+    {
+      "id": "P21",
+      "url": "https://aclanthology.org/2021.acl-long.84.pdf",
+      "bib_url": "https://aclanthology.org/2021.acl-long.84.bib",
+      "pages": 12,
+      "sha256": "b4f91651ed0417552996dbf1bcb88ea87a276369a01967ea6232676b67c0946b",
+      "status": "Archived and extracted; reading depth recorded separately"
+    },
+    {
+      "id": "P22",
+      "url": "https://aclanthology.org/2023.tacl-1.69.pdf",
+      "bib_url": "https://aclanthology.org/2023.tacl-1.69.bib",
+      "pages": 19,
+      "sha256": "ac49401f8b13b82ca8332be9edb61ae782aa0ad0c03e02ba3e32af68f5c4cf6e",
+      "status": "Archived and extracted; reading depth recorded separately"
+    },
+    {
+      "id": "P23",
+      "url": "https://aclanthology.org/2023.emnlp-main.159.pdf",
+      "bib_url": "https://aclanthology.org/2023.emnlp-main.159.bib",
+      "pages": 9,
+      "sha256": "9ca1ffeb2fac4c21a9b5cdd4a15fce8a2a541d105260960462ebe78a0d1f205f",
+      "status": "Archived and extracted; reading depth recorded separately"
+    }
+  ]
+}

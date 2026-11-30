@@ -1,0 +1,49 @@
+{
+  "frozen_sources_unchanged": {
+    "06_experiments\\metadata_recognizer_v2_1.py": true,
+    "06_experiments\\metadata_recognizer_v2_2.py": true,
+    "06_experiments\\metadata_recognizer_v2_3.py": true,
+    "06_experiments\\metadata_recognizer_v2_4.py": true,
+    "06_experiments\\metadata_validation_v2_4.py": true,
+    "06_experiments\\pilot_scoring.py": true,
+    "00_admin\\metadata_recognizer_v2_1_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_2_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_3_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_4_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_spec.md": true
+  },
+  "stress_metrics_match": {
+    "schema_only": true,
+    "original_agreement": true,
+    "frozen_v2_4": true,
+    "abstain_all": true
+  },
+  "claim_ledger_evidence_exists": {
+    "C18-01": true,
+    "C18-02": true,
+    "C18-03": true,
+    "C18-04": true,
+    "C18-05": true,
+    "C18-06": true,
+    "C18-07": true,
+    "C18-08": true,
+    "C18-09": true,
+    "C18-10": true,
+    "C18-11": true,
+    "C18-12": true,
+    "C18-13": true,
+    "C18-14": true
+  },
+  "source_acquisition_log_present": true,
+  "archived_pdf_hashes_match": {
+    "P18": true,
+    "P19": true,
+    "P20": true,
+    "P21": true,
+    "P22": true,
+    "P23": true
+  },
+  "selected_page_renders": 12,
+  "new_model_inference": false,
+  "checks_do_not_establish_novelty_or_independent_intent": true
+}
