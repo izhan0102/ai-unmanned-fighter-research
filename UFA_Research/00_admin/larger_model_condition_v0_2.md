@@ -1,0 +1,9 @@
+# Separate 4B attempt with weight repacking disabled
+
+Date: 30 November 2026. I specify this before the second feasibility request or any 4B task prediction. The first feasibility attempt is retained: it produced `ready`, but left 460,349,440 available memory bytes, below the fixed 1 GiB continuation threshold. No task cases were run in that attempt.
+
+The pinned runtime's own `--help` lists `--no-repack` as a supported way to disable default weight repacking. I will try that option in a separate feasibility directory `qwen4b_feasibility_v0_2`, keeping all other settings and thresholds from `larger_model_condition_v0_1.md`. I make no advance claim about memory reduction, speed or absence of paging. I do not close other applications or overwrite the first attempt. Background memory can change between attempts, so a memory difference is observational, not a controlled estimate of the flag's effect.
+
+Only if this new unrelated request produces content and leaves at least 1 GiB available system memory will I run all 36 development inputs in `qwen4b_json_development_v0_2`, with `--no-repack` retained. Request timeout remains 180 seconds; system memory below 768 MiB after a task response stops the pass and missing requests remain failures. The prompt, JSON syntax constraint, scoring, order, thread/context/output settings and no-repair/no-retry policy stay as specified in v0.1. Configuration/source hashes are saved before inference. Labels stay provisional and no aircraft or simulator actions occur.
+
+The 0.6B run used default repacking. This additional runtime difference joins model revision, instruction tuning, template and quantisation as a confound in the configuration comparison. I will disclose the flag and both feasibility attempts. If v0.2 fails its threshold, I retain that outcome rather than continue lowering the threshold to obtain a favourable run.

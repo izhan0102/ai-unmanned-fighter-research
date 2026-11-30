@@ -19,12 +19,16 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Reference review and evaluation gate](UFA_Research/03_notes/part_08_reference_review_and_evaluation_gate.md)
 - [Failure audit and bounded validator](UFA_Research/03_notes/part_09_failure_audit_and_validator.md)
 - [Larger local-model feasibility screen](UFA_Research/03_notes/larger_model_candidate_v0_1.md)
+- [Observed larger-model feasibility attempts](UFA_Research/03_notes/larger_model_feasibility_results.md)
+- [Measured larger-model comparison](UFA_Research/03_notes/part_10_larger_model_comparison.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
 I have constructed 36 development-only metadata examples in 12 source-case groups and measured a conventional parser and one local Qwen3-0.6B Q8 configuration. The parser matches all 36 provisional references. The model's strict responses all violate the JSON-only contract; a separately labelled outer-fence diagnostic matches 13 of 36 references. These are development results, not independently validated or held-out performance.
 
 In a separate follow-up, enforcing JSON-object syntax yields 36/36 parseable JSON objects, 28/36 task-contract-valid responses and 13/36 full-reference matches. The same cases pass as in the earlier fence-removal diagnostic. This setting fixes the raw syntax obstacle in this pass without improving full-response reference agreement.
+
+The approved Qwen3-4B-Instruct-2507 Q4_K_M configuration subsequently matches 35/36 provisional references, with 36/36 contract-valid responses and median local response time 29.702 seconds. It runs with weight repacking disabled after a separately retained memory-limited feasibility attempt. One explicit site-conflict case remains wrong. These configuration differences do not isolate a size effect; cases and labels remain development-only and provisional.
 
 ## Evidence and reproduction
 

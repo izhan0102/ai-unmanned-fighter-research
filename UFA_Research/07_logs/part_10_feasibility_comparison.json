@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "attempt": "v0_1",
+      "weight_repacking_disabled": false,
+      "permitted_to_continue": false,
+      "startup_s": 7.266830999986269,
+      "unrelated_response_s": 1.0153327999869362,
+      "system_available_before_bytes": 4401823744,
+      "system_available_after_bytes": 460349440,
+      "process_peak_working_set_bytes": 4954947584,
+      "error": null
+    },
+    {
+      "attempt": "v0_2",
+      "weight_repacking_disabled": true,
+      "permitted_to_continue": true,
+      "startup_s": 2.2543437000131235,
+      "unrelated_response_s": 0.8739177000243217,
+      "system_available_before_bytes": 5361283072,
+      "system_available_after_bytes": 2368536576,
+      "process_peak_working_set_bytes": 3191508992,
+      "error": null
+    }
+  ],
+  "limit": "Sequential unrelated feasibility requests, not task latency or controlled causal measurement; only second condition proceeds to task cases."
+}

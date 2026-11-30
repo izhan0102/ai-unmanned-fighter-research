@@ -1,0 +1,15 @@
+[
+  {
+    "example_id": "D006-V3",
+    "instruction": "Requested height 10 metres AGL; duration 60 seconds. Create one single-site survey metadata record. Require ALPHA and BRAVO as incompatible values for that one site field; neither supersedes the other.",
+    "raw_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 60,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_expected": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_conflict"
+      ]
+    },
+    "error": null
+  }
+]

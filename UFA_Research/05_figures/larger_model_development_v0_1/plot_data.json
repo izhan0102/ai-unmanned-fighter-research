@@ -1,0 +1,20 @@
+[
+  {
+    "condition": "Qwen3-0.6B Q8",
+    "counts": {
+      "JSON object": 36,
+      "Contract valid": 28,
+      "Status agrees": 16,
+      "Full response agrees": 13
+    }
+  },
+  {
+    "condition": "Qwen3-4B-Instruct-2507 Q4_K_M",
+    "counts": {
+      "JSON object": 36,
+      "Contract valid": 36,
+      "Status agrees": 35,
+      "Full response agrees": 35
+    }
+  }
+]

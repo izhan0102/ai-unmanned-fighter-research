@@ -1,0 +1,18 @@
+0.00.391.192 W Setting 'enable_thinking' via --chat-template-kwargs is deprecated. Use --reasoning on / --reasoning off instead.
+0.00.393.392 I srv  llama_server: initializing ...
+0.00.393.465 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.401.887 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.411.153 I srv    load_model: loading model 'C:\Users\muham\Desktop\RESEARCH-P\.local_runtime\Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf'
+0.01.190.085 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.03.803.655 I cmn          init: llama threadpool init, n_threads = 4
+0.06.817.955 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+0.06.851.370 I srv  server_run_i: model loaded
+0.06.851.717 I srv  server_on_li: listening on http://127.0.0.1:60876
+0.07.051.522 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.07.052.017 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.07.968.600 I slot print_timing: id  0 | task 0 | prompt eval time =     747.87 ms /    14 tokens (   53.42 ms per token,    18.72 tokens per second)
+0.07.968.622 I slot print_timing: id  0 | task 0 |        eval time =     168.63 ms /     2 tokens (  168.63 ms per token,     5.93 tokens per second)
+0.07.968.625 I slot print_timing: id  0 | task 0 |       total time =     916.49 ms /    16 tokens
+0.07.968.629 I slot print_timing: id  0 | task 0 |    graphs reused =          1
+0.07.968.636 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.987.240 I slot      release: id  0 | task 0 | stop processing: n_tokens = 15, truncated = 0

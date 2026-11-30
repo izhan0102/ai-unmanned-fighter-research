@@ -1,0 +1,27 @@
+{
+  "qwen4b_feasibility_v0_1": {
+    "recorded_source_hashes_match": {
+      "06_experiments\\check_larger_model_feasibility.py": true,
+      "00_admin\\larger_model_condition_v0_1.md": true,
+      "06_experiments\\run_json_model_pilot.py": true
+    },
+    "result_permitted_to_continue": false
+  },
+  "qwen4b_feasibility_v0_2": {
+    "recorded_source_hashes_match": {
+      "06_experiments\\check_larger_model_no_repack.py": true,
+      "00_admin\\larger_model_condition_v0_2.md": true,
+      "06_experiments\\run_json_model_pilot.py": true
+    },
+    "result_permitted_to_continue": true
+  },
+  "main_run": {
+    "comparison_source_hashes_match": true,
+    "received_predictions": 36,
+    "minimum_sampled_system_available_bytes": 4243861504,
+    "total_reported_cached_prompt_tokens": 0
+  },
+  "downloaded_model_matches_pinned_sha256": true,
+  "python": "3.14.4",
+  "psutil": "7.2.2"
+}

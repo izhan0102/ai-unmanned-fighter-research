@@ -44,6 +44,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `metadata_validation.py` flags malformed output or disagreement with the development parser, and leaves parser-coverage failures unresolved. It does not repair outputs or load reference labels. Agreement is only agreement with that parser. `audit_metadata_failures.py` replays saved JSON-only predictions, then compares to provisional references; its fixed result directory refuses overwrite. `plot_validation_audit.py` plots the saved replay counts. Seven checks in `test_metadata_validation.py` cover the prototype's failure handling. Part 9 records observed errors and the shared-parser limitation. These are development diagnostics, not independent validation.
 
-## Overall interpretation limits
+## Approved larger-model attempt
+
+`00_admin/prepare_larger_local_model.py` acquires the approved pinned bartowski Qwen3-4B-Instruct-2507 Q4_K_M GGUF, with whole-file size/SHA-256 verification. The first `check_larger_model_feasibility.py` attempt failed its memory threshold; its evidence is retained. A separate v0.2 protocol and `check_larger_model_no_repack.py` use the runtime's `--no-repack` option. That feasibility attempt passed. `run_larger_model_pilot.py` retains this flag and records the independent `qwen4b_json_development_v0_2` pass; it refuses overwrite and has a memory-stop policy. `compare_larger_model.py` verifies sources/reference identity, recomputes paired scores and generates Part 10, failed-case evidence and the comparison graph. The larger-model weights remain local and ignored by Git. These scripts are not a switch to the larger model in any live system.
+
+## Overall evidence limits
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.
