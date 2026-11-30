@@ -1,0 +1,17 @@
+family,unique_cases,covered,reference_agreement,frozen_wrong_labelled_releases,frozen_correct_withheld
+binding,36,36,36,0,0
+boundary_dimension,12,0,0,0,0
+boundary_false_equivalence,36,0,0,0,0
+boundary_false_omission,36,0,0,0,0
+boundary_unknown_clause,36,0,0,0,0
+canonical,36,36,36,0,0
+duration_conflict,36,36,36,0,0
+equivalent_explanation,36,36,36,0,0
+heading,36,36,36,0,0
+missing_duration_unit,36,36,36,0,0
+missing_height_reference,18,18,18,0,0
+missing_site,12,12,12,0,0
+noncreation,36,36,36,0,0
+preposed,36,36,36,0,0
+reference_selection,36,36,36,0,0
+site_conflict,36,36,36,0,0

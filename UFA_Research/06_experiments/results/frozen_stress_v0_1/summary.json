@@ -1,0 +1,1240 @@
+{
+  "scope": "Finite synthetic construction/mutation stress test; common authorship; not independent natural-language validation",
+  "input_cases": 510,
+  "candidate_rows": 1800,
+  "labelled_input_cases": 390,
+  "boundary_input_cases": 120,
+  "labelled_covered": 390,
+  "labelled_covered_reference_agreement": 390,
+  "labelled_wrong_interpretations": 0,
+  "boundary_covered_against_declared_policy": 0,
+  "case_runtime_errors": 0,
+  "labelled_candidate_methods": {
+    "schema_only": {
+      "scheduled_candidates": 1680,
+      "labelled_candidates": 1680,
+      "decisions": {
+        "agrees_with_baseline": 1680
+      },
+      "released_labelled": 1680,
+      "incorrect_released_labelled": 1290,
+      "selective_error_labelled": 0.7678571428571429,
+      "correct_labelled_candidates": 390,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    },
+    "original_agreement": {
+      "scheduled_candidates": 1680,
+      "labelled_candidates": 1680,
+      "decisions": {
+        "agrees_with_baseline": 330,
+        "flag": 1128,
+        "unresolved": 222
+      },
+      "released_labelled": 330,
+      "incorrect_released_labelled": 72,
+      "selective_error_labelled": 0.21818181818181817,
+      "correct_labelled_candidates": 390,
+      "correct_flagged": 96,
+      "correct_unresolved": 36,
+      "correct_withheld": 132,
+      "runtime_error_candidates": 0
+    },
+    "frozen_v2_4": {
+      "scheduled_candidates": 1680,
+      "labelled_candidates": 1680,
+      "decisions": {
+        "agrees_with_baseline": 390,
+        "flag": 1290
+      },
+      "released_labelled": 390,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": 0.0,
+      "correct_labelled_candidates": 390,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    },
+    "abstain_all": {
+      "scheduled_candidates": 1680,
+      "labelled_candidates": 1680,
+      "decisions": {
+        "unresolved": 1680
+      },
+      "released_labelled": 0,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": null,
+      "correct_labelled_candidates": 390,
+      "correct_flagged": 0,
+      "correct_unresolved": 390,
+      "correct_withheld": 390,
+      "runtime_error_candidates": 0
+    }
+  },
+  "boundary_candidate_methods": {
+    "schema_only": {
+      "scheduled_candidates": 120,
+      "labelled_candidates": 0,
+      "decisions": {
+        "agrees_with_baseline": 120
+      },
+      "released_labelled": 0,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": null,
+      "correct_labelled_candidates": 0,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    },
+    "original_agreement": {
+      "scheduled_candidates": 120,
+      "labelled_candidates": 0,
+      "decisions": {
+        "agrees_with_baseline": 48,
+        "unresolved": 12,
+        "flag": 60
+      },
+      "released_labelled": 0,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": null,
+      "correct_labelled_candidates": 0,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    },
+    "frozen_v2_4": {
+      "scheduled_candidates": 120,
+      "labelled_candidates": 0,
+      "decisions": {
+        "unresolved": 120
+      },
+      "released_labelled": 0,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": null,
+      "correct_labelled_candidates": 0,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    },
+    "abstain_all": {
+      "scheduled_candidates": 120,
+      "labelled_candidates": 0,
+      "decisions": {
+        "unresolved": 120
+      },
+      "released_labelled": 0,
+      "incorrect_released_labelled": 0,
+      "selective_error_labelled": null,
+      "correct_labelled_candidates": 0,
+      "correct_flagged": 0,
+      "correct_unresolved": 0,
+      "correct_withheld": 0,
+      "runtime_error_candidates": 0
+    }
+  },
+  "per_family": {
+    "binding": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 12,
+          "selective_error_labelled": 0.3333333333333333,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 12,
+          "correct_unresolved": 0,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "boundary_dimension": {
+      "cases": 12,
+      "covered": 0,
+      "reference_agreement": 0,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 12,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 12,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 12,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 12,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "boundary_false_equivalence": {
+      "cases": 36,
+      "covered": 0,
+      "reference_agreement": 0,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "flag": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "boundary_false_omission": {
+      "cases": 36,
+      "covered": 0,
+      "reference_agreement": 0,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 24,
+            "flag": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "boundary_unknown_clause": {
+      "cases": 36,
+      "covered": 0,
+      "reference_agreement": 0,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "agrees_with_baseline": 24,
+            "flag": 12
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 0,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 0,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "canonical": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 12,
+          "selective_error_labelled": 0.3333333333333333,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 12,
+          "correct_unresolved": 0,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "duration_conflict": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 72
+          },
+          "released_labelled": 72,
+          "incorrect_released_labelled": 36,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "unresolved": 72
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "equivalent_explanation": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 24,
+            "flag": 198
+          },
+          "released_labelled": 24,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 12,
+          "correct_unresolved": 0,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "heading": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 12,
+          "selective_error_labelled": 0.3333333333333333,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 12,
+          "correct_unresolved": 0,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "missing_duration_unit": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 72
+          },
+          "released_labelled": 72,
+          "incorrect_released_labelled": 36,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "unresolved": 72
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "missing_height_reference": {
+      "cases": 18,
+      "covered": 18,
+      "reference_agreement": 18,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "decisions": {
+            "agrees_with_baseline": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 18,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 18,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "decisions": {
+            "agrees_with_baseline": 18,
+            "flag": 18
+          },
+          "released_labelled": 18,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 18,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "decisions": {
+            "agrees_with_baseline": 18,
+            "flag": 18
+          },
+          "released_labelled": 18,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 18,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "decisions": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 18,
+          "correct_flagged": 0,
+          "correct_unresolved": 18,
+          "correct_withheld": 18,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "missing_site": {
+      "cases": 12,
+      "covered": 12,
+      "reference_agreement": 12,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 24,
+          "labelled_candidates": 24,
+          "decisions": {
+            "agrees_with_baseline": 24
+          },
+          "released_labelled": 24,
+          "incorrect_released_labelled": 12,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 12,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 24,
+          "labelled_candidates": 24,
+          "decisions": {
+            "agrees_with_baseline": 12,
+            "flag": 12
+          },
+          "released_labelled": 12,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 12,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 24,
+          "labelled_candidates": 24,
+          "decisions": {
+            "agrees_with_baseline": 12,
+            "flag": 12
+          },
+          "released_labelled": 12,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 12,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 24,
+          "labelled_candidates": 24,
+          "decisions": {
+            "unresolved": 24
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 12,
+          "correct_flagged": 0,
+          "correct_unresolved": 12,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "noncreation": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 72
+          },
+          "released_labelled": 72,
+          "incorrect_released_labelled": 36,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "flag": 48,
+            "agrees_with_baseline": 24
+          },
+          "released_labelled": 24,
+          "incorrect_released_labelled": 24,
+          "selective_error_labelled": 1.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 36,
+          "correct_unresolved": 0,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "unresolved": 72
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "preposed": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 12,
+          "selective_error_labelled": 0.3333333333333333,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 12,
+          "correct_unresolved": 0,
+          "correct_withheld": 12,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "reference_selection": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 222
+          },
+          "released_labelled": 222,
+          "incorrect_released_labelled": 186,
+          "selective_error_labelled": 0.8378378378378378,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 186
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 222,
+          "labelled_candidates": 222,
+          "decisions": {
+            "unresolved": 222
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    },
+    "site_conflict": {
+      "cases": 36,
+      "covered": 36,
+      "reference_agreement": 36,
+      "candidate_methods": {
+        "schema_only": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 72
+          },
+          "released_labelled": 72,
+          "incorrect_released_labelled": 36,
+          "selective_error_labelled": 0.5,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "frozen_v2_4": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "agrees_with_baseline": 36,
+            "flag": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 0,
+          "correct_withheld": 0,
+          "runtime_error_candidates": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 72,
+          "labelled_candidates": 72,
+          "decisions": {
+            "unresolved": 72
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "correct_labelled_candidates": 36,
+          "correct_flagged": 0,
+          "correct_unresolved": 36,
+          "correct_withheld": 36,
+          "runtime_error_candidates": 0
+        }
+      }
+    }
+  }
+}

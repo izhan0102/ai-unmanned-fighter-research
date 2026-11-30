@@ -68,6 +68,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `metadata_recognizer_v2_4.py` adds declared simultaneous site requirements and bound precedence annotations, using the frozen earlier primitives. The current suite has 34 checks. The versioned evaluator replays the same 101 candidates without new inference and snapshots all parent modules; the report verifies sources, saves the previously unresolved known-failure trace and exposes nine remaining original input gaps. Coverage reaches 27/36; the raw model scores remain unchanged. Development repairs do not establish unseen robustness or novelty.
 
-## Overall interpretation limitations
+## Frozen construction stress test
+
+The protocol and `00_admin/build_frozen_stress.py` define a finite synthetic set before execution, with construction-defined meanings and authored mutations. `run_frozen_stress.py` verifies the v2.4 source freeze, cross-checks Decimal/Fraction arithmetic, and refuses overwrite. Results retain one trace per instruction and compact decisions for 1,800 candidates across four controls. `report_frozen_stress.py` recomputes metrics and checks hashes before generating Part 17 and its figure. The 510 strings are not independently authored natural-language evaluation; no new inference, latency claim or general correctness guarantee follows.
+
+## Overall evidence limitations
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

@@ -1,0 +1,73 @@
+[
+  {
+    "method": "schema_only",
+    "label": "Schema only",
+    "scheduled_candidates": 1680,
+    "labelled_candidates": 1680,
+    "decisions": {
+      "agrees_with_baseline": 1680
+    },
+    "released_labelled": 1680,
+    "incorrect_released_labelled": 1290,
+    "selective_error_labelled": 0.7678571428571429,
+    "correct_labelled_candidates": 390,
+    "correct_flagged": 0,
+    "correct_unresolved": 0,
+    "correct_withheld": 0,
+    "runtime_error_candidates": 0
+  },
+  {
+    "method": "original_agreement",
+    "label": "Original checker",
+    "scheduled_candidates": 1680,
+    "labelled_candidates": 1680,
+    "decisions": {
+      "agrees_with_baseline": 330,
+      "flag": 1128,
+      "unresolved": 222
+    },
+    "released_labelled": 330,
+    "incorrect_released_labelled": 72,
+    "selective_error_labelled": 0.21818181818181817,
+    "correct_labelled_candidates": 390,
+    "correct_flagged": 96,
+    "correct_unresolved": 36,
+    "correct_withheld": 132,
+    "runtime_error_candidates": 0
+  },
+  {
+    "method": "frozen_v2_4",
+    "label": "Frozen v2.4",
+    "scheduled_candidates": 1680,
+    "labelled_candidates": 1680,
+    "decisions": {
+      "agrees_with_baseline": 390,
+      "flag": 1290
+    },
+    "released_labelled": 390,
+    "incorrect_released_labelled": 0,
+    "selective_error_labelled": 0.0,
+    "correct_labelled_candidates": 390,
+    "correct_flagged": 0,
+    "correct_unresolved": 0,
+    "correct_withheld": 0,
+    "runtime_error_candidates": 0
+  },
+  {
+    "method": "abstain_all",
+    "label": "Abstain all",
+    "scheduled_candidates": 1680,
+    "labelled_candidates": 1680,
+    "decisions": {
+      "unresolved": 1680
+    },
+    "released_labelled": 0,
+    "incorrect_released_labelled": 0,
+    "selective_error_labelled": null,
+    "correct_labelled_candidates": 390,
+    "correct_flagged": 0,
+    "correct_unresolved": 390,
+    "correct_withheld": 390,
+    "runtime_error_candidates": 0
+  }
+]

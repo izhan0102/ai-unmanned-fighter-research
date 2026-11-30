@@ -7,6 +7,11 @@
       "sha256": "0324a4ddb9b71837c1e3eea494e46b5fad8aa98fae15c67d9181831d07cdf921"
     },
     {
+      "path": "00_admin\\build_frozen_stress.py",
+      "bytes": 9643,
+      "sha256": "ffc8d75214d8dfe5965c4d5da139c9525c21f14b53caac2a8b4733b7fda8bfb9"
+    },
+    {
       "path": "00_admin\\build_validator_probes.py",
       "bytes": 8540,
       "sha256": "f3a15b3be1635b4ebef4217b2e8ed77f2622a6590872cce7e6dc1113c1c9a4a7"
@@ -40,6 +45,11 @@
       "path": "00_admin\\frozen_candidate_v2_4.json",
       "bytes": 1834,
       "sha256": "222eb4d434dc1d1475e849806c7687d76b01af974fb40339f63e40bd09409aa6"
+    },
+    {
+      "path": "00_admin\\frozen_stress_protocol_v0_1.md",
+      "bytes": 4693,
+      "sha256": "a8173c2bc85f8879abc5a506b94f6fbd13d7e5e1acda4a1cb422b6bfd4fef856"
     },
     {
       "path": "00_admin\\json_output_condition_v0_1.md",
@@ -947,6 +957,11 @@
       "sha256": "a16fd6ea24d288403e4c76286be377417d7b339f75034039bf619687eba0fb83"
     },
     {
+      "path": "03_notes\\part_17_frozen_construction_stress.md",
+      "bytes": 5159,
+      "sha256": "d918698acde152a2a3e0aa8ae5e57b2c01d60d751aacb4e8e15e55ee76e8c32c"
+    },
+    {
       "path": "04_data\\development_pilot_v0_1\\contrastive_pairs.json",
       "bytes": 213,
       "sha256": "4bf1670403df07a4ddebca388cd5eeab6489ca473419e4bc0a14c7896b34f720"
@@ -975,6 +990,31 @@
       "path": "04_data\\development_pilot_v0_1\\task_contract.md",
       "bytes": 3551,
       "sha256": "0513bf6edaf88e6d5e5572a24331a8eb284f16e4e6b226553dc90f18e8364411"
+    },
+    {
+      "path": "04_data\\frozen_stress_v0_1\\candidates.jsonl",
+      "bytes": 365142,
+      "sha256": "c4530ef97085facb4a92707f7b2a4dbdf29bc5aed87424c20672c4bad8bb8c19"
+    },
+    {
+      "path": "04_data\\frozen_stress_v0_1\\inputs.jsonl",
+      "bytes": 74966,
+      "sha256": "f61080a4e5e6560221f705917b3e5a445a589709a16009ca01f8775221cc8267"
+    },
+    {
+      "path": "04_data\\frozen_stress_v0_1\\provenance.json",
+      "bytes": 1838,
+      "sha256": "f4f68a87f000e9289986cd2ea5ac64f40e73d6f4f981ad01ff54bfcc0d1d9e40"
+    },
+    {
+      "path": "04_data\\frozen_stress_v0_1\\README.md",
+      "bytes": 1441,
+      "sha256": "332af295eb141e99ce4bf5b6c3883533db61583a9105bd72d33c61a14457e67c"
+    },
+    {
+      "path": "04_data\\frozen_stress_v0_1\\references.jsonl",
+      "bytes": 278274,
+      "sha256": "ded16efcdf51a6e1e8e2a1850216f3cdb24da427a5adb44d1cd110a196be7618"
     },
     {
       "path": "04_data\\novelty_screen_v0_1.json",
@@ -1075,6 +1115,26 @@
       "path": "05_figures\\development_pilot_v0_1\\provenance.json",
       "bytes": 901,
       "sha256": "3c0546aecf90b78f071c8998b739d077c8ef87198a2a8590d63970eff9f389d1"
+    },
+    {
+      "path": "05_figures\\frozen_stress_v0_1\\frozen_stress_outcomes.png",
+      "bytes": 99623,
+      "sha256": "27982887996de65f215860dd8e600c8680151f3bbae4343ce56b06571bba98c8"
+    },
+    {
+      "path": "05_figures\\frozen_stress_v0_1\\frozen_stress_outcomes.svg",
+      "bytes": 67355,
+      "sha256": "a2979c233e31745c691c5185bc8aaa49bbfd5eeba3ccef609662c6224f07d97a"
+    },
+    {
+      "path": "05_figures\\frozen_stress_v0_1\\plot_data.json",
+      "bytes": 2002,
+      "sha256": "f72af55490e4205fe2ff913ddfa5c42842f6c5c7b70b7e5de8110327ada26285"
+    },
+    {
+      "path": "05_figures\\frozen_stress_v0_1\\provenance.json",
+      "bytes": 207,
+      "sha256": "6b81640fa85abcd4f0cc651b33936cc3b27ba281a0e6e40979c529cad6625a06"
     },
     {
       "path": "05_figures\\json_condition_v0_1\\json_condition_comparison.png",
@@ -1368,8 +1428,13 @@
     },
     {
       "path": "06_experiments\\README.md",
-      "bytes": 9478,
-      "sha256": "0af254e0cffe9e07d83b4c5eeba1311748f84916ecd0275ee7eb008d58c1f18a"
+      "bytes": 10149,
+      "sha256": "8dcb1d733b8bb5f07b5a461abd60e354505e5e3088e3a992754d37b78954c69a"
+    },
+    {
+      "path": "06_experiments\\report_frozen_stress.py",
+      "bytes": 11466,
+      "sha256": "84d4b244d152ad05ccd3583c1eddc81f9856f1d2fcc18607084b35b1aea375d2"
     },
     {
       "path": "06_experiments\\report_metadata_v2.py",
@@ -1395,6 +1460,86 @@
       "path": "06_experiments\\report_validator_probes.py",
       "bytes": 9438,
       "sha256": "869146589992dcd3a915e216877e62d21c89ed78f5c295e6ccec236a106445e6"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\candidate_decisions.jsonl",
+      "bytes": 763452,
+      "sha256": "c48e92f3cae89f9d12e8ee4b637352f20afef6f1089bde16893e9bc5bffc463e"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\case_failures.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\case_recognitions.jsonl",
+      "bytes": 1451897,
+      "sha256": "2a7184f20415a89559aeba6e485670cc2c8e702b544c6913d89c4d4a5044837b"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\config_before_run.json",
+      "bytes": 3152,
+      "sha256": "85dc98b40f2cd05b987e541a13e8d8d94ba2c4e2a0f1a4d6dfca7a580ecfdff8"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\per_family.csv",
+      "bytes": 596,
+      "sha256": "7635218a6e3877a61e2f937db8cb730bf26f92c6f048c54f702b2a89632ee6b3"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\build_frozen_stress.py",
+      "bytes": 9643,
+      "sha256": "ffc8d75214d8dfe5965c4d5da139c9525c21f14b53caac2a8b4733b7fda8bfb9"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_parser.py",
+      "bytes": 3438,
+      "sha256": "a55e8edfe4219aa546ce15dd51714202625869193c0f68625c43b8a0ce0bc06a"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_recognizer_v2_1.py",
+      "bytes": 14016,
+      "sha256": "f184e94aac1ec869619cd94d1eea033e2d023d20f03ca7ed4ce64d83d1009934"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_recognizer_v2_2.py",
+      "bytes": 8136,
+      "sha256": "5ad29d4eed3f1dca59ad17a3a7fdfa96ac473f33ab6227350bd1f6a60cf273c3"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_recognizer_v2_3.py",
+      "bytes": 3597,
+      "sha256": "1581b558504d36d3c7823811c0bc6ded31aa5eb3eac9091b519ef3944131113d"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_recognizer_v2_4.py",
+      "bytes": 5571,
+      "sha256": "ec6c367754882e076da5411f359bb86aa256f1d745e69b6da2dbbfa773bdc1f7"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_validation.py",
+      "bytes": 2501,
+      "sha256": "fa0bee036bbdd33ab95cf1f0697b169a3d4214de5954535c1d74af3493d86ab5"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\metadata_validation_v2_4.py",
+      "bytes": 1081,
+      "sha256": "9e0785eeb109d5c470e438db9e754b9daef41f8f20820b4fe648de7bf31710e2"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\pilot_scoring.py",
+      "bytes": 4965,
+      "sha256": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\source_snapshot\\run_frozen_stress.py",
+      "bytes": 9650,
+      "sha256": "28d4e5c507f41e03d584df4a1e64d0ccc49aefb09ff9cf82996881c961ae4a6e"
+    },
+    {
+      "path": "06_experiments\\results\\frozen_stress_v0_1\\summary.json",
+      "bytes": 40102,
+      "sha256": "e7461c0c09e9eb95cfd76cabeed16bcc6079f842cf75e0dacb4fcdcbd61aa69d"
     },
     {
       "path": "06_experiments\\results\\metadata_v2_1_development_v0_1\\case_audit.csv",
@@ -1932,6 +2077,11 @@
       "sha256": "c19d375af3a54e74a1dfd5398b1231e34c256093973b323d9f3039636dab19b3"
     },
     {
+      "path": "06_experiments\\run_frozen_stress.py",
+      "bytes": 9650,
+      "sha256": "28d4e5c507f41e03d584df4a1e64d0ccc49aefb09ff9cf82996881c961ae4a6e"
+    },
+    {
       "path": "06_experiments\\run_json_model_pilot.py",
       "bytes": 8668,
       "sha256": "2020619f096654814690d376edf18c40ac6d795b338771b2b80ec3c2a29c96e7"
@@ -2185,6 +2335,16 @@
       "path": "07_logs\\part_16_work_log.md",
       "bytes": 1322,
       "sha256": "2e390b2bc03ab89bcf270a45ba97483b7ef6165ed19120ab7734d64780192853"
+    },
+    {
+      "path": "07_logs\\part_17_evidence_checks.json",
+      "bytes": 1377,
+      "sha256": "aeb93eaf19f7e1caa0d4039a30c00e482f16332c490ae0ac6bd61fb2937f1ee7"
+    },
+    {
+      "path": "07_logs\\part_17_work_log.md",
+      "bytes": 2150,
+      "sha256": "ef3ce21adfc639c9cdc33b9849c3fed20683a40c6ead84a649345845a2cad0af"
     },
     {
       "path": "07_logs\\reference_review_mapping_v0_1.json",

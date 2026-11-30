@@ -1,0 +1,37 @@
+{
+  "source_hashes_match": {
+    "06_experiments\\metadata_recognizer_v2_1.py": true,
+    "06_experiments\\metadata_recognizer_v2_2.py": true,
+    "06_experiments\\metadata_recognizer_v2_3.py": true,
+    "06_experiments\\metadata_recognizer_v2_4.py": true,
+    "06_experiments\\metadata_validation_v2_4.py": true,
+    "06_experiments\\pilot_scoring.py": true,
+    "00_admin\\metadata_recognizer_v2_1_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_2_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_3_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_4_spec.md": true,
+    "00_admin\\metadata_recognizer_v2_spec.md": true,
+    "06_experiments\\metadata_validation.py": true,
+    "06_experiments\\metadata_parser.py": true,
+    "00_admin\\frozen_stress_protocol_v0_1.md": true,
+    "00_admin\\build_frozen_stress.py": true,
+    "00_admin\\frozen_candidate_v2_4.json": true,
+    "06_experiments\\run_frozen_stress.py": true
+  },
+  "input_hashes_match": true,
+  "frozen_candidate_unchanged": true,
+  "candidate_metrics_recomputed": true,
+  "case_rows": 510,
+  "candidate_rows": 1800,
+  "original_wrong_release_mutations": {
+    "ignore_nonrecord": 24,
+    "dropped_hundreds": 48
+  },
+  "original_wrong_release_families": {
+    "noncreation": 24,
+    "canonical": 12,
+    "preposed": 12,
+    "heading": 12,
+    "binding": 12
+  }
+}

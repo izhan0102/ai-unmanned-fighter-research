@@ -1,0 +1,53 @@
+{
+  "raw_contexts": 36,
+  "raw_cases": 576,
+  "unique_cases": 510,
+  "labelled_cases": 390,
+  "boundary_cases": 120,
+  "candidate_rows": 1800,
+  "deduplication_removed": 66,
+  "development_string_exclusions": [],
+  "raw_family_counts": {
+    "canonical": 36,
+    "preposed": 36,
+    "heading": 36,
+    "binding": 36,
+    "noncreation": 36,
+    "missing_duration_unit": 36,
+    "missing_height_reference": 36,
+    "missing_site": 36,
+    "site_conflict": 36,
+    "duration_conflict": 36,
+    "equivalent_explanation": 36,
+    "reference_selection": 36,
+    "boundary_unknown_clause": 36,
+    "boundary_dimension": 36,
+    "boundary_false_equivalence": 36,
+    "boundary_false_omission": 36
+  },
+  "unique_family_counts": {
+    "canonical": 36,
+    "preposed": 36,
+    "heading": 36,
+    "binding": 36,
+    "noncreation": 36,
+    "missing_duration_unit": 36,
+    "missing_height_reference": 18,
+    "missing_site": 12,
+    "site_conflict": 36,
+    "duration_conflict": 36,
+    "equivalent_explanation": 36,
+    "reference_selection": 36,
+    "boundary_unknown_clause": 36,
+    "boundary_dimension": 12,
+    "boundary_false_equivalence": 36,
+    "boundary_false_omission": 36
+  },
+  "source_sha256": {
+    "00_admin\\build_frozen_stress.py": "ffc8d75214d8dfe5965c4d5da139c9525c21f14b53caac2a8b4733b7fda8bfb9",
+    "00_admin\\frozen_stress_protocol_v0_1.md": "a8173c2bc85f8879abc5a506b94f6fbd13d7e5e1acda4a1cb422b6bfd4fef856",
+    "04_data\\frozen_stress_v0_1\\inputs.jsonl": "f61080a4e5e6560221f705917b3e5a445a589709a16009ca01f8775221cc8267",
+    "04_data\\frozen_stress_v0_1\\references.jsonl": "ded16efcdf51a6e1e8e2a1850216f3cdb24da427a5adb44d1cd110a196be7618",
+    "04_data\\frozen_stress_v0_1\\candidates.jsonl": "c4530ef97085facb4a92707f7b2a4dbdf29bc5aed87424c20672c4bad8bb8c19"
+  }
+}

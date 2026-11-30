@@ -28,6 +28,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Compositional coverage recovery](UFA_Research/03_notes/part_14_compositional_coverage_recovery.md)
 - [Explicit field-binding coverage](UFA_Research/03_notes/part_15_explicit_field_bindings.md)
 - [Relational site constraints](UFA_Research/03_notes/part_16_relational_site_constraints.md)
+- [Frozen finite-construction stress test](UFA_Research/03_notes/part_17_frozen_construction_stress.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
@@ -44,6 +45,8 @@ A separately versioned recognizer fixes the targeted probe failures at the same 
 Subsequent compositional and explicit-binding extensions recover coverage to 24/36 original inputs, retaining all 13 correct smaller-model responses and 24 of the 35 correct larger-model responses in the saved replay. Twelve original inputs still lie outside the grammar. These are repeated development evaluations, not new model scores or unseen robustness evidence.
 
 The relational-site extension reaches 27/36 original inputs and interprets the known D006-V3 conflict, flagging the saved 4B error instead of abstaining. It retains 26 correct 4B outputs while nine remain withheld. The raw model score is unchanged; these repairs remain development-only.
+
+The source-frozen v2.4 candidate also passes a finite construction stress run: 390 construction-labelled inputs agree, 120 boundary inputs remain unresolved, and 1,290 supplied wrong candidate mutations are flagged while 390 correct candidates are retained. These synthetic constructions and mutations reflect known grammar/failure types and common authorship. The result does not establish independent natural-language validation, population risk, a novel method or an LLM benefit.
 
 ## Evidence and reproduction
 
