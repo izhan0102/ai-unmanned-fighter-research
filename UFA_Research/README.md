@@ -10,11 +10,13 @@ Current planning: `00_admin/research_brief_v0_1.md` and `03_notes/part_03_feasib
 
 Latest methods review: I record the closest approaches and revised candidate question in `03_notes/part_04_methods_and_gap.md`, with a proposed evaluation procedure in `00_admin/evaluation_protocol_v0_1.md`. I have not frozen a dataset, run inference or established novelty.
 
+Current pilot: I document the semantic-consistency prior art and 36 constructed development examples in `03_notes/part_05_semantic_review_and_pilot.md`. Data and the visible task contract are under `04_data/development_pilot_v0_1`. I have run six mechanical integrity/failure-injection checks; I have not independently validated annotations or evaluated a model. The final test set does not exist yet.
+
 ## Contents
 
 - 00_admin: research protocol and reproducible acquisition script.
 - 01_sources/original: unchanged copy of the supplied PDF.
-- 01_sources/papers: downloaded papers P01-P03 and P09-P11/P13, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
+- 01_sources/papers: downloaded papers P01-P03, P09-P11 and P13-P17, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
 - 02_extractions: page-labelled text and three rendered pages of the supplied PDF; downloaded-paper text.
 - 03_notes: source audit, initial country comparison, limitations, and staged research agenda.
 - 04_data: source register, claim ledger and published aggregate-result transcriptions. No original experiment data yet.

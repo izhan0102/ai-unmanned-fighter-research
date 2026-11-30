@@ -1,0 +1,12 @@
+[
+  {
+    "source_case": "D002",
+    "changed_case": "D011",
+    "changed_field": "height_reference"
+  },
+  {
+    "source_case": "D001",
+    "changed_case": "D012",
+    "changed_field": "height_m"
+  }
+]

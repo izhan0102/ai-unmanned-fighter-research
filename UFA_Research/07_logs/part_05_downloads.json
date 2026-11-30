@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P14",
+    "url": "https://aclanthology.org/2021.eacl-main.292.pdf",
+    "pages": 10,
+    "sha256": "748a6d3923ceee4a3a344588a770c386f6ef0b41b672aa3594f16a8f8120806c",
+    "status": "downloaded"
+  },
+  {
+    "id": "P15",
+    "url": "https://aclanthology.org/2024.tacl-1.63.pdf",
+    "pages": 20,
+    "sha256": "cb2421eecf4e2d1594aafc350192355b9935524d84642af9fe9bc9b917127d98",
+    "status": "downloaded"
+  },
+  {
+    "id": "P16",
+    "url": "https://aclanthology.org/2025.findings-acl.863.pdf",
+    "pages": 15,
+    "sha256": "df3e7d1f554cd0209a74b715f27da4672ea4ddd6caf1e3249e7796afcd502a87",
+    "status": "downloaded"
+  },
+  {
+    "id": "P17",
+    "url": "https://arxiv.org/pdf/2511.02108v1",
+    "pages": 13,
+    "sha256": "799280d1020d0cc36edd94a933fcd27b0883cb1e890bec61f3a094b043f9ef05",
+    "status": "downloaded"
+  }
+]

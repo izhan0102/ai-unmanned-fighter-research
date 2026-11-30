@@ -1,0 +1,14 @@
+{
+  "examples": 36,
+  "source_cases": 12,
+  "examples_by_status": {
+    "record": 15,
+    "clarify": 15,
+    "no_record": 3,
+    "out_of_scope": 3
+  },
+  "contrastive_pairs": 2,
+  "mechanical_checks": "passed",
+  "independent_semantic_annotation": "not_done",
+  "model_evaluation": "not_run"
+}

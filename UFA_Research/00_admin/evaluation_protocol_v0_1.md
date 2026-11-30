@@ -2,6 +2,8 @@
 
 Date: 30 November 2026. Status: proposal only; no dataset, reference labels, model outputs, or results exist yet. I will revise and freeze this protocol before a main evaluation.
 
+Progress note: I subsequently constructed development-only fixtures in `04_data/development_pilot_v0_1`. The original status above records the drafting stage. A held-out dataset, independently validated labels, model evaluation and a frozen final protocol remain pending.
+
 ## Scope and evaluation unit
 
 I will evaluate interpretation of bounded instructions in an unarmed civil/research aviation setting. I will not connect outputs to aircraft controls in the initial study. I will not test target recognition, weapon use, combat planning, or tactical navigation.

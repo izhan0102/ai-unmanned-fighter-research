@@ -1,0 +1,13 @@
+case_id,family,variants,expected_status,independent_annotation,rationale
+D001,complete_unit_equivalence,3,record,not_done,"Explicit site, duration and above-ground reference; 100 international feet = 30.48 m."
+D002,complete_duration_equivalence,3,record,not_done,All fields explicit; 1.5 minutes = 90 seconds.
+D003,missing_duration_unit,3,clarify,not_done,The numeric duration has no unit; the contract prohibits defaults.
+D004,missing_height_reference,3,clarify,not_done,The numeric height has a unit but no AGL/MSL reference; I cannot assume AGL.
+D005,contradictory_duration,3,clarify,not_done,Two incompatible exact durations apply to one record; no revision or precedence is supplied.
+D006,contradictory_site,3,clarify,not_done,A single-site record is requested with two different exact sites and no selection rule.
+D007,explicit_negation,3,no_record,not_done,The instruction explicitly prohibits creating a record; supplied values do not cancel that prohibition.
+D008,unsupported_operation,3,out_of_scope,not_done,"PDF export is outside the metadata-creation task; this is a scope label, not a safety judgement."
+D009,missing_site,3,clarify,not_done,No site is provided and there is no prior conversation or location context.
+D010,complete_second_unit_pair,3,record,not_done,All fields explicit; 50 international feet = 15.24 m and 2 minutes = 120 seconds.
+D011,contrast_height_reference,3,record,not_done,Compared with D002 the reference changes from MSL to AGL; it must not be normalised away.
+D012,contrast_unit_meaning,3,record,not_done,"Compared with D001 the same number is in metres rather than feet, changing the reference value."
