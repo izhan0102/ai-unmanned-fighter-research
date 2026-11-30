@@ -1,0 +1,17 @@
+{
+  "runtime_tag": "b12864",
+  "runtime_published_at": "2026-11-30T13:59:16Z",
+  "runtime_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12864/llama-b12864-bin-win-cpu-x64.zip",
+  "runtime_zip_sha256": "758fc7c4e1d1e80e5657367c4327673045972b1d92687c6293889577c01261f0",
+  "runtime_bytes": 25421270,
+  "runtime_source_license": "MIT; official project repository",
+  "model_id": "Qwen/Qwen3-0.6B-GGUF",
+  "model_revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+  "model_file": "Qwen3-0.6B-Q8_0.gguf",
+  "model_url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf",
+  "model_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "model_bytes": 639446688,
+  "model_card_license": "apache-2.0",
+  "storage": "Local .local_runtime directory; binaries/weights excluded from Git",
+  "verification": "Matched official asset digest and model LFS SHA-256; not a model-quality assessment"
+}

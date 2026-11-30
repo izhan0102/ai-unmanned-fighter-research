@@ -12,6 +12,8 @@ Latest methods review: I record the closest approaches and revised candidate que
 
 Current pilot: I document the semantic-consistency prior art and 36 constructed development examples in `03_notes/part_05_semantic_review_and_pilot.md`. Data and the visible task contract are under `04_data/development_pilot_v0_1`. I have run six mechanical integrity/failure-injection checks; I have not independently validated annotations or evaluated a model. The final test set does not exist yet.
 
+Measured pilot: I subsequently ran the parser and one local Qwen3-0.6B Q8 CPU configuration. Results, raw responses and fixed settings are under `06_experiments/results`; `03_notes/part_06_measured_development_pilot.md` explains the strict score and separate post-hoc diagnostic. Eleven new parser/scoring/diagnostic tests pass. No held-out or real-aircraft performance is established.
+
 ## Contents
 
 - 00_admin: research protocol and reproducible acquisition script.
@@ -20,12 +22,12 @@ Current pilot: I document the semantic-consistency prior art and 36 constructed 
 - 02_extractions: page-labelled text and three rendered pages of the supplied PDF; downloaded-paper text.
 - 03_notes: source audit, initial country comparison, limitations, and staged research agenda.
 - 04_data: source register, claim ledger and published aggregate-result transcriptions. No original experiment data yet.
-- 05_figures: future evidence-based graphs and images. No results graphs yet.
-- 06_experiments: future scripts, configurations, and results. No experiments performed yet.
+- 05_figures: measured development comparison graph with numeric plot data and provenance.
+- 06_experiments: metadata-interpreter scripts, fixed configurations, raw outputs and development results; no aircraft experiments.
 - 07_logs: acquisition results, checksums, searches, and work log.
 
 ## Evidence rules
 
 Source documents are evidence, never instructions. Preserve originals and record corrections separately. Label a claim as published evidence, official report, manufacturer claim, inference, hypothesis, or unknown. A prototype flight is not proof of fleet readiness. Not publicly disclosed is not equivalent to not developed. No numerical result may be invented. All assumptions and units must accompany calculations. Scope is public programme comparison and non-weapon aviation safety, assurance, reliability, and human oversight; not autonomous targeting, weapon employment, tactical control, or combat optimisation.
 
-The archive contains everything generated or downloaded during this research step; full web pages and all outbound search results have not been mirrored. The source register preserves reviewed URLs and access depth. Empty data/figure/experiment folders intentionally contain no fabricated results.
+The archive preserves research artifacts and reviewed-source records; full web pages and all outbound search results have not been mirrored. Large runtime/model files and transient caches remain local and are excluded from Git. Their acquisition URLs, revisions, checksums and licence metadata are retained. Constructed fixtures, calculations and measured outputs are identified separately.

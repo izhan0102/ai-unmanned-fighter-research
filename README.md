@@ -14,8 +14,10 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Draft evaluation protocol](UFA_Research/00_admin/evaluation_protocol_v0_1.md)
 - [Semantic review and development pilot](UFA_Research/03_notes/part_05_semantic_review_and_pilot.md)
 - [Development fixtures and task contract](UFA_Research/04_data/development_pilot_v0_1/README.md)
+- [First measured development pilot](UFA_Research/03_notes/part_06_measured_development_pilot.md)
+- [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
-I have constructed 36 development-only metadata examples in 12 source-case groups. Their references are provisional and have not had independent annotation review. Mechanical checks pass; no language-model or parser performance has been measured.
+I have constructed 36 development-only metadata examples in 12 source-case groups and measured a conventional parser and one local Qwen3-0.6B Q8 configuration. The parser matches all 36 provisional references. The model's strict responses all violate the JSON-only contract; a separately labelled outer-fence diagnostic matches 13 of 36 references. These are development results, not independently validated or held-out performance.
 
 ## Evidence and reproduction
 

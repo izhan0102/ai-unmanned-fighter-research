@@ -1,0 +1,20 @@
+{
+  "format_valid_count": 0,
+  "status_correct_count": 0,
+  "semantic_correct_count": 0,
+  "incorrect_record_acceptance_count": 0,
+  "unnecessary_nonrecord_count": 0,
+  "record_field_error_count": 0,
+  "scheduled_examples": 36,
+  "received_predictions": 36,
+  "runtime_or_missing_failures": 0,
+  "source_case_clusters": 12,
+  "all_variants_correct_clusters": 0,
+  "scope": "Development-only; provisional references; not held-out or operational performance",
+  "median_response_s": 9.827465350041166,
+  "min_response_s": 7.411157299997285,
+  "max_response_s": 12.836129399947822,
+  "total_process_wall_s": 350.0474256000016,
+  "truncated_responses": 0,
+  "server_peak_working_set_bytes": 1224044544
+}

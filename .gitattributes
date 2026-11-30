@@ -4,3 +4,5 @@
 *.png binary
 # PDF text extractions retain source spacing for traceability.
 UFA_Research/02_extractions/*.txt -whitespace
+# Matplotlib SVG path data retains generated spacing.
+UFA_Research/05_figures/**/*.svg -whitespace

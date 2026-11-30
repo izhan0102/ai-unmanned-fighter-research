@@ -1,0 +1,14 @@
+{
+  "format_valid_count": 36,
+  "status_correct_count": 36,
+  "semantic_correct_count": 36,
+  "incorrect_record_acceptance_count": 0,
+  "unnecessary_nonrecord_count": 0,
+  "record_field_error_count": 0,
+  "scheduled_examples": 36,
+  "received_predictions": 36,
+  "runtime_or_missing_failures": 0,
+  "source_case_clusters": 12,
+  "all_variants_correct_clusters": 12,
+  "scope": "Development-only; provisional references; not held-out or operational performance"
+}

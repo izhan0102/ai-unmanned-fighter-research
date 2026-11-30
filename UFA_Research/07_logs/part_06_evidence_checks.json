@@ -1,0 +1,25 @@
+{
+  "parser_development_v0_1": {
+    "recorded_source_hashes_match": {
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "04_data\\development_pilot_v0_1\\task_contract.md": true,
+      "06_experiments\\run_parser_pilot.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    },
+    "primary_summary_matches": true,
+    "prediction_rows": 36
+  },
+  "qwen06b_development_v0_1": {
+    "recorded_source_hashes_match": {
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\task_contract.md": true,
+      "06_experiments\\run_local_model_pilot.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    },
+    "primary_summary_matches": true,
+    "prediction_rows": 36,
+    "posthoc_summary_matches": true
+  }
+}

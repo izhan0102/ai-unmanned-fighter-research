@@ -1,0 +1,12 @@
+{
+  "figure": "development_comparison",
+  "matplotlib_version": "3.11.2",
+  "data_type": "Measured development outcomes and response times; not independent test data",
+  "sources_sha256": {
+    "06_experiments\\results\\parser_development_v0_1\\summary.json": "5c99694a69e0aa2464a57491a159b90065296e675205373eb5509944a59cac58",
+    "06_experiments\\results\\qwen06b_development_v0_1\\summary.json": "59e021eb2545bcfd884d801e467c5cafa161c4ed1dd226474c2770705f7d39e7",
+    "06_experiments\\results\\qwen06b_development_v0_1\\posthoc_fence_diagnostic.json": "9fae161d673dcbd016dee6116995206b9511353abc3513a5415845decafaf6db",
+    "06_experiments\\results\\qwen06b_development_v0_1\\predictions.jsonl": "53e64b7abd54f70688a35482d864ce6b9ce783628f15f0524d68865241151f9f",
+    "06_experiments\\plot_development_results.py": "cc030f615d4d53832bc8c6758f30f24ac6f3b6e8d43951f44622229ef37659d6"
+  }
+}

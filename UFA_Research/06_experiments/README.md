@@ -1,0 +1,41 @@
+# Metadata interpretation experiments
+
+I use these scripts to evaluate the fictional, non-executing survey-metadata task. Model outputs are saved and scored as text; nothing is connected to aircraft controls or real logs.
+
+## Reproduction
+
+From the repository root, I run:
+
+```powershell
+python UFA_Research/00_admin/build_development_pilot.py
+python UFA_Research/00_admin/validate_development_pilot.py
+python UFA_Research/06_experiments/test_pilot_scoring.py
+python UFA_Research/06_experiments/run_parser_pilot.py
+```
+
+The parser receives instruction text only. Its implementation does not open answer files, case IDs, or family labels. I developed its rules on these fixtures, so its measured score is development fit, not unseen performance. The runner opens reference answers after prediction generation. The task contract is embodied in parser rules and supplied verbatim to the model.
+
+For the optional Windows CPU model run, I use:
+
+```powershell
+python UFA_Research/00_admin/prepare_local_pilot_runtime.py
+python UFA_Research/06_experiments/run_local_model_pilot.py
+python UFA_Research/06_experiments/analyse_local_pilot.py
+python UFA_Research/06_experiments/plot_development_results.py
+```
+
+The acquisition script downloads about 665 MB of pinned official runtime/model files into `.local_runtime`, verifies their published hashes and avoids a global runtime installation. I do not store these large files in Git; their URLs, hashes, revision and licence metadata are archived. The model runner requires `psutil`; plotting requires `matplotlib` (local packages under `.local_runtime/plotdeps` are supported). Exact versions used are recorded in the run/figure metadata. A new model execution needs a new output directory: the script refuses to overwrite an existing run.
+
+## Measurement policy
+
+I fix the task contract, model revision, runtime, four CPU threads, one request at a time, 4,096-token context, 256-output-token limit, temperature zero, seed 42, no thinking, no prompt cache, no retries and no grammar constraint before the model pass. Temperature zero is not a guarantee of reproducibility across all platforms. Startup and an unrelated warmup are separate from per-response timings. This is one run on a shared personal computer, not a controlled real-time or energy benchmark.
+
+I retain full raw model responses, transport errors and truncation flags. The strict scorer accepts one JSON object with the required fields and types, not code fences, extra prose, duplicate keys, non-finite numbers or invented fields. Missing predictions remain in the scheduled denominator. The field named `semantic_correct` in the machine-readable summary means **strict full-response contract correctness**, including valid format; it must not be interpreted as format-independent semantic accuracy.
+
+I added the outer-fence diagnostic after noticing Markdown fences in the initial saved model responses. It removes only a fence that encloses the entire response. It does not regenerate, correct values, extract a favourable embedded answer, or replace the primary score. I label its outputs post-hoc and retain both results.
+
+The parser supports bounded record-creation vocabulary, explicit negation, supported units/numbers, simple site conflicts and duration conflicts. It raises a recorded error for unsupported or unresolved height expressions instead of inventing a value. It is not a complete general-language interpreter; unit-test examples are also development material.
+
+## Interpretation limits
+
+I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

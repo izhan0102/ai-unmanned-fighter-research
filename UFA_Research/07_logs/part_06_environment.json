@@ -1,0 +1,28 @@
+{
+  "python": "3.14.4",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": {
+    "Name": "AMD Ryzen 7 5700U with Radeon Graphics         ",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "os_visible_memory_bytes": 14870372352,
+  "psutil_version": "7.2.2",
+  "plot_packages": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+  },
+  "ambient_workload": "Not isolated or controlled",
+  "power_mode": "Not recorded",
+  "thermal_instrumentation": "Not performed",
+  "timing_claim": "Local development run only; not real-time qualification"
+}

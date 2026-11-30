@@ -1,6 +1,6 @@
 # Development pilot v0.1
 
-I constructed 36 examples in 12 source-case clusters to check the task definition and future evaluation plumbing. These are fictional, deliberately simple fixtures, not real mission data, a representative language sample, expert-validated labels, or performance results. I have not run a language model or conventional parser on them.
+I constructed 36 examples in 12 source-case clusters to check the task definition and evaluation plumbing. These are fictional, deliberately simple fixtures, not real mission data, a representative language sample, expert-validated labels, or themselves performance results. I subsequently ran a parser and one local model; measured outputs are recorded separately in `06_experiments/results` and discussed in the Part 6 note.
 
 - `inputs.jsonl`: instruction text and logging identifiers only.
 - `references.jsonl`: provisional reference interpretations, family/relation labels and rationale; never supplied to the model.
