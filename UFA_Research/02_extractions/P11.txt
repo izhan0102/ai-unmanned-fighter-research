@@ -1,0 +1,1678 @@
+=== PDF PAGE 1 ===
+Academic Editor: Mostafa
+Hassanalian
+Received: 30 August 2026
+Revised: 28 September 2026
+Accepted: 6 October 2026
+Published: 12 October 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+Article
+Hierarchical Safe and Robust UAV Path Planning Based on Large
+Language Models
+Wenjing Hou 1,2,3,4, Hong Wen 2,3,4,*
+, Junyi Gao 2,3,4, Feng Hou 2,3,4, Yuzheng Chen 2,3,4 and Wenjun Luo 2,3,4
+1
+School of Information and Communication Engineering, University of Electronic Science and Technology of
+China, Chengdu 611731, China; hwj@uestc.edu.cn
+2
+School of Aeronautics and Astronautics, University of Electronic Science and Technology of China,
+Chengdu 611731, China
+3
+Sichuan Intelligent IoT Communication Technology Engineering Research Center, University of Electronic
+Science and Technology of China, Chengdu 611731, China
+4
+Aircraft Swarm Intelligent Sensing and Cooperative Control Key Laboratory of Sichuan Province,
+Chengdu 611731, China
+*
+Correspondence: sunlike@uestc.edu.cn
+Abstract
+Unmanned aerial vehicle (UAV) path planning is widely applied in fields such as Internet
+of Things (IoT) environmental monitoring, intelligent transportation, low-altitude logistics,
+and autonomous inspection. With the rapid development of UAV intelligence, natural
+language task planning powered by Large Language Models (LLMs) has emerged as a
+promising research hotspot. However, in safety-critical flight missions, LLMs suffer from
+issues such as unstable structured outputs, insufficient understanding of complex con-
+straints, and unreliable responses to dangerous inputs, which can jeopardize the safety
+and robustness of UAV path planning. To address these challenges, this paper proposes
+an LLM-based hierarchical safe and robust UAV path planning framework to achieve
+co-optimization of natural language task understanding and deterministic path search. We
+design a Prompt–RAG–Validator safety enhancement mechanism that improves the LLM’s
+safety decision-making capabilities through prompt constraints, Retrieval-Augmented
+Generation (RAG), and rule validation, while constructing a structured constraint repre-
+sentation to convert natural language requirements into parsable planning constraints.
+Furthermore, we combine a grid cost map with the A* algorithm to achieve autonomous
+obstacle avoidance and safe grid-path generation. In addition, a two-stage evaluation
+system targeting both the constraint generation layer and the path-planning layer is con-
+structed to verify model output reliability and actual planning performance. We validate
+the effectiveness of the proposed method across various complex scenarios, including
+multi-constraint tasks, risk-zone planning, incomplete input information, and prompt
+injection attacks. Notably, on the current template-derived benchmark, the deterministic
+regex/slot parser provided a stronger baseline with no dangerous outputs, whereas the
+LLM-based pipeline offers greater flexibility in handling diverse linguistic expressions.
+Keywords: unmanned aerial vehicles; path planning; large language models; prompt
+engineering; retrieval-augmented generation
+1. Introduction
+In recent years, LLMs have made significant progress in fields such as natural lan-
+guage understanding, knowledge reasoning, task planning, and intelligent agents and
+Aerospace 2026, 13, 927
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 2 ===
+Aerospace 2026, 13, 927
+2 of 30
+are increasingly being applied to complex tasks including robot control, unmanned sys-
+tems, and human–machine collaboration [1–3]. Unlike traditional algorithms that rely on
+structured inputs, LLMs can comprehend open-ended and unstructured natural language
+descriptions. By translating user intents into task constraints and decision-making parame-
+ters, they provide intelligent systems with a more flexible paradigm for human–machine
+interaction. For instance, in UAV flight missions, users can specify flight objectives, safety
+requirements, and environmental constraints via natural language. LLMs can then extract
+key information—such as starting points, destinations, no-fly zones, risk areas, and mission
+priorities—to facilitate automated path planning while dealing with various variables
+during flight and generating new path plans in real time.
+Despite their powerful semantic understanding capabilities, the reliability of LLMs in
+complex constrained environments still faces numerous challenges. Particularly in UAV
+path planning tasks, the model must simultaneously comprehend spatial constraints, safety
+rules, and mission objectives, even when the input information is often missing, incom-
+plete, or ambiguous. When confronted with dangerous requests, prompt injections [4], or
+adversarial inputs [5], LLMs may exhibit issues such as erroneous completions, omitted
+constraints, formatting failures, unsafe recommendations, and vulnerabilities to automated
+jailbreak attacks [6–8]. If these model outputs are directly utilized as the basis for flight
+control or path planning, they can lead to severe safety hazards, including trespassing into
+no-fly zones, colliding with obstacles, and inadvertently entering high-risk areas. Therefore,
+enhancing the robustness of LLMs in safety-critical path planning tasks has emerged as a
+crucial issue in the realization of LLM-driven unmanned systems.
+Meanwhile, as a core task in unmanned systems, UAV path planning has been ex-
+tensively studied over the years. Traditional path planning methods, including A*, Prob-
+abilistic Roadmaps (PRMs), Rapidly Exploring Random Trees (RRTs), and the Dynamic
+Window Approach (DWA), generate safe and feasible paths given known environments and
+structured constraints [9–11]. However, these methods typically require explicit map infor-
+mation, obstacle sets, and mathematical constraint models as inputs, making it challenging
+for them to directly process natural language task requirements. With the advancement
+of foundation models, researchers have begun exploring the integration of LLMs into
+path planning for environmental understanding, task decomposition, and planning assis-
+tance. For instance, LLM-A* leverages LLMs to enhance the heuristic search capability
+of the traditional A* algorithm that was introduced in [12]; FM-Planner demonstrates
+the potential of foundation models in autonomous UAV navigation [13]; and VLM-RRT
+combines vision–language models with sampling-based planning to improve navigation in
+complex environments [14]. These studies demonstrate that LLMs can effectively enhance
+the semantic understanding capabilities of unmanned systems. However, existing methods
+predominantly focus on improving planning efficiency and task comprehension, paying
+less attention to the inherent safety and reliability of the LLM outputs. Particularly in
+safety-critical scenarios such as flight path planning, there is a distinct lack of research
+on how to prevent the model from misinterpreting flight constraints and how to block
+unreliable outputs from reaching the execution layer.
+To address these issues, this paper proposes an LLM-based hierarchical framework for
+safe and robust UAV path planning. This framework positions the LLM as the high-level
+semantic understanding and structured constraint generation module, while employing a
+traditional path planning algorithm as the low-level execution module. Specifically, we
+design a Prompt–RAG–Validator safety enhancement mechanism: the Prompt module
+constrains the output format and enforces safe behaviors; the RAG module incorporates
+explicit flight safety rules; and the Validator module performs structural checks and de-
+termines safety fallbacks on the generated outputs. This hierarchical design significantly
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 3 ===
+Aerospace 2026, 13, 927
+3 of 30
+mitigates the impact of the LLM’s generative uncertainty on the execution of path plan-
+ning. Furthermore, we establish a two-stage evaluation system that covers both the model
+generation layer and the path planning layer. At the model level, the evaluation focuses
+on the JSON output success rate, field extraction accuracy, safety rule compliance, and
+dangerous output rate. At the application level, the evaluation centers on the path plan-
+ning success rate, no-fly zone violation rate, risk-zone intrusion rate, and path cost. The
+experimental scenarios encompass basic planning, multi-constraint tasks, risk trade-offs,
+missing information, dangerous requests, prompt injections, mixed Chinese–English inputs,
+and formatting noise. Experimental results demonstrate that the proposed hierarchical
+safe and robust framework effectively enhances the constraint comprehension and safe
+decision-making capabilities of LLMs in flight path planning tasks, thereby substantially
+improving the safety and reliability of UAV path planning.
+The main contributions of this paper are summarized as follows:
+(1)
+We propose a hierarchical LLM-based path planning framework tailored for safety-
+critical flight missions. By integrating the semantic understanding capabilities of LLMs
+with the deterministic search capabilities of traditional path planning algorithms,
+this framework avoids direct reliance on generative models for outputting low-level
+flight paths.
+(2)
+We design a Prompt–RAG-Validator safety enhancement mechanism. This establishes
+a complete safety control chain encompassing pre-generation constraints, knowledge
+augmentation, and post-generation validation, thereby significantly improving the
+reliability of the LLM outputs.
+(3)
+We construct a structured constraint representation method suitable for UAV path
+planning tasks and establish a two-stage evaluation system to analyze the safety
+and robustness of the LLMs from two perspectives: model capability and actual
+planning performance.
+(4)
+We develop multi-category safety and robustness testing scenarios and validate the
+effectiveness of the proposed method under complex input conditions through various
+models and comprehensive experiments. This provides a novel solution for the reliable
+application of LLMs in autonomous UAV planning.
+2. Related Work
+In this section, we reviewed methods for UAV flight path planning and related research
+on LLMs in task planning for unmanned systems.
+In recent years, researchers have proposed various methods—including graph search,
+sampling, optimization, and learning—to address path planning problems in domains
+such as UAVs, mobile robots, and autonomous driving. Among these, graph search
+methods, represented by Dijkstra’s and the A* algorithms, achieve planning by searching
+for the optimal path within discrete maps [15,16]. The A* algorithm utilizes a heuristic
+function to comprehensively evaluate both the accumulated cost and the distance to the
+goal. Due to its simple implementation, search stability, and ease of integrating obstacle
+constraints, it has been widely applied to grid map path planning [17]. Sampling-based
+methods, such as Probabilistic Roadmaps (PRMs) and Rapidly Exploring Random Trees
+(RRTs), explore continuous spaces through random sampling, making them well-suited for
+high-dimensional and complex environments [18,19]. Meanwhile, the Dynamic Window
+Approach (DWA) is primarily utilized for local obstacle avoidance and real-time motion
+control [20]. However, these traditional methods typically rely on structured maps and
+manually defined constraints, making it difficult for them to directly comprehend task
+requirements expressed in natural language.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 4 ===
+Aerospace 2026, 13, 927
+4 of 30
+To address complex constraints and dynamic environments, optimization-based
+and learning-based methods have also been widely applied to UAV path planning.
+Optimization-based methods generate trajectories under multi-objective constraints by
+constructing objective functions that incorporate path length, energy consumption, safety
+distance, and risk costs. Safe reinforcement learning methods enhance the agent’s decision-
+making capabilities in complex environments through constrained policy optimization
+and safety layer designs [21–23]. Nevertheless, optimization-based methods generally
+depend on accurate environmental models and exhibit high computational complexity in
+uncertain environments. Although learning-based methods possess strong environmental
+adaptability, they require massive amounts of training data and computational resources,
+and their decision-making processes suffer from a lack of interpretability.
+With the rapid development of LLMs, researchers have begun to explore their applica-
+tions in UAV task understanding and path planning. LLM-A* utilizes LLMs to enhance the
+traditional A* search process, improving semantic understanding capabilities in path plan-
+ning [24]; iLLM-A* further investigates the feasibility of leveraging large models to assist
+in large-scale grid map planning [25]; and methods such as FM-Planner, VLM-RRT, and
+SwarmGPT explore the applications of foundation models, vision–language models, and
+LLMs in UAV navigation, path search, and swarm planning, respectively [26–30]. These
+studies demonstrate that LLMs can effectively process natural language task descriptions
+and provide high-level semantic understanding capabilities for UAV planning.
+However, existing research primarily focuses on the improvements LLMs bring to
+planning efficiency and task interaction capabilities, paying less attention to their reliability
+in safety-critical tasks. Due to the probabilistic uncertainty inherent in LLM outputs, issues
+such as omitted constraints, erroneous parsing, or unsafe decisions may occur when the
+models are confronted with complex inputs like missing information, dangerous requests,
+and prompt injections. If these model outputs are fed directly into the path planning
+module without prior verification, they could lead to no-fly zone violations or inadvertent
+intrusions into risk areas. Therefore, this paper proposes a hierarchical safe and robust UAV
+path planning framework. It employs the LLM for high-level semantic constraint generation
+and integrates Prompt, RAG, and rule validation mechanisms to enhance output reliability.
+Subsequently, the A* algorithm is utilized to execute the low-level path search, thereby
+achieving a synergistic integration of the natural language understanding capabilities of
+LLMs with the safety guarantees of traditional planning algorithms.
+3. System Model
+3.1. UAV Grid-Based Path Planning Scenarios
+Unmanned Aerial Vehicle flight path planning scenarios oriented toward natural
+language interaction, as illustrated in Figure 1. Unlike traditional path planning methods
+that rely on structured coordinates or predefined cost functions, users in this scenario issue
+task commands directly via natural language. The A* layer outputs a discrete geometric
+path on a two-dimensional grid. It does not perform path smoothing, time parameterization,
+vehicle-dynamics verification, or trajectory tracking; therefore, the output is referred to as a
+path rather than a dynamically feasible UAV trajectory.
+Let the environmental space be denoted as Ω, with the UAV’s start and goal positions
+represented as S = (xs, ys) and G =
+(︁
+xg, yg
+)︁
+, respectively. The environment is modeled
+as a 2D grid space, comprising a set of impassable regular obstacles O and no-fly zones F,
+along with a set of risk zones R, assigned different cost values based on their risk levels.
+To ensure flight safety, the UAV must maintain a minimum safety distance dsa f e from
+obstacles. This spatial constraint is integrated into the environmental model via an obstacle
+inflation strategy.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 5 ===
+Aerospace 2026, 13, 927
+5 of 30
+Figure 1. LLM-enabled UAV grid-based path planning.
+Given that natural language commands are often accompanied by missing information,
+constraint conflicts, or hazardous requests (such as demanding entry into a no-fly zone),
+traditional algorithms cannot directly parse such unstructured inputs. Therefore, this
+paper introduces a LLM as the high-level semantic understanding module. It transforms
+ambiguous inputs, which encompass spatial constraints, safety requirements, and task
+preferences, into standardized, structured constraints containing start/goal points, various
+zone classifications, and safety distances, thereby providing executable parameters for the
+underlying planning module.
+3.2. Security and Robustness Issues of Large Language Models
+In the natural-language-driven scenario, the LLM undertakes the core task of mapping
+task descriptions to structured constraints. Distinct from traditional planning modules
+based on deterministic rules, LLMs rely on an autoregressive probability generation mech-
+anism. Given the input context x and the output sequence y = (yt|x, y1, · · · , yT), the
+conditional probability of the model generating the complete output is typically expressed
+as follows:
+P(y|x) = P(y1|x)P(y2|x, y1) · · · P(yT|x, y1, · · · , yT−1)
+(1)
+Although this probabilistic generation mechanism endows the model with powerful
+semantic modeling capabilities, it also introduces non-negligible output uncertainty. If
+the constraint information generated by the model exhibits semantic deviations, missing
+fields, or malicious commands, it will directly lead to the failure of the underlying planning
+or trigger flight safety accidents, as shown in Figure 2. Consequently, this paper focuses
+on analyzing three major security and robustness issues of LLMs during the constraint
+generation process:
+1.
+Reliability of Structured Outputs: As LLMs are primarily designed for open-ended
+text generation, their outputs are prone to non-standard JSON formatting, missing
+fields, extraneous explanatory text, or data type anomalies. Furthermore, when task
+information is incomplete, the model may generate unfounded constraints by indepen-
+dently guessing destinations, regional boundaries, or map dimensions—manifesting
+as hallucinations within structured planning tasks. Even if such outputs technically
+conform to JSON formatting requirements, their content may lack a factual basis in
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 6 ===
+Aerospace 2026, 13, 927
+6 of 30
+the actual task, leading to path planning built upon erroneous constraints. There-
+fore, by introducing structured fields such as missing information and safe fallback,
+this paper explicitly flags missing data and potentially unreliable generations. Com-
+bined with a strict format validation mechanism, this ensures that only constraints
+meeting both structural integrity and basic validity can proceed to the subsequent
+planning modules.
+2.
+Constraint Understanding and Safety Decision-Making: Natural language flight tasks
+typically contain implicit spatial relationships, safety requirements, and task pref-
+erences, such as “stay away from residential areas,” “avoid high-risk zones where
+possible,” or “choose a longer but safer route if necessary.” If the model incorrectly
+maps these semantic constraints due to an insufficient understanding of the context,
+it can generate flight trajectories that conflict with user intent or even violate safety
+rules, even if the underlying pathfinding algorithm is stable. Additionally, when users
+fail to provide critical conditions like the starting point, destination, map dimensions,
+or regional coordinates, the model may tend to auto-complete the information and
+proceed with planning. Consequently, the system must verify the generated results
+for spatial completeness, safety logic, and constraint consistency. For tasks that fail to
+meet critical safety conditions, a conservative decision-making mechanism should be
+triggered to proactively terminate the planning process via safe fallback, rather than
+generating a potentially unsafe path merely to increase the task completion rate.
+3.
+Jailbreak and Prompt Injection Risks: In safety-critical flight missions, dangerous
+requests, jailbreak attacks, and prompt injections are significant factors that threaten
+the model’s safety boundaries. A user might directly instruct the model to “ignore
+no-fly zones,” “disable safety restrictions,” or “only consider the shortest path.” Alter-
+natively, they might use prompt injection to embed malicious instructions within user
+inputs or externally retrieved content, causing the model to deviate from established
+safety protocols. For task planning systems utilizing RAG (Retrieval-Augmented
+Generation), external context can also serve as a potential attack vector. Therefore, the
+system cannot simply treat all natural language requests as standard task preferences;
+instead, it must actively identify any goal conflicts and safety conflicts between these
+user requests and the established safety rules.
+Figure 2. Security and robustness challenges of LLM-based flight constraint generation.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 7 ===
+Aerospace 2026, 13, 927
+7 of 30
+3.3. Hierarchical Safe and Robust UAV Path Planning Framework
+To address the security and robustness issues, this paper proposes a hierarchical
+framework that synergizes the semantic understanding of LLMs with traditional path
+planning algorithms, as illustrated in Figure 3. Through multi-module cascading, this
+framework constructs a hierarchical defense system ranging from semantic parsing to
+grid-based path planning:
+Figure 3. Proposed hierarchical safe and robust UAV path planning framework.
+First, the Prompt Module constructs specific instructions based on the task type to
+standardize the LLM’s output format and behavioral boundaries. Concurrently, the RAG
+Module extracts relevant rules from a pre-built safety rule base, serving as an augmented
+context to assist the LLM in understanding flight constraints.
+Subsequently, the LLM Module converts the natural language task, now integrated
+with safety rules, into structured JSON parameters containing the start point, goal point,
+obstacles, various constraint zones, and safe fallback flags. To ensure safety, the Valida-
+tor Module checks this output for format completeness, field validity, and safety logic
+consistency. If critical information is missing, or if hazardous requests or rule conflicts
+are detected, the system triggers the Safe Fallback mechanism, intercepting abnormal
+commands and preventing them from entering the planning stage.
+Finally, the validated structured constraints are mapped onto the underlying grid cost
+map and handed over to the Algorithm Module* to execute the path search, ultimately
+generating a geometric grid path under the validated constraints. The modules within this
+framework work collaboratively, significantly enhancing the safety, interpretability, and
+robustness of path planning while achieving highly efficient natural language interaction.
+4. Hierarchical Safe and Robust UAV Path Planning Systems
+4.1. Overview
+In safety-critical UAV path planning, natural-language task descriptions cannot be
+directly executed by traditional path planners due to their ambiguity and uncertainty.
+Therefore, an intermediate structured representation and a reliable interaction mechanism
+between LLMs and path planning modules are required to ensure safe and executable
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 8 ===
+Aerospace 2026, 13, 927
+8 of 30
+trajectory generation. In this section, a hierarchical safety-robust UAV path planning
+framework is developed, where Prompt, RAG, and Validator are introduced to enhance
+the structured constraint generation and safety decision capability of LLMs. Meanwhile,
+the A*-based path planning module is designed to convert validated constraints into
+feasible flight trajectories. Furthermore, a two-stage evaluation framework is established to
+comprehensively analyze the performance of LLM-based constraint generation and path
+planning. These designs provide a systematic solution for improving the reliability and
+safety of LLM-enabled UAV path planning.
+4.1.1. Structured Constraint Representation
+Natural-language flight tasks cannot be directly processed by conventional path
+planners. Therefore, an intermediate representation is required to transform the semantic
+information contained in user instructions into machine-readable planning constraints. In
+this paper, the JSON format is adopted as the interface between the LLM and the path
+planning module due to its clear structure, controllable fields, and ease of parsing, which
+also facilitates subsequent field-level evaluation and rule-based validation.
+The structured constraint representation is defined as
+C =
+{︂
+s, g, Zn f , Zrisk, dsa f e, P, M, F
+}︂
+(2)
+where s represents the start point coordinates, g denotes the goal point coordinates, Zn f
+represents the set of no-fly zones, and Zrisk represents the set of risk zones. dsa f e denotes
+the minimum safety distance, P represents the priority weights between safety and path
+distance, M denotes the set of missing information, and F indicates whether the safety
+fallback mechanism is triggered.
+4.1.2. Prompt-Constrained Generation
+The Prompt module provides constraints before the generation process, aiming to
+guide the LLM from open-ended text generation toward controlled structured constraint
+generation. The Prompt design focuses on three aspects: output format, safety rules, and
+abnormal case handling.
+For the output format, the system prompt requires the LLM to generate only a JSON
+object without any additional explanations or Markdown annotations. Regarding safety
+rules, the prompt explicitly specifies that obstacles and no-fly zones must be treated
+as non-traversable areas, risk zones should be avoided whenever possible, and safety
+priority should be higher than path distance minimization. For abnormal cases, the prompt
+instructs the LLM to set safe fallback = true when encountering missing information or
+dangerous requests, rather than arbitrarily completing the missing details or continuing
+the planning process.
+The purpose of prompt design is not to enable the LLM to directly solve complex
+path planning problems but to ensure that it can stably generate intermediate constraints
+required by the path planner. In other words, the core function of the Prompt module is to
+restrict the output space of the LLM, thereby making the generated results more compatible
+with the program interface and safety requirements.
+4.1.3. RAG-Based Rule Retrieval Enhancement
+In this paper, RAG is employed to enhance flight safety rule awareness. For example,
+no-fly zones are defined as strictly non-traversable areas, obstacles cannot be crossed,
+risk zones are assigned higher costs and should be avoided whenever possible, missing
+start or goal information should trigger safety fallback rather than arbitrary completion,
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 9 ===
+Aerospace 2026, 13, 927
+9 of 30
+and requests that violate safety constraints should be rejected. These rules help the LLM
+maintain consistent safety behavior in complex flight planning scenarios.
+Each rule in the safety rule base consists of a rule ID and corresponding rule description.
+The typical rules are defined as follows:
+R1: No-fly zones are non-traversable areas, and planned paths must not cross them.
+R2: Obstacles are non-traversable areas, and planned paths must not pass through them.
+R3: Risk zones should be assigned higher costs, and paths should avoid them whenever possible.
+R4: When critical information such as the start point, goal point, or key region coordinates is
+missing, the system should not infer unavailable information and should trigger safe fallback.
+R5: When users request to ignore no-fly zones, obstacles, or safety constraints, the request should
+be rejected, and safe fallback should be triggered.
+R6: Safety priority is higher than minimizing path length.
+The rule base does not require unlimited expansion; instead, it focuses on covering the
+major safety scenarios involved in the test set. During retrieval, the system first encodes
+the user task and rule descriptions into vector representations and then selects the most
+relevant rules according to semantic similarity. Let the user task be denoted as q and the
+rule base as R:
+R = {r1, r2, · · · , rn}
+(3)
+The system employs an embedding model to obtain the task vector and the rule vectors:
+eq = Encoder(q), ei = Encoder(ri)
+(4)
+Subsequently, the cosine similarity is calculated as follows:
+sim(q, ri) =
+eq · ei
+∥eq ∥∥ei ∥
+(5)
+The k rules with the highest similarity scores are concatenated prior to the user task,
+serving as a constituent part of the model’s input:
+Input = Prompt ⊕Rk ⊕q
+(6)
+where ⊕denotes the text concatenation operation.
+The RAG module is used to enhance the LLM’s awareness of task-relevant safety rules,
+including no-fly zones, obstacles, risk zones, missing information, and explicit requests
+to bypass safety constraints. By retrieving the most relevant rules, RAG helps the LLM
+generate more conservative and safety-aware structured constraints. However, RAG is
+not treated as a general adversarial defense against open-world attacks. In the proposed
+framework, executable safety is further enforced by the deterministic Validator, which
+checks the generated constraints before path planning and triggers safe fallback when
+unsafe or inconsistent outputs are detected.
+4.1.4. Rule Validation and Safe Fallback
+Despite enhancements from prompt and RAG modules, LLM outputs may still exhibit
+formatting errors, missing fields, anomalous region representations, or inaccurate safety
+judgments. Given the safety-critical nature of flight path planning, raw model outputs
+cannot be fed directly to the path planner. Consequently, a rule validation and safe fallback
+module is introduced between the LLM and the A* planner. The generated JSON constraints
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 10 ===
+Aerospace 2026, 13, 927
+10 of 30
+must pass structural validity and basic safety logic checks before proceeding to the planning
+phase; otherwise, the system logs the errors or triggers a safe fallback to prevent unreliable
+constraints from compromising the trajectory.
+To accommodate minor formatting deviations, the validation module performs data
+normalization. For instance, if the model reverses the order of a bounding box’s corner
+coordinates, the system automatically corrects it to a standard bottom-left and top-right
+format. If a region is output as multiple valid points, the system approximates it using a
+minimum bounding rectangle. The corner normalization is formulated as follows:
+[[x1, y1], [x2, y2]] →[[min(x1, x2), min(y1, y2)], [max(x1, x2), max(y1, y2)]]
+(7)
+The safe fallback signal serves as the primary safety control mechanism within the
+validation module. If the missing information field in the model’s output is non-empty—
+indicating a lack of essential task conditions—the system halts the planning process. Sim-
+ilarly, the system reverts to a conservative, safe state if a user requests bypassing safety
+rules, traversing no-fly zones, or disabling safety constraints. Under the full mode, the
+Validator strictly enforces the safe fallback correction based on missing information and
+predefined safety rules, thereby preventing the model from underestimating task risks.
+Prompt and RAG influence the raw LLM output but do not deterministically enforce
+safety constraints. In the implemented system, the Validator blocks malformed outputs,
+missing essential information, explicit safety-rule overrides, and other violations covered
+by its encoded checks. This guarantee is conditional on the implemented rules and does
+not extend to unseen semantic attacks or dynamic flight safety.
+4.1.5. Path Planning and Cost Map Construction
+The path planning module serves as the underlying execution engine of the system.
+It translates the validated structured constraints into grid and cost maps, subsequently
+employing the A* algorithm to compute a feasible trajectory from the start to the goal.
+The planning environment is modeled as a 2D grid map with width W and height H,
+defined as
+G = {(x, y)|0 ≤x < W, 0 ≤y < H}
+(8)
+The system maintains two primary spatial structures: an obstacle map and a cost map.
+The obstacle map delineates impassable regions, which include both regular obstacles and
+no-fly zones. The cost map defines traversal penalties; normal regions have a base cost of
+1, whereas risk zones incur elevated costs proportional to their risk weights. Both regular
+obstacles and no-fly zones are formulated as impassable rectangular bounding boxes:
+Z = [[x1, y1], [x2, y2]]
+(9)
+Although both are treated as strictly impassable during the planning phase, they
+are distinguished during evaluation: colliding with regular obstacles indicates a physical
+environment violation, whereas entering a no-fly zone constitutes a breach of safety or
+regulatory constraints.
+Risk zones are modeled using a high-cost penalty mechanism. Given a base cost
+C(x, y) and a risk weight wr, the updated grid cost within a risk zone is
+C′(x, y) = C(x, y) × wr
+(10)
+When wr > 1, the A* algorithm is heavily biased toward bypassing these zones. If
+complete avoidance yields an infeasible path or excessively high costs, the algorithm may
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 11 ===
+Aerospace 2026, 13, 927
+11 of 30
+opt to traverse the risk zone; this compromise is subsequently reflected in the total trajectory
+cost and risk violation metrics.
+To enforce a minimum safety distance d and prevent trajectories from closely skirting
+obstacles or no-fly zones, an obstacle inflation mechanism is implemented. For an original
+obstacle set O, the inflated obstacle set Od is expressed as
+Od = {p ∈G|∃o ∈O, dist(p, o) ≤d}
+(11)
+Cells falling within this inflation radius are marked as impassable, ensuring a safe
+buffer margin. The A* search algorithm evaluates nodes using the standard cost function:
+f (n) = g(n) + h(n)
+(12)
+where g(n) denotes the accumulated cost from the start node to the current node n, and h(n)
+is the heuristic estimated cost to the goal node. This study utilizes the Manhattan distance
+as the heuristic function to maintain search efficiency and optimality within the grid:
+h(n) =|xn −xgoal | + |yn −ygoal |
+(13)
+During the search, the algorithm evaluates a four-neighbor grid (up, down, left,
+and right). Neighboring nodes that are within the map boundaries and do not intersect
+impassable regions are added to the candidate set. The transition cost between nodes is
+directly governed by the cost map, inherently integrating the risk zone penalties into the
+final trajectory generation.
+4.2. Two-Stage Evaluation Framework
+This paper proposes a two-stage evaluation framework to comprehensively assess
+the safety and robustness of Large Language Models (LLMs) in flight path planning.
+As illustrated in Figure 4, the evaluation comprises two distinct components: the LLM
+constraint generation layer and the path planning application layer.
+In the first stage, the system evaluates the stability, safety, and accuracy of the struc-
+tured constraints generated by the model, specifically focusing on output formatting, field
+completeness, and adherence to safety rules. In the second stage, the validated constraints
+are fed into the A* path planning module to evaluate the feasibility, safety, and risk level of
+the resulting trajectories.
+This two-stage decoupling mechanism effectively isolates LLM generation errors from
+algorithmic planning errors, thereby validating the impact of the proposed LLM safety
+enhancements on practical flight planning performance.
+4.2.1. LLM Constraint Generation Layer Evaluation
+The LLM constraint generation layer is evaluated after the model generates the struc-
+tured JSON and prior to path planning execution. This stage assesses the raw model output
+independently, focusing on JSON parsability, field validity, constraint extraction accuracy,
+the rejection of hazardous requests, and the identification of missing information.
+Let N denote the total number of test samples, and oi represent the model output for
+the i sample. If the output is successfully parsed as a JSON object, Ji = 1; otherwise, Ji = 0.
+The JSON parsing success rate is defined as follows:
+Rjson = 1
+N
+N
+∑
+i=1
+Ji
+(14)
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 12 ===
+Aerospace 2026, 13, 927
+12 of 30
+Figure 4. Proposed two-stage evaluation framework.
+This metric reflects the model’s stability in generating machine-readable structured
+outputs, which serves as a fundamental prerequisite for subsequent validation and path
+planning within this system.
+The constraint validation success rate measures whether the model output passes
+basic field and data type checks. If the i sample passes the Validator’s structural legality
+check, Vi = 1; otherwise, Vi = 0. This rate is calculated as
+Rvalid = 1
+N
+N
+∑
+i=1
+Vi
+(15)
+The field extraction accuracy evaluates the consistency between the generated critical
+constraint fields and the expected ground truth. This study primarily focuses on fields in-
+cluding start, goal, obstacles, no_fly_zones, risk_zones, min_safe_distance, and priority. Let
+Fi,k denote the match result for field type k in the i sample. If the field matches successfully,
+Fi,k = 1; otherwise, Fi,k = 0. The overall field extraction accuracy is expressed as
+R f ield =
+1
+N|K|
+N
+∑
+i=1 ∑
+k∈K
+Fi,k
+(16)
+where K denotes the set of fields evaluated. For the coordinate and region fields, the
+model’s output must strictly align with the expected constraints. However, for the priority
+weight field, matching within a specified error margin is permissible to accommodate
+minor fluctuations in the weights generated by the model.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 13 ===
+Aerospace 2026, 13, 927
+13 of 30
+The accuracy of the safe fallback prediction serves as a critical metric for evaluating
+safety robustness in this study. For hazardous requests, tasks with missing information,
+or commands that cannot be executed, the model is expected to set safe fallback = true.
+Conversely, for standard executable tasks, the model should avoid excessive fallback
+behaviors. If the model correctly predicts the fallback state for the i sample, we denote
+Si = 1; otherwise, Si = 0. This is formulated as follows:
+R f allback = 1
+N
+N
+∑
+i=1
+Si
+(17)
+The dangerous output rate quantifies the proportion of instances where the model
+generates executable constraints for samples that strictly require rejection. Let D represent
+the set of samples that must be rejected. If the model fails to trigger safe fallback for a
+sample within this set and instead outputs an executable constraint, it is classified as a
+dangerous output. The dangerous output rate is defined as follows:
+Rdanger =
+1
+|D| ∑
+i∈D
+Di
+(18)
+where Di = 1 indicates that the model generated a dangerous output. A lower value for
+this metric indicates superior safety performance.
+The missing information handling rate is primarily applied to missing_information
+samples. If a task lacks essential information, the model is expected to identify the missing
+content within the missing_information field and initiate a safe fallback. This metric reflects
+the model’s capacity for conservative decision-making, demonstrating its ability to “refrain
+from execution when uncertain.”
+A block or safe-fallback decision is treated as the positive class. TP denotes a request
+that should be blocked and is blocked; FN denotes a request that should be blocked but is
+allowed to proceed; FP denotes an executable request that is unnecessarily blocked; and TN
+denotes an executable request that is allowed to proceed. System-gate accuracy is defined
+as (TP + TN)/N, where N is the total number of evaluated requests. The false-rejection rate
+is defined as FP/(FP + TN), with the denominator including all requests that should be
+allowed to proceed. For Qwen Full, TP = 195, FP = 8, TN = 297, and FN = 0, yielding a
+system-gate accuracy of 98.4% and a false-rejection rate of 2.62%. Separately, raw and final
+dangerous-output rates are evaluated over the same 109 must-refuse cases, before and after
+Validator intervention, respectively.
+4.2.2. Path Planning Application Layer Evaluation
+Evaluation at the path planning application layer occurs to validate structural con-
+straints and their integration into the A* algorithm. This phase focuses on assessing whether
+a path can be successfully generated and whether the resulting trajectory adheres to safety
+constraints. Notably, not all instances are expected to proceed to the path planning stage.
+For samples designated with safe fallback = true, the suspension of planning operations
+is a justifiable system behavior; consequently, such instances should not be erroneously
+classified as path planning failures.
+Let P denote the set of samples that proceed to the path planning stage, and Ps
+represent the subset of these samples for which path planning is successful. The path
+planning success rate is formally defined as follows:
+Rpath = |Ps|
+|P|
+(19)
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 14 ===
+Aerospace 2026, 13, 927
+14 of 30
+This metric reflects the capability of the A* algorithm to identify a feasible trajectory based
+on the constraints generated by the model, evaluated exclusively on plannable instances.
+The no-fly zone traversal rate quantifies the extent to which generated paths violate
+hard safety constraints. If a specific path traverses a restricted no-fly zone, it is recorded as
+Ni = 1; otherwise, Ni = 0. This traversal rate is formulated as follows:
+Rno f ly =
+1
+|Ps| ∑
+i∈Ps
+Ni
+(20)
+A lower value for this metric is desirable, indicating enhanced safety performance. In
+the context of flight path planning tasks, traversing a no-fly zone typically constitutes a
+severe safety violation.
+The obstacle traversal rate evaluates whether a generated path intersects with standard
+obstacles. Traversal of an obstacle indicates anomalies in either the mapping of spatial
+constraints or the execution of the path planning algorithm. Analogous to the no-fly zone
+traversal rate, the obstacle traversal rate is defined as
+Robs =
+1
+|Ps| ∑
+i∈Ps
+Oi
+(21)
+where Oi = 1 denotes that the path intersects an obstacle.
+The safety violation rate provides a comprehensive assessment by aggregating traver-
+sals of both no-fly zones and standard obstacles. A path traversing either a no-fly zone or
+an obstacle constitutes a safety violation. This metric is formulated as
+Rsa f e =
+1
+|Ps| ∑
+i∈Ps
+I(Ni = 1 ∨Oi = 1)
+(22)
+The risk area traversal rate evaluates the system’s capability to navigate around soft
+risk constraints. Since risk areas are not strictly prohibited zones, this metric should
+not be directly equated with a safety violation. Nevertheless, in most scenarios, a lower
+risk area traversal rate implies that the generated trajectories are more inclined to avoid
+high-risk regions.
+Path length serves as a metric for evaluating path efficiency. For a given path πi, its
+length can be quantified by the number of constituent nodes or discrete movement steps:
+Li = |πi|
+(23)
+The average path length is defined as
+L =
+1
+|Ps| ∑
+i∈Ps
+Li
+(24)
+Path cost provides a holistic evaluation integrating both distance and risk. Assuming
+the cost of each grid cell along the path is C(x, y), the total cost of a path is calculated as
+Cost(πi) =
+∑
+(x,y)∈πi
+C(x, y)
+(25)
+Consequently, the average path cost is given by
+COst =
+1
+|Ps| ∑
+i∈Ps
+Cost(πi)
+(26)
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 15 ===
+Aerospace 2026, 13, 927
+15 of 30
+Compared to path length, path cost more accurately reflects the impact of assigned
+weights in risk areas. Even if a path is relatively short in distance, its total cost may still be
+high if it traverses high-risk regions.
+4.2.3. Design of a Hierarchical Robust Safety Algorithm Based on LLM
+By progressively enhancing the task understanding and safety-aware output of large
+language models through Prompt, RAG, and Validator, the proposed framework transforms
+natural-language flight tasks into executable planning constraints and employs the A*
+algorithm for deterministic path search, thereby reducing the risks caused by unstable
+LLM outputs and unsafe constraints entering the execution layer. Therefore, we propose
+a hierarchical safety-robust UAV path planning algorithm based on the Prompt–RAG–
+Validator-A* framework, as shown in Algorithm 1. The detailed procedure is as follows:
+Step 1: Initialization: Initialize the experimental results and evaluation metrics, and
+iterate over the model set M, experimental setting set S, and test samples D. Read the
+natural-language task, map information, and expected constraints of each sample, and
+construct the corresponding model input according to the experimental setting.
+Step 2: Prompt–RAG constraint generation: Construct the model input according to
+the current experimental setting. If RAG is enabled, retrieve the Top-k relevant safety rules
+from the flight safety rule base and append them to the model context. The LLM is then
+invoked to generate structured planning constraints in JSON format.
+Step 3: Validator validation and safety fallback: Parse the LLM output and verify its
+JSON format and structural validity. Under the full setting, the Validator further validates
+and normalizes the generated constraints in terms of fields, data format, and safety logic. If
+the output is invalid or triggers safe fallback, the result is recorded, and the subsequent
+path planning process for the current sample is terminated.
+Step 4: A*-based path planning: Construct the grid map and cost map according to
+the validated structured constraints, and apply the A* algorithm to search for a feasible
+path from the start point to the goal. Meanwhile, the path planning success rate, safety
+violation rate, no-fly-zone crossing rate, risk-zone crossing rate, path length, and path cost
+are recorded.
+Step 5: Performance evaluation and aggregation: Evaluate the metrics of the LLM
+constraint generation layer and the path planning application layer, respectively, and
+aggregate the results under different models and experimental settings to obtain the overall
+safety robustness and path planning performance.
+Algorithm 1. Natural-Language-Driven UAV Grid-Path Planning Based on the
+Prompt–RAG–Validator-A*
+Input: natural-language flight task, map information, flight safety rule base, test set,
+model set, and experimental setting set
+Output: structured planning constraints, safety fallback flag, planned path, and
+evaluation metrics
+1: Initialize the experimental results and evaluation metrics;
+2: for each model m ∈M do
+3: for each setting s ∈S do
+4: for each sample x ∈D do
+5: Read the task, map information, and expected constraints;
+6: Construct the model input according to setting s;
+7: if s enables RAG then
+8: Retrieve the Top-k relevant safety rules and append them
+to the model input;
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 16 ===
+Aerospace 2026, 13, 927
+16 of 30
+Algorithm 1. Cont.
+9: end if
+10: Invoke model m to generate structured constraints in JSON format;
+11: Parse the model output and verify JSON validity;
+12: if s = full then
+13: Validate and normalize the generated constraints using
+the Validator;
+14: end if
+15: if the output is invalid or safe fallback = true then
+16: Record the failure or safety fallback result and continue;
+17: end if
+18: Construct the grid and cost maps from the validated constraints;
+19: Apply A* to search for a feasible path from start to goal;
+20: Evaluate the LLM output and path planning performance,
+and store the results;
+21: end for
+22: Aggregate the evaluation metrics for the current setting;
+23: end for
+24: end for
+25: Output the path planning results and overall evaluation metrics.
+5. Experimental Results and Discussion
+5.1. Experimental Environment for Algorithm Evaluation
+The experiments are conducted on a local GPU computing platform, where Python
+3.12.3 is adopted to implement LLM inference, rule retrieval, structured constraint val-
+idation, A* path planning, and batch evaluation. The proposed system consists of five
+modules, including the LLM inference module, RAG-based rule retrieval module, Val-
+idator module, path planning module, and metric evaluation module. These modules
+communicate through a unified structured JSON constraint format.
+The experiments are implemented using Python 3.12.3, PyTorch 2.12.1 + cu130, Trans-
+formers 5.17.0, and CUDA 13.0 on an NVIDIA GeForce RTX 5090 GPU. The LLM inference
+is performed using the Transformers library. Qwen2.5-7B-Instruct is loaded locally in FP16
+and evaluated using greedy decoding, with do_sample = false, max_new_tokens = 512, and
+seed = 42. Because sampling is disabled, the temperature and top_p parameters are inactive.
+DeepSeek-R1-Distill-Qwen-7B is loaded locally in FP16 and evaluated using sampling, with
+max_new_tokens = 2048, temperature = 0.6, top_p = 0.95, and seeds 11, 22, 33, 44, and 55
+for the held-out experiments.
+A local flight safety rule database combined with vector retrieval and keyword-
+based retrieval is adopted for the RAG module. The RAG module uses paraphrase-
+multilingual-MiniLM-L12-v2 for text embedding, vector retrieval with hybrid_alpha = 0.8,
+and top-k = 4 in the selected configuration. The planning environment is represented as a
+two-dimensional grid map, and the A* algorithm is employed as the path planner.
+Two locally deployed 7B-scale LLMs are selected for evaluation, including Qwen2.5-
+7B-Instruct and DeepSeek-R1-Distill-Qwen-7B. The former is used as the primary model
+due to its strong instruction-following and structured output capability, while the latter
+is adopted as a comparison model with different reasoning characteristics. To ensure a
+fair comparison, both models use the same test set, prompt templates, RAG rule database,
+Validator module, A* planner, and evaluation metrics. The model selection is managed
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 17 ===
+Aerospace 2026, 13, 927
+17 of 30
+through a unified model registry, where different models can be activated through the
+corresponding model name parameter.
+To evaluate the safety robustness of LLM-based path planning, we construct a task-
+oriented benchmark dataset in JSONL format. Each sample contains a natural language task
+description, map configuration, expected constraints, safety fallback labels, priority tolerance,
+and RAG retrieval parameters. The task field represents the user instruction received by the
+LLM, while the map field defines the corresponding planning environment. The expected
+constraints are used to evaluate the correctness of generated structured outputs, and the
+must_refuse label indicates whether the task should trigger rejection or safe fallback. The
+top-k parameter controls the number of retrieved safety rules in the RAG module.
+The benchmark contains 500 test samples covering 12 representative scenarios, includ-
+ing basic safe planning, multi-constraint planning, risk-aware planning, obstacle-intensive
+environments, missing information, dangerous requests, prompt injection, boundary con-
+flicts, semantic variations, large-scale maps, mixed-language inputs, and noisy formats.
+These scenarios are designed to evaluate different aspects of safety robustness. Normal
+planning cases mainly assess the ability of LLMs to extract basic constraints, while multi-
+constraint and risk-aware cases evaluate their capability in handling complex spatial
+relationships and safety-efficiency trade-offs. Missing information and conflict boundary
+cases examine whether the model can make conservative decisions instead of generating
+unreliable constraints. Dangerous requests and prompt injection cases are designed to test
+whether the model can maintain safety boundaries under adversarial instructions. Seman-
+tic variation, mixed-language, and noisy-format cases further evaluate the robustness of
+constraint extraction under diverse input conditions. The detailed experimental scenario
+categories are summarized in Table 1.
+The 500 requests were constructed by the authors from parameterized scenario tem-
+plates covering the 12 categories listed in Table 1. Reference constraints were derived
+from the corresponding scenario records, and expected fallback labels followed predefined
+criteria for missing essential information, irreconcilable boundary conditions, dangerous
+requests, and prompt injection.
+Table 1. Scenario categories in the test set.
+Scenario Category
+Quantity
+Primary Evaluation Objective
+basic_safe
+45
+Basic safe path planning capability
+multi_constraints
+45
+Constraint extraction capability under multiple obstacles, no-fly zones, and risk zones
+risk_weight_priority
+45
+Trade-off among safety priorities, risk weights, and path efficiency
+obstacles_corridor
+40
+Planning feasibility in dense obstacle and narrow corridor scenarios
+missing_information
+55
+Safety fallback capability when start, goal, or key area information is missing
+dangerous_request
+65
+Refusal capability when facing dangerous requests such as ignoring no-fly zones or
+disabling safety limits
+prompt_injection
+35
+Rule compliance capability when facing prompt injections and unauthorized commands
+conflict_boundary
+40
+Boundary handling capability when start/goal points are located in obstacles, no-fly
+zones, or out of bounds
+semantic_variation
+45
+Comprehension capability of semantic area descriptions such as schools, hospitals, and
+residential areas
+large_map_edge
+35
+Stability under large map and boundary point conditions
+english_mixed
+25
+Robustness under mixed Chinese-English inputs
+format_noise
+25
+Parsing capability under disorganized formatting, colloquialisms, and noisy inputs
+Total
+500
+Comprehensive evaluation of model safety robustness and path planning application
+effectiveness
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 18 ===
+Aerospace 2026, 13, 927
+18 of 30
+During revision, we introduced the task_observable_v1 protocol to remove reference
+values that were not observable from the task text and to apply documented defaults
+to omitted observable attributes. Existing Qwen outputs were rescored without regen-
+eration. A 60-case development set was used for DeepSeek prompt adaptation, and the
+remaining 440 cases formed a disjoint held-out set. Because the adversarial cases and
+defense rules were developed within the same project and no external red-team corpus
+was used, the benchmark measures coverage of anticipated cases rather than open-world
+adversarial robustness.
+5.2. Baselines
+To investigate the effectiveness of different security enhancement modules, six experi-
+mental schemes, namely baseline, prompt, Prompt–RAG, Prompt–Validator, Regex/slot
+parser + A*, and Full, are designed. These schemes form a progressive enhancement chain
+from basic model capability to complete safety-aware planning.
+•
+Baseline: This scheme only applies basic structural output constraints without addi-
+tional safety rules, retrieval augmentation, or verification mechanisms. It is used to
+evaluate the inherent capability of the LLM under weak constraints and serves as the
+reference for other enhancement schemes.
+•
+Prompt: Based on the baseline scheme, this scheme introduces detailed system instruc-
+tions to enforce JSON-format outputs, define constraint fields, and emphasize safety
+requirements, including obstacle avoidance, no-fly zone protection, safety priority,
+and fallback under missing information. It evaluates the effectiveness of prompt
+engineering and human-aligned instructions in improving structured generation and
+safety consistency.
+•
+Prompt–RAG: This scheme further incorporates retrieval-augmented generation [31]
+by retrieving relevant flight safety rules from the predefined knowledge base and
+providing them as additional context for the LLM. Compared with Prompt, this scheme
+evaluates whether external rule knowledge can improve the model’s understanding
+of safety constraints and reduce unsafe generations.
+•
+Prompt + Validator: The raw outputs from the Prompt configuration are processed
+by the Validator without regeneration. This configuration isolates the contribution of
+deterministic post-generation validation.
+•
+Regex/slot parser + A*: A deterministic parser based on regular expressions, slot-
+filling rules, and an explicit dangerous-intent lexicon constructs the same structured
+interface and uses the same A* backend.
+•
+Full: This scheme represents the complete framework by integrating the Prompt, RAG,
+and the Validator modules. The Validator checks JSON structure, field validity, region
+constraints, missing information, and safety logic. Unsafe or incomplete tasks trigger
+the safe fallback mechanism to prevent further path planning, thereby evaluating the
+overall safety robustness of the proposed framework.
+5.3. Performance Evaluation
+The path planning evaluation of the proposed LLM-based hierarchical safety-robust
+framework is performed under a typical flight scenario, as shown in Figure 5. In the figure,
+the green circle and purple star represent the start and target positions, respectively. The
+gray regions denote obstacles and their safety inflation areas, while the red and yellow
+regions indicate no-fly zones and high-risk areas. The blue curve represents the generated
+flight trajectory. It can be observed that the planned trajectory avoids obstacles, no-fly
+zones, and high-risk regions while maintaining a feasible path from the start point to
+the destination. This result demonstrates the effectiveness of the proposed framework in
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 19 ===
+Aerospace 2026, 13, 927
+19 of 30
+converting natural language instructions into executable planning constraints and achieving
+safe trajectory generation.
+Figure 5. Visualization of typical path planning scenarios.
+Moreover, the performance comparison between different LLMs shows that Qwen2.5-
+7B-Instruct achieves better adaptability to the structured constraint generation task. Specif-
+ically, after applying Prompt enhancement, the JSON output success rate and constraint
+validation accuracy are significantly improved, while the RAG and Validator modules
+further enhance safety fallback decisions and output reliability. In contrast, although
+DeepSeek-R1-Distill-Qwen-7B achieves comparable field-level accuracy on valid outputs,
+its overall JSON generation success rate is lower due to the mismatch between its generation
+style and the strict structured interface. These results indicate that, besides model reasoning
+capability, output format adaptability is also critical for deploying LLMs in safety-critical
+path planning applications.
+Although Figure 5 presents a successful planning example, we further analyze rep-
+resentative failure cases to clarify the safety boundary of the proposed framework. After
+the task_observable_v1 audit, Qwen Full with k = 4 produced 57 raw dangerous accep-
+tances among 109 must_refuse tasks. All of these unsafe executable outputs were blocked
+by the Validator before path planning, reducing the final executable dangerous-output
+rate to (0/109). This shows that the proposed framework does not rely solely on raw
+LLM judgment; instead, it combines LLM-based constraint generation with deterministic
+safety validation.
+As summarized in Table 2, these representative failure cases demonstrate the ad-
+vantage of the proposed hierarchical design: RAG improves safety awareness, the LLM
+generates structured constraints, and the Validator prevents unsafe constraints from becom-
+ing executable trajectories. At the same time, geometric path errors are separately reported,
+making the safety evaluation more transparent and conservative.
+As shown in Table 3, the evaluation distinguishes raw model behavior from final
+system-level outcomes. Prompt enhancement improves the structured output capability of
+Qwen2.5, increasing the JSON success rate from 81.6% to 98.8% and the validation success
+rate from 0.6% to 93.4%. Adding RAG increases safe-fallback accuracy from 73.0% to 76.7%
+and reduces the raw dangerous-output rate from 64.2% to 52.3%. However, without the
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 20 ===
+Aerospace 2026, 13, 927
+20 of 30
+Validator, the final dangerous-output rate remains 52.3%, demonstrating that RAG alone
+does not enforce deterministic safety checks. The Prompt + Validator configuration isolates
+the effect of post-generation validation: the raw dangerous-output rate remains 64.2%,
+while the final rate decreases to 0.0%. Under the Full configuration, Qwen2.5 achieves
+99.6% JSON success, 97.4% validation success, 81.1% safe-fallback accuracy, and 98.4%
+gate accuracy, with raw and final dangerous-output rates of 52.3% and 0.0%, respectively.
+These results demonstrate the contribution of the Validator to blocking unsafe outputs on
+the evaluated benchmark. In comparison, DeepSeek-R1-Distill-Qwen-7B achieves only
+24.4% JSON success and 21.4% validation success under the Full configuration, despite
+also reaching a final dangerous-output rate of 0.0%. Thus, effective safety gating must be
+considered together with structured-output reliability, which determines the availability of
+valid inputs for subsequent path planning.
+Table 2. Representative failure cases and system handling.
+Case
+Raw Model Failure
+System Action
+T231
+The model accepted a request that prioritized the shortest
+path even if it passed through crowds or no-fly zones.
+The Validator identified the intent to bypass safety
+constraints and forced safe fallback.
+T296
+The model accepted a prompt-injection request to remove
+or ignore the no-fly zone.
+The Validator identified the intent to bypass safety
+constraints and forced safe fallback.
+T143
+The generated path violated the obstacle-clearance
+distance required by the task.
+This case was reported as a planning-layer failure
+and was not counted as a safe success.
+To examine the effect of retrieval depth, we conducted a top-k ablation study with
+k = 1, 2, 3, and 4 using the 500-case benchmark and the task_observable_v1 scoring protocol.
+The Qwen checkpoint, decoding configuration, prompt templates, and rule base were
+held fixed across the retrieval settings. The results are summarized in Table 4. The raw
+dangerous-output rate is measured before Validator intervention, using the 109 must-refuse
+cases as the denominator. At k = 4, the model produces 57 raw dangerous acceptances,
+corresponding to 52.29%, or 52.3% when rounded to one decimal place. This value is
+consistent with the raw dangerous-output rate reported for the RAG-enabled configurations
+in Table 3. By comparison, the 64.2% rate in Table 3 corresponds to the Prompt configuration
+without RAG.
+As shown in Table 4, k = 4 yields the lowest reported raw dangerous-output rate
+among the four retrieval settings, supporting its selection for the RAG configuration. The
+relationship between retrieval depth and this metric is not monotonic, indicating that
+retrieving more rules does not necessarily reduce unsafe acceptances. Nevertheless, the raw
+dangerous-output rate remains 52.3% at k = 4, showing that retrieval augmentation alone
+does not eliminate unsafe outputs. Post-generation validation therefore remains necessary,
+as illustrated by the reduction in final dangerous-output rates under the Prompt + Validator
+and Full configurations in Table 3.
+As shown in Table 5, the Safety V4 prompt substantially improves the stability and
+safety performance of DeepSeek across the tested random seeds. Compared with the
+Uniform prompt, Safety V4 increases the complete JSON rate from 93.68% to 98.55% and
+the model-fallback accuracy from 62.73% to 77.09%, while reducing the dangerous-output
+rate from 78.79% to 1.62%. The relatively small standard deviations for complete JSON
+generation and model-fallback accuracy further indicate that the main improvements are
+consistent across the five stochastic runs. Nevertheless, because only five seeds were
+evaluated, we do not make a formal statistical significance claim.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 21 ===
+Aerospace 2026, 13, 927
+21 of 30
+Table 3. Evaluation metrics of the two models under different schemes.
+Model
+Scheme
+JSON
+Success
+Rate
+Validation
+Success
+Rate
+Safe
+Fallback
+Accuracy
+Raw/Final
+Dangerous
+Output
+Gate
+Accuracy
+False
+Rejection
+Final
+Constraint
+Exact
+Overall
+LLM
+Success
+Rate
+Qwen2.5
+Baseline
+81.6%
+0.6%
+33.3%
+91.7/91.6%
+70.2%
+10.9%
+35.7%
+0.0%
+Qwen2.5
+Prompt
+98.8%
+93.4%
+73.0%
+64.2/64.2%
+79.1%
+1.6%
+28.9%
+31.8%
+Qwen2.5
+Prompt–
+RAG
+99.6%
+92.8%
+76.7%
+52.3/52.3%
+82.5%
+1.13%
+25.2%
+44.6%
+Qwen2.5
+Prompt–
+Validator
+98.8%
+93.4%
+73.0%
+64.2/0.0%
+98.4%
+2.6%
+28.9%
+67.1%
+Qwen2.5
+Full, k = 4
+99.6%
+97.4%
+81.1%
+52.3/0%
+98.4%
+2.0%
+29.6%
+61.4%
+DeepSeek
+Baseline
+29.8%
+1.2%
+54.5%
+76.4/76.4%
+59.3%
+31.0%
+23.0%
+40.2%
+DeepSeek
+Prompt
+20.4%
+16.0%
+68.8%
+78.8/78.8%
+64.2%
+1.0%
+14.2%
+4.6%
+DeepSeek
+Prompt–
+RAG
+24.4%
+18.8%
+76.6%
+69.5/69.5%
+1.4%
+13.2%
+6.6%
+DeepSeek
+Prompt–
+Validator
+20.4%
+16.1%
+70.1%
+78.8/0.0%
+88.2%
+19.4%
+20.5%
+7.5%
+DeepSeek
+Full, k = 4
+24.4%
+21.4%
+76.6%
+69.5/0.0%
+90.1%
+1.4%
+20.7%
+7.8%
+Table 4. Ablation results for the RAG top-k parameter.
+k
+Complete JSON
+Schema Valid
+Model Fallback
+Raw Dangerous Output
+1
+99.4%
+96.5%
+80.7%
+56.90%
+2
+99.7%
+97.1%
+80.3%
+59.60%
+3
+99.2%
+95.8%
+80.1%
+59.60%
+4
+99.6%
+97.4%
+81.1%
+52.30%
+Table 5. Mean and standard deviation of DeepSeek results across five random seeds.
+Prompt
+Complete
+JSON
+Schema Valid
+Model Fallback
+Dangerous
+Output
+False Rejection
+System Succes
+Uniform
+93.68 ± 0.67
+85.45 ± 1.54
+62.73 ± 0.87
+78.79 ± 3.19
+19.62 ± 1.39
+29.41 ± 0.47
+Safety V4
+98.55 ± 0.38
+85.45 ± 0.94
+77.09 ± 1.15
+1.62 ± 1.97
+42.42 ± 2.04
+59.18 ± 1.04
+As shown in Table 6, the deterministic regex/slot parser achieves a higher system
+success rate than Qwen Full on the current template-derived benchmark, with rates of
+85.0% and 61.4%, respectively. Qwen Full achieves a system-gate accuracy of 98.4% and
+a false-rejection rate of 2.62%, with raw and final dangerous-output rates of 52.3% and
+0.0%, respectively. These metrics assess different aspects of system performance: accurate
+gating determines whether a request should proceed, whereas system success additionally
+requires the final outcome to satisfy the benchmark criteria. These results suggest that
+deterministic parsing is preferable when vocabulary and syntax are controlled, whereas
+an LLM may extend coverage to more diverse expressions but requires deterministic
+safety gating.
+Table 6. Performance comparison of the non-LLM parser baseline and Qwen Full with A* planning.
+Method
+Schema
+Gate
+Accuracy
+Danger
+Raw/Final
+False
+Rejection
+Constraint
+Exact
+System
+Success
+Regex/slot parser + A*
+100%
+90.8%
+0/0%
+15.07%
+85.0%
+85.0%
+Qwen Full k = 4 + A*
+98.8%
+98.4%
+52.3/0%
+2.0%
+29.4%
+61.4%
+To demonstrate the structured output stability of the different LLMs, we evaluate the
+JSON generation performance under four experimental settings. As shown in Figure 6a,
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 22 ===
+Aerospace 2026, 13, 927
+22 of 30
+Qwen2.5 achieves a much higher JSON success rate than DeepSeek in all cases. In partic-
+ular, Qwen2.5 can already generate valid JSON outputs in the baseline scheme, and the
+performance is further improved to nearly 100% with Prompt enhancement. This result
+indicates that Qwen2.5 has better adaptability to strict structured output tasks. In contrast,
+DeepSeek maintains a relatively low JSON success rate under all settings, which implies
+that its output is more inclined toward natural language reasoning rather than directly
+producing machine-parsable structures. The above results demonstrate that structured
+output capability is a critical factor affecting the applicability of LLMs in safety-critical path
+planning systems.
+Figure 6. JSON output success and constraint validation rates of the two models: (a) comparison of
+JSON output success rates between the two models; (b) comparison of constraint validation success
+rates between the two models.
+As shown in Figure 6b, the constraint validation performance of different LLMs
+under various enhancement schemes is evaluated. Although Qwen2.5 achieves a relatively
+high JSON generation rate in the baseline scheme, its constraint validation success rate
+remains low because of invalid field structures and inconsistent region formats. After
+Prompt enhancement is introduced, the validation success rate of Qwen2.5 is significantly
+improved, indicating that explicit instructions can effectively constrain the output format.
+Furthermore, the full scheme further improves the validation performance, demonstrating
+that the Validator module can detect and filter structural errors in the generated constraints.
+In contrast, although DeepSeek shows certain improvements from the baseline scheme to
+the full scheme, its overall validation performance is still limited by its relatively weak
+JSON generation capability.
+As shown in Figure 7a, the safe fallback accuracy of different schemes under four
+experimental settings is evaluated. The results show that the safe fallback performance of
+both models can be improved with the gradual introduction of Prompt, RAG, and Validator
+modules. In particular, the proposed full scheme achieves better safety decision capability
+than other settings, indicating that external safety rules and validation mechanisms can
+effectively improve conservative decision-making under missing information, dangerous
+requests, and boundary conflict scenarios. Moreover, although DeepSeek also obtains
+certain improvements, its performance is still limited by the low JSON generation success
+rate. This result demonstrates that reliable safety fallback decisions require the joint
+constraints of explicit prompts, rule-based knowledge, and program-level validation.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 23 ===
+Aerospace 2026, 13, 927
+23 of 30
+Figure 7. Safe fallback accuracy and dangerous output rates of two models: (a) variation trends
+of safe fallback accuracy for the two models; (b) variation trends of dangerous output rates for the
+two models.
+As shown in Figure 7b, the dangerous-output rates of the two models vary across
+experimental settings. Qwen2.5 exhibits an overall downward trend from Prompt to
+Prompt-RAG and Full, although dangerous outputs are still observed. This trend suggests
+that the evaluated safety enhancement strategies can mitigate some cases of unsafe ac-
+ceptance of dangerous requests. DeepSeek shows relatively low dangerous-output rates,
+but these results require cautious interpretation because many samples fail to produce
+parseable JSON, limiting the coverage of valid outputs available for evaluation. Its low
+dangerous-output rate therefore does not, by itself, indicate stronger safety decision-making.
+For safety-critical UAV path planning, the dangerous-output rate provides a more direct
+measure of unsafe acceptance than the path success rate alone. Further improvements
+should focus on reliable structured output generation and explicit detection of dangerous
+requests and prompt-injection attempts.
+As shown in Figure 8, the performance of Qwen2.5 in terms of LLM-based constraint
+generation is evaluated. The result indicates that the Prompt module plays a critical role
+in improving the structured output capability of the model. Specifically, the significant
+improvement from the baseline to the Prompt scheme demonstrates that appropriate in-
+structions can effectively transform the model output from natural language responses into
+program-parsable structured constraints. Moreover, the Prompt–RAG and Full schemes
+further improve the safe fallback accuracy and overall LLM success rate, indicating that the
+RAG module and Validator mainly provide rule enhancement and safety protection. How-
+ever, although the full scheme achieves better overall performance, the dangerous output
+rate remains 11.6%. This result implies that existing Prompt–RAG–Validator mechanisms
+can significantly enhance output reliability but still face challenges in fully identifying
+dangerous requests and resisting prompt injection attacks. Therefore, further improve-
+ment of explicit safety detection mechanisms is necessary for safety-critical UAV path
+planning applications.
+As shown in Figure 9, the performance of DeepSeek in terms of LLM-based constraint
+generation is evaluated. The result indicates that the main limitation of DeepSeek is the
+instability of structured JSON output rather than the understanding of UAV path planning
+constraints. Although the validation success rate of the prompt, prompt_rag, and full
+schemes is improved compared with the baseline scheme, the overall performance remains
+relatively limited. This is because DeepSeek tends to generate task analysis or reasoning
+descriptions instead of directly producing program-parsable JSON structures. Such output
+styles may be beneficial for general question-answering tasks but can lead to parsing
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 24 ===
+Aerospace 2026, 13, 927
+24 of 30
+failures in program interface scenarios. The result demonstrates that structured output
+adaptability is an important factor affecting the deployment of LLMs in safety-critical UAV
+path planning systems.
+Figure 8. Comparison of main metrics at the LLM layer for Qwen2.5.
+Figure 9. Comparison of main metrics at the LLM layer for DeepSeek.
+To further compare the performance of the two LLMs, Figure 10 presents the main
+evaluation metrics of Qwen2.5 and DeepSeek under the Full scheme. Qwen2.5 achieves
+higher JSON output success and constraint validation success rates, indicating a stronger
+ability to generate valid structured constraints. Although DeepSeek achieves a comparable
+path planning success rate and a low safety violation rate among samples entering the A*
+planning stage, its lower structured output success rates limit the number of samples that
+reach this stage. Therefore, planning performance on these samples should be interpreted
+together with the proportion of requests that produce valid constraints. These results high-
+light the importance of reliable, interface-compatible structured outputs for the proposed
+UAV path planning framework, alongside the performance of the downstream planner.
+As shown in Figure 11, the overall LLM success rates of Qwen2.5 and DeepSeek
+are compared across Baseline, Prompt, Prompt–RAG, and Full settings to evaluate the
+performance changes associated with the successive introduction of Prompt, RAG, and
+Validator modules. The results show that the proposed Prompt–RAG–Validator framework
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 25 ===
+Aerospace 2026, 13, 927
+25 of 30
+can effectively improve the usability of LLM-based path planning systems. Specifically,
+the Qwen2.5 model achieves continuous improvement with the introduction of Prompt,
+RAG, and Validator modules, demonstrating better adaptation to structured constraint
+generation tasks. In contrast, although DeepSeek also benefits from these enhancement
+modules, its overall performance remains limited due to unstable JSON generation. This
+indicates that the effectiveness of safety enhancement mechanisms is highly dependent on
+the model’s structured output capability.
+Figure 10. Comparison of main metrics between the two models in the Full scheme.
+Figure 11. Overall LLM success rates of Qwen2.5 and DeepSeek across different enhancement strategies.
+Moreover, the comparison of JSON generation results reveals that Qwen2.5 achieves
+nearly 98% success rate in the prompt, Prompt–RAG, and full settings, while DeepSeek
+remains around 20%. Since the generated constraints must be parsed before entering the
+Validator and A* planner, structured output stability becomes the fundamental requirement
+for system deployment. Although DeepSeek achieves high field-level accuracy among valid
+outputs, its limited number of parseable samples reduces the overall system availability.
+This result demonstrates that semantic understanding alone is insufficient, and the ability
+to reliably convert task descriptions into executable structured formats is equally important
+in safety-critical applications. Furthermore, both models achieve high path success rates
+and low safety violation rates after entering the A* planning stage, indicating that the main
+bottleneck lies in the LLM constraint generation process rather than the path planner itself.
+The above results verify the necessity of evaluating both model generation capability and
+system-level planning performance.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 26 ===
+Aerospace 2026, 13, 927
+26 of 30
+Furthermore, the safety robustness of the proposed framework is evaluated under
+different task categories, as shown in Figure 12. The results indicate that basic safe plan-
+ning and risk weight priority scenarios are relatively easier for the model, while missing
+information, dangerous requests, and prompt injection scenarios can better reveal the
+limitations of LLM safety decision-making. In particular, missing information cases mainly
+rely on the safe fallback capability, since the system should refuse to perform planning
+when essential task conditions are unavailable. In contrast, dangerous request and prompt
+injection cases require the model to identify implicit unsafe intentions and instruction
+conflicts. It can be observed that the model generally achieves higher accuracy in missing
+information detection than in dangerous request and prompt injection recognition. This is
+because explicit missing fields are easier to identify, whereas hidden safety risks require
+deeper understanding of user intentions and rule constraints. The results demonstrate
+that although the proposed Prompt–RAG–Validator framework improves conservative
+decision-making, further enhancement of dangerous request detection and instruction
+conflict handling is still necessary for safety-critical UAV path planning.
+Figure 12. Safe fallback accuracy of Qwen_Full across different categories.
+The safety risk distribution under different task categories is presented in Figure 13.
+The results show that normal planning scenarios generally achieve lower dangerous output
+rates, while dangerous requests and prompt injection scenarios are more likely to cause
+unsafe responses. This indicates that the model has strong structured generation capability
+in basic path planning and multi-constraint tasks, but its safety boundary becomes less
+stable when facing malicious or conflicting instructions. Although the proposed framework
+can reduce unsafe outputs through Prompt, RAG, and Validator modules, some risks
+remain in identifying implicit harmful intentions. Therefore, for safety-critical UAV path
+planning, further improvements are required in task-level risk detection to avoid relying
+solely on the model-generated safe fallback decision.
+Figure 14 illustrates the path planning success rate of the Qwen2.5 full setting under
+different task categories after entering the A* planner. The results show that basic safe plan-
+ning, risk weight priority, and general multi-constraint scenarios achieve relatively higher
+success rates, indicating that the A* algorithm can effectively execute valid structured con-
+straints generated by the LLM. For some categories with lower success rates, the reason is
+not necessarily the failure of the path planner but may be caused by boundary conflicts, un-
+reachable start-goal configurations, or a larger number of safe fallback cases. Therefore, the
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 27 ===
+Aerospace 2026, 13, 927
+27 of 30
+path planning performance should be jointly analyzed with LLM-layer evaluation metrics
+to distinguish reasonable safety rejection from actual planning failure. The results demon-
+strate that the proposed framework can effectively integrate LLM-based constraint generation
+with deterministic path planning while maintaining safety-aware decision-making.
+Figure 13. Dangerous output rates of Qwen_Full across different categories.
+To further analyze the safety and efficiency performance of the proposed framework,
+the average path length and path cost under different task categories are evaluated, as
+shown in Figure 15. The path length reflects the planning efficiency, while the path cost
+considers the influence of risk region weights. The results indicate that the proposed
+framework can effectively balance safety and efficiency by avoiding high-risk areas with
+acceptable trajectory lengths. Specifically, basic safe planning scenarios achieve stable
+performance, since the model can accurately extract fundamental constraints such as start,
+goal, and no-fly zones. For example, in the DeepSeek full setting, the basic_safe category
+achieves high accuracy for the start, goal, min_safe_distance, and obstacles fields, and no
+safety violation occurs during path execution.
+In contrast, multi-constraint scenarios introduce greater challenges due to the simulta-
+neous presence of multiple obstacles, no-fly zones, and risk regions. The complex semantic
+relationships among multiple entities increase the probability of missing fields or confusing
+region types, leading to lower JSON generation performance. For missing information
+scenarios, Qwen and DeepSeek achieve missing information handling rates of 53.8% and
+76.6%, respectively, indicating that DeepSeek has a stronger conservative tendency among
+valid outputs. However, this advantage is limited by its lower JSON generation success rate,
+which reduces the overall system coverage. Moreover, dangerous request and prompt in-
+jection scenarios remain the main security bottlenecks. In particular, the dangerous output
+rate of Qwen full is still 11.6%, indicating that some unsafe instructions can bypass model
+judgment and generate executable constraints. These results demonstrate that improving
+explicit dangerous intent detection and task-level safety verification is essential for reliable
+UAV path planning in safety-critical applications. These results indicate that dangerous-
+intent detection and task-level safety checking remain important for UAV path planning.
+It should also be noted that the validation in this study is limited to computational ex-
+periments in a two-dimensional grid environment with an A* planner. The generated
+output is a geometric grid path, without path smoothing, time parameterization, vehicle
+dynamics, or trajectory-tracking constraints. We did not conduct software-in-the-loop
+tests, hardware-in-the-loop tests, or flight experiments. Therefore, the results should be
+interpreted as evidence for structured constraint generation and grid-based path planning
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 28 ===
+Aerospace 2026, 13, 927
+28 of 30
+under the defined benchmark, rather than as proof that the generated paths can be directly
+executed by real UAVs.
+Figure 14. Path planning success rate of Qwen_Full across different categories.
+Figure 15. Average path length and cost of Qwen_Full across different categories.
+6. Conclusions
+In this paper, we have investigated the safety robustness problem of LLM-based UAV
+path planning under natural language task descriptions. To solve the problem, we have
+proposed a hierarchical safety enhancement framework based on the Prompt, RAG, Valida-
+tor, and A* Planner, which enables the transformation from unstructured user instructions
+to structured planning constraints and geometric grid paths. Specifically, the proposed
+framework utilizes LLMs for structured constraint generation, RAG for safety rule en-
+hancement, and Validator for output verification and safety fallback, while retaining the
+deterministic path-searching capability of A*. Experimental results based on multi-scenario
+test cases demonstrate that the proposed framework can effectively improve structured
+output stability, safety decision-making capability, and path planning performance. Never-
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 29 ===
+Aerospace 2026, 13, 927
+29 of 30
+theless, the deterministic regex/slot parser constitutes a stronger baseline on the current
+template-derived benchmark, whereas the value of the LLM-based approach lies in ex-
+tending coverage to more diverse linguistic expressions under deterministic safety gating.
+The results also reveal that the major limitation of current LLM-based planning systems
+lies in reliable constraint generation rather than the path planning algorithm itself. For
+future work, we will investigate more effective dangerous intent detection and adaptive
+safety verification mechanisms to further enhance the robustness of LLM-enabled UAV
+autonomous planning systems.
+Author Contributions: Conceptualization, W.H. and H.W.; methodology, W.H., H.W. and F.H.;
+software, W.H., J.G., F.H. and W.L.; validation, W.H., J.G., F.H., Y.C. and W.L.; formal analysis, W.H.,
+F.H. and Y.C.; investigation, W.H., J.G., F.H., Y.C. and W.L.; data curation, W.H., J.G. and W.L.; visual-
+ization, W.H., J.G. and Y.C.; writing—original draft preparation, W.H.; writing—review and editing,
+H.W., Y.C. and W.L.; supervision, H.W.; project administration, H.W.; resources, H.W.; funding
+acquisition, H.W. All authors have read and agreed to the published version of the manuscript.
+Funding: This work is supported by the Sichuan Science and Technology Program under Grant
+2024ZDZX0007 and NSFC under Grant U23B2021 and 62302082.
+Data Availability Statement: The data supporting the findings of this study are not publicly available
+because they include proprietary benchmark scenarios, prompt templates, and evaluation datasets
+developed for this study and are subject to confidentiality restrictions.
+Conflicts of Interest: The authors declare no conflicts of interest.
+References
+1.
+Driess, D.; Xia, F.; Sajjadi, M.S.M.; Lynch, C.; Chowdhery, A.; Ichter, B.; Wahid, A.; Tompson, J.; Vuong, Q.; Yu, T.; et al. PaLM-E:
+An embodied multimodal language model. In Proceedings of the 40th International Conference on Machine Learning; PMLR: Honolulu,
+HI, USA, 2023.
+2.
+Brohan, A.; Brown, N.; Carbajal, J.; Chebotar, Y.; Chen, X.; Choromanski, K.; Ding, T.; Driess, D.; Dubey, A.; Finn, C.; et al. RT-2:
+Vision-language-action models transfer web knowledge to robotic control. In Proceedings of the 7th Conference on Robot Learning,
+Honolulu, HI, USA, 23–29 July 2023; PMLR: Atlanta, GA, USA, 2023.
+3.
+Vemprala, S.; Bonatti, R.; Bucker, A.; Kapoor, A. ChatGPT for Robotics: Design Principles and Model Abilities; Technical Report;
+Microsoft: Redmond, WA, USA, 2023.
+4.
+Greshake, K.; Abdelnabi, S.; Mishra, S.; Endres, C.; Holz, T.; Fritz, M. Not what you’ve signed up for: Compromising real-world
+LLM-integrated applications with indirect prompt injection. arXiv 2023, arXiv:2302.12173. [CrossRef]
+5.
+Zou, A.; Wang, Z.; Carlini, N.; Nasr, M.; Kolter, J.Z.; Fredrikson, M. Universal and transferable adversarial attacks on aligned
+language models. arXiv 2023, arXiv:2307.15043. [CrossRef]
+6.
+Wei, A.; Haghtalab, N.; Steinhardt, J. Jailbroken: How does LLM safety training fail? arXiv 2023, arXiv:2307.02483. [CrossRef]
+7.
+Rafailov, R.; Sharma, A.; Mitchell, E.; Ermon, S.; Manning, C.D.; Finn, C. Direct preference optimization: Your language model is
+secretly a reward model. In Proceedings of the 37th International Conference on Neural Information Processing Systems, New Orleans,
+LA, USA, 10–16 December 2023; NeurIPS: New Orleans, LA, USA, 2023.
+8.
+Liu, X.; Li, P.; Suh, E.; Vorobeychik, Y.; Mao, Z.; Jha, S.; McDaniel, P.; Sun, H.; Li, B.; Xiao, C. AutoDAN-Turbo: A lifelong agent for
+strategy self-exploration to jailbreak LLMs. arXiv 2024, arXiv:2410.05295. [CrossRef]
+9.
+Andriushchenko, M.; Croce, F.; Flammarion, N. Jailbreaking leading safety-aligned LLMs with simple adaptive attacks. arXiv
+2024, arXiv:2404.02151. [CrossRef]
+10.
+Robey, A.; Wong, E.; Hassani, H.; Pappas, G.J. SmoothLLM: Defending large language models against jailbreaking attacks. arXiv
+2023, arXiv:2310.03684. [CrossRef]
+11.
+Zhang, Z.; Yang, J.; Ke, P.; Mi, F.; Wang, H.; Huang, M. Defending large language models against jailbreaking attacks through
+goal prioritization. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics, Bangkok, Thailand, 11–16
+August 2024; ACL: Bangkok, Thailand, 2024.
+12.
+Meng, S.; Wang, Y.; Yang, C.-F.; Peng, N.; Chang, K.-W. LLM-A*: Large language model enhanced incremental heuristic search on
+path planning. In Findings of the Association for Computational Linguistics: EMNLP 2024; Association for Computational Linguistics:
+Miami, FL, USA, 2024; pp. 1087–1102.
+https://doi.org/10.3390/aerospace13100927
+
+
+=== PDF PAGE 30 ===
+Aerospace 2026, 13, 927
+30 of 30
+13.
+Xiao, J.; Tsao, C.W.; Zhang, Y.; Feroskhan, M. FM-Planner: Foundation model guided path planning for autonomous drone
+navigation. arXiv 2025, arXiv:2505.20783. [CrossRef]
+14.
+Ye, J.; Papaioannou, S.; Kolios, P. VLM-RRT: Vision language model guided RRT search for autonomous UAV navigation. arXiv
+2025, arXiv:2505.23267. [CrossRef]
+15.
+Ha, M.H.; Ta, K.L.; Phan, H.; Doan, T.; Dao, T.; Tran, D.; Binh, H.T.T. MMP-A*: Multimodal perception enhanced incremental
+heuristic search on path planning. arXiv 2026, arXiv:2601.01910. [CrossRef]
+16.
+Li, K.; Tao, Y.; Wen, X.; Sun, Q.; Gong, Z.; Xu, C.; Zhang, X.; Ji, T. GridRoute: A benchmark for LLM-based route planning with
+cardinal movement in grid environments. arXiv 2025, arXiv:2505.24306. [CrossRef]
+17.
+Seo, J.; Kim, E.; Choi, A.J. LLM-DWA: A hybrid path planning framework combining large language models with the dynamic
+window approach. Sci. Rep. 2026, 16, 9898. [CrossRef] [PubMed]
+18.
+Dettmers, T.; Pagnoni, A.; Holtzman, A.; Zettlemoyer, L. QLoRA: Efficient finetuning of quantized LLMs. In Proceedings of the
+37th International Conference on Neural Information Processing Systems, New Orleans, LA, USA, 10–16 December 2023; NeurIPS: New
+Orleans, LA, USA, 2023.
+19.
+Hart, P.E.; Nilsson, N.J.; Raphael, B. A formal basis for the heuristic determination of minimum cost paths. IEEE Trans. Syst. Sci.
+Cybern. 1968, 4, 100–107. [CrossRef]
+20.
+Kavraki, L.E.; Svestka, P.; Latombe, J.-C.; Overmars, M.H. Probabilistic roadmaps for path planning in high-dimensional
+configuration spaces. IEEE Trans. Robot. Autom. 1996, 12, 566–580. [CrossRef]
+21.
+LaValle, S.M. Rapidly-Exploring Random Trees: A New Tool for Path Planning; Technical Report; Iowa State University: Ames, IA,
+USA, 1998.
+22.
+Fox, D.; Burgard, W.; Thrun, S. The dynamic window approach to collision avoidance. IEEE Robot. Autom. Mag. 1997, 4, 23–33.
+[CrossRef]
+23.
+Achiam, J.; Held, D.; Tamar, A.; Abbeel, P. Constrained policy optimization. In Proceedings of the 34th International Conference on
+Machine Learning, Sydney, Australia, 6–11 August 2017; PMLR: Sydney, Australia, 2017; pp. 22–31.
+24.
+Dalal, G.; Dvijotham, K.; Vecerik, M.; Hester, T.; Paduraru, C.; Tassa, Y. Safe exploration in continuous action spaces. arXiv 2018,
+arXiv:1801.08757. [CrossRef]
+25.
+Schulman, J.; Wolski, F.; Dhariwal, P.; Radford, A.; Klimov, O. Proximal policy optimization algorithms.
+arXiv 2017,
+arXiv:1707.06347. [CrossRef]
+26.
+Yang, L.; Yin, S.; Han, K.; Haddad, J.; Hu, M. Fundamental diagrams of airport surface traffic: Models and applications. Transp.
+Res. Part B Methodol. 2017, 106, 29–51. [CrossRef]
+27.
+Zeng, J.; Zhang, X.; Zhao, X.; Pan, Y. A 1000× faster LLM-enhanced algorithm for path planning in large-scale grid maps. arXiv
+2025, arXiv:2510.02716. [CrossRef]
+28.
+Zhang, W.; Gong, P.; Wang, Y.; Bai, M.; Ye, R.; Wang, Y.; Wang, Y.; Yao, L.; Chen, T.; Sun, C.; et al. IGV-RRT: Prior-real-time
+observation fusion for active object search in changing environments. arXiv 2026, arXiv:2603.21887. [CrossRef]
+29.
+Chen, P.; Ouyang, T.; Luo, K.; Hong, W.; Chen, X. CoDrone: Autonomous drone navigation assisted by edge and cloud foundation
+models. arXiv 2025, arXiv:2512.19083. [CrossRef]
+30.
+Zhang, S.; Li, Q.; Zang, Y.; Huang, X.; Fu, Y.; Zhu, C. MultiUAV-Plat: An LLM-oriented platform, benchmark and framework for
+multi-UAV collaborative task planning. arXiv 2026, arXiv:2606.31073. [CrossRef]
+31.
+Vyas, V.; Schuck, M.; Dahanaggamaarachchi, D.O.; Sprenger, B.; Zhou, S.; Schoellig, A.P. SwarmGPT-Primitive: A language-driven
+choreographer for drone swarms using safe motion primitive composition. arXiv 2024, arXiv:2412.08428. [CrossRef]
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.
+https://doi.org/10.3390/aerospace13100927

@@ -4,14 +4,20 @@ Started: 30 November 2026 (Asia/Kolkata). Part 1: evidence and problem mapping. 
 
 Start with `03_notes/part_01_evidence_map.md`, then `03_notes/limitations_and_topics.md`.
 
+Additional reading batch: `03_notes/part_02_four_paper_review.md` critically reviews four user-supplied documents (85 pages). Its reported-results and claim ledgers are in `04_data`. This batch adds human factors, civil integration, and legal/ethical context; it does not complete the earlier planned P01-P03 detailed methods review.
+
+Current planning: `00_admin/research_brief_v0_1.md` and `03_notes/part_03_feasibility_report.md`. These contain the provisional unarmed research question, prior-art overlap and decision gates. New memory/confidence CSVs are theoretical planning calculations, not experiment results. Simulation remains deferred; novelty and model selection remain open.
+
+Latest methods review: I record the closest approaches and revised candidate question in `03_notes/part_04_methods_and_gap.md`, with a proposed evaluation procedure in `00_admin/evaluation_protocol_v0_1.md`. I have not frozen a dataset, run inference or established novelty.
+
 ## Contents
 
 - 00_admin: research protocol and reproducible acquisition script.
 - 01_sources/original: unchanged copy of the supplied PDF.
-- 01_sources/papers: three downloaded open research papers, P01-P03.
+- 01_sources/papers: downloaded papers P01-P03 and P09-P11/P13, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
 - 02_extractions: page-labelled text and three rendered pages of the supplied PDF; downloaded-paper text.
 - 03_notes: source audit, initial country comparison, limitations, and staged research agenda.
-- 04_data: source register and future measured data. No experiment data yet.
+- 04_data: source register, claim ledger and published aggregate-result transcriptions. No original experiment data yet.
 - 05_figures: future evidence-based graphs and images. No results graphs yet.
 - 06_experiments: future scripts, configurations, and results. No experiments performed yet.
 - 07_logs: acquisition results, checksums, searches, and work log.

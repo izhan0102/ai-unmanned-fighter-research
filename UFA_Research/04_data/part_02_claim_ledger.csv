@@ -1,0 +1,15 @@
+claim_id,source_id,pdf_pages,claim,evidence_type,qualification,status
+C201,P05,14,24 adults in three groups of eight,Reported experiment,Primarily students; seven Part 107 holders,Supported within source
+C202,P05,15-18,No statistically significant workload or SA difference detected,Reported statistical result,Not an equivalence or non-inferiority demonstration,Supported with reporting caveats
+C203,P05,16,Workload eta squared is approximately .009,Arithmetic consistency check,Table prints .09; published sums support .008708,Discrepancy recorded
+C204,P05,17-18,Outlier-removed SA model has residual df19 in Table 6,Table and prose comparison,Prose says df21; no raw data reanalysis,Discrepancy recorded
+C205,P05,18-22,ASRS filtering and geographic counts need reconciliation,Arithmetic consistency check,Voluntary selected reports cannot estimate per-flight incident rates,Unresolved
+C206,P05,10;31,Some Table 1 references do not match their descriptions,Internal bibliographic comparison,No exhaustive bibliography validation completed,Discrepancy recorded
+C207,P06,15,Four UAF UAS supported a 24-aircraft national simultaneous event,Reported field demonstration,Not a 24-aircraft autonomous swarm,Supported within source
+C208,P06,18,Remote landing scenarios retained safety spotters,Authors qualification,Labelled enhanced VLOS; do not claim unobserved BVLOS validation,Supported within source
+C209,P06,17;20-21,Automatic radar-commanded separation remained incomplete,Reported reach-goal limitation,Warnings and radar display integration were achieved separately,Historical limitation
+C210,P06,20,Setup required 1-1.5 hours and a communications engineer,Field observation,Specific prototype campaign; not a universal current requirement,Historical limitation
+C211,P07,1-19,Document is a conceptual presentation of eight HF topic groups,Visible slides and NASA record,No experimental performance thresholds or validated solution,Verified document type
+C212,P08,2-7,Paper argues for human-machine partnership and discusses accountability,Narrative legal/ethical analysis,Not implementation evidence or current comprehensive legal determination,Qualified interpretation
+C213,P08,3,First autonomous attack claim,Historical assertion citing journalism,Primary UN report access returned 403; exact claim not verified,Unverified
+C214,P08,4-5,Human involvement ensures awareness and sole responsibility,Authors broad assertion,Not established; awareness and responsibility require separate evidence,Do not adopt

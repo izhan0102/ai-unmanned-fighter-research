@@ -1,0 +1,301 @@
+=== PDF PAGE 1 ===
+Identifying Human Factors (HF) 
+Research for Unmanned 
+Aircraft Systems (UAS) and 
+Advanced Air Mobility (AAM)
+Presented to 43rd Digital Avionics Systems Conference (DASC)
+San Diego, CA, USA
+Sept 29 – Oct 3, 2024
+Bill Kaliardos, FAA    (presenter)
+Jon Holbrook, NASA
+Alan Hobbs, San Jose State Univ. Research Foundation
+
+
+=== PDF PAGE 2 ===
+2
+Why?
+• UAS/AAM changes ripple throughout aviation HF
+• One can argue HF needs are almost everywhere
+– Responsibilities
+– Tasks
+– Procedures
+– Training
+– Equipment
+– …in aircraft, traffic mgmt., etc.
+• There is another way to think about HF Research…
+
+
+=== PDF PAGE 3 ===
+3
+What?
+• Focus on fundamental differentiating aspects of UAS/AAM
+• Differentiate from conventional aviation
+– What is the delta?
+• Leverage existing guidance, policy, standards, regulations, etc.
+• Focus on HF and safety
+
+
+=== PDF PAGE 4 ===
+4
+How?
+• Identify HF research that meets the following criteria:
+– Derived from key characteristics of UAS/AAM
+– Existing guidance is insufficient
+– Research so far is insufficient
+• Use of illustrative example topics (8)
+– Sustained low-altitude ops (3)
+– Loss of natural sensing
+– Novel aircraft
+– Novel ops
+• Not intended to be exhaustive, prescriptive or prioritized
+– Link mgmt. and lost link
+– Link performance (2)
+– Distributed pilot teams (2)
+– Increased automation
+
+
+=== PDF PAGE 5 ===
+5
+Working Descriptions and Scope
+UAS
+•
+No onboard pilot
+•
+Aircraft plus control 
+station, link, etc.
+AAM
+•
+Advanced Technologies, 
+such as:
+–
+Distributed propulsion
+–
+eVTOL
+–
+Increasingly autonomous 
+technologies
+eVTOL = electric vertical takeoff and landing
+
+
+=== PDF PAGE 6 ===
+6
+Working Descriptions and Scope
+UAS
+•
+No onboard pilot
+•
+Aircraft plus control 
+station, link, etc.
+AAM
+•
+Advanced Technologies, 
+such as:
+–
+Distributed propulsion
+–
+eVTOL
+–
+Increasingly autonomous 
+technologies
+eVTOL = electric vertical takeoff and landing
+Union 
+(not intersection) 
+of 
+AAM and UAS
+8 HF topics presented (no particular order) …
+
+
+=== PDF PAGE 7 ===
+7
+Sustained low altitude operations (1 of 4)
+Example HF 
+Topics
+• Response times
+• Traffic/terrain 
+integration and use
+• Microweather 
+integration and use
+
+
+=== PDF PAGE 8 ===
+8
+Sustained low altitude operations (2 of 4)
+• Response times
+– Increased ops complexity and 
+info density combined with time 
+pressure
+– E.g., alt. landing sites (urban)
+• Traffic/terrain
+• Microweather
+
+
+=== PDF PAGE 9 ===
+9
+Sustained low altitude operations (3 of 4)
+• Response times
+• Traffic/terrain
+– Diverse traffic (aircraft and ops)
+– Diverse traffic avoidance 
+systems
+– Combined traffic and terrain 
+guidance and procedures
+• Microweather
+
+
+=== PDF PAGE 10 ===
+10
+Sustained low altitude operations (4 of 4)
+• Response times
+• Traffic/terrain
+• Microweather
+– High density info
+– Local variance
+– Topographic and structure 
+dependencies
+– More uncertainty and faster 
+change
+– Susceptibility of aircraft
+
+
+=== PDF PAGE 11 ===
+11
+Loss of natural sensing
+• UAS pilot not collocated with aircraft and its environment
+• What are all the consequences of this, related to sensed information?
+– Esp. low altitude
+
+
+=== PDF PAGE 12 ===
+12
+Novel aircraft
+• UAS increasingly automated 
+inner-loop control, due to:
+– Link performance
+– Dynamics of control
+– Safety vs economic reasons
+• Small size of UAS
+– No onboard cockpit
+• Electric energy management
+• New power and flight control
+– Distributed power
+– Vertical/horizontal transitions
+– Novel primary flight controls
+
+
+=== PDF PAGE 13 ===
+13
+Novel operations
+• Operational diversity and 
+complexity
+– Aircraft performance, equipage, pilot 
+location, automation, termination points
+– Impacts pilots, air traffic services, etc.
+• UAS ops novelty
+– Ditching on land
+– Swarm control and behavior
+– Shielded operations
+– etc. 
+
+
+=== PDF PAGE 14 ===
+14
+UAS Link management and lost link
+•
+New flight crew tasks
+•
+Crew link monitoring and alerts
+•
+Crew awareness of degradation 
+factors (pilots)
+– Coverage area
+– Obstructions
+– Aircraft orientation
+•
+“Lost link” (air traffic mgmt)
+– Binary determination of lost link state
+– Standard and custom procedures (e.g., 
+continue, return, holding area)
+Pilot
+ATC
+Other AT 
+service
+
+
+=== PDF PAGE 15 ===
+15
+UAS Link performance
+• Required link performance 
+(RLP) dependent on
+– Human operator needs
+– Aircraft automation
+• Voice relay considerations
+– Party line
+– Latency
+Pilot
+ATC
+Other AT 
+service
+
+
+=== PDF PAGE 16 ===
+16
+Distributed pilot teams (UAS)
+• No cockpit physical constraint
+• Flight crew teams can be distributed and 
+dynamic
+• Control handoff
+– Handovers and switchovers
+– Sequence, timing, and flight phase tradeoffs
+• Multi-aircraft control
+– More complex question than “how many aircraft?”
+– Strong dependence on team size, team roles, 
+team distribution, and supporting 
+procedures/automation
+– What can be generalized (e.g., towards a 
+standard)?
+Air traffic controllers shown, to illustrate a team
+
+
+=== PDF PAGE 17 ===
+17
+Increased automation
+•
+Assumed to be key enabler of UAS/AAM
+•
+Specific research often needed to understand rippling human/automation effects 
+for specific functions of systems (i.e., hardware/software)
+– New system failure modes
+– Workflow, tasks, and errors
+– Human contributions to safety
+– Workload and engagement
+– Supporting displayed information
+– Knowledge dependencies
+– Proficiency and training
+– Control authority and responsibility
+– System behavior that is predictable and unambiguous
+– V&V* of system functions that are traditionally human tasks
+*  verification and validation
+
+
+=== PDF PAGE 18 ===
+18
+All that, in contrast to…
+• Examples
+– Alert colors and symbols (guidance exists)
+– Information clutter and legibility (guidance exists)
+– System controls (guidance exists)
+– Speech recognition for pilot controls (not unique to 
+UAS/AAM)
+– Use of AI/ML vs conventional algorithms (not unique to 
+UAS/AAM)
+Example: Cockpit Display of 
+Traffic Information (CDTI)
+
+
+=== PDF PAGE 19 ===
+19
+Summary
+• HF research needs are fundamental to UAS and AAM
+• HF research landscape is complex to understand
+• This paper provides criteria and examples to improve 
+understanding of HF research needs

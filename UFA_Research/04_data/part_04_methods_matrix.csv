@@ -1,0 +1,5 @@
+source_id,review_depth,evaluation_unit,baseline_or_comparison,artifact_status,principal_comparison_limit
+P09,Targeted methods and protocol review,Interactive cockpit episode,Multiple model families; frozen protocol,Release promised; concrete link not located in inspected paper/search results,Discrete procedural execution is not continuous-flight validation
+P10,Targeted generation and evaluation review,Conversational episode,Multiple model families and composite metrics,Public dataset/results listing checked; executable reproduction not attempted,Generated dialogue and API timing cannot establish aircraft behaviour
+P11,Targeted experimental methods and limitations review,Template-derived geometric planning case,Deterministic parser and model/module comparisons,Paper states data are not public,Strong parser and absent vehicle dynamics limit broad autonomy conclusions
+P13,Targeted methods and transfer review,Multiple-choice question,Generative and structured decision models; selected cross-device tests,Paper archived; code/data-release completeness not audited,Local screening is not a substitute for actual device validation

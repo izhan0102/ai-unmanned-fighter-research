@@ -1,0 +1,36 @@
+{
+  "url": "https://api.github.com/repos/maferrag/AlphaBench/contents",
+  "checked": "2026-11-30",
+  "items": [
+    {
+      "name": ".DS_Store",
+      "type": "file",
+      "url": "https://github.com/maferrag/AlphaBench/blob/main/.DS_Store"
+    },
+    {
+      "name": "113k_episodes dataset",
+      "type": "dir",
+      "url": "https://github.com/maferrag/AlphaBench/tree/main/113k_episodes%20dataset"
+    },
+    {
+      "name": "Figures",
+      "type": "dir",
+      "url": "https://github.com/maferrag/AlphaBench/tree/main/Figures"
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "url": "https://github.com/maferrag/AlphaBench/blob/main/README.md"
+    },
+    {
+      "name": "Research Paper",
+      "type": "dir",
+      "url": "https://github.com/maferrag/AlphaBench/tree/main/Research%20Paper"
+    },
+    {
+      "name": "Results_Evaluation",
+      "type": "dir",
+      "url": "https://github.com/maferrag/AlphaBench/tree/main/Results_Evaluation"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "P09",
+    "url": "https://arxiv.org/pdf/2608.16349v2",
+    "path": "UFA_Research\\01_sources\\papers\\P09_2608.16349v2.pdf",
+    "pages": 21,
+    "sha256": "700327eb59bfd7036ab64d872f9810fca0272b5a19ac329bc1f73eeba1932ee8",
+    "review_depth": "Initial screening; not full methods review"
+  },
+  {
+    "id": "P10",
+    "url": "https://arxiv.org/pdf/2601.03281v1",
+    "path": "UFA_Research\\01_sources\\papers\\P10_2601.03281v1.pdf",
+    "pages": 20,
+    "sha256": "725f7bf6e05e55a7e2b627d3590deb4f549ba6635f1b629b9122fa14055cfeff",
+    "review_depth": "Initial screening; not full methods review"
+  }
+]

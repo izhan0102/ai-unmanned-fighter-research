@@ -1,0 +1,7 @@
+source_id,pdf_page,table,outcome,group,n,reported_mean,reported_sd,scale,provenance
+P05,15,3,Weighted NASA-TLX,VLOS,8,59.08,10.94,0-100,Published aggregate; not participant-level data
+P05,15,3,Weighted NASA-TLX,LCD monitor,8,57.04,12.05,0-100,Published aggregate; not participant-level data
+P05,15,3,Weighted NASA-TLX,FPV goggles,8,56.02,19.18,0-100,Published aggregate; not participant-level data
+P05,15,3,Level 1 SA recall,VLOS,8,14.75,7.48,0-35,Published aggregate; memory-dependent assessment
+P05,15,3,Level 1 SA recall,LCD monitor,8,12.13,4.19,0-35,Published aggregate; memory-dependent assessment
+P05,15,3,Level 1 SA recall,FPV goggles,8,13.88,4.52,0-35,Published aggregate; memory-dependent assessment

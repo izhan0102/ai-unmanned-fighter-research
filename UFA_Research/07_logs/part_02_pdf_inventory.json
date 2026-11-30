@@ -1,0 +1,98 @@
+[
+  {
+    "id": "P05",
+    "file": "systems-14-00167-v2.pdf",
+    "pages": 32,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "A Systems Perspective on Enhancing Operator Workload and Situational Awareness in Small Unmanned Aircraft Systems Through First-Person View Integration",
+      "author": "Ross Stephenson, Jr., Dothang Truong and Bill Deng Pan",
+      "subject": "The safe and efficient integration of small unmanned aircraft systems (sUAS) into the National Airspace System (NAS) requires a systems-based understanding of the interrelations among human, technological, and regulatory components. Existing Federal Aviation Administration (FAA) guidelines restrict most operations to visual line of sight (VLOS), which constrains operational scalability and underscores the need for system-level innovations supporting beyond-visual-line-of-sight (BVLOS) operations. This study adopted a socio-technical systems approach to evaluate how first-person view (FPV) technologies influence operator workload and situational awareness (SA), key human performance elements within the broader sUAS safety system. Participants meeting FAA Part 107 eligibility criteria were assigned to one of three visual configurations: (a) traditional VLOS, (b) FPV using a 21-inch monitor, or (c) FPV with immersive goggles. Workload was measured with the NASA Task Load Index (NASA-TLX), and Level 1 SA was assessed via post-task recall. ANOVA results revealed no statistically significant differences across visual conditions, indicating no evidence that FPV integration either increased cognitive load or impaired perceptual awareness compared to traditional methods. Complementary analysis of NASA\u2019s Aviation Safety Reporting System (ASRS) identified SA as the most recurrent human-factor issue, suggesting system-level implications for human\u2013machine interaction and training design. These findings contribute to the systemic understanding of human factors in UAS operations, supporting FPV\u2019s potential as a viable subsystem for achieving safe and effective BVLOS integration within complex socio-technical aviation systems.",
+      "keywords": "small unmanned aircraft systems (sUAS); first-person view (FPV); situational awareness; beyond visual line of sight (BVLOS); aviation safety reporting system (ASRS); UAS safety",
+      "creator": "LaTeX with hyperref",
+      "producer": "pdfTeX-1.40.25; modified using OpenPDF 1.4.2",
+      "creationDate": "D:20260212122419+08'00'",
+      "modDate": "D:20260212102719+01'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "characters": 108081,
+    "sha256": "0f8e8ba5f190264f81055dad72440918fc448f24e220da14556338e7c69a2eb6",
+    "source_path": "C:\\Users\\muham\\Downloads\\systems-14-00167-v2.pdf",
+    "archived_path": "UFA_Research\\01_sources\\papers\\systems-14-00167-v2.pdf",
+    "acquisition": "user-supplied local copy",
+    "review_date": "2026-11-30"
+  },
+  {
+    "id": "P06",
+    "file": "remotesensing-12-03112.pdf",
+    "pages": 26,
+    "metadata": {
+      "format": "PDF 1.5",
+      "title": "Integration of Unmanned Aircraft Systems into the National Airspace System-Efforts by the University of Alaska to Support the FAA/NASA UAS Traffic Management Program",
+      "author": "Michael Hatfield, Catherine Cahill, Peter Webley, Jessica Garron and Rebecca Beltran",
+      "subject": "Over the past decade Unmanned Aircraft Systems (UAS, aka \u201cdrones\u201d) have become pervasive, touching virtually all aspects of our world. While UAS offer great opportunity to better our lives and strengthen economies, at the same time these can significantly disrupt manned flight operations and put our very lives in peril. Balancing the demanding and competing requirements of safely integrating UAS into the United States (US) National Airspace System (NAS) has been a top priority of the Federal Aviation Administration (FAA) for several years. This paper outlines efforts taken by the FAA and the National Aeronautics and Space Administration (NASA) to create the UAS Traffic Management (UTM) system as a means to address this capability gap. It highlights the perspectives and experiences gained by the University of Alaska Fairbanks (UAF) Alaska Center for Unmanned Aircraft Systems Integration (ACUASI) as one of the FAA\u2019s six UAS test sites participating in the NASA-led UTM program. The paper summarizes UAF\u2019s participation in the UTM Technical Capability Level (TCL1-3) campaigns, including flight results, technical capabilities achieved, lessons learned, and continuing challenges regarding the implementation of UTM in the NAS. It also details future efforts needed to enable practical Beyond-Visual-Line-of-Sight (BVLOS) flights for UAS operations in rural Alaska.",
+      "keywords": "UAS; drone; UTM; remote sensing",
+      "creator": "LaTeX with hyperref package",
+      "producer": "pdfTeX-1.40.18",
+      "creationDate": "D:20200923110413+08'00'",
+      "modDate": "D:20200923110413+08'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "characters": 84857,
+    "sha256": "f29c15e407293cb44b816cf96a085278c704afaa837e20aab5d8b197755e6ad1",
+    "source_path": "C:\\Users\\muham\\Downloads\\remotesensing-12-03112.pdf",
+    "archived_path": "UFA_Research\\01_sources\\papers\\remotesensing-12-03112.pdf",
+    "acquisition": "user-supplied local copy",
+    "review_date": "2026-11-30"
+  },
+  {
+    "id": "P07",
+    "file": "DASC 2024  UAS AAM Human Factors.pdf",
+    "pages": 19,
+    "metadata": {
+      "format": "PDF 1.6",
+      "title": "Introduction to Air Traffic Control and Air Traffic Management",
+      "author": "Vergara, George M (FAA)",
+      "subject": "",
+      "keywords": "",
+      "creator": "Acrobat PDFMaker 24 for PowerPoint",
+      "producer": "Adobe PDF Library 24.2.13",
+      "creationDate": "D:20240905142128-04'00'",
+      "modDate": "D:20240905142158-04'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "characters": 6133,
+    "sha256": "5433220cd510ba03ee598b7a3be1409379caa5081033a76c31fffc8024ad4f3a",
+    "source_path": "C:\\Users\\muham\\Downloads\\DASC 2024  UAS AAM Human Factors.pdf",
+    "archived_path": "UFA_Research\\01_sources\\papers\\DASC 2024  UAS AAM Human Factors.pdf",
+    "acquisition": "user-supplied local copy",
+    "review_date": "2026-11-30"
+  },
+  {
+    "id": "P08",
+    "file": "1-s2.0-S2352146521008838-main.pdf",
+    "pages": 8,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "characters": 35881,
+    "sha256": "8f380a4d7422af1aaaea35ded767aa57e8f5120e34b6a85f704627e6db4df3bc",
+    "source_path": "C:\\Users\\muham\\Downloads\\1-s2.0-S2352146521008838-main.pdf",
+    "archived_path": "UFA_Research\\01_sources\\papers\\1-s2.0-S2352146521008838-main.pdf",
+    "acquisition": "user-supplied local copy",
+    "review_date": "2026-11-30"
+  }
+]

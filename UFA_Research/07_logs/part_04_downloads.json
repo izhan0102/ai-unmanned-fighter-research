@@ -1,0 +1,16 @@
+[
+  {
+    "id": "P11",
+    "url": "https://www.mdpi.com/2226-4310/13/10/927/pdf",
+    "pages": 30,
+    "sha256": "1b26919c9c1e8f3b466a7ac361f096256bf9a02a2dbd13be003c367623e600be",
+    "result": "downloaded"
+  },
+  {
+    "id": "P13",
+    "url": "https://arxiv.org/pdf/2611.28331v1",
+    "pages": 20,
+    "sha256": "63793c23aa7d30c6cd0101bb30316c4a6d611d90367918420caa70dc0174b46f",
+    "result": "downloaded"
+  }
+]

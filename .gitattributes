@@ -1,0 +1,6 @@
+# Preserve archived bytes so file hashes survive Git checkout on every platform.
+* -text whitespace=cr-at-eol
+*.pdf binary
+*.png binary
+# PDF text extractions retain source spacing for traceability.
+UFA_Research/02_extractions/*.txt -whitespace
