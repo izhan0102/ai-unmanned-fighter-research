@@ -26,6 +26,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Validator v2 design gate](UFA_Research/00_admin/validator_v2_design_gate.md)
 - [Versioned checker fixes and coverage regression](UFA_Research/03_notes/part_13_versioned_checker_and_coverage.md)
 - [Compositional coverage recovery](UFA_Research/03_notes/part_14_compositional_coverage_recovery.md)
+- [Explicit field-binding coverage](UFA_Research/03_notes/part_15_explicit_field_bindings.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
@@ -38,6 +39,8 @@ The approved Qwen3-4B-Instruct-2507 Q4_K_M configuration subsequently matches 35
 Targeted probes then expose weaknesses in the original validator: eight false agreements and eight false flags among 23 hand-authored candidates with provisional labels, plus six separately unlabelled boundary candidates. These are 29 candidates across 20 deliberately constructed development cases, not model error rates or unseen performance. The original implementation and prior results are retained unchanged.
 
 A separately versioned recognizer fixes the targeted probe failures at the same observed 12/23 candidate releases, but its narrow grammar recognises only 11/36 original instructions. It withholds 24 of the 4B model's 35 correct responses. I preserve this coverage regression and both v2 development iterations; these results do not establish an overall method improvement or novelty.
+
+Subsequent compositional and explicit-binding extensions recover coverage to 24/36 original inputs, retaining all 13 correct smaller-model responses and 24 of the 35 correct larger-model responses in the saved replay. Twelve original inputs still lie outside the grammar. These are repeated development evaluations, not new model scores or unseen robustness evidence.
 
 ## Evidence and reproduction
 

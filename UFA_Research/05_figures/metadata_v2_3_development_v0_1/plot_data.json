@@ -1,0 +1,20 @@
+[
+  {
+    "version": "v2.1",
+    "covered_original": 11,
+    "correct_4b_withheld": 24,
+    "wrong_4b_released": 0
+  },
+  {
+    "version": "v2.2",
+    "covered_original": 21,
+    "correct_4b_withheld": 14,
+    "wrong_4b_released": 0
+  },
+  {
+    "version": "v2.3",
+    "covered_original": 24,
+    "correct_4b_withheld": 11,
+    "wrong_4b_released": 0
+  }
+]

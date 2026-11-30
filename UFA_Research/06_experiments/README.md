@@ -60,6 +60,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `metadata_recognizer_v2_2.py` extends the frozen v2.1 primitives with clause ordering, a declared record heading and checked omission/equivalence annotations. The v2.2 specification precedes the new versioned 101-candidate replay. `test_metadata_v2_2.py` has nineteen development checks. `evaluate_metadata_v2_2.py` snapshots its parent dependency as well as current modules and refuses overwrite. `report_metadata_v2_2.py` verifies sources and creates the version comparison, remaining-gap CSV, Part 14 and graph without new inference. Original coverage improves to 21/36 while fifteen inputs remain unsupported; results are explicitly development-only.
 
-## Overall interpretation limits
+## Explicit field-binding extension
+
+`metadata_recognizer_v2_3.py` adds checked quantity/site-to-field bindings to the frozen v2.2 grammar. The specification precedes implementation and a separate 101-candidate replay. `test_metadata_v2_3.py` contains 26 development checks. The evaluator preserves both parent modules and refuses overwrite; the report script compares v2.2/v2.3 hashes, coverage, interpretation changes and remaining gaps. All model outputs remain the original saved responses. Original input coverage is 24/36; the remaining twelve are recorded explicitly. No unseen-evaluation or new model-performance claim follows.
+
+## Overall evidence limits
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

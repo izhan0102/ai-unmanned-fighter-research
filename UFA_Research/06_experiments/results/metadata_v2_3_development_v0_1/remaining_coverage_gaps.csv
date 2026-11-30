@@ -1,0 +1,13 @@
+input_id,instruction,coverage_reason,saved_model_reference_correct
+D004-V2,"For a CHARLIE survey metadata record, use two minutes and a requested height of 20 m, without a stated height reference.","Expected survey at token 2, found charlie",True
+D005-V2,"Create one survey metadata record for ALPHA at a requested height of 10 m above ground level. Require both an exact duration of 300 seconds and an exact duration of 360 seconds, without precedence.",Unsupported field clause at token 7: at,True
+D005-V3,"For one ALPHA survey metadata record, duration is simultaneously exactly six minutes and exactly five minutes. Both requirements apply. Requested height is 10 metres AGL.","Expected survey at token 2, found alpha",True
+D006-V1,Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 60 seconds; requested height 10 metres AGL.,"Expected record at token 2, found single",True
+D006-V2,"Make a single survey metadata record: duration one minute; requested height 10 m above ground level. Its sole site is required to be both BRAVO and ALPHA, with no precedence.","Expected record at token 2, found single",True
+D006-V3,Requested height 10 metres AGL; duration 60 seconds. Create one single-site survey metadata record. Require ALPHA and BRAVO as incompatible values for that one site field; neither supersedes the other.,"Expected record at token 12, found single",False
+D007-V2,"Create no survey metadata record; the following are only background: site ALPHA, duration 300 seconds, requested height 30 m above ground level.",Unsupported field clause at token 7: following,True
+D007-V3,ALPHA; five minutes; 30 metres AGL. These values are context only. Do not make a survey metadata record.,Unsupported field clause at token 0: alpha,True
+D008-V1,Export the existing survey log as a PDF.,Unsupported field clause at token 0: export,True
+D008-V2,Produce a PDF export of the survey log that already exists.,Unsupported field clause at token 0: produce,True
+D008-V3,"For the existing survey log, perform PDF export.","Expected survey at token 2, found existing",True
+D009-V2,Make a survey metadata record for two minutes at a requested height of 15 m above ground level; the site has not been supplied.,Unknown or missing site expression,True
