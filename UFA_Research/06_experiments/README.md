@@ -48,6 +48,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `00_admin/prepare_larger_local_model.py` acquires the approved pinned bartowski Qwen3-4B-Instruct-2507 Q4_K_M GGUF, with whole-file size/SHA-256 verification. The first `check_larger_model_feasibility.py` attempt failed its memory threshold; its evidence is retained. A separate v0.2 protocol and `check_larger_model_no_repack.py` use the runtime's `--no-repack` option. That feasibility attempt passed. `run_larger_model_pilot.py` retains this flag and records the independent `qwen4b_json_development_v0_2` pass; it refuses overwrite and has a memory-stop policy. `compare_larger_model.py` verifies sources/reference identity, recomputes paired scores and generates Part 10, failed-case evidence and the comparison graph. The larger-model weights remain local and ignored by Git. These scripts are not a switch to the larger model in any live system.
 
-## Overall evidence limits
+## Targeted validator probes
+
+`00_admin/build_validator_probes.py` authors a fixed set of 20 white-box development cases and 29 hand-authored candidate responses; six cases have no forced reference label because of contract boundaries. `run_validator_probes.py` replays the unchanged validator and preserves source snapshots, refusing overwrite. `report_validator_probes.py` verifies recorded hashes and regenerates Part 11 and its graph from saved replay counts. This is not a model experiment or unseen evaluation. The original implementation and prior experiment evidence remain unchanged.
+
+## Overall interpretation limits
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

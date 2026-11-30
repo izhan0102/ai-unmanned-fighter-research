@@ -1,0 +1,7 @@
+{
+  "cases": 20,
+  "candidate_responses": 29,
+  "status": "Targeted white-box development probes; no model-generated candidates or independent review",
+  "probes_sha256": "bd5947dbbfa97fb207c3bab9e9161d83573a7d4975d6a23503843cb170730779",
+  "generator_sha256": "f3a15b3be1635b4ebef4217b2e8ed77f2622a6590872cce7e6dc1113c1c9a4a7"
+}

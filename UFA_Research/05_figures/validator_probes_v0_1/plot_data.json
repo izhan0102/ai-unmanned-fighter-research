@@ -1,0 +1,20 @@
+[
+  {
+    "group": "Candidate matches provisional reference",
+    "agrees_with_baseline": 4,
+    "flag": 8,
+    "unresolved": 1
+  },
+  {
+    "group": "Candidate differs from provisional reference",
+    "agrees_with_baseline": 8,
+    "flag": 2,
+    "unresolved": 0
+  },
+  {
+    "group": "Boundary candidate, no assigned truth label",
+    "agrees_with_baseline": 4,
+    "flag": 0,
+    "unresolved": 2
+  }
+]

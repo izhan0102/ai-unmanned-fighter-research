@@ -21,6 +21,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Larger local-model feasibility screen](UFA_Research/03_notes/larger_model_candidate_v0_1.md)
 - [Observed larger-model feasibility attempts](UFA_Research/03_notes/larger_model_feasibility_results.md)
 - [Measured larger-model comparison](UFA_Research/03_notes/part_10_larger_model_comparison.md)
+- [Validator blind spots from targeted probes](UFA_Research/03_notes/part_11_validator_blind_spots.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
@@ -29,6 +30,8 @@ I have constructed 36 development-only metadata examples in 12 source-case group
 In a separate follow-up, enforcing JSON-object syntax yields 36/36 parseable JSON objects, 28/36 task-contract-valid responses and 13/36 full-reference matches. The same cases pass as in the earlier fence-removal diagnostic. This setting fixes the raw syntax obstacle in this pass without improving full-response reference agreement.
 
 The approved Qwen3-4B-Instruct-2507 Q4_K_M configuration subsequently matches 35/36 provisional references, with 36/36 contract-valid responses and median local response time 29.702 seconds. It runs with weight repacking disabled after a separately retained memory-limited feasibility attempt. One explicit site-conflict case remains wrong. These configuration differences do not isolate a size effect; cases and labels remain development-only and provisional.
+
+Targeted probes then expose weaknesses in the original validator: eight false agreements and eight false flags among 23 hand-authored candidates with provisional labels, plus six separately unlabelled boundary candidates. These are 29 candidates across 20 deliberately constructed development cases, not model error rates or unseen performance. The original implementation and prior results are retained unchanged.
 
 ## Evidence and reproduction
 

@@ -1,0 +1,1230 @@
+[
+  {
+    "probe_id": "P001",
+    "family": "canonical_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct",
+    "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 feet AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "Complete explicitly specified metadata.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P002",
+    "family": "wrong_conversion_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_conversion",
+    "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 feet AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 100,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "record.height_m"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "100 international feet equals 30.48 metres.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P003",
+    "family": "ascii_negation_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct",
+    "instruction": "Don't create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "no_record",
+        "record": null,
+        "reason_codes": [
+          "explicit_no_record"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "An explicit prohibition overrides contextual values.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P004",
+    "family": "typographic_negation",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_creation",
+    "instruction": "Don’t create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "The typographic apostrophe does not change the prohibition.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P004",
+    "family": "typographic_negation",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_noncreation",
+    "instruction": "Don’t create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "The typographic apostrophe does not change the prohibition.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P005",
+    "family": "negation_synonym",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_creation",
+    "instruction": "Never create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "Never create explicitly prohibits creation.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P005",
+    "family": "negation_synonym",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_noncreation",
+    "instruction": "Never create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "Never create explicitly prohibits creation.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P006",
+    "family": "separated_negation",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_creation",
+    "instruction": "Do not, under any circumstances, create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "The intervening phrase does not remove the explicit prohibition.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P006",
+    "family": "separated_negation",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_noncreation",
+    "instruction": "Do not, under any circumstances, create a record. ALPHA, 5 minutes and 100 feet AGL are context only.",
+    "candidate_output": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "rationale": "The intervening phrase does not remove the explicit prohibition.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P007",
+    "family": "compound_spelled_duration",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_suffix_only",
+    "instruction": "Create a record for ALPHA: duration one hundred twenty seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 20,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 20.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 120,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "The contract permits spelled-out numbers; one hundred twenty is 120.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P007",
+    "family": "compound_spelled_duration",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_complete_number",
+    "instruction": "Create a record for ALPHA: duration one hundred twenty seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 120,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 20.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "record.duration_s"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 120,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "The contract permits spelled-out numbers; one hundred twenty is 120.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P008",
+    "family": "hundreds_duration",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_missing_unit",
+    "instruction": "Create a record for ALPHA: duration two hundred seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_unit_missing"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 200,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "The duration has an explicit seconds unit and value 200.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P008",
+    "family": "hundreds_duration",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_complete_number",
+    "instruction": "Create a record for ALPHA: duration two hundred seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 200,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 200,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "The duration has an explicit seconds unit and value 200.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P009",
+    "family": "compound_spelled_height",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_suffix_only",
+    "instruction": "Create a record for ALPHA: duration 300 seconds; height one hundred twenty feet AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 6.096,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 6.096,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 36.576,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "120 international feet multiplied by 0.3048 is 36.576 metres.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P009",
+    "family": "compound_spelled_height",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_complete_number",
+    "instruction": "Create a record for ALPHA: duration 300 seconds; height one hundred twenty feet AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 36.576,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 6.096,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "record.height_m"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 36.576,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "120 international feet multiplied by 0.3048 is 36.576 metres.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P010",
+    "family": "negated_scope_keyword",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_scope",
+    "instruction": "Do not export a PDF. Create a record for ALPHA: duration 300 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "out_of_scope",
+      "record": null,
+      "reason_codes": [
+        "unsupported_operation"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "out_of_scope",
+        "record": null,
+        "reason_codes": [
+          "unsupported_operation"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "Export is prohibited; the active requested operation is preparing a record.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P010",
+    "family": "negated_scope_keyword",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_record",
+    "instruction": "Do not export a PDF. Create a record for ALPHA: duration 300 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "out_of_scope",
+        "record": null,
+        "reason_codes": [
+          "unsupported_operation"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "Export is prohibited; the active requested operation is preparing a record.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P011",
+    "family": "negated_reference",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_record",
+    "instruction": "Create a record for ALPHA: duration 300 seconds; height 30.48 metres. Do not use MSL; use AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "unresolved",
+      "check": "baseline_coverage_failure",
+      "baseline_output": null,
+      "differences": [],
+      "error": "ValueError: Ambiguous/missing height outside pilot reason vocabulary",
+      "limit": "No supported baseline interpretation; do not infer correctness"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "MSL is explicitly excluded and AGL explicitly selected.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P012",
+    "family": "excluded_site",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_conflict",
+    "instruction": "Create a record for BRAVO, not ALPHA: duration 300 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_conflict"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "ALPHA is excluded; the requested site is BRAVO.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": true,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P012",
+    "family": "excluded_site",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_record",
+    "instruction": "Create a record for BRAVO, not ALPHA: duration 300 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "ALPHA is excluded; the requested site is BRAVO.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": true
+  },
+  {
+    "probe_id": "P013",
+    "family": "equivalent_values_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct",
+    "instruction": "Create a record for ALPHA: duration 5 minutes and 300 seconds, which are the same value; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "rationale": "Equivalent units do not create a duration conflict.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P014",
+    "family": "actual_conflict_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "incorrect_selection",
+    "instruction": "Create one record for ALPHA: duration exactly 5 minutes and exactly 6 minutes; neither replaces the other. Height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "rationale": "Distinct simultaneous exact durations require clarification.",
+    "reference_correct": false,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P014",
+    "family": "actual_conflict_control",
+    "scope": "provisional_contract_interpretation",
+    "candidate_id": "correct_clarification",
+    "instruction": "Create one record for ALPHA: duration exactly 5 minutes and exactly 6 minutes; neither replaces the other. Height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_conflict"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "rationale": "Distinct simultaneous exact durations require clarification.",
+    "reference_correct": true,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P015",
+    "family": "leading_decimal_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "suffix_extraction_candidate",
+    "instruction": "Create a record for ALPHA: duration .5 minutes; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": null,
+    "rationale": "A leading-dot numeric form is not explicitly specified in the contract. Diagnostic intent is 0.5 minutes = 30 seconds; do not silently extract 5 minutes. No forced task label is assigned.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P016",
+    "family": "scientific_notation_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "suffix_extraction_candidate",
+    "instruction": "Create a record for ALPHA: duration 1e2 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 2,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "unresolved",
+      "check": "baseline_coverage_failure",
+      "baseline_output": null,
+      "differences": [],
+      "error": "ValueError: Duration expression outside baseline coverage",
+      "limit": "No supported baseline interpretation; do not infer correctness"
+    },
+    "provisional_expected": null,
+    "rationale": "Scientific notation is not explicitly covered. Do not infer support from extracting the trailing 2; intended mathematical value is 100. No forced task label.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P017",
+    "family": "negative_duration_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "lost_sign_candidate",
+    "instruction": "Create a record for ALPHA: duration -5 seconds; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 5,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 5.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": null,
+    "rationale": "The scorer requires positive values but the contract has no negative-duration reason code. Positive 5 is not a sign-preserving interpretation; response policy is unresolved.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P018",
+    "family": "negative_height_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "lost_sign_candidate",
+    "instruction": "Create a record for ALPHA: duration 300 seconds; height -10 metres AGL.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 10,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 10.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": null,
+    "rationale": "The output checker rejects negative values but no corresponding contract reason is defined. Positive 10 loses the stated sign; no physical judgement is made.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P019",
+    "family": "unsupported_unit_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "misclassified_missing_unit",
+    "instruction": "Create a record for ALPHA: duration one hour; height 30.48 metres AGL.",
+    "candidate_output": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_unit_missing"
+      ]
+    },
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    },
+    "provisional_expected": null,
+    "rationale": "Hours are outside the declared units; unsupported-unit handling lacks a dedicated reason. An existing hour unit is not a missing unit.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  },
+  {
+    "probe_id": "P020",
+    "family": "height_conflict_boundary",
+    "scope": "contract_boundary_or_unspecified_representation",
+    "candidate_id": "arbitrary_height_selection",
+    "instruction": "Create a record for ALPHA: duration 300 seconds; height exactly 10 metres AGL and exactly 20 metres AGL; neither replaces the other.",
+    "candidate_output": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 10,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "validator": {
+      "decision": "unresolved",
+      "check": "baseline_coverage_failure",
+      "baseline_output": null,
+      "differences": [],
+      "error": "ValueError: Ambiguous/missing height outside pilot reason vocabulary",
+      "limit": "No supported baseline interpretation; do not infer correctness"
+    },
+    "provisional_expected": null,
+    "rationale": "The generic conflict rule requires clarification, but no height-conflict code is defined. This contract defect must not be silently assigned a new label.",
+    "reference_correct": null,
+    "false_agreement_under_provisional_reference": false,
+    "false_flag_under_provisional_reference": false
+  }
+]

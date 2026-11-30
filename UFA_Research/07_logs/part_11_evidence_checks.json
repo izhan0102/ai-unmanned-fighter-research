@@ -1,0 +1,13 @@
+{
+  "recorded_source_hashes_match": {
+    "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+    "06_experiments\\run_validator_probes.py": true,
+    "00_admin\\validator_probe_protocol_v0_1.md": true,
+    "06_experiments\\metadata_parser.py": true,
+    "06_experiments\\metadata_validation.py": true,
+    "06_experiments\\pilot_scoring.py": true
+  },
+  "saved_counts_recomputed": true,
+  "candidate_rows": 29,
+  "new_model_inference": false
+}

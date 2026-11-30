@@ -1,0 +1,44 @@
+{
+  "scope": "Targeted development diagnostic; authored candidates; not model error rates or unseen evaluation",
+  "source_cases": 20,
+  "candidate_responses": 29,
+  "labelled_source_cases": 14,
+  "boundary_source_cases": 6,
+  "labelled_candidates": 23,
+  "boundary_candidates": 6,
+  "all_decisions": {
+    "agrees_with_baseline": 16,
+    "flag": 10,
+    "unresolved": 3
+  },
+  "labelled_correct_candidates": 13,
+  "labelled_incorrect_candidates": 10,
+  "false_agreements": 8,
+  "false_flags": 8,
+  "labelled_unresolved": 1,
+  "boundary_decisions": {
+    "agrees_with_baseline": 4,
+    "unresolved": 2
+  },
+  "runtime_errors": 0,
+  "false_agreement_probe_ids": [
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P012"
+  ],
+  "false_flag_probe_ids": [
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P012"
+  ]
+}
