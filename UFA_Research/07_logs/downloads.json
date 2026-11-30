@@ -1,0 +1,23 @@
+[
+  {
+    "id": "P01",
+    "url": "https://arxiv.org/pdf/1702.01135",
+    "result": "downloaded",
+    "pages": 31,
+    "sha256": "27e596f4fc5f433369d959a2eac39a5212daaa0d9ef20ee3925620f645bcfe6d"
+  },
+  {
+    "id": "P02",
+    "url": "https://arxiv.org/pdf/1912.07084",
+    "result": "downloaded",
+    "pages": 10,
+    "sha256": "073543b2ec208f0c6c5a993168621e33256112b1bf3a923ed90b5b361da325fa"
+  },
+  {
+    "id": "P03",
+    "url": "https://ntrs.nasa.gov/api/citations/20240007986/downloads/DASC_submit_slagel_v01.pdf",
+    "result": "downloaded",
+    "pages": 9,
+    "sha256": "0f393969de4473d7a75375bddcf26100937eca601a9d93dab5ed75f070b0fa6d"
+  }
+]

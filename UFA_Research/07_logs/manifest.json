@@ -1,0 +1,100 @@
+{
+  "research_date": "2026-11-30",
+  "files": [
+    {
+      "path": "00_admin\\download_papers.py",
+      "bytes": 1112,
+      "sha256": "8b70fc78fbac49e15d63e50a61d1faeb37acceece662521b4207b92d810deaa5"
+    },
+    {
+      "path": "00_admin\\research_protocol.md",
+      "bytes": 2273,
+      "sha256": "e50b9dbf9223f7a4f67e085f7ad0c7363cb17ac1e6cb74e696591fb0a18a0329"
+    },
+    {
+      "path": "01_sources\\original\\Unmanned-Fighter-Aircraft-(UFA)-Sagar-25-.pdf",
+      "bytes": 289463,
+      "sha256": "74f266c1557ad9c326938d61422b72d2444b5af16d48716a784e04a00e56807b"
+    },
+    {
+      "path": "01_sources\\papers\\P01.pdf",
+      "bytes": 614409,
+      "sha256": "27e596f4fc5f433369d959a2eac39a5212daaa0d9ef20ee3925620f645bcfe6d"
+    },
+    {
+      "path": "01_sources\\papers\\P02.pdf",
+      "bytes": 694388,
+      "sha256": "073543b2ec208f0c6c5a993168621e33256112b1bf3a923ed90b5b361da325fa"
+    },
+    {
+      "path": "01_sources\\papers\\P03.pdf",
+      "bytes": 408848,
+      "sha256": "0f393969de4473d7a75375bddcf26100937eca601a9d93dab5ed75f070b0fa6d"
+    },
+    {
+      "path": "02_extractions\\P01.txt",
+      "bytes": 84333,
+      "sha256": "5c96ee1965c8227edbe669a621a55dc9265e835e56a7dd5f419fc234efd020ad"
+    },
+    {
+      "path": "02_extractions\\P02.txt",
+      "bytes": 48370,
+      "sha256": "79fe3faa4e2f68e4a9def8999b75abbecc9a6ba2b85812208b6d9e841ffcc18d"
+    },
+    {
+      "path": "02_extractions\\P03.txt",
+      "bytes": 41657,
+      "sha256": "0365524e829b4e7ebc424125202ead1b71387987a20c25ea58c3e1b5a5bdb012"
+    },
+    {
+      "path": "02_extractions\\page_1.png",
+      "bytes": 231650,
+      "sha256": "465a72b7d5784951311314ab4e600d8b211eb4e8381e4941490ce615279e8250"
+    },
+    {
+      "path": "02_extractions\\page_2.png",
+      "bytes": 253006,
+      "sha256": "8aa6703dc25ffbfd10686182758c46899682428bc923e721b728e4acf96efccd"
+    },
+    {
+      "path": "02_extractions\\page_3.png",
+      "bytes": 130464,
+      "sha256": "7551dd8d339d5285cd98f7b69121b2954af7e2eff601af4a005326c83be0b49e"
+    },
+    {
+      "path": "02_extractions\\user_document.txt",
+      "bytes": 14632,
+      "sha256": "686a5f10eab96dfc7945bc6fe7b95e7c1024be5c81575651d986bebae0f6c884"
+    },
+    {
+      "path": "03_notes\\limitations_and_topics.md",
+      "bytes": 7287,
+      "sha256": "09513d47f7054c1a83b90d750ab7f73cbbbe2fd3bc2f4bc0ebc61c8ce7d79302"
+    },
+    {
+      "path": "03_notes\\part_01_evidence_map.md",
+      "bytes": 9494,
+      "sha256": "4e1f8a27ad97380a160ee784ffd81abebd2e4d5b324826d94f21310c736ed7ce"
+    },
+    {
+      "path": "04_data\\source_register.csv",
+      "bytes": 4597,
+      "sha256": "2b87480c7dac12144b92c57cdf506f9adb4eb4fe4f4db32e992e7a90c29f26ca"
+    },
+    {
+      "path": "07_logs\\downloads.json",
+      "bytes": 672,
+      "sha256": "0caa8585f5911a5fe7daa85db3580e0ec69316e7b1f8accd50076eed59896047"
+    },
+    {
+      "path": "07_logs\\work_log.md",
+      "bytes": 2442,
+      "sha256": "bd26afd9871ed36c6d023836713b75ad8aa646fd5e60ceb0219bbb88d89ebae2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1906,
+      "sha256": "4b18086e6b9b7f5a7f15429aff7da02c3694592d10fc8c578930837cad276c2a"
+    }
+  ]
+}

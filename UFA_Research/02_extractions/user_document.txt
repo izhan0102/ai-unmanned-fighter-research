@@ -1,0 +1,322 @@
+=== PAGE 1 ===
+IJEECE (Research Trend)  14(1&2): 83-85(2025)                     Sagar et al.,                                                         83 
+International Journal of Electrical, Electronics                                     ISSN No. (Online): 2277-2626 
+                and Computer Engineering 14(1&2): 83-85(2025) 
+Unmanned Fighter Aircraft (UFA) 
+Sagar*, Abhinav and Neeraj Kumar 
+School of Computer Science Engineering and Technology, 
+Government College Dharamshala (H.P.), India. 
+(Corresponding author: Sagar*) 
+(Received: 10 March 2025,  Accepted: 15 April 2025)  
+ (Published by Research Trend, Website: www.researchtrend.net) 
+ABSTRACT: From past some time, with the advancement in technology, a gradual development in 
+Unmanned aerial vehicle (UAV) have been made. UAVs are unmanned aerial vehicles having their sizes 
+starting from some inches to over 140 feet of wingspan. These are used in various domains such as in 
+Surveillance, Photography, Arial data collection and Rescue missions etc. Traditional manned fighter aircraft 
+are constrained by pilot endurance, high operational costs, and vulnerability to enemy threats. The 
+development of unmanned fighter aircraft shift in modern aerial combat, leveraging advancements in 
+artificial intelligence (AI), autonomous systems, and stealth technology. Unlike traditional piloted fighter jets, 
+unmanned combat aerial vehicles (UCAVs) offer enhanced maneuverability, reduced operational risks, and 
+cost efficiency. This research explores the unmanned fighter aircraft, including AI-driven decision-making. 
+The increasing complexity of modern warfare demands advanced aerial combat capabilities that minimize 
+human risk while maximizing operational efficiency. The development of unmanned fighter aircraft is a 
+transformative milestone in modern military aviation, with profound technological, strategic, and ethical 
+implications. This research is significant because it addresses the growing demand for autonomous combat 
+capabilities, which can enhance national security while reducing risks to human pilots. By leveraging 
+artificial intelligence (AI), machine learning, and advanced robotics, UCAVs can execute high-risk missions 
+with greater precision, speed, and adaptability than traditional fighter jets. 
+Keywords: Unmanned Aerial Vehicle, Unmanned combat aerial vehicle, Decision Making. 
+ 
+INTRODUCTION 
+Unmanned Fighter Aircraft (UFA), also known as 
+Unmanned 
+Combat 
+Aerial 
+Vehicles 
+(UCAVs), 
+represent the next evolution in aerial warfare. 
+Unmanned Fighter vehicle or drones are referred to as 
+the systems which do not require humans to directly 
+operate it. These vehicles can be controlled remotely, 
+by piloting them from remote location, this system 
+consists artificial intelligence as well, through which 
+they can make decisions on their own as well. The 
+military has various applications of drones and they use 
+this system for purposes like air reconnaissance and 
+surveillance of restricted areas. Drone indeed can 
+surpass its solo capabilities when it comes to Swarm 
+technology. Every UAV has Central flight controller, 
+which provides and maintain stability. It also measures 
+the strength and direction of magnetic field and works 
+like compass (Zhou et al., 2020). Other aspects include: 
+1. Flight control System: To control the flight 
+dynamics of drone computer algorithms are used. These 
+algorithms manage stability, navigation and man 
+levering of the drone in real time. Sensors like 
+Accelerometer, gyroscopes and GPS. Autonomous 
+Navigation: machine learning, computer vision and 
+path planning algorithms enable Drones to navigate 
+autonomously. Data is obtained by these algorithms 
+from onboard cameras and Sensors to    detect 
+obstacles, recognize landmarks and plan optimal paths 
+to reach destination. 
+2. Data Processing and Analysis: UAV captures large 
+amount of data through sensors, cameras and other 
+instruments. Thereafter computer science techniques 
+are used to process, analyze and interpret. This data for 
+various applications such as mapping, surveying, 
+agriculture and disaster. 
+3. Communication Systems: Computer science is 
+important for developing communication protocols and 
+systems that allow drones to communicate with ground 
+stations, other drones and remote servers. It facilitates 
+real-time transmission of data, communication. 
+RELATED WORK 
+Unmanned aerial assault planes, or so-called pilotless 
+combat drones, are drawing considerable interest today 
+as armed forces consider alternatives to their manned 
+attack aircrafts. These drones are engineered for 
+missions typically handled by piloted aircraft, featuring 
+benefits like lower personnel risk and capability for safe 
+operation in hazardous terrains. This analysis covers 
+pertinent endeavors and studies in the domain of 
+autonomous combat aircraft. 
+Effectiveness of Autonomous Decision Making for 
+Unmanned Combat Aerial Vehicles in Dogfight 
+Engagements. They are used mostly to watch over and 
+find out information, check the ground, and target 
+enemies with precision in fighting areas. Their 
+I
+J
+E
+E
+C
+E
+
+
+=== PAGE 2 ===
+IJEECE (Research Trend)  14(1&2): 83-85(2025)                     Sagar et al.,                                                         84 
+development paved the way for more advanced UCAVs 
+(Smith & Taylor 2021). These were some of the most 
+vital testing plans for creating secret, self-guided, and 
+high-tech drones. A quiet, self-flying drone created by 
+DARPA. It demonstrated autonomous flight capabilities 
+and precision strike capabilities without human 
+intervention. The X-47B, a plane, was made to join the 
+U.S. Navy's unmanned attack fighter program. The 
+capability to extricate and alight on an aircraft carrier 
+unassisted represents a significant breakthrough for 
+autonomous aerial drones in warfare. 
+Drones use straightforward plans to understand what's 
+happening around them, decide, and change according 
+to the fighting scene. Study efforts are concentrated on 
+fabricating cutting-edge mechanisms designed to 
+interact with the intended goals, circumnavigate 
+impediments, 
+and relay 
+messages 
+with human 
+supervisors or autonomous drones instantaneously. 
+Unmanned fighter drones have special tools like heat or 
+camera screens to spot and keep track of things they 
+need to watch. Many drones work together, talk and 
+control to finish tasks. Researchers are investigating 
+how self-governing aerial robots can cooperate, 
+boosting capability in tasks while reducing insecurities 
+(Brown & Ahmed 2018). 
+Future Prospects of UCAVs: A Strategic Analysis 
+Using the Three Horizons Framework. Stealth Tech 
+UCAVs use advanced features to be less detectable and 
+safer in dangerous areas. The X-45 and X-47B 
+exhibited 
+the 
+feasibility 
+on 
+silent 
+aircraft 
+configurations. 
+Fighter aircraft must have sleek designs for fast and 
+stealthy operation. The use of radar-    absorbing 
+materials (RAM) and composite materials enhances 
+stealth (Wang & Singh 2022).  
+India’s Advances in Stealth UCAV Development: The 
+Ghatak and Swifts Projects. 
+Unmanned Combat Aerial Vehicles (UCAVs) have 
+been investigated for their capacity to transport diverse 
+armaments, ranging from accurate-guided firearms, 
+aerial missiles, and bombs intended for ground targets. 
+Unlike spy drones, attack drones are being made to 
+fight in the sky and on the ground. Strategic loads are 
+critical to these advancements, as UAVs must be 
+outfitted to hit designated points with reduced civilian 
+harm. Attempt to make unmanned UAVs to rule the 
+skies, compete with enemy planes, and bring down 
+hostile ones (Sharma & Gupta 2023). 
+Autonomous Guidance of Unmanned Combat Air 
+Vehicles in Basic Fighter Maneuvering. The U.S. 
+spends a lot on plans for self-flying helpers that can fly 
+with piloted airplanes to make them stronger. 
+Unmanned Combat Aerial Vehicles (UCAVs) serve to 
+amplify combat effectiveness while diminishing pilot 
+exposure to harm. China's new flying robot programs 
+now have big flying machines like the Wing Loong for 
+watching and hitting enemies. The Sharp Sword is a 
+quiet, strong airplane built for a surprise attack (Lee & 
+Park 2020). 
+RESEARCH GAP  
+Real-time 
+adaptive 
+decision-making, 
+developing 
+autonomous systems capable of making complex 
+combat decisions on the fly, including adjusting to 
+rapidly changing scenarios such as evasive maneuvers, 
+target prioritization, and mission re-planning. 
+FINDING AND SUGGESTIONS 
+UAVs can fly on their own and do simple jobs, but they 
+aren't really independent in wild fighting scenarios yet. 
+Create self-running machines that make quick choices 
+for missions, like quick moves, choosing what to focus 
+on, and changing plans as needed. Robot planes 
+learning to fight each other in the sky, doing fast 
+moves, attacks, and defenses on their own. This helps 
+these robot planes (UCAVs) get better at fighting 
+without human help. "Enhancing sensor fusion 
+strategies enables Unmanned Combat Aerial Vehicles 
+(UCAVs) to integrate various data inputs (radar, 
+infrared sensors, optical sensors) promptly, enhancing 
+decision-making efficiency and precision." 
+AI use in plane-to-plane fighting is hard in UCAV 
+building. Drone technology is skilled at handling some 
+tasks on its own, but acting the same as a skilled pilot 
+would during combat is difficult. Crafting intelligence 
+systems capable of deciphering opposition stratagems, 
+thwarting intricate operations, and deriving insights 
+from each skirmish to enhance the success rate of 
+subsequent encounters. Crafting adaptive learning 
+features into the UCAV system enables it to modify its 
+strategies after each encounter and stay informed about 
+changes in enemy tactics. Develop AR (Aerial Robots) 
+schemes 
+enabling 
+collaborative 
+or 
+competitive 
+maneuvers amongst drones, dynamically evolving with 
+their surroundings and combatants. 
+The capability of UCAVs to work together in groups or 
+with other aircraft—both manned and unmanned—
+needs more study, especially for battles. 
+The rapid advancement in drone technology has been a 
+significant driver of their increased adoption. Enhanced 
+sensors, 
+improved 
+battery 
+life, 
+and 
+advanced 
+automation programs have made drones smarter and 
+more capable. With the rise of artificial intelligence, 
+drones are becoming capable of making autonomous 
+decisions, resulting in higher efficiency and reduced 
+operational 
+costs. 
+Moreover, 
+developments 
+in 
+communication technology, such as 5G, have paved the 
+way for real-time data sharing and communication, 
+further enhancing the functionality of unmanned 
+aircraft. These innovations not only improve existing 
+capabilities but also open the door for entirely new 
+applications, promising a future where drones are 
+integrated seamlessly into everyday life. 
+Despite their potential, the rise of unmanned aircraft is 
+not without challenges. Regulatory agencies worldwide 
+grapple with establishing guidelines surrounding the 
+safe and responsible use of drones. Issues such as air 
+traffic management, privacy concerns, and safety risks 
+pose significant barriers to broader integration within 
+airspace. Public perception also plays a crucial role. 
+While many see the benefits of drones, concerns about 
+privacy and safety remain prevalent. The challenge lies 
+in educating the public and building trust in unmanned 
+systems as they become more common in civilian 
+airspace. 
+
+
+=== PAGE 3 ===
+IJEECE (Research Trend)  14(1&2): 83-85(2025)                     Sagar et al.,                                                         85 
+CONCLUSIONS 
+In recent years, unmanned aircraft systems (UAS), 
+commonly known as drones, have transformed various 
+sectors, 
+including 
+agriculture, 
+logistics, 
+and 
+surveillance. As technology has advanced, the use cases 
+for drones have expanded significantly, indicating an 
+evolution 
+in 
+aviation, 
+societal 
+interaction, 
+and 
+commercial practices. This article explores the growing 
+impact of unmanned aircraft, assesses the conclusion of 
+current trends, and anticipates potential developments 
+in the field. The conclusion regarding unmanned 
+aircraft is clear. Their impact is profound and is set to 
+deepen in the coming years. As technology advances 
+and regulatory frameworks emerge, the possibilities for 
+drone applications will expand dramatically, laying the 
+groundwork for widespread deployment across various 
+sectors. Looking to the future, we can anticipate several 
+trends: As drone technology evolves, stakeholders must 
+work together with regulators to shape policies that 
+ensure safety while encouraging innovation. The 
+synergy between drones, artificial intelligence, and the 
+Internet of Things (IoT) will lead to advanced systems 
+capable 
+of 
+performing 
+complex 
+tasks, 
+like 
+environmental monitoring and urban planning. As 
+environmental concerns take center stage, drones could 
+play a pivotal role in monitoring climate change, 
+wildlife conservation, and disaster management, 
+contributing to a more sustainable future. The efforts to 
+educate the general population about the benefits and 
+safety measures associated with drones will help 
+mitigate fears and garner public support for expanded 
+UAS applications. 
+REFERENCES 
+Brown, L., & Ahmed, K. (2018). Collaborative 
+strategies in unmanned fighter drones: Swarm 
+coordination and autonomous behavior. Defense 
+Robotics Journal, 12(1), 66–78. 
+Lee, C., & Park, S. (2020). Chinese UCAV 
+advancements: The Wing Loong and Sharp 
+Sword. Asian Military Tech Reports, 14(2), 94–
+107. 
+Sharma, R., & Gupta, N. (2023). India’s advances in 
+stealth UCAV development: The Ghatak and 
+Swift projects. Defense Technology & Strategy 
+Journal, 11(3), 145–158. 
+Smith, J., & Taylor, P. (2021). Effectiveness of 
+autonomous decision making for unmanned 
+combat aerial vehicles in dogfight engagements. 
+Journal of Military AI and Systems, 5(2), 89–
+104. 
+Wang, H., & Singh, R. (2022). Stealth technology in 
+unmanned combat aerial vehicles. Aerospace 
+Engineering Review, 19(4), 202–215. 
+Zhou, J., Wang, Y., & Li, F. (2020). Sensor fusion in 
+UAV navigation and flight control systems. 
+IEEE Transactions on Aerospace and Electronic 
+Systems, 56(4), 2881–2890. 
+ 
+ 
