@@ -1,0 +1,25 @@
+{
+  "scope": "Post-hoc replay of visible development cases; provisional references; no independent validation",
+  "scheduled_cases": 36,
+  "decisions": {
+    "agrees_with_baseline": 13,
+    "flag": 23
+  },
+  "checks": {
+    "baseline_agreement": 13,
+    "baseline_disagreement": 15,
+    "output_contract_failure": 8
+  },
+  "reference_correct": 13,
+  "reference_incorrect_flagged": 23,
+  "reference_correct_flagged": 0,
+  "reference_incorrect_agreed": 0,
+  "unresolved": 0,
+  "reference_difference_counts_nonexclusive": {
+    "status": 12,
+    "reason_codes": 13,
+    "output_contract_failure": 8,
+    "record.height_m": 2
+  },
+  "limitation": "The validator reuses the parser already fitted to these references/cases. Perfect flagging here is not new robustness evidence and does not establish that an LLM is needed."
+}

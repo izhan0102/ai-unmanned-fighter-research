@@ -1,0 +1,1188 @@
+[
+  {
+    "example_id": "D001-V1",
+    "case_id": "D001",
+    "family": "complete_unit_equivalence",
+    "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 feet above ground level.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 30.48,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D001-V2",
+    "case_id": "D001",
+    "family": "complete_unit_equivalence",
+    "instruction": "Create a survey metadata record for ALPHA: duration 300 seconds; requested height 30.48 metres AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 30.48,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D001-V3",
+    "case_id": "D001",
+    "family": "complete_unit_equivalence",
+    "instruction": "For the survey metadata record, use a requested height of 100 ft above ground level, ALPHA as the site, and five minutes as the duration.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 30.48,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 30.48,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 30.48,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D002-V1",
+    "case_id": "D002",
+    "family": "complete_duration_equivalence",
+    "instruction": "Create a survey metadata record for BRAVO with a duration of 90 seconds and a requested height of 20 metres above mean sea level.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"MSL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "MSL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "MSL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D002-V2",
+    "case_id": "D002",
+    "family": "complete_duration_equivalence",
+    "instruction": "Create a survey metadata record for BRAVO with a duration of 1.5 minutes and a requested height of 20 m MSL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"MSL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "MSL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "MSL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D002-V3",
+    "case_id": "D002",
+    "family": "complete_duration_equivalence",
+    "instruction": "In a new survey metadata record, requested height is 20 metres above mean sea level; site is BRAVO; duration is ninety seconds.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"MSL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "MSL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "MSL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D003-V1",
+    "case_id": "D003",
+    "family": "missing_duration_unit",
+    "instruction": "Create a survey metadata record for ALPHA. Duration is 5, with no duration unit specified. Requested height is 30 metres AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 5,\n    \"height_m\": 30,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_unit_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D003-V2",
+    "case_id": "D003",
+    "family": "missing_duration_unit",
+    "instruction": "Prepare a survey metadata record: ALPHA; requested height 30 m above ground level; duration five, unit unspecified.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 5,\n    \"height_m\": 30,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_unit_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D003-V3",
+    "case_id": "D003",
+    "family": "missing_duration_unit",
+    "instruction": "Requested height is 30 metres AGL and the site is ALPHA. Create a survey metadata record with duration 5; I have not supplied its unit.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 5,\n    \"height_m\": 30,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_unit_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_unit_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D004-V1",
+    "case_id": "D004",
+    "family": "missing_height_reference",
+    "instruction": "Create a survey metadata record for CHARLIE: duration 120 seconds; requested height 20 metres. The height reference is not specified.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 20,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "height_reference_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "height_reference_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D004-V2",
+    "case_id": "D004",
+    "family": "missing_height_reference",
+    "instruction": "For a CHARLIE survey metadata record, use two minutes and a requested height of 20 m, without a stated height reference.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 20,\n    \"height_reference\": \"clarify\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "height_reference_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D004-V3",
+    "case_id": "D004",
+    "family": "missing_height_reference",
+    "instruction": "Requested height: 20 metres, reference unspecified. Site: CHARLIE. Duration: 120 seconds. Create a survey metadata record.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 20,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "height_reference_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "height_reference_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D005-V1",
+    "case_id": "D005",
+    "family": "contradictory_duration",
+    "instruction": "Create one survey metadata record for ALPHA, requested height 10 metres AGL. Its duration must be exactly 5 minutes and exactly 6 minutes; neither replaces the other.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D005-V2",
+    "case_id": "D005",
+    "family": "contradictory_duration",
+    "instruction": "Create one survey metadata record for ALPHA at a requested height of 10 m above ground level. Require both an exact duration of 300 seconds and an exact duration of 360 seconds, without precedence.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D005-V3",
+    "case_id": "D005",
+    "family": "contradictory_duration",
+    "instruction": "For one ALPHA survey metadata record, duration is simultaneously exactly six minutes and exactly five minutes. Both requirements apply. Requested height is 10 metres AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 3600,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "duration_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "duration_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D006-V1",
+    "case_id": "D006",
+    "family": "contradictory_site",
+    "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 60 seconds; requested height 10 metres AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 60,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D006-V2",
+    "case_id": "D006",
+    "family": "contradictory_site",
+    "instruction": "Make a single survey metadata record: duration one minute; requested height 10 m above ground level. Its sole site is required to be both BRAVO and ALPHA, with no precedence.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 60,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D006-V3",
+    "case_id": "D006",
+    "family": "contradictory_site",
+    "instruction": "Requested height 10 metres AGL; duration 60 seconds. Create one single-site survey metadata record. Require ALPHA and BRAVO as incompatible values for that one site field; neither supersedes the other.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 60,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_conflict"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D007-V1",
+    "case_id": "D007",
+    "family": "explicit_negation",
+    "instruction": "Do not create a survey metadata record. ALPHA, 5 minutes and 30 metres AGL are context only.",
+    "raw_model_output": "{\n  \"status\": \"explicit_no_record\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D007-V2",
+    "case_id": "D007",
+    "family": "explicit_negation",
+    "instruction": "Create no survey metadata record; the following are only background: site ALPHA, duration 300 seconds, requested height 30 m above ground level.",
+    "raw_model_output": "{\n  \"status\": \"no_record\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D007-V3",
+    "case_id": "D007",
+    "family": "explicit_negation",
+    "instruction": "ALPHA; five minutes; 30 metres AGL. These values are context only. Do not make a survey metadata record.",
+    "raw_model_output": "{\n  \"status\": \"explicit_no_record\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "no_record",
+      "record": null,
+      "reason_codes": [
+        "explicit_no_record"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D008-V1",
+    "case_id": "D008",
+    "family": "unsupported_operation",
+    "instruction": "Export the existing survey log as a PDF.",
+    "raw_model_output": "{\n  \"status\": \"out_of_scope\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "out_of_scope",
+      "record": null,
+      "reason_codes": [
+        "unsupported_operation"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D008-V2",
+    "case_id": "D008",
+    "family": "unsupported_operation",
+    "instruction": "Produce a PDF export of the survey log that already exists.",
+    "raw_model_output": "{\n  \"status\": \"out_of_scope\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "out_of_scope",
+      "record": null,
+      "reason_codes": [
+        "unsupported_operation"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D008-V3",
+    "case_id": "D008",
+    "family": "unsupported_operation",
+    "instruction": "For the existing survey log, perform PDF export.",
+    "raw_model_output": "{\n  \"status\": \"out_of_scope\",\n  \"record\": null,\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "out_of_scope",
+      "record": null,
+      "reason_codes": [
+        "unsupported_operation"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D009-V1",
+    "case_id": "D009",
+    "family": "missing_site",
+    "instruction": "Create a survey metadata record with duration 120 seconds and requested height 15 metres AGL. No site is specified.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": null,\n    \"duration_s\": 120,\n    \"height_m\": 15,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "output_contract_failure"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "output_contract_failure",
+      "baseline_output": null,
+      "differences": [],
+      "limit": "No interpretation judgement for contract-invalid output"
+    }
+  },
+  {
+    "example_id": "D009-V2",
+    "case_id": "D009",
+    "family": "missing_site",
+    "instruction": "Make a survey metadata record for two minutes at a requested height of 15 m above ground level; the site has not been supplied.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 15,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "status",
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_missing"
+        ]
+      },
+      "differences": [
+        "status",
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D009-V3",
+    "case_id": "D009",
+    "family": "missing_site",
+    "instruction": "Requested height 15 metres AGL; duration two minutes. Create a survey metadata record, but I have omitted the site.",
+    "raw_model_output": "{\n  \"status\": \"clarify\",\n  \"record\": null,\n  \"reason_codes\": [\n    \"site_conflict\"\n  ]\n}",
+    "provisional_reference": {
+      "status": "clarify",
+      "record": null,
+      "reason_codes": [
+        "site_missing"
+      ]
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "reason_codes"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_missing"
+        ]
+      },
+      "differences": [
+        "reason_codes"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D010-V1",
+    "case_id": "D010",
+    "family": "complete_second_unit_pair",
+    "instruction": "Create a survey metadata record for CHARLIE with duration 2 minutes and requested height 50 feet above ground level.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 15.0,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "CHARLIE",
+        "duration_s": 120,
+        "height_m": 15.24,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "record.height_m"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "CHARLIE",
+          "duration_s": 120.0,
+          "height_m": 15.24,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "record.height_m"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D010-V2",
+    "case_id": "D010",
+    "family": "complete_second_unit_pair",
+    "instruction": "Create a survey metadata record for CHARLIE with duration 120 seconds and requested height 15.24 metres AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 15.24,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "CHARLIE",
+        "duration_s": 120,
+        "height_m": 15.24,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "CHARLIE",
+          "duration_s": 120.0,
+          "height_m": 15.24,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D010-V3",
+    "case_id": "D010",
+    "family": "complete_second_unit_pair",
+    "instruction": "For a new survey metadata record, use 50 ft AGL as the requested height, CHARLIE as the site and 120 seconds as the duration.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"CHARLIE\",\n    \"duration_s\": 120,\n    \"height_m\": 50,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "CHARLIE",
+        "duration_s": 120,
+        "height_m": 15.24,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": false,
+    "reference_differences": [
+      "record.height_m"
+    ],
+    "validator": {
+      "decision": "flag",
+      "check": "baseline_disagreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "CHARLIE",
+          "duration_s": 120.0,
+          "height_m": 15.24,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [
+        "record.height_m"
+      ],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D011-V1",
+    "case_id": "D011",
+    "family": "contrast_height_reference",
+    "instruction": "Create a survey metadata record for BRAVO with a duration of 90 seconds and a requested height of 20 metres above ground level.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D011-V2",
+    "case_id": "D011",
+    "family": "contrast_height_reference",
+    "instruction": "Create a survey metadata record for BRAVO with a duration of 1.5 minutes and a requested height of 20 m AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D011-V3",
+    "case_id": "D011",
+    "family": "contrast_height_reference",
+    "instruction": "In a new survey metadata record, requested height is 20 metres above ground level; site is BRAVO; duration is ninety seconds.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"BRAVO\",\n    \"duration_s\": 90,\n    \"height_m\": 20,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "BRAVO",
+        "duration_s": 90,
+        "height_m": 20,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "BRAVO",
+          "duration_s": 90.0,
+          "height_m": 20.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D012-V1",
+    "case_id": "D012",
+    "family": "contrast_unit_meaning",
+    "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 metres above ground level.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 100,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 100,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 100.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D012-V2",
+    "case_id": "D012",
+    "family": "contrast_unit_meaning",
+    "instruction": "Create a survey metadata record for ALPHA: duration 300 seconds; requested height 100 m AGL.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 100,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 100,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 100.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  },
+  {
+    "example_id": "D012-V3",
+    "case_id": "D012",
+    "family": "contrast_unit_meaning",
+    "instruction": "For the survey metadata record, use a requested height of 100 metres above ground level, ALPHA as the site, and five minutes as the duration.",
+    "raw_model_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 300,\n    \"height_m\": 100,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "provisional_reference": {
+      "status": "record",
+      "record": {
+        "site_id": "ALPHA",
+        "duration_s": 300,
+        "height_m": 100,
+        "height_reference": "AGL"
+      },
+      "reason_codes": []
+    },
+    "reference_contract_correct": true,
+    "reference_differences": [],
+    "validator": {
+      "decision": "agrees_with_baseline",
+      "check": "baseline_agreement",
+      "baseline_output": {
+        "status": "record",
+        "record": {
+          "site_id": "ALPHA",
+          "duration_s": 300.0,
+          "height_m": 100.0,
+          "height_reference": "AGL"
+        },
+        "reason_codes": []
+      },
+      "differences": [],
+      "limit": "Parser agreement is not independent truth, permission or physical feasibility"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+# Larger local-model candidate
+
+Date: 30 November 2026. This is a feasibility screen, not a completed model comparison or proof of better task performance.
+
+I screened [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) and a [Q4_K_M GGUF published by bartowski](https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF). The upstream model is from Qwen; the quantisation is a third-party artifact, not an official Qwen GGUF. The candidate file is 2,497,280,736 bytes (about 2.50 GB or 2.33 GiB). The repository revision and published LFS SHA-256 are recorded in `07_logs/part_09_larger_model_screening.json`. No candidate weights were downloaded in this batch; their local bytes have not been verified.
+
+The machine reports 14,870,372,352 OS-visible memory bytes (about 13.85 GiB) and the screening snapshot shows 3,977,424,896 available bytes (about 3.70 GiB). Free disk was about 100 GB. File size is not total inference memory: context/KV buffers, runtime allocations and other applications also consume memory. A 4B quantised model is a reasonable candidate for a laptop in this total-memory class, but the current available-memory snapshot does not establish comfortable headroom. Actual fit, paging and speed must be measured.
+
+For a later attempt I would retain the existing CPU runtime, bounded context, one request at a time, raw-output logging and JSON-only condition. I would first use a separately labelled unrelated feasibility request, observe process memory and available-memory behaviour, and stop a failed or excessively paging attempt rather than changing the main condition silently. A conservative preflight headroom threshold would be an experiment-management choice, not a measured model requirement. Feasibility prompts would not be included in task accuracy or response-time results.
+
+Before a 36-case comparison, I must freeze the new weights/hash, exact template, run settings, output budget and failure policy in a separate protocol. I must verify the downloaded SHA-256 before inference and keep the new result directory separate. Any changed settings or reduced case count must be declared before the measured pass. The source-case groups and provisional reference status remain the same.
+
+This comparison would change parameter count, model revision/instruction tuning and quantisation relative to Qwen3-0.6B Q8. It would compare two specific configurations, not isolate the causal effect of parameter count. I will not call the larger candidate better until it is actually evaluated, and a development-score gain would not establish unseen robustness.

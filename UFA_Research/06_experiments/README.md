@@ -40,6 +40,10 @@ The parser supports bounded record-creation vocabulary, explicit negation, suppo
 
 I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md` before execution. `run_json_model_pilot.py` uses the original settings and task, adding only `response_format: {"type": "json_object"}` to measured requests. This enforces JSON syntax, not the task schema or meaning. Its unrelated warmup remains unconstrained, as in the original run. The independent run directory is `results/qwen06b_json_development_v0_1`; the runner refuses to overwrite it. `compare_json_condition.py` verifies source hashes, computes paired scores, generates the graph and writes Part 7 from saved evidence. The original runner/results stay unchanged. Any new inference pass needs a fresh output directory.
 
-## Interpretation limits for both conditions
+## Failure audit and bounded validator
+
+`metadata_validation.py` flags malformed output or disagreement with the development parser, and leaves parser-coverage failures unresolved. It does not repair outputs or load reference labels. Agreement is only agreement with that parser. `audit_metadata_failures.py` replays saved JSON-only predictions, then compares to provisional references; its fixed result directory refuses overwrite. `plot_validation_audit.py` plots the saved replay counts. Seven checks in `test_metadata_validation.py` cover the prototype's failure handling. Part 9 records observed errors and the shared-parser limitation. These are development diagnostics, not independent validation.
+
+## Overall interpretation limits
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

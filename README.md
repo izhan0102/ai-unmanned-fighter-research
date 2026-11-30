@@ -17,6 +17,8 @@ I am developing the project in stages. My current candidate study concerns inter
 - [First measured development pilot](UFA_Research/03_notes/part_06_measured_development_pilot.md)
 - [Separate JSON-only follow-up](UFA_Research/03_notes/part_07_json_output_condition.md)
 - [Reference review and evaluation gate](UFA_Research/03_notes/part_08_reference_review_and_evaluation_gate.md)
+- [Failure audit and bounded validator](UFA_Research/03_notes/part_09_failure_audit_and_validator.md)
+- [Larger local-model feasibility screen](UFA_Research/03_notes/larger_model_candidate_v0_1.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 

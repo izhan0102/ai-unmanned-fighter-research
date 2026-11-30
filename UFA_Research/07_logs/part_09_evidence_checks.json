@@ -1,0 +1,12 @@
+{
+  "audit_source_hashes_match": {
+    "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+    "04_data\\development_pilot_v0_1\\references.jsonl": true,
+    "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+    "06_experiments\\audit_metadata_failures.py": true,
+    "06_experiments\\metadata_validation.py": true,
+    "06_experiments\\metadata_parser.py": true,
+    "06_experiments\\pilot_scoring.py": true
+  },
+  "new_inference": false
+}
