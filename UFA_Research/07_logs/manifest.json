@@ -42,6 +42,11 @@
       "sha256": "1f66f30f9f3306b4815bcad9a9219fff2b8aadfea4739935e270361a3a38e8af"
     },
     {
+      "path": "00_admin\\prepare_reference_review.py",
+      "bytes": 2477,
+      "sha256": "61cb72d9f4e87f60a6cd255ae7787a0c6eb785dc7582bfdf6d9c16b0e431dcc7"
+    },
+    {
       "path": "00_admin\\refresh_manifest.py",
       "bytes": 855,
       "sha256": "979ebb1c84aea7c5ee7637f62c006b057d899e1d62c78339c335f85930aeddfe"
@@ -62,9 +67,24 @@
       "sha256": "d5288ff408e20e1bea67af24dc304d6cbb579d4db1a67230a5983264994e1905"
     },
     {
+      "path": "00_admin\\test_reference_review.py",
+      "bytes": 2142,
+      "sha256": "58266a78cc38e4aff29c213a706643fb88b1fac71042dfdcfb38d97a2fc446b5"
+    },
+    {
+      "path": "00_admin\\unseen_evaluation_gate_v0_1.md",
+      "bytes": 4893,
+      "sha256": "07ef399c1c411f800605ad60d4ca75719910f02a648d4ca4989fcd6dc00a1d74"
+    },
+    {
       "path": "00_admin\\validate_development_pilot.py",
       "bytes": 4443,
       "sha256": "bd1ff5b03dfb67bf7f86d78c54240e7a94d9251192ba66132bc7758b534dc4c9"
+    },
+    {
+      "path": "00_admin\\validate_reference_review.py",
+      "bytes": 3270,
+      "sha256": "eac4f7951f6a378a557866f5da0d56ca34452cee73c14fb43d52124e3ac227a3"
     },
     {
       "path": "01_sources\\original\\Unmanned-Fighter-Aircraft-(UFA)-Sagar-25-.pdf",
@@ -812,6 +832,11 @@
       "sha256": "e82a2d0212f6f6919178971ee3c3e3a3388dd1d5b93e17da60334abd8995f0f7"
     },
     {
+      "path": "03_notes\\part_08_reference_review_and_evaluation_gate.md",
+      "bytes": 2259,
+      "sha256": "a98cb9ed4b29d67c065b3e83ee5381d3406ff63bdd46f0f4b9723675786a80b2"
+    },
+    {
       "path": "04_data\\development_pilot_v0_1\\contrastive_pairs.json",
       "bytes": 213,
       "sha256": "4bf1670403df07a4ddebca388cd5eeab6489ca473419e4bc0a14c7896b34f720"
@@ -865,6 +890,31 @@
       "path": "04_data\\part_04_methods_matrix.csv",
       "bytes": 1139,
       "sha256": "715e3bdf815740087b0d1604611f894acd859ccd662f1c94f8fb696afb4d4ab2"
+    },
+    {
+      "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
+      "bytes": 381,
+      "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
+    },
+    {
+      "path": "04_data\\reference_review_v0_1\\README.md",
+      "bytes": 3263,
+      "sha256": "7938a1920cdd523648515a1809f7dfc42eaa7e0e2a31369bfe4d0504fb55b590"
+    },
+    {
+      "path": "04_data\\reference_review_v0_1\\review_form.csv",
+      "bytes": 4938,
+      "sha256": "e53b902d42604005bec4ec712568aa87011bf147001449b1b11c8a621fbfcc84"
+    },
+    {
+      "path": "04_data\\reference_review_v0_1\\reviewer_declaration.json",
+      "bytes": 247,
+      "sha256": "e2a0cca17d0a24776d46e038b7ce8706ecfa5a26a3a7600acad23713e59d51db"
+    },
+    {
+      "path": "04_data\\reference_review_v0_1\\task_contract.md",
+      "bytes": 3551,
+      "sha256": "0513bf6edaf88e6d5e5572a24331a8eb284f16e4e6b226553dc90f18e8364411"
     },
     {
       "path": "04_data\\source_register.csv",
@@ -1185,6 +1235,21 @@
       "path": "07_logs\\part_07_work_log.md",
       "bytes": 2157,
       "sha256": "664f8876032a88da1d2f2bbed4cfc5fa6ef18dae34e1695169b378e1b33382b9"
+    },
+    {
+      "path": "07_logs\\part_08_blank_packet_check.json",
+      "bytes": 3338,
+      "sha256": "6b816721971c6c60b45bee8e5c4ffed72a6ea5dd57b41057c0f76a5159a449cb"
+    },
+    {
+      "path": "07_logs\\part_08_work_log.md",
+      "bytes": 1071,
+      "sha256": "785d160ea2871a99a77fddc7d110eed0ef226a0f37da5d19c3a86d4a01b54d38"
+    },
+    {
+      "path": "07_logs\\reference_review_mapping_v0_1.json",
+      "bytes": 795,
+      "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
     },
     {
       "path": "07_logs\\work_log.md",

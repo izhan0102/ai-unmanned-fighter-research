@@ -16,6 +16,8 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Development fixtures and task contract](UFA_Research/04_data/development_pilot_v0_1/README.md)
 - [First measured development pilot](UFA_Research/03_notes/part_06_measured_development_pilot.md)
 - [Separate JSON-only follow-up](UFA_Research/03_notes/part_07_json_output_condition.md)
+- [Reference review and evaluation gate](UFA_Research/03_notes/part_08_reference_review_and_evaluation_gate.md)
+- [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
 I have constructed 36 development-only metadata examples in 12 source-case groups and measured a conventional parser and one local Qwen3-0.6B Q8 configuration. The parser matches all 36 provisional references. The model's strict responses all violate the JSON-only contract; a separately labelled outer-fence diagnostic matches 13 of 36 references. These are development results, not independently validated or held-out performance.
