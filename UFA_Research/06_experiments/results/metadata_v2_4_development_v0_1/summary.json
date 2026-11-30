@@ -1,0 +1,445 @@
+{
+  "scope": "Development replay; not novel-method evidence, unseen evaluation or model error prevalence",
+  "new_inference": false,
+  "candidate_rows": 101,
+  "pools": {
+    "probes_labelled": {
+      "unique_instructions": 14,
+      "v2_covered_instructions": 14,
+      "v2_reference_agreeing_covered_instructions": 14,
+      "methods_all_candidates": {
+        "schema_only": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 23,
+          "release_coverage": 1.0,
+          "decision_counts": {
+            "agrees_with_baseline": 23
+          },
+          "released_labelled": 23,
+          "incorrect_released_labelled": 10,
+          "selective_error_labelled": 0.43478260869565216,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 12,
+          "release_coverage": 0.5217391304347826,
+          "decision_counts": {
+            "agrees_with_baseline": 12,
+            "flag": 10,
+            "unresolved": 1
+          },
+          "released_labelled": 12,
+          "incorrect_released_labelled": 8,
+          "selective_error_labelled": 0.6666666666666666,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 8,
+          "correct_candidates_unresolved": 1,
+          "correct_candidates_withheld": 9
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 13,
+          "release_coverage": 0.5652173913043478,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 10
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 0,
+          "release_coverage": 0.0,
+          "decision_counts": {
+            "unresolved": 23
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 13,
+          "correct_candidates_withheld": 13
+        }
+      },
+      "common_v2_covered_subset": {
+        "candidate_rows": 23,
+        "original_agreement": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 12,
+          "release_coverage": 0.5217391304347826,
+          "decision_counts": {
+            "agrees_with_baseline": 12,
+            "flag": 10,
+            "unresolved": 1
+          },
+          "released_labelled": 12,
+          "incorrect_released_labelled": 8,
+          "selective_error_labelled": 0.6666666666666666,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 8,
+          "correct_candidates_unresolved": 1,
+          "correct_candidates_withheld": 9
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 23,
+          "labelled_candidates": 23,
+          "released": 13,
+          "release_coverage": 0.5652173913043478,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 10
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        }
+      }
+    },
+    "probes_boundary": {
+      "unique_instructions": 6,
+      "v2_covered_instructions": 0,
+      "v2_reference_agreeing_covered_instructions": 0,
+      "methods_all_candidates": {
+        "schema_only": {
+          "scheduled_candidates": 6,
+          "labelled_candidates": 0,
+          "released": 6,
+          "release_coverage": 1.0,
+          "decision_counts": {
+            "agrees_with_baseline": 6
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 6,
+          "labelled_candidates": 0,
+          "released": 4,
+          "release_coverage": 0.6666666666666666,
+          "decision_counts": {
+            "agrees_with_baseline": 4,
+            "unresolved": 2
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 6,
+          "labelled_candidates": 0,
+          "released": 0,
+          "release_coverage": 0.0,
+          "decision_counts": {
+            "unresolved": 6
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 6,
+          "labelled_candidates": 0,
+          "released": 0,
+          "release_coverage": 0.0,
+          "decision_counts": {
+            "unresolved": 6
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        }
+      },
+      "common_v2_covered_subset": {
+        "candidate_rows": 0,
+        "original_agreement": {
+          "scheduled_candidates": 0,
+          "labelled_candidates": 0,
+          "released": 0,
+          "release_coverage": null,
+          "decision_counts": {},
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 0,
+          "labelled_candidates": 0,
+          "released": 0,
+          "release_coverage": null,
+          "decision_counts": {},
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 0,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        }
+      }
+    },
+    "small_json": {
+      "unique_instructions": 36,
+      "v2_covered_instructions": 27,
+      "v2_reference_agreeing_covered_instructions": 27,
+      "methods_all_candidates": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 28,
+          "release_coverage": 0.7777777777777778,
+          "decision_counts": {
+            "agrees_with_baseline": 28,
+            "flag": 8
+          },
+          "released_labelled": 28,
+          "incorrect_released_labelled": 15,
+          "selective_error_labelled": 0.5357142857142857,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 13,
+          "release_coverage": 0.3611111111111111,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 23
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 13,
+          "release_coverage": 0.3611111111111111,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 20,
+            "unresolved": 3
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 0,
+          "release_coverage": 0.0,
+          "decision_counts": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 13,
+          "correct_candidates_withheld": 13
+        }
+      },
+      "common_v2_covered_subset": {
+        "candidate_rows": 27,
+        "original_agreement": {
+          "scheduled_candidates": 27,
+          "labelled_candidates": 27,
+          "released": 13,
+          "release_coverage": 0.48148148148148145,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 14
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 27,
+          "labelled_candidates": 27,
+          "released": 13,
+          "release_coverage": 0.48148148148148145,
+          "decision_counts": {
+            "agrees_with_baseline": 13,
+            "flag": 14
+          },
+          "released_labelled": 13,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 13,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        }
+      }
+    },
+    "large_json": {
+      "unique_instructions": 36,
+      "v2_covered_instructions": 27,
+      "v2_reference_agreeing_covered_instructions": 27,
+      "methods_all_candidates": {
+        "schema_only": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 36,
+          "release_coverage": 1.0,
+          "decision_counts": {
+            "agrees_with_baseline": 36
+          },
+          "released_labelled": 36,
+          "incorrect_released_labelled": 1,
+          "selective_error_labelled": 0.027777777777777776,
+          "reference_correct_candidates": 35,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "original_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 35,
+          "release_coverage": 0.9722222222222222,
+          "decision_counts": {
+            "agrees_with_baseline": 35,
+            "flag": 1
+          },
+          "released_labelled": 35,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 35,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 26,
+          "release_coverage": 0.7222222222222222,
+          "decision_counts": {
+            "agrees_with_baseline": 26,
+            "unresolved": 9,
+            "flag": 1
+          },
+          "released_labelled": 26,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 35,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 9,
+          "correct_candidates_withheld": 9
+        },
+        "abstain_all": {
+          "scheduled_candidates": 36,
+          "labelled_candidates": 36,
+          "released": 0,
+          "release_coverage": 0.0,
+          "decision_counts": {
+            "unresolved": 36
+          },
+          "released_labelled": 0,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": null,
+          "reference_correct_candidates": 35,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 35,
+          "correct_candidates_withheld": 35
+        }
+      },
+      "common_v2_covered_subset": {
+        "candidate_rows": 27,
+        "original_agreement": {
+          "scheduled_candidates": 27,
+          "labelled_candidates": 27,
+          "released": 26,
+          "release_coverage": 0.9629629629629629,
+          "decision_counts": {
+            "agrees_with_baseline": 26,
+            "flag": 1
+          },
+          "released_labelled": 26,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 26,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        },
+        "v2_agreement": {
+          "scheduled_candidates": 27,
+          "labelled_candidates": 27,
+          "released": 26,
+          "release_coverage": 0.9629629629629629,
+          "decision_counts": {
+            "agrees_with_baseline": 26,
+            "flag": 1
+          },
+          "released_labelled": 26,
+          "incorrect_released_labelled": 0,
+          "selective_error_labelled": 0.0,
+          "reference_correct_candidates": 26,
+          "correct_candidates_flagged": 0,
+          "correct_candidates_unresolved": 0,
+          "correct_candidates_withheld": 0
+        }
+      }
+    }
+  }
+}

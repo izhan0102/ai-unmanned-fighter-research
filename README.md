@@ -27,6 +27,7 @@ I am developing the project in stages. My current candidate study concerns inter
 - [Versioned checker fixes and coverage regression](UFA_Research/03_notes/part_13_versioned_checker_and_coverage.md)
 - [Compositional coverage recovery](UFA_Research/03_notes/part_14_compositional_coverage_recovery.md)
 - [Explicit field-binding coverage](UFA_Research/03_notes/part_15_explicit_field_bindings.md)
+- [Relational site constraints](UFA_Research/03_notes/part_16_relational_site_constraints.md)
 - [Blank human-review packet](UFA_Research/04_data/reference_review_v0_1/README.md)
 - [Experiment scripts and reproduction](UFA_Research/06_experiments/README.md)
 
@@ -41,6 +42,8 @@ Targeted probes then expose weaknesses in the original validator: eight false ag
 A separately versioned recognizer fixes the targeted probe failures at the same observed 12/23 candidate releases, but its narrow grammar recognises only 11/36 original instructions. It withholds 24 of the 4B model's 35 correct responses. I preserve this coverage regression and both v2 development iterations; these results do not establish an overall method improvement or novelty.
 
 Subsequent compositional and explicit-binding extensions recover coverage to 24/36 original inputs, retaining all 13 correct smaller-model responses and 24 of the 35 correct larger-model responses in the saved replay. Twelve original inputs still lie outside the grammar. These are repeated development evaluations, not new model scores or unseen robustness evidence.
+
+The relational-site extension reaches 27/36 original inputs and interprets the known D006-V3 conflict, flagging the saved 4B error instead of abstaining. It retains 26 correct 4B outputs while nine remain withheld. The raw model score is unchanged; these repairs remain development-only.
 
 ## Evidence and reproduction
 

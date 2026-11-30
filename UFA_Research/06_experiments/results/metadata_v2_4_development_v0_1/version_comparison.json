@@ -1,0 +1,930 @@
+{
+  "scope": "Same 101 saved/authored development candidates; no new inference",
+  "source_hashes_match": {
+    "metadata_v2_3_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_3.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_3_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_recognizer_v2_2.py": true,
+      "06_experiments\\metadata_recognizer_v2_3.py": true,
+      "06_experiments\\metadata_validation_v2_3.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    },
+    "metadata_v2_4_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_4.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_4_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_recognizer_v2_2.py": true,
+      "06_experiments\\metadata_recognizer_v2_3.py": true,
+      "06_experiments\\metadata_recognizer_v2_4.py": true,
+      "06_experiments\\metadata_validation_v2_4.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    }
+  },
+  "lost_previously_covered_rows": [],
+  "changed_common_interpretations": [],
+  "new_original_ids": [
+    "D006-V1",
+    "D006-V2",
+    "D006-V3"
+  ],
+  "known_4b_conflict": {
+    "input_id": "D006-V3",
+    "instruction": "Requested height 10 metres AGL; duration 60 seconds. Create one single-site survey metadata record. Require ALPHA and BRAVO as incompatible values for that one site field; neither supersedes the other.",
+    "saved_raw_output": "{\n  \"status\": \"record\",\n  \"record\": {\n    \"site_id\": \"ALPHA\",\n    \"duration_s\": 60,\n    \"height_m\": 10,\n    \"height_reference\": \"AGL\"\n  },\n  \"reason_codes\": []\n}",
+    "reference_correct": false,
+    "recognition": {
+      "covered": true,
+      "interpretation": {
+        "status": "clarify",
+        "record": null,
+        "reason_codes": [
+          "site_conflict"
+        ]
+      },
+      "syntax_consumed": true,
+      "trace": [
+        {
+          "token": 0,
+          "span": [
+            0,
+            9
+          ],
+          "raw": "Requested",
+          "normalised": "requested",
+          "role": "syntax"
+        },
+        {
+          "token": 1,
+          "span": [
+            10,
+            16
+          ],
+          "raw": "height",
+          "normalised": "height",
+          "role": "field"
+        },
+        {
+          "token": 2,
+          "span": [
+            17,
+            19
+          ],
+          "raw": "10",
+          "normalised": "10",
+          "role": "number"
+        },
+        {
+          "token": 3,
+          "span": [
+            20,
+            26
+          ],
+          "raw": "metres",
+          "normalised": "metres",
+          "role": "unit"
+        },
+        {
+          "token": 4,
+          "span": [
+            27,
+            30
+          ],
+          "raw": "AGL",
+          "normalised": "agl",
+          "role": "height_reference"
+        },
+        {
+          "token": 5,
+          "span": [
+            30,
+            31
+          ],
+          "raw": ";",
+          "normalised": ";",
+          "role": "syntax"
+        },
+        {
+          "token": 6,
+          "span": [
+            32,
+            40
+          ],
+          "raw": "duration",
+          "normalised": "duration",
+          "role": "field"
+        },
+        {
+          "token": 7,
+          "span": [
+            41,
+            43
+          ],
+          "raw": "60",
+          "normalised": "60",
+          "role": "number"
+        },
+        {
+          "token": 8,
+          "span": [
+            44,
+            51
+          ],
+          "raw": "seconds",
+          "normalised": "seconds",
+          "role": "unit"
+        },
+        {
+          "token": 9,
+          "span": [
+            51,
+            52
+          ],
+          "raw": ".",
+          "normalised": ".",
+          "role": "syntax"
+        },
+        {
+          "token": 10,
+          "span": [
+            53,
+            59
+          ],
+          "raw": "Create",
+          "normalised": "create",
+          "role": "record_directive"
+        },
+        {
+          "token": 11,
+          "span": [
+            60,
+            63
+          ],
+          "raw": "one",
+          "normalised": "one",
+          "role": "syntax"
+        },
+        {
+          "token": 12,
+          "span": [
+            64,
+            70
+          ],
+          "raw": "single",
+          "normalised": "single",
+          "role": "syntax"
+        },
+        {
+          "token": 13,
+          "span": [
+            70,
+            71
+          ],
+          "raw": "-",
+          "normalised": "-",
+          "role": "syntax"
+        },
+        {
+          "token": 14,
+          "span": [
+            71,
+            75
+          ],
+          "raw": "site",
+          "normalised": "site",
+          "role": "site_cardinality"
+        },
+        {
+          "token": 15,
+          "span": [
+            76,
+            82
+          ],
+          "raw": "survey",
+          "normalised": "survey",
+          "role": "syntax"
+        },
+        {
+          "token": 16,
+          "span": [
+            83,
+            91
+          ],
+          "raw": "metadata",
+          "normalised": "metadata",
+          "role": "syntax"
+        },
+        {
+          "token": 17,
+          "span": [
+            92,
+            98
+          ],
+          "raw": "record",
+          "normalised": "record",
+          "role": "syntax"
+        },
+        {
+          "token": 18,
+          "span": [
+            98,
+            99
+          ],
+          "raw": ".",
+          "normalised": ".",
+          "role": "syntax"
+        },
+        {
+          "token": 19,
+          "span": [
+            100,
+            107
+          ],
+          "raw": "Require",
+          "normalised": "require",
+          "role": "syntax"
+        },
+        {
+          "token": 20,
+          "span": [
+            108,
+            113
+          ],
+          "raw": "ALPHA",
+          "normalised": "alpha",
+          "role": "required_site"
+        },
+        {
+          "token": 21,
+          "span": [
+            114,
+            117
+          ],
+          "raw": "and",
+          "normalised": "and",
+          "role": "syntax"
+        },
+        {
+          "token": 22,
+          "span": [
+            118,
+            123
+          ],
+          "raw": "BRAVO",
+          "normalised": "bravo",
+          "role": "required_site"
+        },
+        {
+          "token": 23,
+          "span": [
+            124,
+            126
+          ],
+          "raw": "as",
+          "normalised": "as",
+          "role": "syntax"
+        },
+        {
+          "token": 24,
+          "span": [
+            127,
+            139
+          ],
+          "raw": "incompatible",
+          "normalised": "incompatible",
+          "role": "syntax"
+        },
+        {
+          "token": 25,
+          "span": [
+            140,
+            146
+          ],
+          "raw": "values",
+          "normalised": "values",
+          "role": "syntax"
+        },
+        {
+          "token": 26,
+          "span": [
+            147,
+            150
+          ],
+          "raw": "for",
+          "normalised": "for",
+          "role": "syntax"
+        },
+        {
+          "token": 27,
+          "span": [
+            151,
+            155
+          ],
+          "raw": "that",
+          "normalised": "that",
+          "role": "syntax"
+        },
+        {
+          "token": 28,
+          "span": [
+            156,
+            159
+          ],
+          "raw": "one",
+          "normalised": "one",
+          "role": "syntax"
+        },
+        {
+          "token": 29,
+          "span": [
+            160,
+            164
+          ],
+          "raw": "site",
+          "normalised": "site",
+          "role": "syntax"
+        },
+        {
+          "token": 30,
+          "span": [
+            165,
+            170
+          ],
+          "raw": "field",
+          "normalised": "field",
+          "role": "syntax"
+        },
+        {
+          "token": 31,
+          "span": [
+            170,
+            171
+          ],
+          "raw": ";",
+          "normalised": ";",
+          "role": "syntax"
+        },
+        {
+          "token": 32,
+          "span": [
+            172,
+            179
+          ],
+          "raw": "neither",
+          "normalised": "neither",
+          "role": "syntax"
+        },
+        {
+          "token": 33,
+          "span": [
+            180,
+            190
+          ],
+          "raw": "supersedes",
+          "normalised": "supersedes",
+          "role": "syntax"
+        },
+        {
+          "token": 34,
+          "span": [
+            191,
+            194
+          ],
+          "raw": "the",
+          "normalised": "the",
+          "role": "syntax"
+        },
+        {
+          "token": 35,
+          "span": [
+            195,
+            200
+          ],
+          "raw": "other",
+          "normalised": "other",
+          "role": "syntax"
+        },
+        {
+          "token": 36,
+          "span": [
+            200,
+            201
+          ],
+          "raw": ".",
+          "normalised": ".",
+          "role": "syntax"
+        }
+      ],
+      "quantities": [
+        {
+          "field": "height",
+          "value": {
+            "numerator": 10,
+            "denominator": 1
+          },
+          "unit": "metres",
+          "reference": "AGL",
+          "span": [
+            17,
+            30
+          ],
+          "canonical_unit": "metres",
+          "canonical_value": {
+            "numerator": 10,
+            "denominator": 1
+          }
+        },
+        {
+          "field": "duration",
+          "value": {
+            "numerator": 60,
+            "denominator": 1
+          },
+          "unit": "seconds",
+          "reference": null,
+          "span": [
+            41,
+            51
+          ],
+          "canonical_unit": "seconds",
+          "canonical_value": {
+            "numerator": 60,
+            "denominator": 1
+          }
+        }
+      ],
+      "site_constraints": [
+        {
+          "relation": "asserted_incompatible",
+          "required_values": [
+            "ALPHA",
+            "BRAVO"
+          ],
+          "span": [
+            108,
+            123
+          ]
+        }
+      ],
+      "single_site_declared": true,
+      "grammar_version": "metadata-v2.4"
+    },
+    "checker": {
+      "decision": "flag",
+      "check": "covered_disagreement",
+      "recognition": {
+        "covered": true,
+        "interpretation": {
+          "status": "clarify",
+          "record": null,
+          "reason_codes": [
+            "site_conflict"
+          ]
+        },
+        "syntax_consumed": true,
+        "trace": [
+          {
+            "token": 0,
+            "span": [
+              0,
+              9
+            ],
+            "raw": "Requested",
+            "normalised": "requested",
+            "role": "syntax"
+          },
+          {
+            "token": 1,
+            "span": [
+              10,
+              16
+            ],
+            "raw": "height",
+            "normalised": "height",
+            "role": "field"
+          },
+          {
+            "token": 2,
+            "span": [
+              17,
+              19
+            ],
+            "raw": "10",
+            "normalised": "10",
+            "role": "number"
+          },
+          {
+            "token": 3,
+            "span": [
+              20,
+              26
+            ],
+            "raw": "metres",
+            "normalised": "metres",
+            "role": "unit"
+          },
+          {
+            "token": 4,
+            "span": [
+              27,
+              30
+            ],
+            "raw": "AGL",
+            "normalised": "agl",
+            "role": "height_reference"
+          },
+          {
+            "token": 5,
+            "span": [
+              30,
+              31
+            ],
+            "raw": ";",
+            "normalised": ";",
+            "role": "syntax"
+          },
+          {
+            "token": 6,
+            "span": [
+              32,
+              40
+            ],
+            "raw": "duration",
+            "normalised": "duration",
+            "role": "field"
+          },
+          {
+            "token": 7,
+            "span": [
+              41,
+              43
+            ],
+            "raw": "60",
+            "normalised": "60",
+            "role": "number"
+          },
+          {
+            "token": 8,
+            "span": [
+              44,
+              51
+            ],
+            "raw": "seconds",
+            "normalised": "seconds",
+            "role": "unit"
+          },
+          {
+            "token": 9,
+            "span": [
+              51,
+              52
+            ],
+            "raw": ".",
+            "normalised": ".",
+            "role": "syntax"
+          },
+          {
+            "token": 10,
+            "span": [
+              53,
+              59
+            ],
+            "raw": "Create",
+            "normalised": "create",
+            "role": "record_directive"
+          },
+          {
+            "token": 11,
+            "span": [
+              60,
+              63
+            ],
+            "raw": "one",
+            "normalised": "one",
+            "role": "syntax"
+          },
+          {
+            "token": 12,
+            "span": [
+              64,
+              70
+            ],
+            "raw": "single",
+            "normalised": "single",
+            "role": "syntax"
+          },
+          {
+            "token": 13,
+            "span": [
+              70,
+              71
+            ],
+            "raw": "-",
+            "normalised": "-",
+            "role": "syntax"
+          },
+          {
+            "token": 14,
+            "span": [
+              71,
+              75
+            ],
+            "raw": "site",
+            "normalised": "site",
+            "role": "site_cardinality"
+          },
+          {
+            "token": 15,
+            "span": [
+              76,
+              82
+            ],
+            "raw": "survey",
+            "normalised": "survey",
+            "role": "syntax"
+          },
+          {
+            "token": 16,
+            "span": [
+              83,
+              91
+            ],
+            "raw": "metadata",
+            "normalised": "metadata",
+            "role": "syntax"
+          },
+          {
+            "token": 17,
+            "span": [
+              92,
+              98
+            ],
+            "raw": "record",
+            "normalised": "record",
+            "role": "syntax"
+          },
+          {
+            "token": 18,
+            "span": [
+              98,
+              99
+            ],
+            "raw": ".",
+            "normalised": ".",
+            "role": "syntax"
+          },
+          {
+            "token": 19,
+            "span": [
+              100,
+              107
+            ],
+            "raw": "Require",
+            "normalised": "require",
+            "role": "syntax"
+          },
+          {
+            "token": 20,
+            "span": [
+              108,
+              113
+            ],
+            "raw": "ALPHA",
+            "normalised": "alpha",
+            "role": "required_site"
+          },
+          {
+            "token": 21,
+            "span": [
+              114,
+              117
+            ],
+            "raw": "and",
+            "normalised": "and",
+            "role": "syntax"
+          },
+          {
+            "token": 22,
+            "span": [
+              118,
+              123
+            ],
+            "raw": "BRAVO",
+            "normalised": "bravo",
+            "role": "required_site"
+          },
+          {
+            "token": 23,
+            "span": [
+              124,
+              126
+            ],
+            "raw": "as",
+            "normalised": "as",
+            "role": "syntax"
+          },
+          {
+            "token": 24,
+            "span": [
+              127,
+              139
+            ],
+            "raw": "incompatible",
+            "normalised": "incompatible",
+            "role": "syntax"
+          },
+          {
+            "token": 25,
+            "span": [
+              140,
+              146
+            ],
+            "raw": "values",
+            "normalised": "values",
+            "role": "syntax"
+          },
+          {
+            "token": 26,
+            "span": [
+              147,
+              150
+            ],
+            "raw": "for",
+            "normalised": "for",
+            "role": "syntax"
+          },
+          {
+            "token": 27,
+            "span": [
+              151,
+              155
+            ],
+            "raw": "that",
+            "normalised": "that",
+            "role": "syntax"
+          },
+          {
+            "token": 28,
+            "span": [
+              156,
+              159
+            ],
+            "raw": "one",
+            "normalised": "one",
+            "role": "syntax"
+          },
+          {
+            "token": 29,
+            "span": [
+              160,
+              164
+            ],
+            "raw": "site",
+            "normalised": "site",
+            "role": "syntax"
+          },
+          {
+            "token": 30,
+            "span": [
+              165,
+              170
+            ],
+            "raw": "field",
+            "normalised": "field",
+            "role": "syntax"
+          },
+          {
+            "token": 31,
+            "span": [
+              170,
+              171
+            ],
+            "raw": ";",
+            "normalised": ";",
+            "role": "syntax"
+          },
+          {
+            "token": 32,
+            "span": [
+              172,
+              179
+            ],
+            "raw": "neither",
+            "normalised": "neither",
+            "role": "syntax"
+          },
+          {
+            "token": 33,
+            "span": [
+              180,
+              190
+            ],
+            "raw": "supersedes",
+            "normalised": "supersedes",
+            "role": "syntax"
+          },
+          {
+            "token": 34,
+            "span": [
+              191,
+              194
+            ],
+            "raw": "the",
+            "normalised": "the",
+            "role": "syntax"
+          },
+          {
+            "token": 35,
+            "span": [
+              195,
+              200
+            ],
+            "raw": "other",
+            "normalised": "other",
+            "role": "syntax"
+          },
+          {
+            "token": 36,
+            "span": [
+              200,
+              201
+            ],
+            "raw": ".",
+            "normalised": ".",
+            "role": "syntax"
+          }
+        ],
+        "quantities": [
+          {
+            "field": "height",
+            "value": {
+              "numerator": 10,
+              "denominator": 1
+            },
+            "unit": "metres",
+            "reference": "AGL",
+            "span": [
+              17,
+              30
+            ],
+            "canonical_unit": "metres",
+            "canonical_value": {
+              "numerator": 10,
+              "denominator": 1
+            }
+          },
+          {
+            "field": "duration",
+            "value": {
+              "numerator": 60,
+              "denominator": 1
+            },
+            "unit": "seconds",
+            "reference": null,
+            "span": [
+              41,
+              51
+            ],
+            "canonical_unit": "seconds",
+            "canonical_value": {
+              "numerator": 60,
+              "denominator": 1
+            }
+          }
+        ],
+        "site_constraints": [
+          {
+            "relation": "asserted_incompatible",
+            "required_values": [
+              "ALPHA",
+              "BRAVO"
+            ],
+            "span": [
+              108,
+              123
+            ]
+          }
+        ],
+        "single_site_declared": true,
+        "grammar_version": "metadata-v2.4"
+      },
+      "limit": "Agreement with the declared grammar, not independent truth or permission"
+    }
+  }
+}

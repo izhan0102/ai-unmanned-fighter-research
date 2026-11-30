@@ -64,6 +64,10 @@ I specified the subsequent condition in `00_admin/json_output_condition_v0_1.md`
 
 `metadata_recognizer_v2_3.py` adds checked quantity/site-to-field bindings to the frozen v2.2 grammar. The specification precedes implementation and a separate 101-candidate replay. `test_metadata_v2_3.py` contains 26 development checks. The evaluator preserves both parent modules and refuses overwrite; the report script compares v2.2/v2.3 hashes, coverage, interpretation changes and remaining gaps. All model outputs remain the original saved responses. Original input coverage is 24/36; the remaining twelve are recorded explicitly. No unseen-evaluation or new model-performance claim follows.
 
-## Overall evidence limits
+## Relational single-site constraints
+
+`metadata_recognizer_v2_4.py` adds declared simultaneous site requirements and bound precedence annotations, using the frozen earlier primitives. The current suite has 34 checks. The versioned evaluator replays the same 101 candidates without new inference and snapshots all parent modules; the report verifies sources, saves the previously unresolved known-failure trace and exposes nine remaining original input gaps. Coverage reaches 27/36; the raw model scores remain unchanged. Development repairs do not establish unseen robustness or novelty.
+
+## Overall interpretation limitations
 
 I have no held-out dataset, independently reviewed reference annotations, aircraft performance results, or evidence that these fixtures represent real operator language. Scores on these constructed examples cannot establish general superiority of parsers or language models, aircraft readiness, or a novel research contribution.

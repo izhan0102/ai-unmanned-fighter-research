@@ -1,0 +1,19 @@
+{
+  "status": "Source-frozen development candidate only; no separate stress evaluation completed",
+  "version": "metadata-v2.4",
+  "scope": "Fictional metadata interpretation; outside grammar abstains",
+  "source_sha256": {
+    "06_experiments\\metadata_recognizer_v2_1.py": "f184e94aac1ec869619cd94d1eea033e2d023d20f03ca7ed4ce64d83d1009934",
+    "06_experiments\\metadata_recognizer_v2_2.py": "5ad29d4eed3f1dca59ad17a3a7fdfa96ac473f33ab6227350bd1f6a60cf273c3",
+    "06_experiments\\metadata_recognizer_v2_3.py": "1581b558504d36d3c7823811c0bc6ded31aa5eb3eac9091b519ef3944131113d",
+    "06_experiments\\metadata_recognizer_v2_4.py": "ec6c367754882e076da5411f359bb86aa256f1d745e69b6da2dbbfa773bdc1f7",
+    "06_experiments\\metadata_validation_v2_4.py": "9e0785eeb109d5c470e438db9e754b9daef41f8f20820b4fe648de7bf31710e2",
+    "06_experiments\\pilot_scoring.py": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e",
+    "00_admin\\metadata_recognizer_v2_1_spec.md": "acc8e1880a02aea57b59285facd3eba6090c08e934f706c23c1d1be2cf24e3a0",
+    "00_admin\\metadata_recognizer_v2_2_spec.md": "898d7541a5a2660af0660704513de5783e0b80e67a30ddd01980e9a86d8711b0",
+    "00_admin\\metadata_recognizer_v2_3_spec.md": "9123f6bc3e1ed3b94f8a35c1a87176b12b500512f64a36ae3276eb3b317b8f66",
+    "00_admin\\metadata_recognizer_v2_4_spec.md": "50b14cae1c3eae252779c52e63a6ca165ade019101a8e8f38d238ab136b61074",
+    "00_admin\\metadata_recognizer_v2_spec.md": "b1a0cfc07d4907a32b503f89f8134776c0d51d87aafdf2cbb343c9c2271e68b1"
+  },
+  "next_evaluation": "Specify a construction-based stress protocol before generating evaluation cases. Report common authorship and synthetic semantics; do not call it independent natural-language validation. Any tuning on its failures requires a new version and separate subsequent evaluation."
+}

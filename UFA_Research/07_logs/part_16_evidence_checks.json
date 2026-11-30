@@ -1,0 +1,42 @@
+{
+  "source_hashes_match": {
+    "metadata_v2_3_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_3.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_3_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_recognizer_v2_2.py": true,
+      "06_experiments\\metadata_recognizer_v2_3.py": true,
+      "06_experiments\\metadata_validation_v2_3.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    },
+    "metadata_v2_4_development_v0_1": {
+      "06_experiments\\evaluate_metadata_v2_4.py": true,
+      "04_data\\validator_probes_v0_1\\probe_cases.jsonl": true,
+      "04_data\\development_pilot_v0_1\\inputs.jsonl": true,
+      "04_data\\development_pilot_v0_1\\references.jsonl": true,
+      "00_admin\\metadata_recognizer_v2_spec.md": true,
+      "00_admin\\metadata_recognizer_v2_4_spec.md": true,
+      "06_experiments\\results\\qwen06b_json_development_v0_1\\predictions.jsonl": true,
+      "06_experiments\\results\\qwen4b_json_development_v0_2\\predictions.jsonl": true,
+      "06_experiments\\metadata_recognizer_v2_1.py": true,
+      "06_experiments\\metadata_recognizer_v2_2.py": true,
+      "06_experiments\\metadata_recognizer_v2_3.py": true,
+      "06_experiments\\metadata_recognizer_v2_4.py": true,
+      "06_experiments\\metadata_validation_v2_4.py": true,
+      "06_experiments\\metadata_parser.py": true,
+      "06_experiments\\metadata_validation.py": true,
+      "06_experiments\\pilot_scoring.py": true
+    }
+  },
+  "lost_previously_covered_rows": [],
+  "changed_common_interpretations": [],
+  "known_conflict_checker_decision": "flag"
+}
