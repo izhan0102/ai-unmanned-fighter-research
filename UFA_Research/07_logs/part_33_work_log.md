@@ -1,0 +1,9 @@
+# Part 33 work log
+
+Date: 1 December 2026. Automated research/coding assistance was used to design the frozen evaluation, implement checks, analyse outputs and prepare documentation. No new source literature was reviewed; I used the already archived source README to define label interpretation.
+
+I read the source README and designed cycle-100 eligibility and label reconstruction before numerical test access. Three synthetic tests plus eight retained core tests passed. I then froze the primary seed (first previous seed), comparator, all 150 already-fitted models and code/input hashes. A config and ten source snapshots were written before opening numerical official FD001 test/RUL values. No predictors were refitted or recalibrated.
+
+Seventy test units include cycle 100; thirty are excluded by the fixed rule. Labels are terminal RUL plus final recorded cycle minus 100; observed model features come from cycle 100 only. The primary 40/40 model covers 65/70 versus 61/70 for 60/20, but width rises about 35.6% and RMSE worsens. All 150 models, 10,500 predictions, 15 aggregate rows and 100 allocation contrasts are retained. Across ten combined 40/40 models minimum test coverage is 62/70, so no universal repair is claimed. These models reuse the same 70 official simulated test units.
+
+Independent arithmetic reproduced all outputs and source/member hashes, and the same eleven tests passed during verification. The four-panel plot was visually inspected and its provenance verified. Earlier non-index research evidence was hash checked before commit. I updated indexes and marked official test labels as inspected for all future adaptive work. No Qwen training, new aircraft capability or novel estimator is claimed. Raw source ZIP remains locally ignored with source URL and hash.

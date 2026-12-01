@@ -1,0 +1,39 @@
+{
+  "eligible_test_units": 70,
+  "excluded_test_units": 30,
+  "test_units": 100,
+  "source_member_hashes": {
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "models_evaluated": 150,
+  "prediction_rows": 10500,
+  "new_fits": 0,
+  "primary": {
+    "seed": 20261202,
+    "calibration_size": 40,
+    "arm": "age_sensors",
+    "engines": 70,
+    "rmse_cycles": 44.4592759930827,
+    "mae_cycles": 32.9063068509682,
+    "bias_cycles": -13.286158066139683,
+    "late_prediction_count": 34,
+    "covered_engines": 65,
+    "empirical_coverage": 0.9285714285714286,
+    "average_interval_width_cycles": 151.805610340289
+  },
+  "original_allocation_comparator": {
+    "seed": 20261202,
+    "calibration_size": 20,
+    "arm": "age_sensors",
+    "engines": 70,
+    "rmse_cycles": 42.48598751031432,
+    "mae_cycles": 33.497191697740284,
+    "bias_cycles": -5.224069215040023,
+    "late_prediction_count": 41,
+    "covered_engines": 61,
+    "empirical_coverage": 0.8714285714285714,
+    "average_interval_width_cycles": 111.93141008506373
+  },
+  "limits": "Eligibility selects trajectories recorded at least 100 cycles; same test units reused for all models. No fleet-wide or aircraft coverage guarantee; after this run test data are no longer untouched."
+}

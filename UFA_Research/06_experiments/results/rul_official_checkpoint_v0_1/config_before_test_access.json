@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "freeze": {
+    "date": "2026-12-01",
+    "stage": "Before numerical test and RUL access; after 11 passing synthetic/retained checks",
+    "sha256": {
+      "00_admin/rul_official_checkpoint_protocol_v0_1.md": "51d1f5f2703d1aed14e90873dd4fdfd844bdb886589bdd61809e597c831660ac",
+      "00_admin/check_rul_official_checkpoint_v0_1.py": "f1e69e37acd2dcd42dc1fddc548abfeb14f1c07ec5f91f469b5888b6ebd7d86c",
+      "06_experiments/rul_official_checkpoint_v0_1.py": "7ab09939474f7817d022e2fd9487311a00f9a116c075fcf50765d70423381f9f",
+      "06_experiments/test_rul_official_checkpoint_v0_1.py": "79457037429a837100fcce8eba76a090eeb2c5181d3ba0e582ab602456d59c7b",
+      "06_experiments/rul_checkpoint_core_v0_1.py": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c",
+      "06_experiments/test_rul_checkpoint_v0_1.py": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f",
+      "06_experiments/results/rul_allocation_v0_1/fitted_models.json": "62f3a49b195e3bde5b8689d2dce3e739f03d75ce649d241b6aa37ef174d1268a",
+      "00_admin/rul_allocation_freeze_v0_1.json": "356b667dbc1c8e13e850f5a42ca319381f3783d1838d27501955d7117af4c07b",
+      "07_logs/part_27_dataset_audit.json": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742",
+      "02_extractions/S18_readme.txt": "4f5270554b775c67e73aff383c5436fd329d6e4cc3d3a116913276fae511269b"
+    }
+  },
+  "numpy": "2.5.5",
+  "python": "3.14.4",
+  "primary_seed": 20261202,
+  "primary_arm": "age_sensors",
+  "primary_calibration_size": 40,
+  "fitted_predictors": 0,
+  "qwen_training": false,
+  "eligibility": "test trajectory includes cycle 100",
+  "scope": "Official simulated FD001 test subset; frozen already-fitted models"
+}

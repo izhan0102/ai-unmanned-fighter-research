@@ -6,6 +6,8 @@ I am developing the project in stages. My current studies concern interpretation
 
 ## Start here
 
+- [Official test checkpoint evaluation: coverage, cost and exclusions](UFA_Research/03_notes/part_33_official_checkpoint_evaluation.md)
+
 - [Calibration allocation tradeoffs and development candidate](UFA_Research/03_notes/part_32_calibration_allocation_tradeoffs.md)
 
 - [Interval undercoverage diagnostic and unresolved causes](UFA_Research/03_notes/part_31_interval_undercoverage_diagnostic.md)

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "frozen_models": 150,
+  "predictions_verified": 10500,
+  "eligible_units": 70,
+  "excluded_units": 30,
+  "tests": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.090s\n\nOK\n",
+  "new_fits": 0,
+  "limits": "Arithmetic checks, not independent research replication or fleet-wide coverage assurance."
+}

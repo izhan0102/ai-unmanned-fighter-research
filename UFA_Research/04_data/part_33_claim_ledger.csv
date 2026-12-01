@@ -1,0 +1,8 @@
+id,claim,assessment,evidence_path
+R33-01,Primary candidate covers 65/70 versus 61/70 for original allocation.,"Supported on the 70 eligible official test units, not all test engines.",06_experiments/results/rul_official_checkpoint_v0_1/summary.json
+R33-02,Coverage improvement is free.,False: primary width rises about 35.6% and RMSE worsens.,06_experiments/results/rul_official_checkpoint_v0_1/summary.json
+R33-03,All combined 40/40 models maintain at least 90% coverage.,False on this test subset: minimum is 62/70 (88.57%).,06_experiments/results/rul_official_checkpoint_v0_1/aggregates.csv
+R33-04,Test data remain untouched.,False after this evaluation; future adaptive use must disclose access.,03_notes/part_33_official_checkpoint_evaluation.md
+R33-05,150 models imply 10500 independent engines.,False: same 70 eligible engines reused across frozen models.,06_experiments/results/rul_official_checkpoint_v0_1/test_inventory.csv
+R33-06,150 frozen models and 10500 predictions were verified with no new fitting.,Supported as arithmetic verification; not independent laboratory replication.,07_logs/part_33_official_checkpoint_checks.json
+R33-07,These metrics match standard terminal-cycle benchmark evaluation.,False: fixed cycle 100 and duration eligibility define a different estimand.,00_admin/rul_official_checkpoint_protocol_v0_1.md

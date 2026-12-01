@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T17:14:51.514736+00:00",
+  "manifest_generated_utc": "2026-12-01T17:25:13.534049+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -131,6 +131,11 @@
       "path": "00_admin\\check_rul_checkpoint_v0_1.py",
       "bytes": 6030,
       "sha256": "9f4d40dde79d05d3c60022a0033eec94afc78461c6bda49bb523a7b9a2af7462"
+    },
+    {
+      "path": "00_admin\\check_rul_official_checkpoint_v0_1.py",
+      "bytes": 6546,
+      "sha256": "f1e69e37acd2dcd42dc1fddc548abfeb14f1c07ec5f91f469b5888b6ebd7d86c"
     },
     {
       "path": "00_admin\\check_rul_split_robustness_v0_1.py",
@@ -326,6 +331,16 @@
       "path": "00_admin\\rul_interval_diagnostic_protocol_v0_1.md",
       "bytes": 1267,
       "sha256": "0b2daa10dc7dbbb31b7b768a8b300beacf38133792dbc2bfefc225a7679d2bb7"
+    },
+    {
+      "path": "00_admin\\rul_official_checkpoint_freeze_v0_1.json",
+      "bytes": 1354,
+      "sha256": "8a2fd14e8a045b1116fd99202be81709138a1342cd2cf8e7a608ecc59a23125a"
+    },
+    {
+      "path": "00_admin\\rul_official_checkpoint_protocol_v0_1.md",
+      "bytes": 3567,
+      "sha256": "51d1f5f2703d1aed14e90873dd4fdfd844bdb886589bdd61809e597c831660ac"
     },
     {
       "path": "00_admin\\rul_split_robustness_freeze_v0_1.json",
@@ -1833,6 +1848,11 @@
       "sha256": "ddd1eab47e30245dabcccdd53c48d67b286aff5c1c6c596f522af916ed9c0d3a"
     },
     {
+      "path": "03_notes\\part_33_official_checkpoint_evaluation.md",
+      "bytes": 6458,
+      "sha256": "76bbefff4613e2b50c2126f5ca096109531d37f3674f9471aa3e4ff51c55a607"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -1986,6 +2006,11 @@
       "path": "04_data\\part_32_claim_ledger.csv",
       "bytes": 1257,
       "sha256": "8ec069d369780e0f4dddab52969972cadada3a4dd84422a498e727b461bc25aa"
+    },
+    {
+      "path": "04_data\\part_33_claim_ledger.csv",
+      "bytes": 1350,
+      "sha256": "808796e6dc9750388fec199f956d3d386a62e3c01a6459bf4ca81366f490f839"
     },
     {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
@@ -2328,6 +2353,21 @@
       "sha256": "e8ab7a94d10d661472841a393c75f0ab731c11884f8018036084da24db3dbeeb"
     },
     {
+      "path": "05_figures\\rul_official_checkpoint_v0_1\\official_checkpoint_results.png",
+      "bytes": 300992,
+      "sha256": "5513e982460c9f0ae5420e88558d7726e28832cc27cdf3523ab4d6ff5d8386ff"
+    },
+    {
+      "path": "05_figures\\rul_official_checkpoint_v0_1\\official_checkpoint_results.svg",
+      "bytes": 203646,
+      "sha256": "db0a4467d2947cba3305db6fcc5118b6cbf397e7bdad0a6eaff3e13a5a71b75b"
+    },
+    {
+      "path": "05_figures\\rul_official_checkpoint_v0_1\\provenance.json",
+      "bytes": 390,
+      "sha256": "68f38080e4b5d15b9b4147e8c76becbf9df84c660698b2a2d4fa9d43277441eb"
+    },
+    {
       "path": "05_figures\\rul_split_robustness_v0_1\\plot_data.json",
       "bytes": 48209,
       "sha256": "29aa0ed023c3e7f16cc26d0063356f5777134358adef8db0b7fa8b8ea9488161"
@@ -2591,6 +2631,11 @@
       "path": "06_experiments\\report_rul_checkpoint_v0_1.py",
       "bytes": 3771,
       "sha256": "9ef090b5bb2b2545d10f23df787178ddf2b628c3f5bd2d5a4476d9b4cf13002a"
+    },
+    {
+      "path": "06_experiments\\report_rul_official_checkpoint_v0_1.py",
+      "bytes": 9584,
+      "sha256": "99924c430f5b036cff557c597be5a2fd7034d521871f1ec485a4f81fe593808e"
     },
     {
       "path": "06_experiments\\report_rul_split_robustness_v0_1.py",
@@ -3528,6 +3573,91 @@
       "sha256": "eb394ade8ad58030c3ac3da4a21987d996822531c92f94d2910e65dd49df2963"
     },
     {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\aggregates.csv",
+      "bytes": 1428,
+      "sha256": "59af4254fa421ac31a733e69880d0b91c3192b42938c02a9317d55de0aac3bc7"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\config_before_test_access.json",
+      "bytes": 1760,
+      "sha256": "c744b85be1639ecdea9d87916ba9a4765af736166572b265aa60ae5716cd1792"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\paired_deltas.csv",
+      "bytes": 7807,
+      "sha256": "1764067ce2d1666b246348bb4d6c910ec997dec8d5eeaba888272d2b0495a816"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\per_model_metrics.csv",
+      "bytes": 17912,
+      "sha256": "b84f3b0e7bac90e2ac710cc9019be6c6c521d839a91d24f00765b5f200a6f7a0"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\predictions.csv",
+      "bytes": 830014,
+      "sha256": "012f10ab99c01d58b6e5957567f54661eb5be817bd5462c8f0ca83e3b1d42031"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\00_admin\\check_rul_official_checkpoint_v0_1.py",
+      "bytes": 6546,
+      "sha256": "f1e69e37acd2dcd42dc1fddc548abfeb14f1c07ec5f91f469b5888b6ebd7d86c"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\00_admin\\rul_allocation_freeze_v0_1.json",
+      "bytes": 1698,
+      "sha256": "356b667dbc1c8e13e850f5a42ca319381f3783d1838d27501955d7117af4c07b"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\00_admin\\rul_official_checkpoint_protocol_v0_1.md",
+      "bytes": 3567,
+      "sha256": "51d1f5f2703d1aed14e90873dd4fdfd844bdb886589bdd61809e597c831660ac"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\02_extractions\\S18_readme.txt",
+      "bytes": 2442,
+      "sha256": "4f5270554b775c67e73aff383c5436fd329d6e4cc3d3a116913276fae511269b"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\06_experiments\\results\\rul_allocation_v0_1\\fitted_models.json",
+      "bytes": 214626,
+      "sha256": "62f3a49b195e3bde5b8689d2dce3e739f03d75ce649d241b6aa37ef174d1268a"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\06_experiments\\rul_checkpoint_core_v0_1.py",
+      "bytes": 4984,
+      "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\06_experiments\\rul_official_checkpoint_v0_1.py",
+      "bytes": 6855,
+      "sha256": "7ab09939474f7817d022e2fd9487311a00f9a116c075fcf50765d70423381f9f"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\06_experiments\\test_rul_checkpoint_v0_1.py",
+      "bytes": 2139,
+      "sha256": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\06_experiments\\test_rul_official_checkpoint_v0_1.py",
+      "bytes": 1001,
+      "sha256": "79457037429a837100fcce8eba76a090eeb2c5181d3ba0e582ab602456d59c7b"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\source_snapshot\\07_logs\\part_27_dataset_audit.json",
+      "bytes": 728,
+      "sha256": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\summary.json",
+      "bytes": 1418,
+      "sha256": "bf30fed47d2f4cc49c275a6119cc6069d613e0353a65a7d7f3931be31ae55b57"
+    },
+    {
+      "path": "06_experiments\\results\\rul_official_checkpoint_v0_1\\test_inventory.csv",
+      "bytes": 2318,
+      "sha256": "3c559219a5829f79d1238ff514d350cf2f9be60d6f944701320ab382dcf77071"
+    },
+    {
       "path": "06_experiments\\results\\rul_split_robustness_v0_1\\config_before_fit.json",
       "bytes": 19211,
       "sha256": "aeabdcffd8f880b93f44a3f55873ee4cdf295915e1828a6227d10da81c01f558"
@@ -3778,6 +3908,11 @@
       "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
     },
     {
+      "path": "06_experiments\\rul_official_checkpoint_v0_1.py",
+      "bytes": 6855,
+      "sha256": "7ab09939474f7817d022e2fd9487311a00f9a116c075fcf50765d70423381f9f"
+    },
+    {
       "path": "06_experiments\\rul_robustness_core_v0_1.py",
       "bytes": 1946,
       "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
@@ -3891,6 +4026,11 @@
       "path": "06_experiments\\test_rul_checkpoint_v0_1.py",
       "bytes": 2139,
       "sha256": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f"
+    },
+    {
+      "path": "06_experiments\\test_rul_official_checkpoint_v0_1.py",
+      "bytes": 1001,
+      "sha256": "79457037429a837100fcce8eba76a090eeb2c5181d3ba0e582ab602456d59c7b"
     },
     {
       "path": "06_experiments\\test_rul_robustness_v0_1.py",
@@ -4273,6 +4413,16 @@
       "sha256": "c35f23f839bf324e0093358f743c1286fec436e0eb164ec17c89efbcfa837c52"
     },
     {
+      "path": "07_logs\\part_33_official_checkpoint_checks.json",
+      "bytes": 386,
+      "sha256": "8cd3f927dac7dbda696e02589baca746fe11949843adb8472b3898c8730c19a0"
+    },
+    {
+      "path": "07_logs\\part_33_work_log.md",
+      "bytes": 1802,
+      "sha256": "dfb166e0ebea8cd3c8ea995878d56380e7b0dab6c6c2db4afe07dfe90abf4d1c"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4294,8 +4444,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7872,
-      "sha256": "8179e476a3e1aa6a941a167d43d951b643313d9f4c788d60c8ba1bf648f1c638"
+      "bytes": 8326,
+      "sha256": "bf2975338eda48d891f371b8aa4928bcf2b4af921c5452190ce5ade73141f75e"
     }
   ]
 }

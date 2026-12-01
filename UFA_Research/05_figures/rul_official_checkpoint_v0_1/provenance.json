@@ -1,0 +1,8 @@
+{
+  "script_sha256": "99924c430f5b036cff557c597be5a2fd7034d521871f1ec485a4f81fe593808e",
+  "inputs": {
+    "predictions.csv": "012f10ab99c01d58b6e5957567f54661eb5be817bd5462c8f0ca83e3b1d42031",
+    "per_model_metrics.csv": "b84f3b0e7bac90e2ac710cc9019be6c6c521d839a91d24f00765b5f200a6f7a0",
+    "summary.json": "bf30fed47d2f4cc49c275a6119cc6069d613e0353a65a7d7f3931be31ae55b57"
+  }
+}

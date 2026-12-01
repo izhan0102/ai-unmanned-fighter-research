@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 33 official test evaluation](03_notes/part_33_official_checkpoint_evaluation.md) evaluates frozen models on 70 eligible cycle-100 test units, excluding 30 shorter trajectories. Primary coverage rises from 61/70 to 65/70, with wider intervals and worse RMSE. Ten-seed sensitivity still includes undercoverage. Official FD001 test outcomes are now inspected; they are no longer untouched for future adaptive work. No new model was fitted.
+
 Newest: [Part 32 allocation study](03_notes/part_32_calibration_allocation_tradeoffs.md) compares 60/20, 40/40 and 20/60 fitting/calibration allocations with fixed validation engines. The combined 40/40 candidate has 94.5% mean coverage and 90% minimum here, with slightly worse mean error and wider intervals. Larger calibration is not universally better; independent confirmation and novelty remain open. All 150 fits, 9,000 predictions and prior baseline reproductions were checked.
 
 Newest: [Part 31 interval diagnostic](03_notes/part_31_interval_undercoverage_diagnostic.md) identifies four misses in each direction in the weakest split. It preserves the original results and marks validation-derived radii as hindsight, not a coverage repair.
