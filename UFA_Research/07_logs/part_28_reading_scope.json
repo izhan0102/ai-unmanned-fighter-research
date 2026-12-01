@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "P30": {
+    "text_pages": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "visual_pages": [
+      7
+    ]
+  },
+  "P31": {
+    "text_pages": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "visual_pages": [
+      4,
+      7
+    ]
+  },
+  "P32": {
+    "text_pages": [
+      1,
+      2,
+      3,
+      11
+    ],
+    "limit": "Selected release/limitation text on page 11; results not reproduced",
+    "visual_pages": [
+      2
+    ]
+  },
+  "P33": {
+    "text_pages": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "visual_pages": [
+      2,
+      5
+    ],
+    "limit": "Page 2 is contents, not recipe; actual recipe reviewed on page 5"
+  },
+  "scope": "Targeted source reading, not complete reading of all archived pages"
+}

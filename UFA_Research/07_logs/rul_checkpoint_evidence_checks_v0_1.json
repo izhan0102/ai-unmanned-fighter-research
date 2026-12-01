@@ -1,0 +1,53 @@
+{
+  "live_hashes": {
+    "00_admin/rul_checkpoint_protocol_v0_1.md": true,
+    "06_experiments/rul_checkpoint_core_v0_1.py": true,
+    "06_experiments/run_rul_checkpoint_v0_1.py": true,
+    "06_experiments/test_rul_checkpoint_v0_1.py": true,
+    "04_data/rul_checkpoint_v0_1/split.json": true,
+    "04_data/cmapss_source_audit/training_inventory.json": true,
+    "07_logs/part_27_dataset_audit.json": true
+  },
+  "snapshot_hashes": {
+    "00_admin/rul_checkpoint_protocol_v0_1.md": true,
+    "06_experiments/rul_checkpoint_core_v0_1.py": true,
+    "06_experiments/run_rul_checkpoint_v0_1.py": true,
+    "06_experiments/test_rul_checkpoint_v0_1.py": true,
+    "04_data/rul_checkpoint_v0_1/split.json": true,
+    "04_data/cmapss_source_audit/training_inventory.json": true,
+    "07_logs/part_27_dataset_audit.json": true
+  },
+  "source_member_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "engines_disjoint": true,
+  "fitting_rows": 12730,
+  "predictions_verified": 160,
+  "model_checks": {
+    "constant": {
+      "independent_augmented_least_squares_match": true,
+      "calibration_rank": 19,
+      "validation_metrics_match": true
+    },
+    "age": {
+      "independent_augmented_least_squares_match": true,
+      "calibration_rank": 19,
+      "validation_metrics_match": true
+    },
+    "sensors": {
+      "independent_augmented_least_squares_match": true,
+      "calibration_rank": 19,
+      "validation_metrics_match": true
+    },
+    "age_sensors": {
+      "independent_augmented_least_squares_match": true,
+      "calibration_rank": 19,
+      "validation_metrics_match": true
+    }
+  },
+  "qwen_weights_changed": false,
+  "official_test_values_used": false,
+  "unit_tests": {
+    "return_code": 0,
+    "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.169s\n\nOK\n"
+  },
+  "figure_sources_match": true
+}

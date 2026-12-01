@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Latest: [Part 28 literature/feasibility question](03_notes/part_28_literature_and_frozen_feasibility_question.md) and [Part 29 first numerical-model fits](03_notes/part_29_first_fitted_maintenance_baselines.md). Four small maintenance predictors were fitted after freezing the protocol and engine split; Qwen remains unchanged. Neither sensor-containing model beats the constant baseline in this one internal run. Interval misses and source/validation limitations are retained; no novel method or aircraft capability is established.
+
 Part 27 adds [targeted primary limitations and a candidate dataset audit](03_notes/part_27_primary_limitations_and_candidate_data.md). P28/P29 PDFs are now archived with explicit reading scope. Public simulated civil-maintenance training data were descriptively audited; no estimator was trained, test-RUL values analysed or final experimental topic selected.
 
 The aircraft evidence track now includes [Part 26: chronology and data gate](03_notes/part_26_aircraft_timeline_and_data_gate.md). Dated configurations, event dates and public documents are distinguished; raw flight data/model availability remains unverified. No aircraft simulation or new model experiment is claimed.

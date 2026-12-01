@@ -1,0 +1,967 @@
+=== PDF PAGE 1 ===
+Operating-Condition Normalization in C-MAPSS: Matched Historical
+Baselines, Multi-Seed Robustness, and Prognostic-Score Trade-offs
+Mohammad Adeel
+Department of Electrical Engineering, Prince Sattam bin Abdulaziz University
+Al Kharj, Saudi Arabia
+m.adeelsoomro99@gmail.com ORCID: 0009-0000-9072-494X
+Abstract
+Operating-state changes can obscure turbofan degra-
+dation signals, but a reduction in remaining-useful-life
+(RUL) error after condition-wise standardization may
+reflect weaknesses of the comparison features instead of
+a unique benefit of normalization. A controlled retro-
+spective audit examines NASA C-MAPSS FD002 and
+FD004 with engine-disjoint folds, raw condition identi-
+fiers, two constructions of causal history, early-life base-
+lines, and continuous operating-setting correction. Ridge
+regression, random forests and XGBoost are compared
+under explicit training-engine-only fitting rules. The
+previously reported XGBoost FD004 terminal RMSE de-
+creased from 30.38 to 29.08 cycles following six-condition
+standardization; however, raw sensor values accompa-
+nied by condition-matched histories and condition iden-
+tifiers achieved 28.09 cycles, reversing the naive point-
+estimate ranking, although the paired-engine interval
+spans zero. For FD002, normalized XGBoost reduced ter-
+minal RMSE yet increased the asymmetric NASA score
+(12,616 to 13,289). Additional model-seed, condition-
+count, RUL-cap, grouped-validation and explanation
+checks test sensitivity rather than postulating a univer-
+sally optimal representation. The six clusters reproduce
+known simulator operating regimes; no new condition-
+discovery algorithm, causal diagnostic method, or field-
+ready prognostic system is claimed. Since the official
+test endpoints were also used in earlier exploratory com-
+parisons, all newly examined alternatives are reported
+as retrospective benchmark evidence, not as results from
+a pristine confirmatory holdout. Keywords: remain-
+ing useful life; NASA C-MAPSS; operating condition;
+prognostics; fair baseline; model uncertainty; asymmetric
+NASA score; TreeSHAP; reproducibility.
+1 Introduction
+RUL prediction estimates remaining operating cycles
+until a specified end of life. The NASA C-MAPSS sim-
+ulations provide run-to-failure training sequences and
+truncated test trajectories for benchmarking (Saxena,
+Goebel, Simon, & Eklund, 2008; NASA Prognostics Cen-
+ter of Excellence, 2008). FD002 and FD004 include six
+discrete operating conditions that induce large shifts in
+telemetry independent of degradation. Standardizing
+sensors within operating regimes is established PHM
+practice, not a novel learning algorithm (Baptista, Hen-
+riques, & Goebel, 2021). Yet reported gains depend on
+sensor histories, the predictor, cap conventions, experi-
+mental splits and objective functions.
+A previous controlled tabular comparison reported a
+one-to-two-cycle terminal RMSE reduction when raw sen-
+sor values were replaced by six-cluster-normalized values.
+Its raw temporal history mixed successive measurements
+from different operating regimes. Such comparisons con-
+flate sensor scale correction with the quality of historical
+features. Moreover, a method can improve squared er-
+ror while worsening asymmetric late-prediction penalties.
+Here we enlarge the comparison to separate these design
+variables and make negative results visible.
+This investigation differs from the extensive factorial
+replication of Gupta (2026): the latter reports normaliza-
+tion effects across neural architectures, caps, seeds and
+windows, whereas the present audit focuses on matched
+raw condition labels and within-condition history, a con-
+trol absent from the earlier tabular comparison, along-
+side model-specific NASA-score trade-offs and grouped
+physical-sensor TreeSHAP. Results are not asserted to
+exceed recurrent or temporal sequence models; published
+LSTM/CNN variants often achieve stronger endpoint er-
+rors under different evaluation contracts (Wang, Huang,
+Zhu, & Zhao, 2022; Alomari, Andó, & Baptista, 2023).
+2 Benchmark and experimental
+protocol
+2.1 Data, provenance and prospective in-
+puts
+FD002 and FD004 consist of simulated turbofan sen-
+sors (21 channels), three recorded operating settings,
+an engine identifier and cycle count. Training data ex-
+tend to simulated engine failure. Official test data end
+1
+arXiv:2611.28759v1  [cs.LG]  21 Nov 2026
+
+=== PDF PAGE 2 ===
+at varying truncation cycles, and the separate NASA
+RUL files provide endpoint truth; only that truth enters
+test scoring. The original FD001/FD003 raw-model re-
+sults are preserved for historical context but not used
+to infer multi-condition standardization effects. The
+multi-condition sample counts are listed in Table 1.
+All transformations in a grouped training fold are esti-
+mated only from its training engines. Test and validation
+operating settings can be used at prediction time, but
+their sensor distributions never update scalers or regres-
+sors. For the official benchmark, the final model and pre-
+processing are refitted on all designated training engines.
+The six recorded nominal settings are nearly discrete; six-
+cluster k-means identifies those nominal regimes rather
+than discovering unobserved physical states. Cluster
+labels are arbitrary and relabeled 1–6 solely for presenta-
+tion. Their mapping is tested for stability under multiple
+random initializations.
+2.2 Targets and history conventions
+For training engine i with observed complete life Ti, the
+capped cycle-level target is
+yit = min(C,Ti −t), C = 125 cycles. (1)
+Predictions are truncated to the interval [0,C] for the
+main model, while official test truths remain uncapped.
+This intentionally creates a negative error floor for end-
+point truths larger than C. A sensitivity experiment
+repeats XGBoost at C = 150; it is labeled exploratory
+because cap selection was not reserved exclusively for
+training-only model selection in the earlier manuscript.
+For sensor s, the ordinary history feature at time t uses
+a trailing ten-observation window, with ht = min(10,t):
+¯xs,t =h−1 t
+ht −1∑
+j=0
+xs,t−j , (2)
+sds,t =
+
+h−1 t
+ht −1∑
+j=0
+(xs,t−j − ¯xs,t)2
+
+
+1/2
+, (3)
+delta10s,t =xs,t −xs,t−10 (t> 10), (4)
+with delta10s,t = 0 for t ≤ 10. For early cycles the
+rolling mean and standard deviation use the shorter
+available history, with population (ddof = 0) standard
+deviation. A fairer within-condition history computes the
+same statistics from the preceding ten visits to the same
+condition by that engine; successive visits need not be ten
+consecutive time steps. No value from a later observation
+is used, and histories never cross engine boundaries.
+2.3 Training-only operating-condition
+adjustment
+The three settings are standardized using training cycles,
+then clustered by k-means, with k = 6 and ten initializa-
+tions. For condition r and sensor s, train-cycle means
+and population standard deviations yield
+zits = xits −µ(train) rs drs ,
+drs =
+{
+σ(train) rs , σ(train) rs ≥ 10−6,
+1, otherwise.
+(5)
+This exactly matches the numerical implementation (no
+undefined ϵ). Setting clustering and µ,σ are cycle-
+weighted: longer engines contribute more sensor observa-
+tions to condition statistics. Regressor fitting, however,
+gives every engine equal total weight, evaluated sepa-
+rately against unweighted fitting. Training-only early-life
+normalization estimates condition statistics from cycles
+1–30, falling back to the full training condition only
+when fewer than 50 early observations exist. Continuous
+correction alternatively subtracts a train-fitted linear re-
+gression of each sensor on the standardized settings and
+standardizes the residuals.
+2.4 Matched representation arms and es-
+timators
+Raw-instantaneous and standardized-instantaneous arms
+use cycle, three settings and 21 sensor channels. Raw
+and normalized history arms add each channel’s rolling
+mean, rolling SD and lag difference (88 predictors). A
+raw+condition-ID arm retains raw history and adds
+six one-hot setting-cluster indicators; a raw+condition-
+matched-history arm computes its trailing predictors sep-
+arately inside each engine-condition stream and also
+includes the six indicators. Cycle-only ridge and an
+engine-weighted constant regressor provide weak floors.
+The six-group lookup is therefore not withheld selectively
+from the raw comparator.
+Ridge regression uses α = 50 and a train-fitted fea-
+ture scaler; the random forest uses 65 trees, maxi-
+mum depth 13, minimum leaf 3, max_features=0.7,
+max_samples=0.8; XGBoost uses 190 trees, depth 4,
+learning rate 0.07, subsample 0.85, column subsample
+0.8, min_child_weight=8, λ = 2, histogram trees and
+squared-error loss. These historical settings were inher-
+ited from the preceding exploratory work; the records
+do not establish that they were selected without exam-
+ining benchmark results. Thus this is a retrospective
+audit, not a newly sealed test. A small three-candidate
+XGBoost search on engine-grouped training-only CV is
+included as a sensitivity test, and its search space is
+supplied in the code. Ten independent model/condition
+seeds probe stochastic instability; all train/test engine
+partitions remain fixed across arms and seeds.
+2
+
+=== PDF PAGE 3 ===
+Table 1: NASA C-MAPSS multi-condition subset sizes; test engines with official terminal RUL above the main 125-cycle
+prediction cap.
+Subset Train engines Test engines Train cycles Test cycles RUL >125
+FD002 260 259 53,759 33,991 57
+FD004 249 248 61,249 41,214 67
+Original NASA FD002 and FD004 files; engine IDs are disjoint across official train/test partitions.
+NASA FD002/FD004
+engine-disjoint
+Matched arms
+raw / condition ID
+Causal features
+current / 10-cycle
+Training-only
+scale / model / tune
+10 model seeds
+5 grouped folds
+Official endpoints
+4 metrics + SHAP
+Controls address regime identity, history leakage, model randomness, target capping and scoring trade-offs
+Figure 1: Matched analysis protocol. The official NASA test endpoint RUL is withheld from fitting and preprocessing.
+Post-hoc design exploration makes these official test comparisons retrospective rather than confirmatory.
+−1.5 −1.0
+−0.5
+0.0
+0.5
+1.0Setting 1 (z) −2.0
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+Setting 2 (z)
+−2.5
+−2.0
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+Setting 3 (z)
+1
+2
+3
+4
+5
+6
+FD002: six simulator conditions
+−1.5 −1.0
+−0.5
+0.0
+0.5
+1.0Setting 1 (z) −2.0
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+1.0
+Setting 2 (z)
+−2.5
+−2.0
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+Setting 3 (z)
+1
+2
+3
+4
+5
+6
+FD004: six simulator conditions
+1
+2
+3
+4
+5
+6
+Regime ID (1–6)
+Figure 2: All three FD002 and FD004 operating settings after training-only scaling, presented in three dimensions. The
+third setting helps separate nominal configurations that overlap in two-coordinate projections; six clusters correspond to the
+simulator’s operating configurations. Regime indices are 1–6 in the figures and tables; machine-readable CSVs retain zero-based
+labels.
+3 Evaluation and statistics
+3.1 Four endpoint metrics and NASA
+asymmetry
+For n test engines, ei = ˆyi −yi is the signed endpoint
+error. We report
+RMSE =
+√
+1
+n
+∑
+i
+e2 i ,
+MAE = 1 n ∑
+i
+|ei|,
+Bias = 1 n ∑
+i
+ei.
+(6)
+where negative bias indicates underprediction, and the
+dimensionless asymmetric NASA score is
+S =
+n∑
+i=1
+{
+exp(−ei/13)− 1, ei < 0,
+exp(ei/10)− 1, ei ≥ 0. (7)
+Both scores are smaller when better; NASA score addi-
+tionally penalizes positive and negative errors differently
+and is strongly affected by error tails. Raw and nor-
+malized predictions for the same engine are resampled
+together in a 2000-replicate engine-level percentile boot-
+strap. These intervals condition on the trained model and
+the particular test fleet, not on a fresh model fit for each
+replicate. Six primary RMSE contrasts are treated as a
+family and explored with Holm adjustment of bootstrap
+3
+
+=== PDF PAGE 4 ===
+tail proportions, recognizing that bootstrap p-values at
+the boundary should not be interpreted as definitive null
+tests.
+Five engine-grouped folds compare cycle-level capped-
+target RMSE with identical group membership in both
+arms. A second, distinct fold-level experiment truncates
+validation engines at randomly chosen training-domain
+cutoffs, producing one pseudo-endpoint per engine, with
+no use of official test labels to select cutoff positions.
+Grouped folds have overlapping training sets and do
+not provide five independent datasets. Terminal-style
+CV and official terminal test RMSE target different esti-
+mands, both reported.
+4 Results
+4.1 Matched baselines reverse the un-
+complicated normalization narrative
+Table 2 and Fig. 4 compare the exact official endpoint
+test predictions under multiple representations. On
+FD004, the raw condition-matched-history arm achieves
+lower RMSE than the normalized-history arm. The
+normalized-minus-fair-raw FD004 RMSE contrast is
++0.99 cycles with a paired engine-bootstrap 95% interval
+of [−0.24, 2.19] cycles. It reverses the point-estimate
+ranking but does not demonstrate a statistically decisive
+difference. This shows that historic raw trailing statistics
+were disadvantaged by mixing regime changes. Raw fea-
+ture values can remain useful when condition labels and
+causal histories are both correctly supplied. On FD002,
+early-life condition baselining also performs at least as
+well as pooled six-condition normalization in this fixed
+configuration.
+4.2 Balanced endpoint metrics and the
+score counterexample
+Table 3 reports all four metrics for both raw and regime-
+adjusted arms and all three model families. Although
+fixed-seed XGBoost FD002 RMSE falls by about one
+cycle, its asymmetric NASA score increases, exposing a
+consequential trade-off hidden by RMSE-only reporting.
+The same score worsened under normalization for eight
+of ten FD002 XGBoost model seeds, despite the RMSE
+difference being negative for every one of those seeds.
+The FD002 score reversal comes from the underpredic-
+tion tail: its score contribution rises from approximately
+11,924 to 12,602 after normalization, whereas the over-
+prediction contribution is nearly unchanged (693 versus
+687). Thus average signed bias alone conceals changes
+in the exponential penalty tails. The upper endpoint of
+the FD002 XGBoost paired RMSE interval lies close to
+zero; its sign should not be treated as decisive under the
+six-contrast multiplicity problem.
+4.3 Seed dispersion, group folds and sen-
+sitivity tests
+Ten matched seeds allow model stochasticity to be sepa-
+rated from fleet-resampling uncertainty (Table 5). Model-
+seed differences do not replace datasets or provide a fresh
+official holdout. The same table also summarizes the five
+paired CV fold differences in the original cycle-level task;
+the pseudo-endpoint fold analysis is visualized in Fig. 3.
+Results across k = 3,..., 10 (Fig. 7) and the 150-cycle
+cap sensitivity are described in Table 6.
+A small three-candidate XGBoost hyperparameter
+search using only engine-grouped training folds selected
+depth 5 and 220 boosting rounds in both arms. The re-
+sulting retrospective terminal RMSE is 28.78 raw versus
+27.96 normalized on FD002 and 29.68 versus 28.71 on
+FD004. Importantly, the FD002 score trade-off remains:
+the NASA score increases from 11,790 to 13,067 after
+normalization. This does not establish that the selected
+parameters generalize better to an unseen cohort.
+4.4 Capping and the endpoint estimand
+RUL above the 125-cycle prediction cap cannot be recov-
+ered by the capped predictor. In the official test fleets,
+57/259 FD002 and 67/248 FD004 engines have target
+RUL larger than 125. Thus the full-test RMSE includes
+a systematic lower-tail bias for high-RUL engines; the
+subset with RUL≤ 125 is a distinct, less cap-constrained
+estimand (Fig. 8). Raising the training and output cap to
+150 changes the target distribution as well as the output
+ceiling, and cannot be interpreted as pure preprocessing
+improvement.
+4.5 Aggregating and stress-testing expla-
+nations
+TreeSHAP gives additive contributions ϕf on the fit-
+ted model’s RUL-output scale; the sum of contributions
+reproduces the model’s prediction, not the simulator’s
+physical failure mechanism (Lundberg & Lee, 2017; Lund-
+berg et al., 2020). Sensor histories are highly correlated.
+For physical sensor s, we first sum signed SHAP contri-
+butions from raw, mean, SD and difference variants and
+only then take absolute values:
+Φs(i) =
+∑
+f∈Fs
+ϕf (i), Fs ={s,sma10,ssd10,sdelta10},
+Is = 1 n
+n∑
+i=1
+|Φs(i)|.
+(8)
+This retains grouped additivity and avoids interpreting
+attribution transfer between near-duplicates as proof of
+new physics. Results are compared across seeds on both
+training-engine samples and official test endpoints, with
+uncertainty coming from seed dispersion; endpoint boot-
+strap across engines is a separate conditional uncertainty
+4
+
+=== PDF PAGE 5 ===
+1 2 3 4 5
+Engine-disjoint fold
+−2.00
+−1.75
+−1.50
+−1.25
+−1.00
+−0.75
+−0.50
+−0.25
+0.00
+ΔRMSE (normalized minus raw; cycles)
+FD002
+Cycle-level GroupKFold delta
+One pseudo-endpoint per engine
+1 2 3 4 5
+Engine-disjoint fold
+−2.0
+−1.5
+−1.0
+−0.5
+0.0
+0.5
+ΔRMSE (normalized minus raw; cycles)
+FD004
+Figure 3: Paired grouped-fold RMSE differences for XGBoost: cycle-level validation compared with randomly truncated, one-
+endpoint-per-engine validation. Negative values favor standardization; overlapping fold training sets preclude independent-trial
+inference.
+Table 2: Retrospective official-test RMSE (cycles) of matched representation arms; smaller values are better. Fixed historic
+model configurations; not tuned against test truth.
+Arm Estimator FD002 FD004
+Raw instantaneous XGBoost 29.20 30.18
+Raw + ordinary history XGBoost 29.20 30.38
+Raw + condition ID XGBoost 29.00 30.25
+Raw + condition ID + matched history XGBoost 28.83 28.09
+Normalized instantaneous XGBoost 28.68 29.42
+Normalized + ordinary history XGBoost 28.18 29.08
+Early-life condition normalization XGBoost 28.04 29.06
+Continuous setting correction XGBoost 28.30 29.72
+Cycle-only ridge Ridge 40.92 50.86
+Engine-weighted constant Constant 53.92 54.65
+All preprocessing statistics are learned on the original training engines; condition IDs for raw arms are training-fitted settings clusters.
+Table 3: Raw versus six-condition-normalized official-test endpoint metrics for the same engines. RMSE, MAE and signed
+bias are in cycles; NASA score is dimensionless and smaller is better.
+Subset Model Representation RMSE MAE Bias NASA score
+FD002 Ridge Raw 31.86 23.78 -10.07 16,965
+Normalized 31.01 23.09 -9.67 14,854
+FD002 RF Raw 28.79 20.30 -8.64 11,955
+Normalized 28.01 19.39 -8.71 11,618
+FD002 XGBoost Raw 29.20 20.64 -9.95 12,616
+Normalized 28.18 19.38 -9.60 13,289
+FD004 Ridge Raw 35.32 28.21 -8.91 15,403
+Normalized 33.04 25.77 -9.33 10,885
+FD004 RF Raw 29.91 22.29 -8.23 6,856
+Normalized 28.66 21.22 -8.65 5,772
+FD004 XGBoost Raw 30.38 22.58 -8.86 7,462
+Normalized 29.08 20.99 -9.20 6,538
+Bias is predicted minus observed RUL; negative indicates underprediction. FD002 XGBoost NASA score worsens under normalization.
+5
+
+=== PDF PAGE 6 ===
+24 25 26 27 28 29 30 31 32 33
+Official terminal RMSE (cycles; lower is better)
+Raw: instantaneous
+Raw: 10-cycle history
+Raw + condition ID
+Raw + condition history + ID
+Condition-normalized instantaneous
+Condition-normalized history
+Early-life condition normalization
+Continuous setting correction
+29.20
+29.20
+29.00
+28.83
+28.68
+28.18
+28.04
+28.30
+FD002
+24 25 26 27 28 29 30 31 32 33
+Official terminal RMSE (cycles; lower is better)
+30.18
+30.38
+30.25
+28.09
+29.42
+29.08
+29.06
+29.72
+FD004
+Figure 4: Official NASA XGBoost test RMSE (lower is better) across eight matched representation arms. The raw condition-
+matched-history representation addresses the originally handicapped comparator. This ablation is retrospective and does not
+constitute a new independent test.
+Table 4: Paired test-engine 95% bootstrap intervals of normalized-minus-raw differences, 2000 resamples per comparison. Six
+RMSE contrasts receive an exploratory Holm adjustment; these conditional intervals do not account for model selection or
+reused test endpoints.
+Subset Model Metric ∆ 95% CI Holm p
+FD002 Ridge RMSE -0.85 [-1.27, -0.42] 0.000
+FD002 Ridge MAE -0.68 [-1.24, -0.16] –
+FD002 Ridge Bias +0.40 [-0.16, +0.93] –
+FD002 Ridge NASAScore -2,111 [-3,845, -626] –
+FD002 RF RMSE -0.77 [-1.56, +0.00] 0.080
+FD002 RF MAE -0.91 [-1.69, -0.10] –
+FD002 RF Bias -0.07 [-1.02, +0.86] –
+FD002 RF NASAScore -337 [-3,147, 2,382] –
+FD002 XGBoost RMSE -1.01 [-2.09, -0.04] 0.080
+FD002 XGBoost MAE -1.26 [-2.13, -0.41] –
+FD002 XGBoost Bias +0.35 [-0.67, +1.43] –
+FD002 XGBoost NASAScore 673 [-2,119, 3,706] –
+FD004 Ridge RMSE -2.28 [-3.00, -1.55] 0.000
+FD004 Ridge MAE -2.44 [-3.21, -1.65] –
+FD004 Ridge Bias -0.42 [-1.33, +0.49] –
+FD004 Ridge NASAScore -4,518 [-7,873, -1,820] –
+FD004 RF RMSE -1.24 [-2.17, -0.32] 0.052
+FD004 RF MAE -1.07 [-2.03, -0.11] –
+FD004 RF Bias -0.42 [-1.49, +0.62] –
+FD004 RF NASAScore -1,084 [-1,980, -203] –
+FD004 XGBoost RMSE -1.30 [-2.39, -0.27] 0.052
+FD004 XGBoost MAE -1.59 [-2.68, -0.53] –
+FD004 XGBoost Bias -0.33 [-1.44, +0.78] –
+FD004 XGBoost NASAScore -924 [-2,218, 367] –
+6
+
+=== PDF PAGE 7 ===
+Ridge RF XGB
+0
+5
+10
+15
+20
+25
+30
+35Cycles
+31.9
+28.8 29.2
+31.0
+28.0 28.2
+FD002 — RMSE (lower better)
+Raw Normalized
+Ridge RF XGB
+0
+5
+10
+15
+20
+FD002 — MAE (lower better)
+Ridge RF XGB
+−10
+−8
+−6
+−4
+−2
+0
+FD002 — Bias
+Ridge RF XGB
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+1e4
+FD002 — NASAScore (lower better)
+Ridge RF XGB
+0
+5
+10
+15
+20
+25
+30
+35
+40Cycles
+35.3
+29.9 30.4
+33.0
+28.7 29.1
+FD004 — RMSE (lower better)
+Ridge RF XGB
+0
+5
+10
+15
+20
+25
+FD004 — MAE (lower better)
+Ridge RF XGB
+−8
+−6
+−4
+−2
+0
+FD004 — Bias
+Ridge RF XGB
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+1e4
+FD004 — NASAScore (lower better)
+Figure 5: Raw versus normalized NASA endpoint RMSE, MAE, signed bias and dimensionless NASA score; lower is better
+except that bias is interpreted relative to zero. The FD002 XGBoost score reverses the RMSE ordering.
+Table 5: Matched normalized-minus-raw ∆RMSE (cycles): ten paired model seeds on the official test fleet and five engine-
+grouped cycle-level CV folds. Negative values favor normalization.
+Subset Model Seeds Mean ± SD Fold mean Fold range
+FD002 Ridge 10 -0.85 ± 0.00 -0.44 [-0.79, -0.19]
+FD002 RF 10 -0.73 ± 0.11 -0.62 [-1.03, -0.13]
+FD002 XGBoost 10 -1.16 ± 0.12 -1.13 [-1.52, -0.60]
+FD004 Ridge 10 -2.28 ± 0.00 -1.48 [-2.03, -0.78]
+FD004 RF 10 -1.27 ± 0.11 -0.77 [-1.30, -0.15]
+FD004 XGBoost 10 -1.41 ± 0.17 -1.60 [-2.11, -0.83]
+The CV training partitions overlap; the seed spread is conditional on this official test fleet. These are distinct uncertainty sources.
+Ridge RF XGB
+−1.4
+−1.2
+−1.0
+−0.8
+−0.6
+−0.4
+−0.2
+0.0
+ΔRMSE (cycles)
+FD002 (10 matched seeds)
+Ridge RF XGB
+−2.0
+−1.5
+−1.0
+−0.5
+0.0
+ΔRMSE (cycles)
+FD004 (10 matched seeds)
+Figure 6: Ten paired model and clustering seeds per subset. The paired distribution is a stochastic-fit sensitivity conditional
+on one official test fleet; the zero line marks no normalized-minus-raw RMSE effect.
+7
+
+=== PDF PAGE 8 ===
+3 4 5 6 7 8 9 10
+Number of setting groups
+27.9
+28.0
+28.1
+28.2
+28.3
+28.4
+28.5Official endpoint RMSE (cycles)
+FD002
+Normalized XGB
+Early-life (k=6)
+Continuous correction
+3 4 5 6 7 8 9 10
+Number of setting groups
+29.0
+29.2
+29.4
+29.6Official endpoint RMSE (cycles)
+FD004
+Figure 7: XGBoost endpoint sensitivity to setting-cluster count k from 3 to 10. Early-life condition baselining and continuous
+setting regression provide alternative, non-exclusive normalizers; the curves are descriptive retrospective comparisons.
+Table 6: Retrospective XGBoost endpoint RMSE sensitivity (cycles). For rows listing two arms, the third and fourth columns
+report raw and normalized RMSE respectively.
+Subset Variant RMSE A RMSE B
+FD002 k = 6 baseline 28.18 –
+FD002 k = 8 (retrospective best) 27.93 –
+FD002 Cap=150, raw / normalized 27.24 26.06
+FD002 Cycle-weighted raw / normalized 28.31 27.38
+FD002 CV-selected raw / normalized 28.78 27.96
+FD004 k = 6 baseline 29.08 –
+FD004 k = 10 (retrospective best) 28.89 –
+FD004 Cap=150, raw / normalized 27.29 26.25
+FD004 Cycle-weighted raw / normalized 30.01 28.54
+FD004 CV-selected raw / normalized 29.68 28.71
+“Best k” is descriptive and not a valid test-selected hyperparameter. Tuned alternatives use only the training-domain threefold CV for
+candidate selection; official test evaluation remains retrospective.
+source. The dominant families and the cycle contribution
+appear in Table 7 and Fig. 9.
+Condition-wise errors have small and unequal sam-
+ple sizes; Fig. 10 reports counts and paired-independent
+within-condition engine-bootstrap intervals rather than
+interpreting raw point-estimate rankings as meaningful
+differences. Early-life and continuous controls, seed vari-
+ation, and matched raw history place clear limits on
+interpreting any single SHAP ranking as robust physical
+prognostic knowledge.
+5 Discussion
+5.1 Confounding, robust baselines and
+comparison with prior work
+The principal insight is methodological rather than ar-
+chitectural: operating-regime normalization cannot be
+credited with every improvement obtained when the
+competing raw model uses a less informative histori-
+cal representation. The fair condition-specific-history
+baseline is especially competitive in FD004. Continu-
+ous settings regression, early-life statistics and multiple
+k values are reasonable established alternatives, so six-
+cluster standardization should be understood as one
+design choice. This accords with the broader baselining
+literature (Baptista et al., 2021) and complements, rather
+than supersedes, the much larger neural architecture and
+normalization factorial study of Gupta (2026).
+Published feature-engineered models and deep tempo-
+ral approaches report lower errors under their own evalua-
+tion protocols. For example, the AFICv feature-selection
+study of Alomari et al. (2023) reports approximately 23.0-
+cycle FD002 and 22.3-cycle FD004 RMSE, substantially
+below the 28–29-cycle tabular results here; Wang et al.
+(2022) provides a further recurrent/temporal comparison.
+8
+
+=== PDF PAGE 9 ===
+True RUL ≤125 True RUL >125
+0
+10
+20
+30
+40
+50Endpoint RMSE (cycles)
+n=202
+n=57
+FD002
+raw
+regime
+True RUL ≤125 True RUL >125
+0
+10
+20
+30
+40
+50Endpoint RMSE (cycles)
+n=181
+n=67
+FD004
+Figure 8: XGBoost terminal RMSE separated at true RUL = 125, with engine counts annotated. Raw and normalized model
+predictions share the same 125-cycle ceiling; all true test targets are uncapped.
+Table 7: Physical-family XGBoost TreeSHAP at official test endpoints. Each physical sensor is grouped using signed sums
+across instantaneous, rolling mean, rolling SD and lag difference, followed by absolute value; variability is across ten fitted
+seeds.
+Subset Family Raw ± SD Norm. ± SD Norm. CI
+FD002 cycle 21.18 ± 0.65 9.16 ± 0.32 [8.37, 10.05]
+FD002 sensor_11 6.25 ± 0.19 12.54 ± 0.67 [11.13, 14.27]
+FD002 sensor_15 8.67 ± 0.25 4.63 ± 0.34 [3.85, 5.41]
+FD002 sensor_04 4.68 ± 0.24 7.38 ± 0.36 [6.63, 8.41]
+FD002 sensor_13 5.11 ± 0.25 0.88 ± 0.16 [0.61, 1.14]
+FD004 cycle 14.97 ± 0.52 6.20 ± 0.12 [5.73, 6.63]
+FD004 sensor_11 7.18 ± 0.17 12.89 ± 0.42 [11.38, 14.20]
+FD004 sensor_13 10.58 ± 0.34 1.81 ± 0.18 [1.47, 2.30]
+FD004 sensor_15 8.61 ± 0.30 2.03 ± 0.19 [1.79, 2.53]
+FD004 sensor_03 0.98 ± 0.10 6.36 ± 0.42 [5.27, 7.18]
+A ranking shift does not establish fault causality or independent explanation stability; training-sample family attributions are exported
+separately.
+These are contextual figures, not a protocol-matched
+benchmark, because target capping, feature engineering
+and model selection differ. This paper does not claim a
+new state of the art. Its useful contribution is a nega-
+tive control and reproducible accounting of trade-offs: a
+small improvement in RMSE can coincide with a worse
+NASA score; improved within-condition raw histories
+can remove or reverse the normalized advantage.
+5.2 Limitations and selection bias
+The official test data had already been scored for the
+original model, temporal-history ablation and standard-
+ization comparison before the present revision. Thus
+experiments on additional arms are an exploratory reuse
+of a benchmark fleet, and their differences are susceptible
+to test-set adaptivity. Bootstrap intervals only resam-
+ple the fixed fleet and do not correct model-selection or
+multiple-comparison bias. Model-seed spread and paired
+folds quantify other dimensions but do not create inde-
+pendent external validation. Settings identify six mostly
+discrete simulator conditions; condition recovery is not
+a new discovery algorithm. The pooled training condi-
+tion mean mixes healthy and degraded cycles; early-life
+baselines partially address this, without access to true
+individual health states.
+Neither TreeSHAP additivity nor a shifted attribu-
+tion distribution validates a fault mechanism. Without
+engine component wear states or causal interventions,
+grouped physical-sensor attributions remain descriptive.
+The experiment uses synthetic C-MAPSS trajectories,
+not instrumented real aircraft data. Any operational
+maintenance or safety claim would require prospective
+field evidence.
+9
+
+=== PDF PAGE 10 ===
+0 5 10 15 20
+Mean |summed physical-family TreeSHAP| (cycles)
+cycle
+sensor_11
+sensor_15
+sensor_04
+sensor_13
+sensor_14
+sensor_09
+sensor_17
+FD002
+Raw
+Normalized
+0 2 4 6 8 10 12 14 16
+Mean |summed physical-family TreeSHAP| (cycles)
+cycle
+sensor_11
+sensor_13
+sensor_15
+sensor_03
+sensor_06
+sensor_04
+sensor_14
+FD004
+Figure 9: Model-seed dispersion of TreeSHAP importance grouped by physical sensor family; bars show means and whiskers
+show across-seed standard deviations. Correlation and feature-coordinate changes prevent causal interpretation.
+1 2 3 4 5 6
+Condition ID (arbitrary 1–6)
+0
+5
+10
+15
+20
+25
+30
+35Endpoint MAE ± bootstrap 95% CI (cycles)
+n=69
+n=39
+n=42
+n=32
+n=41
+n=36
+FD002
+1 2 3 4 5 6
+Condition ID (arbitrary 1–6)
+0
+5
+10
+15
+20
+25
+30
+35Endpoint MAE ± bootstrap 95% CI (cycles)
+n=39
+n=30 n=43
+n=39
+n=33
+n=64
+FD004
+Figure 10: Normalized XGBoost official test endpoint MAE per operating condition, with engine sample size n and 95%
+engine-bootstrap intervals. Condition indexing is arbitrary (1 to 6 in each dataset).
+6 Conclusions
+A controlled audit of C-MAPSS FD002 and FD004
+demonstrates that six-condition normalization is not
+guaranteed to outperform a raw comparator when both
+receive appropriate condition information and causal
+histories. The FD004 matched raw condition-history
+XGBoost model attains 28.09-cycle RMSE versus 29.08
+for the normalized history model; FD002 normalized
+XGBoost reduces RMSE relative to the original raw
+pipeline while worsening the asymmetric NASA score.
+Ten-seed, fold-paired, condition-count, capping, weight-
+ing and grouped attribution checks expose sensitivity
+rather than establishing universal superiority. The key
+implication is that leakage-safe preprocessing compar-
+isons also require structurally fair feature construction
+and balanced, explicitly defined evaluation metrics.
+Data and code availability
+The NASA C-MAPSS benchmark is available from
+the NASA Prognostics Center of Excellence ((NASA
+Prognostics Center of Excellence, 2008)); an archived
+dataset copy is available at https://doi.org/10.5281/
+zenodo.15346912. The accompanying source archive
+provides analysis code, NASA records, seed-level predic-
+tions, fold outputs, explanation summaries, figures and
+10
+
+=== PDF PAGE 11 ===
+an executable notebook. No public code-repository DOI
+is claimed until a release has actually been deposited.
+Acknowledgements
+NASA’s Prognostics Center of Excellence is acknowl-
+edged for releasing the simulated turbofan degradation
+benchmark.
+Funding
+The author received no specific funding for this work.
+Conflict of interest
+The author has no conflict of interest to declare.
+References
+Alomari, Y., Andó, M., & Baptista, M. L. (2023). Ad-
+vancing aircraft engine RUL predictions: An inter-
+pretable integrated approach of feature engineering
+and aggregated feature importance. Scientific Re-
+ports, 13, 13466. doi: 10.1038/s41598-023-40315-1
+Baptista, M.L., Henriques, E.M.P.,&Goebel, K. (2021).
+Aself-organizingmapandanormalizingmulti-layer
+perceptron approach to baselining in prognostics
+under dynamic regimes. Neurocomputing, 456, 268–
+287. doi: 10.1016/j.neucom.2021.05.031
+Gupta, A. (2026). Auditing operating-condition normal-
+ization in C-MAPSS remaining useful life evalua-
+tion. Engineering Archive (engRxiv) preprint. doi:
+10.31224/8145
+Lundberg, S. M., Erion, G., Chen, H., DeGrave, A.,
+Prutkin, J. M., Nair, B., ... Lee, S.-I. (2020).
+From local explanations to global understanding
+with explainable AI for trees. Nature Machine
+Intelligence, 2, 56–67. doi: 10.1038/s42256-019
+-0138-9
+Lundberg, S. M., & Lee, S.-I. (2017). A unified ap-
+proach to interpreting model predictions. In Ad-
+vances in neural information processing systems
+(Vol. 30). Retrieved from https://arxiv.org/
+abs/1705.07874
+NASA Prognostics Center of Excellence. (2008).
+Turbofan engine degradation simulation data
+set. Retrieved from https :// www .nasa
+.gov / intelligent -systems -division /
+discovery -and -systems -health / pcoe /
+pcoe -data -set -repository/ (NASA Ames
+Research Center. Dataset)
+Saxena, A., Goebel, K., Simon, D., & Eklund, N. (2008).
+Damage propagation modeling for aircraft engine
+run-to-failure simulation. In 2008 international
+conference on prognostics and health management
+(pp. 1–9). doi: 10.1109/PHM.2008.4711414
+Wang, X., Huang, T., Zhu, K., & Zhao, X. (2022).
+LSTM-based broad learning system for remaining
+useful life prediction. Mathematics, 10(12), 2066.
+doi: 10.3390/math10122066
+11

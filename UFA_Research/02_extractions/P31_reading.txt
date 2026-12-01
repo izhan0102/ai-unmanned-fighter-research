@@ -1,0 +1,868 @@
+=== PDF PAGE 1 ===
+CONFORMAL PREDICTION INTERVALS FOR REMAINING
+USEFUL LIFETIME ESTIMATION
+A PREPRINT
+Alireza Javanmardi, Eyke H¨ullermeier
+Institute of Informatics
+University of Munich (LMU)
+alireza.javanmardi@ifi.lmu.de, eyke@lmu.de
+January 2, 2023
+ABSTRACT
+The main objective of Prognostics and Health Management is to estimate the Remaining Useful
+Lifetime (RUL), namely, the time that a system or a piece of equipment is still in working order
+before starting to function incorrectly. In recent years, numerous machine learning algorithms have
+been proposed for RUL estimation, mainly focusing on providing more accurate RUL predictions.
+However, there are many sources of uncertainty in the problem, such as inherent randomness of
+systems failure, lack of knowledge regarding their future states, and inaccuracy of the underlying
+predictive models, making it infeasible to predict the RULs precisely. Hence, it is of utmost im-
+portance to quantify the uncertainty alongside the RUL predictions. In this work, we investigate
+the conformal prediction (CP) framework that represents uncertainty by predicting sets of possible
+values for the target variable (intervals in the case of RUL) instead of making point predictions.
+Under very mild technical assumptions, CP formally guarantees that the actual value (true RUL) is
+covered by the predicted set with a degree of certainty that can be prespeciﬁed. We study three CP
+algorithms to conformalize any single-point RUL predictor and turn it into a valid interval predictor.
+Finally, we conformalize two single-point RUL predictors, deep convolutional neural networks and
+gradient boosting, and illustrate their performance on the Commercial Modular Aero-Propulsion
+System Simulation (C-MAPSS) data sets.
+1 Introduction
+Prognostics and Health Management (PHM) is devised to monitor the health state of industrial components and con-
+duct maintenance operations when necessary. It can noticeably increase the efﬁciency of industrial assets by reducing
+their downtime, maintenance frequency, and costs accordingly. One essential element of the PHM is the Remaining
+Useful Lifetime (RUL) estimation, which refers to predicting the amount of time left before a system stops working
+as required [13].
+In the past years, many data-driven approaches have been proposed for this problem [15]. From a machine learning
+perspective, these works attempt to solve a regression problem, that is, to discover the relationship between the condi-
+tion monitoring (CM) data and the RUL. The main objective of most of these works is to predict the RUL as accurately
+as possible. Obviously, due to the noisiness of CM data, the stochastic behavior of systems failure, the unpredictability
+of systems’ future states, and even the imprecision of the regression models, the RUL estimation problem is heavily
+affected by uncertainty [24]. Moreover, RUL predictions will eventually affect the maintenance process, which is a
+delicate decision-making procedure. Hence, as a prerequisite for reliable employment in industry, it is essential to
+equip such predictions with a valid representation of their conﬁdence, for instance, by answering questions of the
+following kind: How conﬁdent is the model with the prediction it made? What is the probability that the true RUL
+will actually be shorter than the predicted value, and if so, by what amount?
+Uncertainty quantiﬁcation (UQ) is a ﬁeld in machine learning that deals with questions like these [12]. In the regression
+problem, one way to quantify uncertainty is to predict an interval equipped with a level of conﬁdence instead of a single
+arXiv:2212.14612v1  [cs.LG]  30 Dec 2022
+
+=== PDF PAGE 2 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+value. A prediction interval provides a lower and an upper bound on the target variable, i.e., the RUL in our problem.
+Ideally, prediction intervals are as short as possible, and their length should represent the difﬁculty of the prediction
+(adaptivity property); in other words, the harder the prediction for a given data point, the higher the uncertainty and
+the wider the interval. More importantly, a predicted interval ought to contain the actual value of the response variable
+with a certain degree of probability (coverage property) [2].
+Conformal prediction (CP) is a framework for constructing prediction intervals, or, more generally, prediction regions,
+which has gained increasing interest in the recent past [28]. CP can be applied in a very versatile way and guarantees
+coverage property under mild technical assumptions. It is non-parametric, i.e., it makes no speciﬁc distributional as-
+sumptions on the data-generating process. Moreover, it can be put on top of any single-point RUL predictor, thereby
+turning it into an interval predictor. In this work, we employ the conformal prediction framework for the RUL es-
+timation problem. More speciﬁcally, we present three CP methods and describe how to turn any single-point RUL
+estimator into a valid interval predictor using any of them. To the best of our knowledge, this paper is the ﬁrst to
+investigate the CP framework for the RUL estimation problem.
+The paper is organized as follows. After a brief overview of related work, the RUL estimation problem is deﬁned
+in Section 3. This is followed by a presentation of the conformal prediction framework and its two variants for
+interval prediction. In Section 4, two single-point RUL predictors are conformalized using the CP methods, and their
+performance is evaluated experimentally using the C-MAPSS data set.
+2 Background and Related Work
+2.1 RUL Estimation
+RUL estimation methods can be categorized into model-based and data-driven approaches [1]. Model-based ap-
+proaches specify a physical degradation model according to prior domain knowledge of the system and utilize his-
+torical data to identify its parameters. Data-driven approaches employ data to discover relationships between system
+state and failure. Corresponding approaches range from classical machine learning methods such as support vector
+machines (SVM) [5], K-nearest neighbors (KNN) [19], random forests (RF) [31], and gradient boosting (GB) [31]
+to modern deep learning techniques, including deep belief networks (DBN) [31], deep convolutional neural networks
+(DCNN) [3, 16], recurrent neural networks (RNN) [11] and its variants [30, 8, 10]. More recently, the problem has
+also been tackled by means of automated machine learning (AutoML) [27, 26].
+2.2 Uncertainty Quantiﬁcation in Regression
+As pointed out by the authors in [24], due to the existence of multiple sources of uncertainty in prognostics, predicting
+a single value as an RUL is not very meaningful. Nevertheless, uncertainty quantiﬁcation is relatively understudied
+in the ﬁeld of data-driven RUL estimation. From a machine learning point of view, RUL estimation is considered a
+regression problem, for which four fundamental classes of interval predictors exist in the literature: Bayesian methods,
+ensemble methods, direct interval prediction, and CP methods [9].
+The most common Bayesian methods are Gaussian processes [18, 29, 7] and Bayesian neural networks [21, 6]. Their
+basic idea is to adopt a prior distribution over model parameters, which is then turned into a posterior distribution in
+the light of observed data. The advantage of these methods is their theoretical soundness and formal guarantees, while
+their main weakness is their vulnerability to model misspeciﬁcation.
+In ensemble methods, multiple machine learning models are trained simultaneously, and the statistics of their predic-
+tions (e.g., mean and variance) are utilized to quantify uncertainty [22, 17]. Broadly speaking, the more the predictions
+diverge, the higher the uncertainty seems to be. Ensemble methods are simple and efﬁcient, but somewhat ad-hoc and
+difﬁcult to interpret (e.g., they do normally not support a probabilistic interpretation).
+The most well-known direct interval predictors are quantile regression models that construct intervals by providing
+lower and upper quantiles of response variables given their features [32]. However, the intervals constructed by
+estimated quantiles do not guarantee coverage when dealing with a ﬁnite number of samples [23].
+2.3 Conformal Prediction
+Conformal prediction delivers reliable predictions in the form of sets or prediction regions (intervals in the case of
+regression), which are guaranteed to contain the sought target value with a predeﬁned level of conﬁdence. CP assumes
+no speciﬁc distribution for the data and works under the mild assumption of data exchangeability, which requires
+2
+
+=== PDF PAGE 3 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+the joint probability distribution of a set of data points to be independent of their order [2]. CP has originally been
+introduced for transductive inference in an online setting, but inductive variants have been developed later on — we
+refer to [14] for details. Due to the computational complexity of full (transductive) CP, we focus on the inductive
+variant of so-called split conformal prediction in this paper.
+Split CP divides the training data into subsets for proper training and calibration, using the former to ﬁt the regression
+model and the latter to quantify the uncertainty of predictions (in the test set). One major drawback of the original
+split CP algorithm is that, in the case of regression, the prediction intervals have the same length for all data points in
+the test set. In [23] this issue is addressed by ﬁtting two quantile regression models (for lower and upper bounds on
+the target values, respectively) and calibrating them using the calibration subset to ensure the coverage property.
+All theoretical guarantees of the aforementioned approaches rely on the exchangeability assumption. However, this
+assumption can easily be violated, especially when dealing with ordered data such as time series. In [4], this issue is
+tackled by assigning weights to calibration data points based on their “similarity” to each data point in the test set. We
+will discuss this approach in more detail in Section 3.3.
+3 Conformal Prediction for RUL Estimation
+In PHM, each data instance is represented by a (possibly multivariate) time series Zi := {z(i) 1 ,z(i) 2 ,...,z(i) Ti }, a collection of condition monitoring data from the moment system i starts operating up to time Ti, and a scaler Fi
+indicating its failure time. The RUL of instance i at time t can be computed as
+y(i) t = Fi −t, (1)
+t ∈ [Ti] := {1,...,Ti}. Typically, for training data {(Zi,Fi)}Ntrain i=1 , the time series terminate when a failure occurs,
+i.e., Fi = Ti. Such data is also referred to as run-to-failure data. On the other hand, for a test data set {(Zk,Fk)}Ntest k=1, the series may also end at a random time before a failure occurs, i.e., Fk ≥ Tk. Clearly, the ultimate objective is to
+estimate y(k) Tk for every data point (Zk,Fk) in the test data set.
+Depending on the regression algorithm, these training and test data sets usually need to be transformed into
+D =
+{
+(xi,yi)
+}N ′ train
+i=1
+and
+Dtest =
+{
+(xk,yk)
+}N ′ test
+k=1 ,
+correspondingly. In the simplest case, the transformed data set is simply the collection of all CM data from all instances
+and their corresponding RULs, e.g.,
+D =
+{
+(z(i) t ,y(i) t ) : i∈ [Ntrain], t∈ [Ti] } . (2)
+The authors of [16] consider a time window of length Lw and stack all CM data within that interval to construct
+two-dimensional features. As a result, the transformed data set can be written as
+D =
+{(
+[z(i) t−LW +1,...,z(i) t−1,z(i) t ]⊺,y(i) t
+)
+: i∈ [Ntrain], Lw <t≤Ti
+}
+, (3)
+where [·]⊺ denotes the transpose of [·].
+Regardless of the choice of data transformation method, in the conventional regression problem, the objective is to train
+a model M on D that mimics the relationship between instances (independent variables) xi and targets (dependent
+variables) yi, so that ˆynew := M (xnew) is close to ynew for every new pair (xnew,ynew) ∈Dtest. Alternatively, conformal
+prediction attempts to provide an interval Cα(xnew) ⊂ R≥0 that contains ynew with a user-deﬁned coverage rate 1 −α,
+where α is the error rate. Thus, the following coverage property holds:
+P
+(
+ynew ∈Cα(xnew)
+)
+≥ 1 −α. (4)
+In this paper, we concentrate on the split conformal prediction (SCP) framework and two of its variants, namely
+conformalized quantile regression (CQR) and non-exchangeable split conformal prediction (nex-SCP). The general
+procedure of these methods is depicted in Fig. 1.
+3
+
+=== PDF PAGE 4 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+3.1 Split Conformal Prediction Framework
+As its name suggests, SCP starts by randomly splitting the original training data D into two disjoint subsets: a proper
+training set Dtrain and a calibration set Dcalib. A predictive model M is then trained on the proper training set and used to
+obtain non-conformity scores for the examples in the calibration data. To this end, CP needs a non-conformity measure
+(aka non-conformity score function) f that takes a tuple (x,y) as input and returns a real-valued score S = f (x,y) as
+output. The latter is meant to indicate the “strangeness” of the data point (x,y), i.e., to measure how non-conforming
+(x,y) is with the model M — in regression, a natural measure of non-conformity is the absolute residual error between
+the prediction ˆyj := M (xj) and the observed outcome yj:
+Sj = f (xj,yj) = |yj − ˆyj| = |yj −M (xj)|. (5)
+Applying the non-conformity measure f to each data point in Dcalib, one obtains a set of non-conformity scores
+{Sj : (xj,yj) ∈Dcalib}.
+Let q be the ⌈(1 + |Dcalib|)(1 −α)⌉ smallest value of these scores, where ⌈·⌉ is the ceiling function. Equivalently, q is
+the (1 −α)-quantile of the empirical distribution of non-conformity scores
+1
+|Dcalib| + 1 δ+∞ +
+∑
+(xj ,yj )∈Dcalib
+1
+|Dcalib| + 1 δSj ,
+with δx denoting the point mass at point x. This value can be interpreted as follows: With high probability (namely, a
+probability of at least 1 −α), the non-conformity of a “real” data point (x,y), i.e., a data point sampled from the true
+underlying distribution, is ≤q.
+The basic idea of CP, then, is to “reject” any hypothetical data point (x,y) the non-conformity of which exceeds q.
+In accordance with the logic of statistical hypothesis testing, the probability of erroneously rejecting a real data point
+(conducting a mistake of type 1) is upper-bounded by α. More speciﬁcally, given a query instance xnew for which a
+prediction is sought, a prediction region Cα(xnew) is constructed by testing the hypothesis (xnew,ynew) = (xnew,y)
+for each candidate value y ∈ R, and only including those candidates for which this hypothesis cannot be rejected. In
+the case of regression with non-conformity measure (5), this simply leads to the interval
+Cα SCP(xnew) = [ ˆynew −q, ˆynew + q ] . (6)
+The SCP procedure can be summarized as follows:
+Step 1. A regression model M is trained on Dtrain, using any regression algorithm A:
+M ←A(Dtrain)
+Step 2. The non-conformity scores Sj are computed for all (xj,yj) ∈Dcalib, using the non-conformity measure
+(5), which is the most common measure for regression.
+Step 3. The critical non-conformity q is obtained as described above, and a prediction interval
+Cα SCP(xnew) = [ˆynew ±q] = [M (xnew) ±q]
+is constructed according to (6) for each xnew in the test data Dtest.
+It can be easily observed that a lower value of α results in a higher value of q and, consequently, wider intervals.
+One limitation of this procedure is a lack of adaptivity: The length of prediction intervals is always the same, namely
+2q, regardless of the query instance xnew. In contrast, one would intuitively expect that the widths of an interval is
+adapted to the “difﬁculty” of the prediction. One way to tackle this problem is to modify the non-conformity measure
+to account for the difﬁculty of the data points [14]. For example, a normalized non-conformity measure can be deﬁned
+as
+Sj = |yj − ˆyj| σ(xj) (7)
+for calibration data (xj,yj) ∈Dcalib, where σ is another regression model trained on {(xi,|yi− ˆyi|) : (xi,yi) ∈Dtrain}.
+Given q as the ⌈(1 + |Dcalib|)(1 −α)⌉ smallest value of the normalized non-conformity scores, the prediction interval
+at xnew is formed as [
+ˆynew ±qσ(xnew)
+]
+. (8)
+In the following section, we introduce another approach that achieves adaptivity in a different way.
+4
+
+=== PDF PAGE 5 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+Test phase
+RUL labels
+features
+trained
+RUL estimator
+trained
+RUL estimator
+trained
+RUL estimator
+interval 
+constructor 
+Training phase
+Calibration phase
+model training
+RUL labels
+features
+features
+estimsted RULs
+estimsted RULs
+nonconformity 
+measure
+RUL intervals
+Figure 1: The general procedure of split conformal prediction for RUL estimation problem.
+3.2 Conformalized Quantile Regression Framework
+The general procedure of the CQR approach is similar to SCP except for the choice of the regression algorithm and the
+non-conformity measure. Conventional regression algorithms estimate the conditional mean of the response variable
+given its features (i.e., E[Y|X = x]). In τ−quantile regression, on the other hand, we are interested in estimating a
+conditional quantile of the response variable given its features (i.e., Qτ (Y|X = x)1). This can be accomplished by
+training a regression model on a speciﬁc loss function, the pinball loss, wich is deﬁned as follows:
+PLτ (y, ˆy) :=
+{τ (y− ˆy) if y > ˆy
+(1 −τ )(ˆy−y) otherwise . (9)
+The procedure of CQR is as follows:
+Step 1. Two quantile regression models are ﬁtted on Dtrain using any quantile regression algorithm A, one with
+τlow = α and the other one with τhigh = 1 −α:
+ˆQτlow , ˆQτhigh ←A(Dtrain)
+Step 2. For measuring the non-conformity, the following scoring function is used:
+Sj = max
+{ ˆQτlow (xj) −yj,yj − ˆQτhigh (xj) } . (10)
+Step 3. Let q be the ⌈(1 + |Dcalib|)(1 −α)⌉ smallest value of the non-conformity scores on the calibration data. The
+prediction interval for a new test instance xnew is then constructed as follows:
+Cα CQR(xnew) = [ ˆQτlow (xnew) −q, ˆQτhigh (xnew) + q ] . (11)
+The scoring function (10) has meaningful properties: The score is positive if the actual response variable yj is outside
+the interval [ ˆQτlow (xj), ˆQτhigh (xj)], accounting undercoverage; otherwise, if yj is covered by [ ˆQτlow (xj), ˆQτhigh (xj)], the
+score is non-positive, thereby handling the overcoverage problem [23]. Furthermore, the length of Cα CQR(xnew) varies
+with xnew, which represents adaptivity. It is proved in [23, Theorem 1] that under the exchangeability assumption of
+the data points in Dcalib ∪Dtest, the intervals given in (11) satisfy the coverage property (4).
+1Qτ (Y|X = x) := inf{y ∈ R : F (y|X = x) ≥τ} where F (y|X = x) := P ( Y ≤y|X = x ) is the conditional distribution
+of Y given X = x.
+5
+
+=== PDF PAGE 6 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+3.3 Non-exchangeable Split Conformal Prediction
+The coverage property of CP, namely,
+P
+(
+ynew ∈Cα(xnew)
+)
+≥ 1 −α,
+is guaranteed under relatively mild technical assumptions [14]. One important assumption that needs to be satisﬁed,
+however, is the exchangeability of the underlying data-generating process.
+Assumption 1 (Exchangeability). Random variables V1,V2,...,Vm are called exchangeable if their joint distribution
+does not depend on their order:
+P(V1,V2,...,Vm) = P(Vπ(1),Vπ(2),...,Vπ(m))
+for any permutation π : [m] → [m].
+In the case of conformal prediction, the random variables of interest include the data vj = (xj,yj) in the calibration
+data Dcalib and the new test case vnew = (xnew,ynew).
+Exchangeability is weaker than the common assumption of independent and identically distributed (i.i.d.) data, i.e.,
+the former implies the latter but not the other way around. Nevertheless, in the case of data with a temporal component,
+even exchangeability will probably be violated. In the following, we describe a method proposed in [4], which modiﬁes
+the SCP framework to give valid intervals even when the exchangeability assumption does not hold.
+Consider a new data point (xnew,ynew) in the test set and assume that data points in Dcalib ∪{(xnew,ynew)} are not
+exchangeable. Suppose we have an idea about the underlying similarity between the distributions of (xnew,ynew) and
+the points in Dcalib. In that case, we can assign weights wj ∈ [0, 1] for every (xj,yj) in Dcalib, with higher weights
+indicating higher similarity. For instance, consider a time series
+(x1,y1), (x2,y2),..., (xt,yt), (xt+1,yt+1) ,
+with the ﬁrst t points being the calibration data and (xt+1,yt+1) the test point. It would then be natural to choose
+weights w1 ≤w2 ≤...≤wt such that the more recent data points have greater weights than the less recent ones.
+Given calibration data (xj,yj) ∈Dcalib with non-conformity scores Sj according to (5) and weights wj, we deﬁne
+normalized weights
+˜wj = wj 1 + ∑ j∈Dcalib wj . (12)
+These normalized weights can be used to modify the empirical distribution of non-conformity scores as follows:∑
+(xj ,yj )∈Dcalib
+˜wjδSj + ˜w+∞δ+∞, (13)
+with δx being the point mass at x, and
+˜w+∞ = 1 1 + ∑ j∈Dcalib wj .
+The procedure of nex-SCP is similar to SCP except for the last step. This time, q(xnew) needs to be calculated for every
+(xnew,ynew) ∈Dtest separately and is deﬁned as the (1 −α)-quantile of the empirical distribution of non-conformity
+scores given in (13). Accordingly, the prediction interval at xnew is constructed as follows:
+Cα nex-SCP(xnew) = [ ˆynew −q(xnew), ˆynew + q(xnew) ] . (14)
+Without the assumption of exchangeability, the level of coverage that can be guaranteed is reduced compared to the
+exchangeable case; we refer to [4, Theorem 2a] for more details on the theoretical properties of this method.
+4 Experiments
+The main focus of this paper is on the CP algorithms and how to conformalize any single-point RUL estimator,
+turning it into a reliable interval predictor. For this purpose, we employ two existing single-point RUL estimators,
+Deep Convolutional Neural Networks (DCNN) and Gradient Boosting (GB), and conformalize them using SCP, SCP
+with normalized non-conformity measure (SCP+NNM), nex-SCP, nex-SCP with normalized non-conformity measure
+(nex-SCP+NNM), and CQR. Our implementation code is publicly available on GitHub2 to enable the reproducibility
+of the presented results.
+2https://github.com/alireza-javanmardi/conformal-RUL-intervals
+6
+
+=== PDF PAGE 7 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+Table 1: Description of the four C-MAPSS data sets.
+Data set # 1 # 2 # 3 # 4
+# Training instances 100 260 100 249
+# Test instances 100 259 100 248
+# Operating conditions 1 6 1 6
+# Fault modes 1 1 2 2
+4.1 C-MAPSS Data
+C-MAPSS is a software written in the MATLAB-Simulink environment, which is capable of simulating a large com-
+mercial turbofan engine with various tunable input parameters to specify numerous operational proﬁles, environmental
+conditions, initial wear degrees, degradations, etc. The authors of [25] ran this simulation environment multiple times
+with different parameter values while collecting noisy data from many units, including twenty-one sensor measure-
+ments and three operational settings. They provided four data sets of multivariate time series where each data set
+consists of a training and a test set. At the beginning of each time series, the engine operates normally, and at a
+random point during the series, it starts to degrade. For training sets, a time series terminates when the engine failure
+occurs, and the RUL at each time step is deﬁned as the number of time steps left until the end of the series. For the
+test sets, a series ends at a random time before the failure, while the actual RUL for its last time step is provided.
+4.1.1 Data Preprocessing
+The details of the four data sets of C-MAPSS are provided in Table 1. For data sets #1 and #3, the operating condition
+does not vary with time (stationary case), while it alters between 6 different operating modes for data sets #2 and #4
+(nonstationary case). Henceforth, we use different data normalization methods for each case. We use a min-max scaler
+for stationary cases to map the sensor measurements into the range [−1, 1]. For nonstationary cases, on the other hand,
+we ﬁrst apply the K-means clustering algorithm to the 3-dimensional operating settings to cluster them into K = 6
+clusters (operating modes). Six separate min-max scalers (with the range [−1, 1]) are then used to normalize sensor
+measurements within each operating mode.
+Moreover, seven of the twenty-one sensor measurements have zero (or close to zero) variances and provide no useful
+information. Hence, we remove these seven sensors with the indices 1, 5, 6, 10, 16, 18, and 19.
+A piecewise linear deﬁnition of RUL labels (aka rectiﬁed labels) exists for this data set that limits the maximum value
+of the RUL [11]. These rectiﬁed labels can be easily deﬁned by modifying (1) as follows:
+y(i) t = max
+(
+RULmax,Fi −t
+)
+(15)
+for all i and t∈ [Ti], where RULmax is a ﬁxed value chosen on the basis of the observations. The intuition behind this
+deﬁnition is that the system’s degradation begins after a certain degree of usage. Similar to [16], we also set RULmax
+to 125 for all four data sets.
+4.2 Learning Algorithms
+The following single-point RUL estimators are used in our experiments:
+• Deep Convolutional Neural Networks (DCNN) proposed in [16]: For this method, the original data sets are
+transferred using the windowing technique to be in the form of (3). The window lengths are set to be 30, 20,
+30, and 15 for the data sets #1 to #4, respectively. During test time, we only use one data point corresponding
+to the last recorded cycle for each engine unit.
+We use the same architecture and parameters as in [16]. The network is constructed by stacking four identical
+convolution layers, each with ten ﬁlters of size 10 × 1, followed by another convolution layer with a single
+ﬁlter of size 3 × 1, a Flatten layer, a fully connected layer with 100 neurons, and a single neuron that outputs
+the RUL estimation. Zero-padding is used in convolutional layers to keep the data dimension unchanged.
+Except for the last single neuron that uses a linear activation function, the others use tanh. In order to prevent
+overﬁtting, the Dropout technique with the rate of 0.5 is used right after the Flatten layer. The Adam optimizer
+is used for minimizing the mean squared error (MSE) as a loss function. Different from [16], for the CQR
+framework, we replace the MSE loss with the pinball loss function to obtain quantiles, as explained in Section
+7
+
+=== PDF PAGE 8 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+3.2. Models are trained for 250 epochs with a batch size of 512 samples. The learning rate is set to 0.001 for
+the ﬁrst 200 epochs and 0.0001 for the last 50.
+• Gradient Boosting (GB): The transformed data set is in the form of (2), e.g., the collection of all condition
+monitoring data from all instances and their corresponding rectiﬁed RULs. Once again, only one data point
+corresponding to the last recorded cycle for each engine unit is used at test time.
+The default setting of the HistGradientBoostingRegressor from scikit-learn [20] is adopted for training
+the model(s). Like in the case of DCNN, the MSE loss function is replaced by the pinball loss for quantile
+regression in the CQR framework
+4.3 Results and discussion
+For each of the C-MAPSS data sets and each learning algorithm, we ﬁrst divide the training data into (proper) training
+and calibration sets, such that the data points from the same engine unit end in the same subset. The proportion of the
+data to be included in the calibration set is ﬁxed at 10%. Using the learning algorithm, we train a regression model and
+eight quantile regression models for the quantile set {0.10, 0.15, 0.20, 0.25, 0.75, 0.80, 0.85, 0.90}. This way, we are
+able to perform conformal prediction using multiple miscoverage rates {0.10, 0.15, 0.20, 0.25}. For CP frameworks
+with normalized non-conformity measure (i.e., SCP+NNM and nex-SCP+NNM), we realize σ by training a Random
+Forest regressor using the default setting of the scikit-learn for RandomForestRegressor. For non-exchangeable
+methods (i.e., nex-SCP and nex-SCP+NNM), we deﬁne the set of weights for every data point (xnew,ynew) in the test
+set as
+wj = 0.99|t(ynew)−t(yj )|,
+∀(xj,yj) ∈Dcalib, where t(y) denotes the time index of recording y [4].
+Figure 2 illustrates the prediction intervals with α = 0.1 for the test units of C-MAPSS data set #1. By looking at the
+dashed lines of this ﬁgure, one can realize that single-point RUL predictions get more accurate for data points closer
+to failure times3. Hence, these data points can be considered easier than those with actual RULs far from zero, and
+we can expect to observe shorter prediction intervals for them, which is exactly how adaptive methods should behave.
+Moreover, since DCNN works better than GB in terms of single-point prediction preciseness, its prediction intervals
+are also shorter on average.
+We run the experiments with 15 random train-calibration splits for each C-MAPSS data set and each learning al-
+gorithm. In Fig. 3, the average coverages and interval widths are shown for all four data sets using DCNN as the
+underlying learning model. Similar results are provided in Fig. 4 when GB is the learning model. The horizontal
+dashed lines indicate the nominal coverage levels (i.e., 0.75, 0.80, 0.85, and 0.90). On average, non-exchangeable
+frameworks outperform other frameworks in terms of average coverages, while CQR has the best performance in
+terms of average interval widths. As expected, the average interval widths decrease as the miscoverage rate increases.
+Using normalized non-conformity measure often improve the results, especially for nonstationary cases.
+5 Conclusion
+This paper makes the conformal prediction framework amenable to the remaining useful lifetime estimation problem.
+This allows for specifying the uncertainty of RUL predictions by constructing prediction intervals that include the
+actual value with a user-deﬁned probability. We reviewed some of the existing CP frameworks and showed how to
+turn any single-point RUL estimator into an interval predictor. Using deep convolutional neural networks and gradient-
+boosting algorithms as underlying regression models, we conﬁrmed the validity and evaluated the effectiveness of CP
+frameworks on the popular C-MAPSS data sets.
+Needless to say, there is still scope for improvement. First, the performance of conformal prediction heavily depends
+on the precision of the underlying single-point predictor. Indeed, a more precise model results in lower errors on
+calibration data and, accordingly, a smaller quantile q. This results in shorter prediction intervals while satisfying the
+coverage property under the exchangeability assumption. Therefore, it is always beneﬁcial to increase the accuracy of
+regression models for the RUL estimation problem. Moreover, there is also still room for developing better conformal
+prediction methods for the non-exchangeable case, or even a framework speciﬁcally tailored to the RUL estimation
+problem.
+3The 0.5−quantile regression model (aka median regression) is used as the single-point RUL estimator in the CQR framework.
+8
+
+=== PDF PAGE 9 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+Acknowledgment
+This work was supported by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under
+project number 451737409.
+References
+[1] Dawn An, Nam H Kim, and Joo Ho Choi. Practical options for selecting data-driven or physics-based prognostics
+algorithms with reviews, 2015.
+[2] Anastasios N Angelopoulos and Stephen Bates. A Gentle Introduction to Conformal Prediction and Distribution-
+Free Uncertainty Quantiﬁcation. arXiv, 2021.
+[3] Giduthuri Sateesh Babu, Peilin Zhao, and Xiao Li Li. Deep convolutional neural network based regression
+approach for estimation of remaining useful life. In Lecture Notes in Computer Science (including subseries
+Lecture Notes in Artiﬁcial Intelligence and Lecture Notes in Bioinformatics), volume 9642, pages 214–228.
+Springer Verlag, 2016.
+[4] Rina Foygel Barber, Emmanuel J. Candes, Aaditya Ramdas, and Ryan J Tibshirani. Conformal prediction beyond
+exchangeability. arXiv, 2022.
+[5] T Benkedjouh, K Medjaher, N Zerhouni, and S Rechak. Remaining useful life estimation based on nonlinear
+feature reduction and support vector regression. Engineering Applications of Artiﬁcial Intelligence, 26(7):1751–
+1760, 2013.
+[6] Maximilian Benker, Lukas Furtner, Thomas Semm, and Michael F. Zaeh. Utilizing uncertainty information
+in remaining useful life estimation via Bayesian neural networks and Hamiltonian Monte Carlo. Journal of
+Manufacturing Systems, 61:799–807, oct 2021.
+[7] Luca Biggio, Alexander Wieland, Manuel Arias Chao, Iason Kastanis, and Olga Fink. Uncertainty-aware Re-
+maining Useful Life predictor. arXiv, 2021.
+[8] Jinglong Chen, Hongjie Jing, Yuanhong Chang, and Qian Liu. Gated recurrent unit based recurrent neural
+network for remaining useful life prediction of nonlinear deterioration process. Reliability Engineering and
+System Safety, 185(January):372–382, 2019.
+[9] Nicolas Dewolf, Bernard De Baets, and Willem Waegeman. Valid prediction intervals for regression problems.
+Artiﬁcial Intelligence Review, 2022.
+[10] Ahmed Elsheikh, Soumaya Yacout, and Mohamed Salah Ouali. Bidirectional handshaking LSTM for remaining
+useful life prediction. Neurocomputing, 323:148–156, 2019.
+[11] Felix O. Heimes. Recurrent neural networks for remaining useful life estimation. 2008 International Conference
+on Prognostics and Health Management, PHM 2008, 2008.
+[12] Eyke H¨ullermeier and Willem Waegeman. Aleatoric and epistemic uncertainty in machine learning: an introduc-
+tion to concepts and methods. Machine Learning, 110(3):457–506, 2021.
+[13] Andrew K.S. Jardine, Daming Lin, and Dragan Banjevic. A review on machinery diagnostics and prognostics
+implementing condition-based maintenance, oct 2006.
+[14] Jing Lei, Max G’Sell, Alessandro Rinaldo, Ryan J Tibshirani, and Larry Wasserman. Distribution-Free Predictive
+Inference for Regression. Journal of the American Statistical Association, 113(523):1094–1111, 2018.
+[15] Yaguo Lei, Naipeng Li, Liang Guo, Ningbo Li, Tao Yan, and Jing Lin. Machinery health prognostics: A system-
+atic review from data acquisition to RUL prediction, may 2018.
+[16] Xiang Li, Qian Ding, and Jian-Qiao Sun. Remaining useful life estimation in prognostics using deep convolution
+neural networks. Reliability Engineering and System Safety, 172:1–11, 2018.
+[17] Yuan Liao, Linxuan Zhang, and Chongdang Liu. Uncertainty Prediction of Remaining Useful Life Using Long
+Short-Term Memory Network Based on Bootstrap Method. In 2018 IEEE International Conference on Prognos-
+tics and Health Management, ICPHM 2018. Institute of Electrical and Electronics Engineers Inc., aug 2018.
+[18] Chongdang Liu, Linxuan Zhang, Yuan Liao, Cheng Wu, and Gongzhuang Peng. Multiple Sensors Based Prog-
+nostics with Prediction Interval Optimization via Echo State Gaussian Process. IEEE Access, 7:112397–112409,
+2019.
+[19] A Mosallam, K. Medjaher, and N Zerhouni. Data-driven prognostic method based on Bayesian approaches for
+direct remaining useful life prediction. Journal of Intelligent Manufacturing, 27(5):1037–1048, 2016.
+9
+
+=== PDF PAGE 10 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+[20] Fabian Pedregosa, Ga¨el Varoquaux, Alexandre Gramfort, Vincent Michel, Bertrand Thirion, Olivier Grisel,
+Mathieu Blondel, Peter Prettenhofer, Ron Weiss, Vincent Dubourg, Jake Vanderplas, Alexandre Passos, David
+Cournapeau, Matthieu Brucher, Matthieu Perrot, and ´Edouard Duchesnay. Scikit-learn: Machine Learning in
+Python. Journal of Machine Learning Research, 12:2825–2830, 2011.
+[21] Weiwen Peng, Zhi Sheng Ye, and Nan Chen. Bayesian Deep-Learning-Based Health Prognostics Toward Prog-
+nostics Uncertainty. IEEE Transactions on Industrial Electronics, 67(3):2283–2293, 2020.
+[22] Marco Rigamonti, Piero Baraldi, Enrico Zio, Indranil Roychoudhury, Kai Goebel, and Scott Poll. Ensemble of
+optimized echo state networks for remaining useful life prediction. Neurocomputing, 281:121–138, 2018.
+[23] Yaniv Romano, Evan Patterson, and Emmanuel J Cand`es. Conformalized quantile regression. In Advances in
+Neural Information Processing Systems, volume 32, 2019.
+[24] Shankar Sankararaman and Kai Goebel. Uncertainty in prognostics and systems health management. Interna-
+tional Journal of Prognostics and Health Management, 6:1–14, 2015.
+[25] Abhinav Saxena, Kai Goebel, Don Simon, and Neil Eklund. Damage propagation modeling for aircraft engine
+run-to-failure simulation. In 2008 International Conference on Prognostics and Health Management, PHM 2008,
+2008.
+[26] Tanja Tornede, Alexander Tornede, Marcel Wever, and Eyke H¨ullermeier. Coevolution of remaining useful
+lifetime estimation pipelines for automated predictive maintenance. In GECCO 2021 - Proceedings of the 2021
+Genetic and Evolutionary Computation Conference, pages 368–376, 2021.
+[27] Tanja Tornede, Alexander Tornede, Marcel Wever, Felix Mohr, and Eyke H¨ullermeier. AutoML for Predictive
+Maintenance: One Tool to RUL Them All. In Communications in Computer and Information Science, volume
+1325, pages 106–118, 2020.
+[28] Vladimir Vovk, Alexander Gammerman, and Glenn Shafer. Algorithmic learning in a random world. Springer-
+Verlag, 2005.
+[29] Qianhui Wu, Keqin Ding, and Biqing Huang. Approach for fault prognosis using recurrent neural network.
+Journal of Intelligent Manufacturing, 31(7):1621–1633, oct 2020.
+[30] Yuting Wu, Mei Yuan, Shaopeng Dong, Li Lin, and Yingqi Liu. Remaining useful life estimation of engineered
+systems using vanilla LSTM neural networks. Neurocomputing, 275:167–179, 2018.
+[31] Chong Zhang, Pin Lim, A. K. Qin, and Kay Chen Tan. Multiobjective Deep Belief Networks Ensemble for
+Remaining Useful Life Estimation in Prognostics. IEEE Transactions on Neural Networks and Learning Systems,
+28(10):2306–2318, oct 2017.
+[32] Zhibin Zhao, Jingyao Wu, David Wong, Chuang Sun, and Ruqiang Yan. Probabilistic Remaining Useful Life
+Prediction Based on Deep Convolutional Neural Network. SSRN Electronic Journal, 2020.
+10
+
+=== PDF PAGE 11 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+SCP in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+SCP in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+SCP+NNM intervals
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+SCP+NNM intervals
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+n e x-SCP in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+n e x-SCP in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+n e x-SCP+NNM intervals
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+n e x-SCP+NNM intervals
+Grou n d  tru th  RULs
+Single-point RUL predictions
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+CQR in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions
+(a) DCNN
+0 2 0 4 0 6 0 8 0 1 0 0
+Test instances with increasing RUL
+0
+2 0
+4 0
+6 0
+8 0
+1 0 0
+1 2 0
+1 4 0
+1 6 0
+1 8 0
+CQR in te rva ls
+Grou n d  tru th  RULs
+Single-point RUL predictions (b) GB
+Figure 2: Sorted RUL labels of test units of data set #1 with their predicted intervals from ﬁve CP methods.
+11
+
+=== PDF PAGE 12 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(a) data set #1.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(b) data set #2.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(c) data set #3.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(d) data set #4.
+Figure 3: Average coverage and the average prediction interval width of different CP frameworks for C-MAPSS data
+sets, using DCNN as the underlying regression model.
+12
+
+=== PDF PAGE 13 ===
+Conformal Prediction Intervals for RUL Estimation A PREPRINT
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(a) data set #1.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(b) data set #2.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(c) data set #3.
+6&3 6&3110 QH[6&3 QH[6&3110 &45
+                   
+0 LVFRYHUDJHUDWH 
+
+
+
+
+
+$YHUDJH&RYHUDJH
+
+
+
+
+
+
+
+
+
+
+$YHUDJH:LGWK
+$YHUDJH&RYHUDJH
+$YHUDJH:LGWK
+(d) data set #4.
+Figure 4: Average coverage and the average prediction interval width of different CP frameworks for C-MAPSS data
+sets, using GB as the underlying regression model.
+13

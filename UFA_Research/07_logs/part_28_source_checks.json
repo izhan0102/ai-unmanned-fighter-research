@@ -1,0 +1,20 @@
+{
+  "pdf_hashes": {
+    "P30": true,
+    "P31": true,
+    "P32": true,
+    "P33": true
+  },
+  "claim_evidence_paths_exist": {
+    "B29-01": true,
+    "B29-02": true,
+    "B29-03": true,
+    "B29-04": true,
+    "B29-05": true,
+    "B29-06": true,
+    "B29-07": true,
+    "B29-08": true
+  },
+  "selected_page_render_count": 6,
+  "review_is_targeted_not_complete": true
+}

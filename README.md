@@ -6,6 +6,8 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [First fitted maintenance baselines and negative comparisons](UFA_Research/03_notes/part_29_first_fitted_maintenance_baselines.md)
+- [Closest maintenance literature and frozen feasibility question](UFA_Research/03_notes/part_28_literature_and_frozen_feasibility_question.md)
 - [Primary limitations and audited civil-maintenance data candidate](UFA_Research/03_notes/part_27_primary_limitations_and_candidate_data.md)
 - [Aircraft chronology and document/data availability gate](UFA_Research/03_notes/part_26_aircraft_timeline_and_data_gate.md)
 - [Current repair and frozen evidence](UFA_Research/03_notes/part_24_context_repair_and_evidence.md)
@@ -62,7 +64,9 @@ The source-frozen v2.4 candidate also passes a finite construction stress run: 3
 
 Context-v3 subsequently repairs the tested omission using complete, restricted role interpretation. It flags all 28 earlier wrong span-accepted candidates, matches 264 new construction-labelled inputs and withholds 216 declared boundary inputs while retaining earlier measured coverage. The result is a bounded engineering repair, not independent operator-language validation, an LLM benefit or aircraft capability. Unsupported requests generate a non-executing review artifact with no guessed values. Part 25 resumes the dated primary-source aircraft evidence track.
 
-No model training or fine-tuning has occurred. The project uses pretrained local Qwen weights for inference; parser/checker changes do not update those weights. An earlier batch tested a separate literal-source/arithmetic checker on frozen author-constructed cases and replayed saved model outputs. It accepted 28 wrong challenge candidates, so I rejected it as a semantic-verification solution. These negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
+The pretrained local Qwen weights have not been trained or fine-tuned; parser/checker changes do not update them. Part 29 subsequently fits four small numerical civil-maintenance predictors under a frozen internal protocol. That is regression-model training, not Qwen training. Neither sensor-containing arm beats the constant baseline on the 20-engine internal validation; all negative results and interval misses are retained. No official test evaluation or aircraft capability is claimed.
+
+An earlier batch tested a separate literal-source/arithmetic checker on frozen author-constructed cases and replayed saved model outputs. It accepted 28 wrong challenge candidates, so I rejected it as a semantic-verification solution. Those negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
 
 The architecture audit does not establish a novel method or an LLM benefit. On the 36 visible development instructions, recognizer-only interpretation supplies 27 reference-matching answers, versus 26 released by the checked 4B configuration. Because the agreement checker requires the recognizer's complete interpretation, it cannot extend released coverage beyond that recognizer. I retain this negative finding and defer compilation while investigating a more defensible research question. See the claim ledger and research protocol above.
 

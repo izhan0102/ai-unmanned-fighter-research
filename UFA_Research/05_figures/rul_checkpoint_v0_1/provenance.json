@@ -1,0 +1,8 @@
+{
+  "source_summary": "06_experiments\\results\\rul_checkpoint_v0_1\\summary.json",
+  "summary_sha256": "96d9faead14f08fa974cd21cf5e0c27b79285068ecf4ad4a761ad8ed16da0c91",
+  "predictions_sha256": "841642eda32d3582f827e886ae6a18a198e1049104ca079f8a6d8eb31038c765",
+  "script_sha256": "9ef090b5bb2b2545d10f23df787178ddf2b628c3f5bd2d5a4476d9b4cf13002a",
+  "matplotlib": "3.11.2",
+  "refit": false
+}

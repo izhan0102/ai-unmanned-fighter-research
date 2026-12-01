@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "scope": "Before first regression model fit or calibration/validation predictions",
+  "sha256": {
+    "00_admin/rul_checkpoint_protocol_v0_1.md": "7c7c729800d9244ce83e9d4f9e67519e43d8c910695aec7451a2429f3c69b544",
+    "06_experiments/rul_checkpoint_core_v0_1.py": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c",
+    "06_experiments/run_rul_checkpoint_v0_1.py": "1878172a0fa0b7bc0d499a596b5c49fbc0050fec82eb36e249d4e86cffab261f",
+    "06_experiments/test_rul_checkpoint_v0_1.py": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f",
+    "04_data/rul_checkpoint_v0_1/split.json": "e64f650df1ae9f2b4918b3bc688a2f947c3ddd52860f2e8cf878a52e2ba5da10",
+    "04_data/cmapss_source_audit/training_inventory.json": "341c1b0a25f9f5fe191403d76f0e3499bf7e283a0fb556d296c11fd9f3cf8303",
+    "07_logs/part_27_dataset_audit.json": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742"
+  }
+}

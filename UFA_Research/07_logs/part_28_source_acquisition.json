@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "id": "P30",
+      "source": "NASA-linked dataset archive / Damage Propagation Modeling.pdf",
+      "sha256": "e7aaef80c177333f400a4c1099fe76e67d244569b9397c937ec4cd3ed5b44a27",
+      "pages": 9
+    },
+    {
+      "id": "P31",
+      "source": "https://arxiv.org/pdf/2212.14612v1",
+      "sha256": "46fc0c3a1f2f3cd63c3067cb8be23ecdf6b80132d25f90b38d7919112cf000f4",
+      "pages": 13
+    },
+    {
+      "id": "P32",
+      "source": "https://arxiv.org/pdf/2611.28759v1",
+      "sha256": "5c863d547cd537cda8b1c2fb70e43b279c41f1b32fec5a7c7f2b32f1210dd0c1",
+      "pages": 11
+    }
+  ],
+  "review_scope": "Targeted methods/assumptions; reading scope recorded separately"
+}

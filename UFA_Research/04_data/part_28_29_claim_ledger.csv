@@ -1,0 +1,9 @@
+id,claim,status,evidence,limit
+B29-01,Four small numerical predictors were fitted under a frozen protocol,supported procedural fact,06_experiments/results/rul_checkpoint_v0_1/config_before_fit.json,Qwen unchanged; no official test evaluation
+B29-02,All 60/20/20 fitting/calibration/validation engine sets are separate,supported code/data property,04_data/rul_checkpoint_v0_1/split.json,Internal split within previously audited FD001 training data; not investigator-blinded
+B29-03,Sensor arms improve RMSE relative to age only in this split,supported descriptive comparison,06_experiments/results/rul_checkpoint_v0_1/summary.json,One checkpoint and 20 validation engines; not statistical significance
+B29-04,Sensor arms beat the constant baseline,not supported by this run,06_experiments/results/rul_checkpoint_v0_1/summary.json,Constant RMSE 40.64 versus combined 41.14; all arms retained
+B29-05,Combined nominal 90-percent intervals cover 13 of 20 validation units,supported observed fraction,06_experiments/results/rul_checkpoint_v0_1/predictions.csv,Not proof that a marginal theorem is false; not per-engine safety or subgroup coverage
+B29-06,Conformal intervals/grouped splits/normalization establish novelty,not established; close prior work exists,03_notes/part_28_literature_and_frozen_feasibility_question.md,Targeted reading not exhaustive literature or external method reproduction
+B29-07,The experiment validates a physical aircraft or fighter engine,unsupported,03_notes/part_29_first_fitted_maintenance_baselines.md,Simulated commercial-maintenance data; no aircraft integration
+B29-08,Recorded model values and metrics are reproducible,supported local integrity/refit evidence,07_logs/rul_checkpoint_evidence_checks_v0_1.json,"Independent numerical solve verifies calculation, not physical ground truth"
