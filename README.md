@@ -6,6 +6,8 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [Interval undercoverage diagnostic and unresolved causes](UFA_Research/03_notes/part_31_interval_undercoverage_diagnostic.md)
+
 - [Repeated engine-split robustness and remaining interval weakness](UFA_Research/03_notes/part_30_repeated_engine_split_robustness.md)
 - [First fitted maintenance baselines and negative comparisons](UFA_Research/03_notes/part_29_first_fitted_maintenance_baselines.md)
 - [Closest maintenance literature and frozen feasibility question](UFA_Research/03_notes/part_28_literature_and_frozen_feasibility_question.md)

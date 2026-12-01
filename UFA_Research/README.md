@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 31 interval diagnostic](03_notes/part_31_interval_undercoverage_diagnostic.md) identifies four misses in each direction in the weakest split. It preserves the original results and marks validation-derived radii as hindsight, not a coverage repair.
+
 Newest: [Part 30 repeated engine partitions](03_notes/part_30_repeated_engine_split_robustness.md) finds combined sensor/age improvement in 9/10 predefined splits but observed interval coverage as low as 12/20. The first run is preserved; 87 distinct known units recur in validation. This is development robustness evidence, not independent new-engine or aircraft validation.
 
 Latest: [Part 28 literature/feasibility question](03_notes/part_28_literature_and_frozen_feasibility_question.md) and [Part 29 first numerical-model fits](03_notes/part_29_first_fitted_maintenance_baselines.md). Four small maintenance predictors were fitted after freezing the protocol and engine split; Qwen remains unchanged. Neither sensor-containing model beats the constant baseline in this one internal run. Interval misses and source/validation limitations are retained; no novel method or aircraft capability is established.

@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T17:01:48.843861+00:00",
+  "manifest_generated_utc": "2026-12-01T17:09:24.749308+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -296,6 +296,16 @@
       "path": "00_admin\\rul_checkpoint_protocol_v0_1.md",
       "bytes": 5983,
       "sha256": "7c7c729800d9244ce83e9d4f9e67519e43d8c910695aec7451a2429f3c69b544"
+    },
+    {
+      "path": "00_admin\\rul_interval_diagnostic_inputs_v0_1.json",
+      "bytes": 645,
+      "sha256": "6ce54dcb9a2a1979ff65bce5c6a30f2cf89de10dc754763b6bbbd1ea1ba51905"
+    },
+    {
+      "path": "00_admin\\rul_interval_diagnostic_protocol_v0_1.md",
+      "bytes": 1267,
+      "sha256": "0b2daa10dc7dbbb31b7b768a8b300beacf38133792dbc2bfefc225a7679d2bb7"
     },
     {
       "path": "00_admin\\rul_split_robustness_freeze_v0_1.json",
@@ -1793,6 +1803,11 @@
       "sha256": "50c66676eb7a8349078e901c462c43825d54740c23a9dcc2b521c28cac8d4ff8"
     },
     {
+      "path": "03_notes\\part_31_interval_undercoverage_diagnostic.md",
+      "bytes": 4188,
+      "sha256": "40539a327755442cea4ac6bd5fe7166490b360f3fa1351c29a541950f7362cf1"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -2243,6 +2258,21 @@
       "sha256": "ffa1cc1ffa48144d835314659c91a5892206f3f2979f9bc935846b0415237c32"
     },
     {
+      "path": "05_figures\\rul_interval_diagnostic_v0_1\\calibration_validation_radii.png",
+      "bytes": 120284,
+      "sha256": "02be2a2300eea21bc958c7e48097f6d41b578d9a061cdbae0dc2ff0ba54d1ad9"
+    },
+    {
+      "path": "05_figures\\rul_interval_diagnostic_v0_1\\calibration_validation_radii.svg",
+      "bytes": 62855,
+      "sha256": "5f837e3274c22a47d9283562a2fd80cf31457342670fbfe035da02f60b0732e8"
+    },
+    {
+      "path": "05_figures\\rul_interval_diagnostic_v0_1\\provenance.json",
+      "bytes": 179,
+      "sha256": "e8ab7a94d10d661472841a393c75f0ab731c11884f8018036084da24db3dbeeb"
+    },
+    {
       "path": "05_figures\\rul_split_robustness_v0_1\\plot_data.json",
       "bytes": 48209,
       "sha256": "29aa0ed023c3e7f16cc26d0063356f5777134358adef8db0b7fa8b8ea9488161"
@@ -2351,6 +2381,11 @@
       "path": "06_experiments\\context_recognizer_v3.py",
       "bytes": 8412,
       "sha256": "13ba5615bad175501633f74461655a5e3f2eced2aac4b2dee249e400c6149797"
+    },
+    {
+      "path": "06_experiments\\diagnose_rul_intervals_v0_1.py",
+      "bytes": 6085,
+      "sha256": "6ac24a737d884c14ea6e246c3a4baae2213169571ab580936df5c938fee9bb0f"
     },
     {
       "path": "06_experiments\\evaluate_metadata_v2.py",
@@ -3313,6 +3348,26 @@
       "sha256": "96d9faead14f08fa974cd21cf5e0c27b79285068ecf4ad4a761ad8ed16da0c91"
     },
     {
+      "path": "06_experiments\\results\\rul_interval_diagnostic_v0_1\\all_split_diagnostics.csv",
+      "bytes": 5333,
+      "sha256": "c7b2e5f223cd679f02b207d0cbd6c5c9e1da3694cb2059094e9f54fbff97e822"
+    },
+    {
+      "path": "06_experiments\\results\\rul_interval_diagnostic_v0_1\\summary.json",
+      "bytes": 1392,
+      "sha256": "62b9268a0db9b731b53fb0d6d63f1214da408e2011898c18543b4d5cc1f69e3d"
+    },
+    {
+      "path": "06_experiments\\results\\rul_interval_diagnostic_v0_1\\weakest_split_engines.csv",
+      "bytes": 5113,
+      "sha256": "775d5206ba29573552d24b0c944ec6b821139ba68ed9064410c8f27f254ded76"
+    },
+    {
+      "path": "06_experiments\\results\\rul_interval_diagnostic_v0_1\\weakest_split_feature_means.csv",
+      "bytes": 1283,
+      "sha256": "eb394ade8ad58030c3ac3da4a21987d996822531c92f94d2910e65dd49df2963"
+    },
+    {
       "path": "06_experiments\\results\\rul_split_robustness_v0_1\\config_before_fit.json",
       "bytes": 19211,
       "sha256": "aeabdcffd8f880b93f44a3f55873ee4cdf295915e1828a6227d10da81c01f558"
@@ -4018,6 +4073,16 @@
       "sha256": "a4d14b61b9bd9ccb406a1badac73e29b9bb98c4aed5235045e2c05e1698fda1c"
     },
     {
+      "path": "07_logs\\part_31_diagnostic_checks.json",
+      "bytes": 894,
+      "sha256": "58f8706fc3f0304d795ee3f04e844f4300221f86e69f4fdf478249f3aa0f9b06"
+    },
+    {
+      "path": "07_logs\\part_31_work_log.md",
+      "bytes": 945,
+      "sha256": "e7cb9e1d569ef6d0dff0c0958e7b3fd099824e4d35a2e9f47a8dda5c8eae0ed3"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4039,8 +4104,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7062,
-      "sha256": "89d619c11a9793411d39afacea516acbeac0e2301de8d153a20d3f8496711540"
+      "bytes": 7383,
+      "sha256": "65059cb6b14aeaaecacd9ab501c7eb8b5a5e6cb30582f28d046b30a3e1b516b8"
     }
   ]
 }

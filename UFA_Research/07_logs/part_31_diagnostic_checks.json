@@ -1,0 +1,12 @@
+{
+  "checks": "Decimal residual-order and interval comparisons; original metric agreement; deterministic CSV/JSON rerun",
+  "groups": 50,
+  "predictions": 2000,
+  "passed": true,
+  "diagnostic_hashes": {
+    "UFA_Research\\06_experiments\\results\\rul_interval_diagnostic_v0_1\\all_split_diagnostics.csv": "c7b2e5f223cd679f02b207d0cbd6c5c9e1da3694cb2059094e9f54fbff97e822",
+    "UFA_Research\\06_experiments\\results\\rul_interval_diagnostic_v0_1\\weakest_split_engines.csv": "775d5206ba29573552d24b0c944ec6b821139ba68ed9064410c8f27f254ded76",
+    "UFA_Research\\06_experiments\\results\\rul_interval_diagnostic_v0_1\\weakest_split_feature_means.csv": "eb394ade8ad58030c3ac3da4a21987d996822531c92f94d2910e65dd49df2963",
+    "UFA_Research\\06_experiments\\results\\rul_interval_diagnostic_v0_1\\summary.json": "62b9268a0db9b731b53fb0d6d63f1214da408e2011898c18543b4d5cc1f69e3d"
+  }
+}
