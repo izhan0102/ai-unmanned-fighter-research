@@ -1,0 +1,62 @@
+{
+  "scope": "Derived sensitivity check; frozen labels and primary results unchanged",
+  "reason": "Log a survey is a broader wording than explicit metadata creation; remove this whole family rather than adjudicate in our favor",
+  "excluded_family": "paraphrase",
+  "remaining_challenge_candidates": 84,
+  "metrics": {
+    "schema_only": {
+      "candidates": 84,
+      "accepted": 84,
+      "correct_accepted": 28,
+      "incorrect_accepted": 56,
+      "correct_withheld": 0,
+      "acceptance_fraction": 1.0,
+      "selective_error": 0.6666666666666666
+    },
+    "frozen_agreement": {
+      "candidates": 84,
+      "accepted": 4,
+      "correct_accepted": 4,
+      "incorrect_accepted": 0,
+      "correct_withheld": 24,
+      "acceptance_fraction": 0.047619047619047616,
+      "selective_error": 0.0
+    },
+    "span_evidence": {
+      "candidates": 84,
+      "accepted": 44,
+      "correct_accepted": 16,
+      "incorrect_accepted": 28,
+      "correct_withheld": 12,
+      "acceptance_fraction": 0.5238095238095238,
+      "selective_error": 0.6363636363636364
+    },
+    "combined": {
+      "candidates": 84,
+      "accepted": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 28,
+      "acceptance_fraction": 0.0,
+      "selective_error": null
+    },
+    "abstain_all": {
+      "candidates": 84,
+      "accepted": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 28,
+      "acceptance_fraction": 0.0,
+      "selective_error": null
+    }
+  },
+  "negation_only": {
+    "candidates": 12,
+    "accepted": 4,
+    "correct_accepted": 0,
+    "incorrect_accepted": 4,
+    "correct_withheld": 4,
+    "acceptance_fraction": 0.3333333333333333,
+    "selective_error": 1.0
+  }
+}

@@ -1,0 +1,11 @@
+pool,method,candidates,accepted,correct_accepted,incorrect_accepted,correct_withheld,acceptance_fraction,selective_error
+Authored challenge candidates (N=92),schema_only,92,92,32,60,0,1.0,0.6521739130434783
+Authored challenge candidates (N=92),frozen_agreement,92,4,4,0,28,0.043478260869565216,0.0
+Authored challenge candidates (N=92),span_evidence,92,48,20,28,12,0.5217391304347826,0.5833333333333334
+Authored challenge candidates (N=92),combined,92,0,0,0,32,0.0,
+Authored challenge candidates (N=92),abstain_all,92,0,0,0,32,0.0,
+"Cached 4B outputs, post-hoc spans (N=36)",schema_only,36,36,35,1,0,1.0,0.027777777777777776
+"Cached 4B outputs, post-hoc spans (N=36)",frozen_agreement,36,26,26,0,9,0.7222222222222222,0.0
+"Cached 4B outputs, post-hoc spans (N=36)",span_evidence,36,3,2,1,33,0.08333333333333333,0.3333333333333333
+"Cached 4B outputs, post-hoc spans (N=36)",combined,36,2,2,0,33,0.05555555555555555,0.0
+"Cached 4B outputs, post-hoc spans (N=36)",abstain_all,36,0,0,0,35,0.0,

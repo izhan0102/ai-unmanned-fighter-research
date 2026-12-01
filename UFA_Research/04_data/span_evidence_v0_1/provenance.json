@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "contexts": [
+    [
+      "ALPHA",
+      "AGL",
+      91,
+      "12",
+      "feet"
+    ],
+    [
+      "BRAVO",
+      "MSL",
+      137,
+      "27.5",
+      "metres"
+    ],
+    [
+      "CHARLIE",
+      "AGL",
+      75,
+      "40",
+      "feet"
+    ],
+    [
+      "ALPHA",
+      "MSL",
+      120,
+      "15",
+      "metres"
+    ]
+  ],
+  "inputs": 36,
+  "splits": {
+    "development": "four canonical inputs",
+    "challenge": "eight construction families, four contexts each"
+  },
+  "limits": "Common authorship; known failure concepts; family separation is not researcher blinding or independence",
+  "model_generated": false,
+  "subject_checker_imports": false
+}

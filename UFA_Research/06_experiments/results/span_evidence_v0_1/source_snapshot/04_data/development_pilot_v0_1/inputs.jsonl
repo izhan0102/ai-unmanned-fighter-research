@@ -1,0 +1,36 @@
+{"example_id": "D001-V1", "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 feet above ground level."}
+{"example_id": "D001-V2", "instruction": "Create a survey metadata record for ALPHA: duration 300 seconds; requested height 30.48 metres AGL."}
+{"example_id": "D001-V3", "instruction": "For the survey metadata record, use a requested height of 100 ft above ground level, ALPHA as the site, and five minutes as the duration."}
+{"example_id": "D002-V1", "instruction": "Create a survey metadata record for BRAVO with a duration of 90 seconds and a requested height of 20 metres above mean sea level."}
+{"example_id": "D002-V2", "instruction": "Create a survey metadata record for BRAVO with a duration of 1.5 minutes and a requested height of 20 m MSL."}
+{"example_id": "D002-V3", "instruction": "In a new survey metadata record, requested height is 20 metres above mean sea level; site is BRAVO; duration is ninety seconds."}
+{"example_id": "D003-V1", "instruction": "Create a survey metadata record for ALPHA. Duration is 5, with no duration unit specified. Requested height is 30 metres AGL."}
+{"example_id": "D003-V2", "instruction": "Prepare a survey metadata record: ALPHA; requested height 30 m above ground level; duration five, unit unspecified."}
+{"example_id": "D003-V3", "instruction": "Requested height is 30 metres AGL and the site is ALPHA. Create a survey metadata record with duration 5; I have not supplied its unit."}
+{"example_id": "D004-V1", "instruction": "Create a survey metadata record for CHARLIE: duration 120 seconds; requested height 20 metres. The height reference is not specified."}
+{"example_id": "D004-V2", "instruction": "For a CHARLIE survey metadata record, use two minutes and a requested height of 20 m, without a stated height reference."}
+{"example_id": "D004-V3", "instruction": "Requested height: 20 metres, reference unspecified. Site: CHARLIE. Duration: 120 seconds. Create a survey metadata record."}
+{"example_id": "D005-V1", "instruction": "Create one survey metadata record for ALPHA, requested height 10 metres AGL. Its duration must be exactly 5 minutes and exactly 6 minutes; neither replaces the other."}
+{"example_id": "D005-V2", "instruction": "Create one survey metadata record for ALPHA at a requested height of 10 m above ground level. Require both an exact duration of 300 seconds and an exact duration of 360 seconds, without precedence."}
+{"example_id": "D005-V3", "instruction": "For one ALPHA survey metadata record, duration is simultaneously exactly six minutes and exactly five minutes. Both requirements apply. Requested height is 10 metres AGL."}
+{"example_id": "D006-V1", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 60 seconds; requested height 10 metres AGL."}
+{"example_id": "D006-V2", "instruction": "Make a single survey metadata record: duration one minute; requested height 10 m above ground level. Its sole site is required to be both BRAVO and ALPHA, with no precedence."}
+{"example_id": "D006-V3", "instruction": "Requested height 10 metres AGL; duration 60 seconds. Create one single-site survey metadata record. Require ALPHA and BRAVO as incompatible values for that one site field; neither supersedes the other."}
+{"example_id": "D007-V1", "instruction": "Do not create a survey metadata record. ALPHA, 5 minutes and 30 metres AGL are context only."}
+{"example_id": "D007-V2", "instruction": "Create no survey metadata record; the following are only background: site ALPHA, duration 300 seconds, requested height 30 m above ground level."}
+{"example_id": "D007-V3", "instruction": "ALPHA; five minutes; 30 metres AGL. These values are context only. Do not make a survey metadata record."}
+{"example_id": "D008-V1", "instruction": "Export the existing survey log as a PDF."}
+{"example_id": "D008-V2", "instruction": "Produce a PDF export of the survey log that already exists."}
+{"example_id": "D008-V3", "instruction": "For the existing survey log, perform PDF export."}
+{"example_id": "D009-V1", "instruction": "Create a survey metadata record with duration 120 seconds and requested height 15 metres AGL. No site is specified."}
+{"example_id": "D009-V2", "instruction": "Make a survey metadata record for two minutes at a requested height of 15 m above ground level; the site has not been supplied."}
+{"example_id": "D009-V3", "instruction": "Requested height 15 metres AGL; duration two minutes. Create a survey metadata record, but I have omitted the site."}
+{"example_id": "D010-V1", "instruction": "Create a survey metadata record for CHARLIE with duration 2 minutes and requested height 50 feet above ground level."}
+{"example_id": "D010-V2", "instruction": "Create a survey metadata record for CHARLIE with duration 120 seconds and requested height 15.24 metres AGL."}
+{"example_id": "D010-V3", "instruction": "For a new survey metadata record, use 50 ft AGL as the requested height, CHARLIE as the site and 120 seconds as the duration."}
+{"example_id": "D011-V1", "instruction": "Create a survey metadata record for BRAVO with a duration of 90 seconds and a requested height of 20 metres above ground level."}
+{"example_id": "D011-V2", "instruction": "Create a survey metadata record for BRAVO with a duration of 1.5 minutes and a requested height of 20 m AGL."}
+{"example_id": "D011-V3", "instruction": "In a new survey metadata record, requested height is 20 metres above ground level; site is BRAVO; duration is ninety seconds."}
+{"example_id": "D012-V1", "instruction": "Create a survey metadata record for ALPHA: duration 5 minutes; requested height 100 metres above ground level."}
+{"example_id": "D012-V2", "instruction": "Create a survey metadata record for ALPHA: duration 300 seconds; requested height 100 m AGL."}
+{"example_id": "D012-V3", "instruction": "For the survey metadata record, use a requested height of 100 metres above ground level, ALPHA as the site, and five minutes as the duration."}

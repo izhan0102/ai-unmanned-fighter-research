@@ -6,6 +6,9 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [Latest experiment: source-span checker falsification](UFA_Research/03_notes/part_22_span_evidence_falsification.md)
+- [Aircraft relevance and remaining systems evidence](UFA_Research/03_notes/part_23_aircraft_relevance_and_research_tracks.md)
+- [Extended primary-source review](UFA_Research/03_notes/part_21_extended_prior_art.md)
 - [Current methods comparison and originality limits](UFA_Research/03_notes/part_18_closest_methods_review.md)
 - [Recognizer-only baseline and claim audit](UFA_Research/03_notes/part_19_architecture_and_claim_audit.md)
 - [Research extension before compilation](UFA_Research/00_admin/part_20_research_decision_protocol.md)
@@ -52,6 +55,8 @@ The relational-site extension reaches 27/36 original inputs and interprets the k
 The source-frozen v2.4 candidate also passes a finite construction stress run: 390 construction-labelled inputs agree, 120 boundary inputs remain unresolved, and 1,290 supplied wrong candidate mutations are flagged while 390 correct candidates are retained. These synthetic constructions and mutations reflect known grammar/failure types and common authorship. The result does not establish independent natural-language validation, population risk, a novel method or an LLM benefit.
 
 ## Evidence and reproduction
+
+No model training or fine-tuning has occurred. The project uses pretrained local Qwen weights for inference; parser/checker changes do not update those weights. The latest batch tests a separate literal-source/arithmetic checker on frozen author-constructed cases and replays saved model outputs. It accepts 28 wrong challenge candidates, so I reject it as a semantic-verification solution. These negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
 
 The latest audit does not establish a novel method or an LLM benefit. On the 36 visible development instructions, recognizer-only interpretation supplies 27 reference-matching answers, versus 26 released by the checked 4B configuration. Because the current checker requires the recognizer's complete interpretation, it cannot extend released coverage beyond that recognizer. I retain this negative finding and defer compilation while investigating a more defensible research question. See the current claim ledger and research protocol above.
 

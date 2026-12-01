@@ -1,0 +1,7 @@
+{
+  "source": "06_experiments\\results\\span_evidence_v0_1\\summary.json",
+  "sha256": "336eb633eaee3d16726a4c391170b3542adccc7795de9b4d0ecbeb54b4905db9",
+  "matplotlib": "3.11.2",
+  "script_sha256": "48528cf7ea4bf8ea504c9370b29932dbbabb737df1a2ea6abab30aebcf5e1afd",
+  "new_model_inference": false
+}

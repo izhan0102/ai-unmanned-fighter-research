@@ -1,0 +1,1343 @@
+=== PDF PAGE 1 ===
+Improving LLM Code Generation with
+Grammar Augmentation
+Shubham Ugare1, Tarun Suresh1, Hangoo Kang1,
+Sasa Misailovic1, and Gagandeep Singh1,2
+1 University of Illinois Urbana-Champaign
+2 VMware Research
+Abstract. We present SynCode a novel framework for efficient and gen-
+eral syntactical decoding of code with large language models (LLMs).
+SynCode leverages the grammar of a programming language, utilizing
+an offline-constructed efficient lookup table called DFA mask store based
+on language grammar terminals. We demonstrate SynCode’s soundness
+and completeness given the context-free grammar (CFG) of the program-
+ming language, presenting its ability to retain syntactically valid tokens
+while rejecting invalid ones. The framework seamlessly integrates with
+any language defined by CFG, as evidenced by experiments on simplified
+CFGs for Python and Go. The results underscore the significant reduc-
+tion of 96.07% of syntax errors achieved when SynCode is combined with
+state-of-the-art LLMs, showcasing its substantial impact on enhancing
+syntactical precision in code generation.
+Our code is available at https://github.com/uiuc-focal-lab/syncode
+Keywords: Large Language Model · Syntax Error · Context-free Grammar
+1 Introduction
+Recent research has advanced the development of large language models (LLMs)
+for code generation[10,21,11,13,27,19]. These models have shown remarkable ca-
+pabilities in generating code. LLM-based code generation plays a crucial role in
+automating and improving the efficiency of software development. However, even
+the largest models can often exhibit syntactical errors during code generation.
+This challenge becomes more pronounced in smaller models and for program-
+ming languages that are underrepresented in the training data of the respective
+model. The presence of syntactical errors in the generated code can impede its
+seamless integration into practical applications, leading to functionality issues
+and debugging challenges.
+Despite advancements in techniques such as fine-tuning and few-shot prompt-
+ing, which enhance the model’s ability, these approaches fall short of fully ad-
+dressing the challenge of syntactical accuracy in generated code. To address this
+issue, recent papers [24,26] present techniques that use the Context-Free gram-
+mars (CFGs) of the programming languages at the decoding stage of language
+arXiv:2403.01632v1  [cs.LG]  3 Mar 2024
+
+=== PDF PAGE 2 ===
+2 Ugare et al.
+models (LMs) to ensure syntax guided generation. The process of language model
+generation involves iteratively selecting the next best token from the vocabulary
+of the LLM. Syntactically guided code-generation techniques filter syntactically
+invalid tokens, thereby ensuring syntactically correct code.
+However, these promising techniques have notable limitations. For instance,
+Synchromesh [24] parses partial code during generation and considers all possi-
+ble LLM tokens to create a mask of syntactically valid next tokens. This mask,
+represented as a boolean array sized to the LLM vocabulary, signifies eligibility
+for selection in the subsequent iteration. The considerable vocabulary size, often
+exceeding 30,000 tokens, makes the consideration of all tokens prohibitively ex-
+pensive. Another work PICARD [26] is restricted to specific decoding schemes
+that detect syntax violation after generation. Consequently, these approaches
+tend to be slow and restricted and have primarily been applied to domain-specific
+languages (DSLs) like SQL.
+This Work. We present SynCode an efficient and general approach for gen-
+erating syntactically correct code. SynCode can be combined with any existing
+LLM decoding algorithm (e.g., greedy, beam search, sampling) and can efficiently
+generate syntactically correct code for general-purpose programming languages.
+The language grammar defines the terminals, fundamental building blocks
+of the language (e.g., keywords, operators). Typically, a parser lexes code and
+creates lexical tokens, each associated with a terminal from the grammar. In
+the iterative process of LLM generation, the intermediate partial code consists
+of LLM tokens, which differ from the lexical tokens. Effectively parsing this
+partial code to infer syntactically valid next LLM tokens poses a challenge for
+ensuring the precision of the approach. Furthermore, a critical challenge for
+efficiency lies in effectively leveraging the language grammar to construct an
+offline computational structure. Such that this structure can be used to efficiently
+filter syntactically invalid tokens during LLM generation.
+The backbone of SynCode is the offline construction of a DFA mask store, a
+lookup table derived from regular expressions representing the terminals of the
+language grammar. The DFA mask store facilitates efficient traversal of DFA
+states, enabling the retrieval of masks mapped to each state and accept sequence.
+During the LLM decoding stage, where it selects the next token, SynCode em-
+ploys a strategic two-step approach. In the initial step, it leverages partial code
+to generate sequences of terminals that can follow partial code called accept
+sequences. This reduction to the level of terminals—a closer abstraction to lan-
+guage grammar than tokens—simplifies the problem. Simultaneously, SynCode
+computes a remainder from the partial code, representing the suffix that may
+change its terminal type in subsequent generations. SynCode walks over the DFA
+using the remainder and uses the mask store to compute the mask specific to
+each accept sequence. By unifying masks for each accept sequence SynCode gets
+the set of syntactically valid tokens.
+SynCode seamlessly integrates with any language defined by CFG. We demon-
+strate that the SynCode is sound – ensuring it retains all syntactically valid
+
+=== PDF PAGE 3 ===
+Improving LLM Code Generation with Grammar Augmentation 3
+Fig. 1: In the SynCode workflow, the LLM takes partial code Ck and generates
+a distribution for the next token tk+1. The incremental parser processes Ck to
+produce accept sequences A and remainder r. These values are used by the DFA
+mask store to create a token mask, eliminating syntactically invalid tokens. The
+LLM iteratively generates a token tk+1 using the distribution and the mask,
+appending it to Ck to create the updated code Ck+1. The process continues
+until the LLM returns the final code Cn based on the defined stop condition.
+tokens. Syncode is also complete under specific conditions – affirming it rejects
+every syntactically invalid token.
+We evaluate a diverse set of state-of-the-art LLMs, including CodeGen, Wiz-
+ardCoder, and Llama, from the BigCode Models Leaderboard [21,19,27]. our
+experiments using the challenging HumanEval and MBXP datasets [5], con-
+ducted with simplified CFGs for Python and Go, demonstrate that when aug-
+mented with SynCode, state-of-the-art LLMs reduce the 96.07% of the syntax
+errors. Furthermore, our evaluation considers both LALR(1) and LR(1) as base
+parsers, showing that the LR(1) parsers are more efficient for generating accept
+sequences. The remaining syntax errors persist because the LLM fails to halt
+generation before reaching the maximum generation limit.
+Contributions. The main contributions of this paper are:
+– We present a novel framework for decoding of LLMs by designing new algo-
+rithms that allow us to efficiently generate syntactically correct code.
+– We implement our approach into a tool named SynCode that can easily work
+with any programming language with user-provided context-free grammar.
+– We present an extensive evaluation of the performance of SynCode in gen-
+erating syntactically correct code for two general-purpose programming lan-
+guages Python and Go.
+
+=== PDF PAGE 4 ===
+4 Ugare et al.
+2 Background
+In this section, we provide the necessary background on language models (LMs)
+and programming language grammar.
+Notation. Let Σ be a finite set of alphabets. We use ϵ to denote an empty
+string. Given a set S, we use Si to denote the set of all i-length sequences that
+can be formed by selecting elements from S. Given set of natural numbers N , let
+S∗ = ⋃ i∈N Si, and thus Σ∗ represents the set of all strings over alphabets in Σ,
+including the empty string ϵ. Further, we use Σ+ to denote (Σ∗ − ϵ). Given two
+strings w1, w2 ∈ Σ∗, we use w1.w2 to denote string obtained by concatenating
+w2 to w1.
+2.1 Language Models
+Fig. 2: Tokenization of a string.
+Current language models (LM) operate on
+vocabulary V ⊆ Σ∗ of tokens. A tokenizer
+is used that takes an input prompt p ∈ Σ∗
+which is a sequence of characters as input.
+The tokenizer converts the prompt p into
+a sequence of tokens t1, t2 . . . tk. Figure 2
+shows this for a simple example, where we
+see that common words (e.g., ‘def’) have their own token (even with a space in
+front), while rare words (e.g., ‘incr list’) are split into multiple tokens. Then
+the LM M : V ∗ → R|V | outputs a vector of scores z = M (t1, t2 . . . tk) over
+the vocabulary. Through the application of the softmax function, the scores z
+can be transformed into a probability distribution over the vocabulary V , where
+softmax(zi) = exp(zi)/ ∑ i(exp(zi)).
+Decoding. Building upon this, the language model M is recurrently applied
+to generate a sequence of tokens t1, t2 . . . tk. When choosing the (k + 1)-th
+token, the probability distribution for the next token is obtained through
+softmax(M (t1, t2 . . . tk)). Various approaches for token selection from this distri-
+bution have been explored in the literature such as greedy decoding, sampling,
+and beam search. Each technique is repeated until the prediction of a special
+end-of-sequence token, ’eos,’ or the fulfillment of another stopping criterion. This
+iterative process is equivalent to sampling from a distribution over V ∗, poten-
+tially resulting in multiple feasible decodings.
+Constrained Masking. In the context of decoding, we encounter scenarios
+where excluding specific tokens at particular positions becomes crucial (e.g., ex-
+cluding harmful words). This implies we can disregard these tokens and proceed
+with decoding based on the remaining set. An algorithm for such masking relies
+on a function fm to generate the mask m based on the exact use case. In the
+mask m ∈ {0, 1}|V |, ’1’ indicates a viable token, and ’0’ signifies a discarded one.
+Decoding methods mentioned earlier can be applied to m ⊙ softmax(z), where
+⊙ represents element-wise multiplication. The resultant vector should be scaled
+by 1/ ∑ i(m × softmax(z))i to restore correct probabilities. Algorithm 1 presents
+
+=== PDF PAGE 5 ===
+Improving LLM Code Generation with Grammar Augmentation 5
+the steps for masked decoding. In SynCode, we use the constrained masking
+technique to exclude syntactically invalid tokens.
+2.2 Programming Language Grammar
+Algorithm 1 Masked LLM Generation
+Inputs: M : LLM, T : tokenizer, p: input prompt
+string, fm: function that generates mask, nmax:
+maximum generated tokens, D: decoding strat-
+egy
+1: function MaskedGenerate(M , T , fm)
+2: Tcur ← Tokenize(T , C0)
+3: for i ∈ {1, . . . nmax} do
+4: scores ← M (Tcur)
+5: m ← fm(Tcur, T )
+6: scores ← m ⊙ scores
+7: ti ← D(scores)
+8: if ti = EOS then
+9: break
+10: Tcur ← append(Tcur, ti)
+11: output ← decode(T , Tcur)
+12: return output
+Programming language syntax is
+represented by defining a formal
+grammar. A formal grammar is es-
+sentially a set of production rules
+that describe all possible strings in
+a given formal language. A gram-
+mar consists of terminal and non-
+terminal symbols, where terminal
+symbols are the actual characters or
+tokens in the language, while non-
+terminal symbols are placeholders
+used to define patterns or struc-
+tures within the language.
+The syntax for most program-
+ming languages can be defined us-
+ing context-free grammar (CFG).
+CFG is a formal grammar that con-
+sists of production rules that can be
+applied to a nonterminal symbol regardless of its context. In CFG, each produc-
+tion rule is of the form E → β with E a single nonterminal symbol, and β
+a string of terminals and nonterminals (β can be empty). Regardless of which
+symbols surround it, the single nonterminal E on the left-hand side can always
+be replaced by β on the right-hand side.
+Terminals. We use Γ to denote the set of terminals in the grammar. Regular
+expressions are used to describe the terminals. For instance, A regular expres-
+sion ∧[0-9]+ is used for an integer literal: This regular expression describes a
+sequence of one or more digits (0 to 9). We use ρ to denote a regular expression
+and L(ρ) ⊆ Σ∗ to denote the language recognized ρ. Regular expressions are
+often associated with the creation of Deterministic Finite Automata (DFAs). A
+DFA is a theoretical construct used to recognize patterns specified by regular
+expressions.
+Definition 1 (DFA). A deterministic finite automaton (DFA) D is a 5-tuple,
+(Q, Σ, δ, q0, F ), consisting of a finite set of states Q, a finite set of input symbols
+called the alphabet Σ, a transition function δ : Q × Σ → Q, an initial state
+q0 ∈ Q and a set of accept states F ⊆ Q.
+Let w = a1a2 . . . an be a string over the alphabet Σ. The DFA compu-
+tation δ∗ : Q × Σ∗ → Q on a string w is defined as δ∗(r0, w) = rn when
+ri+1 = δ(ri, ai+1), for i = 0, . . . , n − 1. The automaton D accepts the string w if
+δ∗(q0, w) ∈ F . Next, we state the lemma that shows the equivalence of regular
+expressions and DFA.
+
+=== PDF PAGE 6 ===
+6 Ugare et al.
+Lemma 1. For every regular expression ρ there is an equivalent DFA D such
+that D accepts w iff w ∈ L(ρ)
+Lexer. We assume lexical analysis with a 1-character lookahead and no back-
+tracking. This is the default behavior of popular existing lexers [17].
+Definition 2 (Lexer). The function Lex is defined to take partial code Ck ∈ Σ∗
+as input and produce a sequence l1, l2, . . . , lf of lexical tokens where li ∈ Σ∗.
+3 Syntactical Code Generation
+This section describes our main technical contributions and the SynCode algo-
+rithm.
+3.1 Syntactical Decoding Problem
+Given a programming language with grammar G, let L(G) ⊆ Σ∗ denote the set
+of all syntactically valid programs according to the grammar G.
+Definition 3 (Partial Programs). For grammar G, Lp(G) ⊆ Σ∗ denotes all
+syntactically valid partial programs. Formally, if w1 ∈ Lp(G) then ∃w2 ∈ Σ∗
+such that w1.w2 ∈ L(G)
+By defining syntactically valid partial programs, we can define our main problem:
+Definition 4 (Syntactical Decoding). For grammar G, given partial code
+Ck ∈ Lp(G) and finite token vocabulary V ⊂ Σ∗, the syntactical decoding prob-
+lem is to compute the set Vk ⊆ V such that for any t ∈ Vk, Ck.t ∈ Lp(G)
+Synchromesh [24] solves this problem by iterating over the V and for each
+t ∈ V it parses Ck.t to check if it is in Lp(G). Typically |V | is large (> 30, 000)
+and thus Synchromesh does a preorder traversal over a trie built on V and opti-
+mizes this step. Despite this optimization, Synchromesh still needs to evaluate a
+considerable number of candidate tokens, introducing large overhead. SynCode
+tackles this challenge through the creation of a novel structure which we call
+DFA mask store offline (Definition 12). For a given grammar G and vocabu-
+lary V , this mask store is constructed once and can be leveraged across all code
+generations. SynCode breaks down the syntactical decoding problem into two
+distinct steps. In the initial step, it parses Ck and computes the unparsed re-
+mainder r ∈ Σ∗ along with the acceptable terminal sequences A (defined in
+Section 3.2). Unlike Synchromesh, which necessitates parsing all Ck.t, SynCode
+requires a single parse of Ck. In the second step, SynCode utilizes r, A, and the
+precomputed mask store. This phase involves traversing the DFA and performing
+a few lookups within the DFA mask store to obtain the set of syntactically valid
+tokens t capable of extending Ck. Consequently, SynCode efficiently computes
+the set of syntactically valid tokens, enabling efficient syntactical decoding.
+
+=== PDF PAGE 7 ===
+Improving LLM Code Generation with Grammar Augmentation 7
+3.2 Parsing Partial Code
+In this section, we describe the remainder r and accept sequences A returned by
+the parsing step of the SynCode algorithm.
+Remainder. SynCode uses a lexer to convert Ck to sequence of lexical tokens
+l1, l2 . . . lf ∈ Σ∗. Each lexical token li is associated with a terminal type τi,
+where li ∈ L(ρτi ) (ρτi is the regular expression for terminal τi). The remainder
+r represents the suffix of Ck that either remains unlexed because it does not
+match any terminal, or has been lexed but might undergo a different lexing in
+subsequent iterations when Ck is extended by the LLM by appending tokens.
+Hence, SynCode assigns the remainder according to the following two cases:
+Case 1: Ck = l1.l2 . . . lf Assuming a standard lexer with 1-character lookahead
+and no backtracking, all lexical tokens l1, l2, . . . , lf −1 remain unchanged upon
+extending Ck. However, the final lexical token lf may change. For example,
+in Python partial code in the k-th LLM iteration, if the final lexical to-
+ken is lf =‘ret’ and the language model generates the token ‘urn’ in the
+next iteration, the updated code results in the final lexical token becom-
+ing lf =‘return’. This transition reflects a transformation from an identifier
+name to a Python keyword in the subsequent iterations. Thus, r is assigned
+the value lf , i.e., r =‘ret’ for k-th iteration in our example.
+Case 2: Ck = l1.l2 . . . lf .u: Here, u ∈ Σ∗ is the unlexed remainder of Ck. In
+this case, considering the 1-character lookahead of the lexer, the types of
+l1, l2, . . . , lf do not change upon extending Ck. Consequently, r is assigned
+value u of the suffix that remains unlexed.
+Given a sequence Λ = τ0, τ1, . . . , τf , we simplify notation by using L(Λ) =
+L(ρτ0 · ρτ1 . . . ρτf ) throughout the rest of the paper.
+Definition 5 (Partial Parse). Given the partial code Ck ∈ Σ∗, the partial
+parse function pparse : Σ∗ → Γ ∗ × Σ∗ returns a terminal sequence Λ0 and
+remainder r such that Ck = C 0.r and C 0 is parsed as Λ0. i.e. C 0 ∈ L(Λ0).
+Accept Sequences. A sentence is a sequence of terminals. A grammar G de-
+scribes a (possibly infinite) set of sentences, that can be derived by using the
+production rules of the grammar. We use LΓ (G) ⊆ Γ ∗ to denote the valid se-
+quences of terminals that can be derived from the rules of G. Further, LΓ p (G)
+denotes all syntactically valid partial sentences of terminals. Formally,
+Definition 6 (Partial Sentences). We define a set of all syntactically valid
+partial sentences LΓ p (G) ⊆ Γ ∗ such that Λ ∈ LΓ p (G) if and only if ∃Λ1 ∈ Γ ∗
+such that Λ.Λ1 ∈ LΓ (G).
+Note that L(G) and Lp(G) are defined over alphabets Σ, whereas LΓ (G) and
+LΓ p (G) over terminals Γ . Nevertheless, if a program C is parsed to obtain ter-
+minal sequence Λ, then C ∈ L(G) is equivalent to Λ ∈ LΓ (G). The SynCode
+parsing algorithm obtains Λ = τ1, τ2 . . . τf by parsing Ck. Given a partial sen-
+tence Λ, an accept sequence is a sequence over Γ such that when appended to
+Λ the result is still a partial sentence. Formally,
+
+=== PDF PAGE 8 ===
+8 Ugare et al.
+Definition 7 (Accept Sequence). Given partial code Ck ∈ Lp(G), and
+Λ0, r = pparse(Ck), Λ1 ∈ Γ ∗ is an accept sequence if Λ0.Λ1 ∈ LΓ p (G).
+Consider a Python partial program Ck = ‘def is’ and let def, name, lpar and rpar
+be the terminals in Python grammar. we get {def},‘is’ = pparse(‘def is’), where
+Λ0 = {def} and r =‘is’. Λ = {name, lpar, rpar} is an accept sequence in this case
+as the sequence of terminals Λ0.Λ1 = {def, name, lpar, rpar} is a valid partial sen-
+tence. The parser state on parsing the partial code Ck can be directly utilized to
+compute a set of accept sequences, denoted as A. The soundness and complete-
+ness of the SynCode algorithm depend on the length of these accept sequences
+in A. In theory, using longer accept sequences enhances the precision of the
+SynCode algorithm. However, this improvement comes at the cost of increased
+computational complexity. In Section 3.5, we show our method for obtaining 1
+and 2-length accept sequences that are efficient and precise in practice.
+3.3 Grammar Mask
+This section outlines the utilization of the set of acceptable terminal sequences
+A and the remainder r in the creation of a boolean mask using the DFA mask
+store which is subsequently used for constraining the LLM output. The DFA
+mask store is constructed offline and makes SynCode efficient during the LLM
+generation. Given partial code Ck, our objective is to identify tokens t ∈ V such
+that appending them to Ck leads to syntactical completion. Given remainder r
+and set of sequences A, the goal is to determine whether r.t partially matches
+the regular expression derived from any of the sequences in A. To characterize
+the notion of strings partially matching a regular expression, we next introduce
+the function pmatch.
+Definition 8 (pmatch). The function pmatch takes a word w ∈ Σ∗, a regular
+expression ρ and returns a boolean. pmatch(w, ρ) = true if either of the following
+conditions holds:
+1. ∃w1 ∈ Σ∗, w2 ∈ Σ+ such that w = w1.w2 and w1 ∈ L(ρ) or
+2. ∃w1 ∈ Σ∗ such that w.w1 ∈ L(ρ)
+Thus pmatch(w, ρ) is true when either a prefix of w matches ρ or w can be ex-
+tended to match ρ. Next, we give definitions related to DFAs. These definitions
+are useful for describing the construction of the DFA mask store and to prove
+properties related to the correctness of its use in SynCode algorithm. In partic-
+ular, we first define the live states of DFA. We say state q is live if there is a
+path from q to any final states in F . Formally,
+Definition 9 (DFA live states). Given a DFA D(Q, Σ, δ, q0, F ), let
+live(Q) ⊆ Q denote the set of live states such that
+q ∈ live(Q) iff ∃w ∈ Σ∗ s.t. δ∗(w, q) ∈ F
+
+=== PDF PAGE 9 ===
+Improving LLM Code Generation with Grammar Augmentation 9
+We use Dτ (Qτ , Στ , δτ , qτ 0 , Fτ ) to denote a DFA corresponding to a terminal
+τ ∈ Γ . Next, we establish the definition of dmatch for DFA, which is an equivalent
+concept to pmatch with regular expressions. dmatch is recursively defined such
+that its computation can be performed by walking over the DFAs of a sequence
+of terminals.
+Definition 10 (dmatch). Given a DFA D(Q, Σ, δ, q0, F ), a string w ∈ Σ∗,
+a DFA state q ∈ Q and any sequence of terminals Λ = {τf +1, τf +2 . . . τf +d},
+dmatch(w, q, Λ) = true, if either of the following conditions hold:
+1. δ∗(w, q) ∈ live(Q) or
+2. ∃w1 ∈ Σ∗, w2 ∈ Σ+ such that w1.w2 = w, δ∗(w1, q) ∈ F and Λ = {} or
+3. ∃w1 ∈ Σ∗, w2 ∈ Σ∗ such that w1.w2 = w, δ∗(w1, q) ∈ F ,
+and dmatch(w2, qτf +1 0 , {τf +2 . . . τf +d}) = true where qτf +1 0 is the start state
+corresponding to the DFA for τf +1
+Given an accept sequence Λ = {τf +1, τf +2 . . . τf +d} ∈ A, our objective is
+to compute the set of tokens t ∈ V such that pmatch(r.t, ρΛ) holds, where
+ρΛ = (ρf +1.ρf +2. . . . .ρf +d) is the regular expression obtained by concatenating
+regular expressions for terminals. If Λp denotes the sequence {τf +2, . . . τf +d},
+Lemma 2 simplifies this problem to finding dmatch(r.t, qτ1 0 , Λp). Furthermore,
+utilizing Lemma 3, this can be further reduced to computing q = δ∗ τ1 (r, qτ1 0 ) and
+dmatch(t, q, Λp). It’s important to note that dmatch(t, q, Λp) does not depend on
+Ck and can be computed offline. While the computation of q for dmatch(t, q, Λp)
+is relatively inexpensive, evaluating dmatch(t, q, Λp) can be computationally ex-
+pensive both offline and online, as it requires considering numerous potential
+accept sequences offline, and where it needs to iterate over all tokens in V online.
+We observe that if we consider sequences of smaller lengths, we can efficiently
+precompute the set of tokens satisfying dmatch(t, q, Λp) for all q, t and Λp of-
+fline. We later establish the soundness of Syncode when using accept sequences
+of length at least 1 (Theorem 1) and completeness for accept sequences of the
+length greater than maximum length of tokens in the vocabulary (Theorem 2).
+Typically, LLM tokens are small in size, allowing us to obtain these guarantees.
+Lemma 2. Given Λ = {τf +1, τf +2 . . . τf +d}, Λp = {τf +2 . . . τf +d} and ρΛ =
+(ρf +1, ρf +2, . . . , ρf +d), dmatch(w, qτ1 0 , Λp) ⇐⇒ pmatch(w, ρΛ).
+Lemma 3. If q = δ∗ τ (r, qτ 0 ) and no prefix of r is in L(τ ) i.e. ∄w1 ∈ Σ∗, w2 ∈
+Σ∗ such that w1.w2 = r and δ∗ τ (w1, qτ 0 ) ∈ Fτ then dmatch(t, q, Λ) ⇐⇒
+dmatch(r.t, qτ 0 , Λ).
+The proofs of both the lemmas are in Appendix 8.2.
+Illustrative Example: Consider the scenario with Ck = ‘def is’, r =‘is’,
+and an accept sequence Λ = {name, lpar, rpar} in A, where name, lpar,
+and rpar are terminals in Γ . Our objective is to determine all t ∈ V
+such that ‘def is’.t forms a valid partial program. This can be achieved by
+finding tokens t that satisfy pmatch(‘is’.t, ρΛ), where ρΛ = [a-z, A-Z, ]∗().
+
+=== PDF PAGE 10 ===
+10 Ugare et al.
+Let’s consider a token t = ‘ prime():’. We observe that r.t =‘is prime():’
+can be decomposed into ‘is prime’ (name), ‘(’ (lpar), ‘)’ (rpar), and ‘:’.
+Consequently, it partially matches ρΛ as defined by pmatch. In Figure 3,
+we present the DFAs for Λ used in computing dmatch. The reduction
+dmatch(r.t, qname 0 , lpar, rpar) = dmatch(‘is prime():’, qname 0 , lpar, rpar) simplifies
+successively to dmatch(‘():’, qlpar 0 , rpar), then to dmatch(‘):’, qrpar 0 , ), and finally
+to dmatch(‘:’, qrpar 1 , ). As qrpar 1 is a final state, according to condition 2 of Defi-
+nition 10, dmatch(‘:’, qrpar 1 , ) holds true. Next, we define a mask over vocabulary
+Definition 11 (Vocabulary mask). Given vocabulary V ⊆ Σ∗, m ∈ {0, 1}|V |
+is a mask over the vocabulary. We also use set(m) ⊆ V to denote the subset
+represented by m.
+For an integer α, we define a DFA table Mα as the mask store over the DFA
+states with α lookahead. Given the set of all DFA states QΩ = ⋃ τ ∈Γ Qτ , the
+table stores binary masks of size |V |, indicating for token string t, for any DFA
+state q ∈ QΩ and a sequence of α terminals Λα if dmatch(t, q, Λα) = true. The
+lookahead parameter α signifies the number of subsequent terminals considered
+when generating the mask stored in the table. Choosing a larger value for α
+enhances the precision of SynCode algorithm, but it comes at the cost of com-
+puting and storing a larger table. We next formally define the DFA mask store,
+Definition 12 (DFA mask store). For an integer α, the DFA mask store Mα
+is a function defined as Mα : QΩ × Γ α → {0, 1}|V |, where QΩ = ⋃ τ ∈Γ Qτ rep-
+resents the set of all DFA states and Γ α is a set of α-length terminal sequences.
+Then Mα(q, Λ) = m is a binary mask such that t ∈ set(m) if dmatch(t, q, Λ)
+For our illustrative example if m = M2(qname 1 , {lpar, rpar}) then
+t =‘ prime():’ should be contained in set(m). The grammar mask for a set of
+accept sequences A can be computed by combining masks for each Λ ∈ A. We
+describe the grammar mask computation algorithm in Appendix 8.1.
+Fig. 3: DFAs in accept sequence Λ = {name, lpar, rpar} for example. The start
+state, final states, and dead states are in gray, green, and red respectively. The
+dashed arrows link the final states of one DFA to the starting state of the next
+DFA, adhering to condition 3 in Definition 10. This illustrates the sequential
+traversal across DFAs during the computation of dmatch.
+
+=== PDF PAGE 11 ===
+Improving LLM Code Generation with Grammar Augmentation 11
+3.4 Soundness and Completeness
+This section establishes the soundness and completeness of the SynCode algo-
+rithm. Algorithm 2 presents the LLM generation algorithm with SynCode. It
+takes as inputs an LLM represented by M , a tokenizer denoted by T , an input
+prompt string C0, the maximum number of generated tokens nmax, and a base
+decoding strategy D. The algorithm begins by tokenizing the input prompt us-
+ing the tokenizer. It then iteratively generates tokens using the LLM, decodes
+the current token sequence, and performs parsing to obtain acceptable terminal
+sequences A, and a remainder r (line 6). A grammar mask is applied to the
+logit scores based on these values (line 7). The algorithm subsequently selects
+the next token using the decoding strategy, and if the end-of-sequence token
+(EOS) is encountered, the process terminates. The final decoded output is ob-
+tained, incorporating the generated tokens, and is returned as the result of the
+MaskedGenerate algorithm.
+Given partial code Ck ∈ Lp(G) and SynCode generates a corresponding mask
+m. If, for a token t ∈ V , the concatenation Ck.t results in a syntactically valid
+partial program, i.e. Ck.t ∈ Lp(G), our soundness theorem ensures that t is
+indeed a member of the set defined by the generated mask m. The subsequent
+theorem formally states this soundness property.
+Theorem 1. Let Ck ∈ Lp(G) be the partial code and any integer d ≥ 1, let
+Ad ⊆ Γ d contain all possible accept terminal sequences of length d and r ∈ Σ∗
+denote the remainder. If m = GrammarMask(A, r) then for any t ∈ V , if Ck.t ∈
+Lp(G) then t ∈ set(m)
+The proof of the theorem is in Appendix 8.2.
+Next, we give a definition that establishes a partial order on sets of terminal
+sequences, where one set is considered greater than another if every sequence in
+the second set has a prefix in the first set.
+Definition 13 (≼). We define a partial order ≼ on set of terminal sequences
+P(Γ ∗) such that A1 ≼ A2 when ∀Λ2 ∈ A2∃Λ1 ∈ A1∃Λ3 ∈ Γ ∗ s.t. Λ2 = Λ1.Λ3
+We further state the lemma that shows the relation in the grammar masks
+generated by two accept sequences satisfying relation ≼.
+Lemma 4. Given A1 and A2 are set of accept sequences such that A1 ≼ A2 and
+m1 = GrammarMask(A1, r) and m2 = GrammarMask(A2, r) then set(m2) ⊆
+set(m1)
+The proof of the lemma is in Appendix 8.2.
+Theorem 1 establishes soundness for accept sequences Ad of length d, while
+Lemma 4 extends this proof to any set of accept sequences A such that A ≼ Ad.
+Our implementation, employing sequences of varying lengths, can be proven
+sound based on this extension.
+
+=== PDF PAGE 12 ===
+12 Ugare et al.
+Algorithm 2 SynCode Generation
+Inputs: M : LLM, T : tokenizer, C0: input
+prompt string, nmax: maximum generated
+tokens, D: decoding strategy
+1: function MaskedGenerate(M , T ,
+C0, nmax, D)
+2: Tcur ← Tokenize(T , C0)
+3: for i ∈ {1, . . . nmax} do
+4: scores ← M (Tcur)
+5: Ck ← decode(T , Tcur)
+6: A, r ← Parse(Ck )
+7: m ← GrammarMask(A, r)
+8: scores ← m ⊙ scores
+9: ti ← D(scores)
+10: if ti = EOS then
+11: break
+12: Tcur ← append(Tcur, ti)
+13: output ← decode(T , Tcur)
+14: return output
+The completeness theorem ensures
+that, under specified conditions, each
+token t ∈ set(m) guarantees Ck.t as
+a syntactically valid partial program.
+An implementation of SynCode with
+a short length of accept sequences
+although sound, may not guarantee
+completeness. To illustrate, let’s take
+the example where Λ = τf +1, τf +2 ∈
+A with simple singleton regular ex-
+pressions ρτf +1 = ‘(’ and ρτf +2 =
+‘(’. In this case, our algorithm con-
+servatively treats all tokens t ∈ V
+as syntactically valid, whenever ‘((’
+is a prefix of those tokens (e.g., ‘(((’,
+‘(()’)) even though some tokens may
+not meet syntactic validity.
+However, by assuming that the ac-
+cept sequences are long enough, we
+can establish the completeness of the approach.
+Theorem 2. Let Ck ∈ Lp(G) be the partial code, let Ad ⊆ Γ d contain all
+possible accept terminal sequences of length d and r ∈ Σ∗ denote the remainder.
+Suppose for any t ∈ V, d > len(t) and m = GrammarMask(Ad, r) such that
+t ∈ set(m) then Ck.t ∈ Lp(G)
+The proof of the theorem is in Appendix 8.2.
+While our completeness theorem ensures the SynCode consistently extends
+syntactically correct partial programs, it does not guarantee termination with
+a correct and complete program. The focus of the theorem is on generating
+syntactically valid partial programs, and the theorem does not address whether
+the process converges to a syntactically correct whole program. Termination
+considerations go beyond the completeness theorem’s scope.
+3.5 SynCode Implementation
+In our implementation, we focus on generating accept sequences of length 1 or
+2, as they can be efficiently obtained from existing parsers. While this approach
+incurs some loss of precision, it leads to sound but incomplete syntactical de-
+coding. Further, our evaluation demonstrates that this strategy is efficient and
+precise in practical scenarios. We note that pmatch r.t with a 2-length sequence
+is equivalent to dmatch with a 1-length sequence, as stated in Lemma 2. Con-
+sequently, in our work, we precompute mask stores M0 and M1. On parsing
+the partial code Ck, the parser state can be used to directly obtain syntactically
+acceptable terminals for the current completion (A0) and the next completion
+(A1). We utilize A0 and A1 to construct the accept sequences A, considering
+two cases:
+
+=== PDF PAGE 13 ===
+Improving LLM Code Generation with Grammar Augmentation 13
+Case 1: Ck = l1.l2 . . . lf : Let τf represent the type of the final lexical token.
+In many instances, a token may be extended in the subsequent generation
+step, such as when an identifier name grows longer or additional words are
+appended to a comment. In those cases if A1 = τ 1 1 , τ 1 2 , . . . , τ 1 n, we include
+all 2-length sequences {τf , τ 1 i } for each i. As previously discussed, the type
+of the final lexical token may change from τf . Consequently, when A0 =
+{τ 0 1 , τ 0 2 , . . . , τ 0 n}, we add 1-length sequences Λi for each terminal sequence
+{τi} from A0, excluding τf . This method ensures the generation of sequences
+accounting for potential extensions of the same token and changes in the type
+of the final lexical token.
+Case 2 Ck = l1.l2 . . . lf .u: In this scenario, the current terminal is incom-
+plete, leading to a lack of information about subsequent terminals. Con-
+sequently, when A1 = {τ1, τ2, . . . , τn}, we define A as a set of sequences:
+{Λ1, Λ2, . . . , Λn}, where each Λi corresponds to a single terminal sequence
+{τi} from A1. Specifically, Λ1 = {τ1}, Λ2 = {τ2}, and so forth. This ap-
+proach ensures the generation of accept sequences based on the available
+information for subsequent terminals when the current one is incomplete.
+We discuss how the parsing is performed incrementally to obtain the accept
+sequences and remainder in the Appendinx 8.3.
+3.6 Time Complexity
+In this section, we analyze the time complexity of the SynCode algorithm. We
+focus on the cost of creating the mask at each iteration of the LLM generation
+loop. The key computations involved in this process are the parsing carried out
+by the incremental parser to compute A and the lookup/unification operations
+performed through the DFA mask store.
+The incremental parser parses O(1) new tokens at each iteration and com-
+putes A. Let TA represent the time taken by the parser to compute the accepted
+terminals and TP denote the time the parser takes to parse a new token and up-
+date the parser state. Hence, in each iteration, the parser consumes O(TA + TP )
+time to generate A. The DFA mask store lookup involves traversing |A| DFA
+sequences, with the number of steps in this walk bounded by the length of the
+remainder r. As A can have a maximum of |Γ | sequences, the DFA walk con-
+sumes O(|Γ |·len(r)) time. We employ a hashmap to facilitate efficient lookups at
+each DFA node, ensuring that all lookups take constant time. Consequently, this
+step takes O(|Γ |) time. Let T∪ denote the time taken for computing the union of
+binary masks. With potentially |Γ | union operations to be performed, the mask
+computation takes O(T∪ · |Γ |) time. Therefore, the overall time complexity at
+each step during generation is given by O(TA + TP + |Γ | · len(r) + T∪ · |Γ |).
+Choice of base parser: Bottom-up LR parsers, including LR(1) and LALR(1)
+parsers, process terminals generated from the lexical analysis of the code sequen-
+tially and perform shift or reduce operations [3]. LR(1) parsers have the imme-
+diate error detection property, ensuring they do not perform shift or reduce
+operations if the next input terminal is erroneous [2]. This property allows us
+
+=== PDF PAGE 14 ===
+14 Ugare et al.
+to use LR(1) parsing tables to efficiently compute acceptable terminals at any
+intermediate point, making them preferable for SynCode applications. Thus,
+computing acceptable terminals with LR(1) parsers has a complexity of O(|Γ |).
+Although LALR(1) parsers are more commonly used due to their smaller mem-
+ory requirements and faster construction, computing acceptable terminals with
+them requires iterating over all terminals leading to a complexity of O(TP · |Γ |)
+due to the need for multiple reduce operations before confirming the validity of
+each terminal. Furthermore, while we note that for k > 1, LR(k) parsers can
+compute accept sequences of length k immediately, they incur extremely high
+memory requirements. Our evaluation indicates that LR(1) parsers suffice for
+effectively eliminating most syntax errors, making them a practical choice for
+SynCode.
+As a consequence, the complexity of our SynCode implementation for syn-
+tactic decoding at each step of LLM token generation is O(|Γ | · len(r) + T∪ · |Γ |).
+Typically, the remainder r is small, allowing us to further simplify our complex-
+ity analysis to O(T∪ · |Γ |) by treating len(r) as constant. Additionally, it’s worth
+noting that all these computations have the potential for parallelization during
+LLM generation, but this aspect is deferred to future work.
+Offline cost: The cost of computing the mask store Mα offline involves con-
+sidering all DFA states q ∈ QΩ , all possible terminal sequences of length α, and
+all tokens t ∈ V . Given that we need to traverse the DFA for len(t) steps for
+each entry in the store, the time complexity for computing the mask store is
+O(maxt∈V (len(t)).|QΩ |.|V |.|Γ |α). Typically, len(t) is small, allowing us to sim-
+plify this to O(|QΩ |.|V |.|Γ |α). In our implementation, the use of M0 and M1
+results in a cost of O(|QΩ |.|V |.|Γ |). The size of |QΩ | depends on the complex-
+ity of regular expressions for the terminals, which may vary for each grammar.
+However, as demonstrated in our evaluation section, these mask stores can be
+computed within 10 minutes for each combination of grammar and LLM. This
+computation is a one-time cost that can be amortized over all generations per-
+formed for the given LLM and grammar.
+4 Experimental Methodology
+Model Architectures For our evaluation, we select a diverse range of state-of-
+the-art LLMs with different sizes, tokenizer vocabularies, and training objectives.
+Notably, models such as WizardCoder and CodeGen, both featured on the Big-
+Code Models Leaderboard[8], are included to showcase a spectrum of capabilities
+in our analysis. We give more detail about these models in Appendix 8.5.
+Datasets We consider two datasets Multilingual HumanEval and MBXP[5].
+Each task in the dataset consists of a function definition, text descriptions of
+the function as a part of the function docstring, and test cases to check for
+the functional correctness of LLM generated function. The dataset extends to
+multiple languages including Python and Go.
+– Multilingual HumanEval It is an extension of the original HumanEval
+collection[10], which comprises 164 Python programming problems.
+
+=== PDF PAGE 15 ===
+Improving LLM Code Generation with Grammar Augmentation 15
+Table 1: Effectiveness of SynCode in generating syntactic Python code
+Architecture Error Type HumanEval MBXP
+Standard SynCode ↓ Standard SynCode ↓
+CodeGen-350M Syntax 230 7 97% 68 0 100%
+Indentation 41 8 80% 10 4 60%
+WizardCoder-1B Syntax 32 3 91% 8 1 88%
+Indentation 4 0 100% 20 1 95%
+Llama-7B Syntax 230 2 99% 108 1 99%
+Indentation 61 0 100% 40 4 90%
+– MBXP It is extended from the MBPP[6] dataset for Python. The dataset
+consists of 974 tasks that emphasize essential programming concepts and are
+designed to be solved by entry-level programmers.
+Programming Languages We focus our evaluation on generating code in
+Python and Go. We write the CFG for these languages using the Extended
+Backus-Naur Form (EBNF) syntax. Our grammar are simplified version of the
+actual language specifications. We build our parsing toolkit on top of Lark[17].
+Hyperparameter Values We use temperature = 0.2, top p = 0.95 to make
+the model’s predictions more consistent and set max new tokens nmax = 400.
+Experimental Setup We run experiments on a 48-core Intel Xeon Silver
+4214R CPU with 2 NVidia RTX A5000 GPUs. SynCode is implemented with
+PyTorch[23] and the HuggingFace transformers library [29].
+5 Experimental Results
+In this section, we evaluate the effectiveness of SynCode. Additionally, in Ap-
+pendix 8.6, we report the time and memory overhead of the DFA mask store
+constructed by SynCode and evaluate the performance of SynCode on few-shot
+prompting tasks in Appendix 8.7.
+5.1 Effectiveness of SynCode
+We run inference with Codegen-350M, WizardCoder-1B, and Llama-7B with
+SynCode and with the standard no-masking approch. Our experimentation en-
+compassed both Python and Go programming languages, evaluating perfor-
+mance on zero-shot problems from the HumanEval and MBXP datasets. For
+each dataset, we generate n = 20 and n = 1 samples per problem with the LLM,
+respectively. We run the LLM-generated code completion against a predefined
+set of unit tests. For each unit test, we record the error type when running the
+generated program against that test case. The HumanEval dataset has around
+3200 test cases and MBXP has over 900 test cases.
+Table 1 presents our results for Python code. The columns standard and Syn-
+Code represent the total number of errors of a particular Error Type of LLM-
+generated code completions to problems in a particular dataset when utilizing
+
+=== PDF PAGE 16 ===
+16 Ugare et al.
+Table 2: Effectiveness of SynCode in generating syntactic Go code
+Dataset Architecture Standard SynCode ↓
+CodeGen-350M 573 49 91%
+HumanEval WizardCoder-1B 1031 50 95%
+Llama-7B 725 10 99%
+CodeGen-350M 212 2 99%
+MBXP WizardCoder-1B 243 14 94%
+Llama-7B 414 1 99%
+that respective generation approach. The column ↓ represents the percentage
+reduction from the standard column to the SynCode column. Notably, our ex-
+periments reveal that SynCode reduces the number of syntax and indentation
+errors by over 90% over the baseline in most experiments. Moreover, SynCode
+reduces the number of syntax or indentation errors to less than 1% of the total
+test cases.
+Furthermore, we report our findings for Go code in Table 2 and demonstrate
+that SynCode reduces syntax errors by over 90% compared to standard gen-
+eration. Interestingly, we observe significantly more Syntax errors in standard
+LLM-generated Go code than in Python code, likely due to the fact that the
+LLMs are trained more extensively on Python code than Go. Thus, SynCode
+can be especially effective for Go and more underrepresented programming lan-
+guages, where LLMs are more likely to generate syntax errors due to a limited
+understanding of the language. SynCode can bridge this gap by guiding the LLM
+to sample only the syntactically valid tokens during decoding.
+We further analyze the errors in Python and Go code generated by the LLMs
+augmented with SynCode, an example of which is presented in Appendix 8.8.
+All of the errors were because the LLM failed to generate a complete program
+within the maximum token limit. Recall, SynCode provides guarantees of com-
+pleteness for syntactically correct partial programs. However, it does not provide
+any guarantees as to whether the process will converge to a syntactically correct
+complete program.
+5.2 Runtime Comparison
+Table 3: Avg. time taken for a single prompt generation
+Model Language Standard(s) SynCode(s)
+LALR(1) LR(1)
+CodeGen-350M Python 4.36 6.06 4.88
+Go 4.35 6.79 5.12
+WizardCoder-1B Python 1.49 3.00 1.74
+Go 1.42 3.69 1.99
+Llama-7B Python 4.88 7.26 6.07
+Go 5.35 7.97 6.67
+
+=== PDF PAGE 17 ===
+Improving LLM Code Generation with Grammar Augmentation 17
+We compare the runtime efficiency of code generation with and without Syn-
+Code. We used Python and Go prompts from the HumanEval dataset and tasked
+Codegen-350M, WizardCoder-1B, and Llama-7B to generate the code comple-
+tions with standard generation, SynCode-augmented generation with LALR(1)
+parsing, and SynCode-augmented generation with LR(1) parsing. For each ex-
+ample, we generate a single sample (n = 1) per problem, with the max new
+tokens parameter set to 200. Table 3 reports the average time taken to generate
+a code completion to a prompt from the HumanEval dataset.
+Our results reveal that SynCode, whether employing LR(1) or LALR(1) pars-
+ing, introduces only a modest increase in generation time, with respective over-
+heads of 1.22x and 1.76x on average. Despite these slight time increases, the ben-
+efits of SynCode in reducing syntax errors far outweigh the incurred overhead.
+As highlighted in Section 5.1, LLMs augmented with SynCode generate code
+with significantly fewer syntax and indentation errors. Therefore, the marginal
+increase in generation time with SynCode is justified by the potential for im-
+proved code quality and syntactic correctness, as demonstrated by our findings.
+5.3 Ablation Study
+Incremental Parsing. We compare the runtime efficiency of utilizing incremen-
+tal parsing over re-running parsing from scratch in SynCode. We run inference
+with the Codegen-350M model and with SynCode with and without incremental
+parsing on Python prompts from the HumanEval dataset. We generate n = 1
+samples and control the max new tokens in the code completion. Our results are
+presented in Figure 4b, where the x-axis represents the max new tokens and the
+y-axis represents the average code generation time, in seconds, with and without
+incremental parsing. As shown in the figure, the average generation time when
+re-parsing from scratch increases exponentially as the maximum length of code
+that the LLM can generate increases. On the other hand, the average gener-
+ation time increases slowly with incremental parsing. For max new tokens =
+300, SynCode with incremental parsing achieves 9x speedup over running pars-
+ing from scratch. Our results collectively demonstrate that augmenting SynCode
+with incremental parsing dramatically improves generation time, especially when
+generating longer programs.
+Max New Tokens. We conduct an ablation study into the relationship between
+the maximum length of code that the LLMs can generate and code generation
+times. We used Python prompts from the HumanEval dataset and leveraged
+Codegen-350M to generate the code completions, both with and without the
+augmentation of the SynCode. We compute the average generation time, which
+is measured by dividing the total generation time for the dataset by the total
+number of problems. As shown in Figure 4a, as we increase the max new tokens,
+we observe a corresponding increase in generation time.
+
+=== PDF PAGE 18 ===
+18 Ugare et al.
+(a) Average generation time for dif-
+ferent max new tokens
+(b) Average generation time with
+and without incremental parser
+Fig. 4: Ablation studies on Codegen-350M model.
+5.4 Functional Correctness
+We investigate whether augmenting LLMs with SynCode improves the functional
+correctness of the generated code. We evaluate functional correctness using the
+pass@k metric, where k samples are generated per problem, and a problem is
+considered solved if any sample passes a set of unit tests, and the fraction of
+solved problems is calculated. Table 4 reports our results for pass@1 and pass@10
+for generated code completions to problems from the HumanEval dataset. We
+observe that augmenting LLMs with SynCode has a modest improvement in
+functional correctness over standard generation. While SynCode significantly
+reduces the number of syntax errors in LLM-generated code, many of these code
+completions still end up failing test cases. This issue may be attributed to the
+semantic ability of the LLM when encountering these code prompts and mere
+syntactic correction is not sufficient.
+6 Related Work
+LLM for Code Generation. Recent research has advanced the development of
+LLMs for code generation[10,21,11,13,27,19]. These models, including Codex[10],
+CodeGen[21], PaLM-Coder[11], InCoder[13], LLaMA[27], WizardCoder[19], and
+others, have shown remarkable capabilities in understanding and generating
+code. Many of these models utilize fine-tuning, a process where these pre-trained
+models are further trained on specific code datasets to enhance their task-specific
+Table 4: Functional correctness on HumanEval problems
+Metric Architecture Python Go
+Std. SynCode Std. SynCode
+CodeGen-350M 6.8% 6.9% 3.6% 3.6%
+pass@1 WizardCoder-1B 20.0% 20.0% 9.3% 9.5%
+Llama-7B 11.2% 11.5% 3.8% 4.25%
+CodeGen-350M 10.6% 10.6% 5.6% 6.1%
+pass@10 WizardCoder-1B 27.6% 28.4% 12.5% 13.7%
+Llama-7B 17.1% 18.9% 8.8% 8.8%
+
+=== PDF PAGE 19 ===
+Improving LLM Code Generation with Grammar Augmentation 19
+performance. Additionally, these models leverage in-context learning[22] such as
+few-shot learning[9] techniques, allowing them to adapt and respond accurately
+with few examples in the prompt.
+Guided LLM Generation. Recent works have used constrained masking
+for guiding the LLM generation [24,7,26,1,28,15,14,12,20,16]. The generation is
+guided by regular expressions[7,20,28,16] or context-free grammars [24,26,12].
+PICARD[26] and Synchromesh[24] adopt an incremental detokenization process
+to derive a program prefix for parsing into a partial Abstract Syntax Tree. While
+PICARD utilizes an incremental monadic parser, Synchromesh employs a non-
+incremental parser. Both approaches promptly reject rule violations upon detec-
+tion, strictly adhering to grammar rules. Synchromesh goes further, employing
+techniques like Target Similarity Tuning for semantic example selection and Con-
+strained Semantic Decoding to enforce user-defined semantic constraints. Both
+Synchromesh and PICARD are limited to DSLs. In contrast, SynCode focuses
+on syntactical decoding. Operating on top of any decoding technique, it scales
+seamlessly to general-purpose languages such as Python and Go.
+7 Conclusion
+Existing methods for guiding LLMs to produce syntactically correct code have
+been notably slow and restrictive, primarily applied to small DSLs. In this paper,
+we present SynCode, the first efficient and general framework to enhance LLMs’
+ability to generate syntactical code across general-purpose programming lan-
+guages. During decoding, SynCode incrementally parses the partially generated
+code, computes the unparsed remainder and acceptable terminal sequences, and
+then leverages the remainder, accept sequences, and pre-computed DFA mask
+store to compute a mask to constrain the LLM’s vocabulary to only syntactically
+valid tokens. We evaluated SynCode on generating syntactically correct Python
+and Go code with different combinations of datasets, models, and prompt en-
+gineering tasks. On average, SynCode reduces the number of syntax errors in
+the generated code by 96.07% compared to standard generation. We believe that
+our approach will pave the way for more efficient and higher-quality LLM-driven
+code generation in real-world applications.
+References
+1. Agrawal, L.A., Kanade, A., Goyal, N., Lahiri, S.K., Rajamani, S.K.: Guiding lan-
+guage models of code with global context using monitors (2023)
+2. Aho, A.V., Johnson, S.C.: Lr parsing. ACM Comput. Surv. 6(2), 99–124
+(jun 1974). https://doi.org/10.1145/356628.356629, https://doi.org/10.1145/
+356628.356629
+3. Aho, A.V., Sethi, R., Ullman, J.D.: Compilers, Principles, Techniques, and Tools.
+Addison-Wesley (1986)
+4. ANTLR: Another tool for language recognition
+
+=== PDF PAGE 20 ===
+20 Ugare et al.
+5. Athiwaratkun, B., Gouda, S.K., Wang, Z., Li, X., Tian, Y., Tan, M., Ahmad, W.U.,
+Wang, S., Sun, Q., Shang, M., Gonugondla, S.K., Ding, H., Kumar, V., Fulton, N.,
+Farahani, A., Jain, S., Giaquinto, R., Qian, H., Ramanathan, M.K., Nallapati, R.,
+Ray, B., Bhatia, P., Sengupta, S., Roth, D., Xiang, B.: Multi-lingual evaluation of
+code generation models (2023)
+6. Austin, J., Odena, A., Nye, M., Bosma, M., Michalewski, H., Dohan, D., Jiang,
+E., Cai, C., Terry, M., Le, Q., Sutton, C.: Program synthesis with large language
+models (2021)
+7. Beurer-Kellner, L., Fischer, M., Vechev, M.: Prompting is programming: A query
+language for large language models. Proc. ACM Program. Lang. 7(PLDI) (jun
+2023). https://doi.org/10.1145/3591300, https://doi.org/10.1145/3591300
+8. BigCode: Bigcode models leaderboard. https://huggingface.co/spaces/
+bigcode/bigcode-models-leaderboard (2023), accessed: 2024-01-12
+9. Brown, T.B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Nee-
+lakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A.,
+Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D.M., Wu, J., Win-
+ter, C., Hesse, C., Chen, M., Sigler, E., Litwin, M., Gray, S., Chess, B., Clark,
+J., Berner, C., McCandlish, S., Radford, A., Sutskever, I., Amodei, D.: Language
+models are few-shot learners (2020)
+10. Chen, M., Tworek, J., Jun, H., Yuan, Q., de Oliveira Pinto, H.P., Kaplan, J.,
+Edwards, H., Burda, Y., Joseph, N., Brockman, G., Ray, A., Puri, R., Krueger,
+G., Petrov, M., Khlaaf, H., Sastry, G., Mishkin, P., Chan, B., Gray, S., Ryder, N.,
+Pavlov, M., Power, A., Kaiser, L., Bavarian, M., Winter, C., Tillet, P., Such, F.P.,
+Cummings, D., Plappert, M., Chantzis, F., Barnes, E., Herbert-Voss, A., Guss,
+W.H., Nichol, A., Paino, A., Tezak, N., Tang, J., Babuschkin, I., Balaji, S., Jain,
+S., Saunders, W., Hesse, C., Carr, A.N., Leike, J., Achiam, J., Misra, V., Morikawa,
+E., Radford, A., Knight, M., Brundage, M., Murati, M., Mayer, K., Welinder, P.,
+McGrew, B., Amodei, D., McCandlish, S., Sutskever, I., Zaremba, W.: Evaluating
+large language models trained on code (2021)
+11. Chowdhery, A., Narang, S., Devlin, J., Bosma, M., Mishra, G., Roberts, A.,
+Barham, P., Chung, H.W., Sutton, C., Gehrmann, S., Schuh, P., Shi, K.,
+Tsvyashchenko, S., Maynez, J., Rao, A., Barnes, P., Tay, Y., Shazeer, N., Prab-
+hakaran, V., Reif, E., Du, N., Hutchinson, B., Pope, R., Bradbury, J., Austin, J.,
+Isard, M., Gur-Ari, G., Yin, P., Duke, T., Levskaya, A., Ghemawat, S., Dev, S.,
+Michalewski, H., Garcia, X., Misra, V., Robinson, K., Fedus, L., Zhou, D., Ippolito,
+D., Luan, D., Lim, H., Zoph, B., Spiridonov, A., Sepassi, R., Dohan, D., Agrawal,
+S., Omernick, M., Dai, A.M., Pillai, T.S., Pellat, M., Lewkowycz, A., Moreira, E.,
+Child, R., Polozov, O., Lee, K., Zhou, Z., Wang, X., Saeta, B., Diaz, M., Firat, O.,
+Catasta, M., Wei, J., Meier-Hellstern, K., Eck, D., Dean, J., Petrov, S., Fiedel, N.:
+Palm: Scaling language modeling with pathways (2022)
+12. Dong, Y., Jiang, X., Liu, Y., Li, G., Jin, Z.: Codepad: Sequence-based code gener-
+ation with pushdown automaton (2023)
+13. Fried, D., Aghajanyan, A., Lin, J., Wang, S., Wallace, E., Shi, F., Zhong, R., tau
+Yih, W., Zettlemoyer, L., Lewis, M.: Incoder: A generative model for code infilling
+and synthesis (2023)
+14. Geng, S., Josifoski, M., Peyrard, M., West, R.: Grammar-constrained decoding for
+structured nlp tasks without finetuning (2023)
+15. Jain, N., Vaidyanath, S., Iyer, A., Natarajan, N., Parthasarathy, S., Raja-
+mani, S., Sharma, R.: Jigsaw: Large language models meet program synthe-
+sis. In: Proceedings of the 44th International Conference on Software Engineer-
+
+=== PDF PAGE 21 ===
+Improving LLM Code Generation with Grammar Augmentation 21
+ing. p. 1219–1231. ICSE ’22, Association for Computing Machinery, New York,
+NY, USA (2022). https://doi.org/10.1145/3510003.3510203, https://doi.org/
+10.1145/3510003.3510203
+16. Kuchnik, M., Smith, V., Amvrosiadis, G.: Validating large language models with
+relm (2023)
+17. Lark: Lark - a parsing toolkit for python
+18. Li, R., Allal, L.B., Zi, Y., Muennighoff, N., Kocetkov, D., Mou, C., Marone, M.,
+Akiki, C., Li, J., Chim, J., Liu, Q., Zheltonozhskii, E., Zhuo, T.Y., Wang, T.,
+Dehaene, O., Davaadorj, M., Lamy-Poirier, J., Monteiro, J., Shliazhko, O., Gon-
+tier, N., Meade, N., Zebaze, A., Yee, M.H., Umapathi, L.K., Zhu, J., Lipkin, B.,
+Oblokulov, M., Wang, Z., Murthy, R., Stillerman, J., Patel, S.S., Abulkhanov, D.,
+Zocca, M., Dey, M., Zhang, Z., Fahmy, N., Bhattacharyya, U., Yu, W., Singh, S.,
+Luccioni, S., Villegas, P., Kunakov, M., Zhdanov, F., Romero, M., Lee, T., Timor,
+N., Ding, J., Schlesinger, C., Schoelkopf, H., Ebert, J., Dao, T., Mishra, M., Gu, A.,
+Robinson, J., Anderson, C.J., Dolan-Gavitt, B., Contractor, D., Reddy, S., Fried,
+D., Bahdanau, D., Jernite, Y., Ferrandis, C.M., Hughes, S., Wolf, T., Guha, A.,
+von Werra, L., de Vries, H.: Starcoder: may the source be with you! (2023)
+19. Luo, Z., Xu, C., Zhao, P., Sun, Q., Geng, X., Hu, W., Tao, C., Ma, J., Lin, Q.,
+Jiang, D.: Wizardcoder: Empowering code large language models with evol-instruct
+(2023)
+20. Microsoft: Guidance (2023), https://github.com/microsoft/guidance
+21. Nijkamp, E., Pang, B., Hayashi, H., Tu, L., Wang, H., Zhou, Y., Savarese, S., Xiong,
+C.: Codegen: An open large language model for code with multi-turn program
+synthesis (2023)
+22. Olsson, C., Elhage, N., Nanda, N., Joseph, N., DasSarma, N., Henighan, T., Mann,
+B., Askell, A., Bai, Y., Chen, A., Conerly, T., Drain, D., Ganguli, D., Hatfield-
+Dodds, Z., Hernandez, D., Johnston, S., Jones, A., Kernion, J., Lovitt, L., Ndousse,
+K., Amodei, D., Brown, T., Clark, J., Kaplan, J., McCandlish, S., Olah, C.: In-
+context learning and induction heads (2022)
+23. Paszke, A., Gross, S., Massa, F., Lerer, A., Bradbury, J., Chanan, G., Killeen,
+T., Lin, Z., Gimelshein, N., Antiga, L., Desmaison, A., Kopf, A., Yang, E.,
+DeVito, Z., Raison, M., Tejani, A., Chilamkurthy, S., Steiner, B., Fang, L.,
+Bai, J., Chintala, S.: Pytorch: An imperative style, high-performance deep
+learning library. In: Advances in Neural Information Processing Systems 32, pp.
+8024–8035. Curran Associates, Inc. (2019), http://papers.neurips.cc/paper/
+9015-pytorch-an-imperative-style-high-performance-deep-learning-library.
+pdf
+24. Poesia, G., Polozov, A., Le, V., Tiwari, A., Soares, G., Meek, C., Gulwani, S.:
+Synchromesh: Reliable code generation from pre-trained language models. In: In-
+ternational Conference on Learning Representations (2022), https://openreview.
+net/forum?id=KmtVD97J43e
+25. Ren, M., Triantafillou, E., Ravi, S., Snell, J., Swersky, K., Tenenbaum, J.B.,
+Larochelle, H., Zemel, R.S.: Meta-learning for semi-supervised few-shot classifi-
+cation (2018)
+26. Scholak, T., Schucher, N., Bahdanau, D.: PICARD: Parsing incrementally for
+constrained auto-regressive decoding from language models. In: Moens, M.F.,
+Huang, X., Specia, L., Yih, S.W.t. (eds.) Proceedings of the 2021 Conference
+on Empirical Methods in Natural Language Processing. pp. 9895–9901. Asso-
+ciation for Computational Linguistics, Online and Punta Cana, Dominican Re-
+public (Nov 2021). https://doi.org/10.18653/v1/2021.emnlp-main.779, https://
+aclanthology.org/2021.emnlp-main.779
+
+=== PDF PAGE 22 ===
+22 Ugare et al.
+27. Touvron, H., Lavril, T., Izacard, G., Martinet, X., Lachaux, M.A., Lacroix, T.,
+Rozi`ere, B., Goyal, N., Hambro, E., Azhar, F., Rodriguez, A., Joulin, A., Grave,
+E., Lample, G.: Llama: Open and efficient foundation language models (2023)
+28. Willard, B.T., Louf, R.: Efficient guided generation for large language models
+(2023)
+29. Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cis-
+tac, P., Rault, T., Louf, R., Funtowicz, M., Davison, J., Shleifer, S., von
+Platen, P., Ma, C., Jernite, Y., Plu, J., Xu, C., Le Scao, T., Gugger,
+S., Drame, M., Lhoest, Q., Rush, A.: Transformers: State-of-the-art natu-
+ral language processing. In: Liu, Q., Schlangen, D. (eds.) Proceedings of the
+2020 Conference on Empirical Methods in Natural Language Processing: Sys-
+tem Demonstrations. pp. 38–45. Association for Computational Linguistics,
+Online (Oct 2020). https://doi.org/10.18653/v1/2020.emnlp-demos.6, https://
+aclanthology.org/2020.emnlp-demos.6
+30. Xu, C., Sun, Q., Zheng, K., Geng, X., Zhao, P., Feng, J., Tao, C., Jiang, D.: Wiz-
+ardlm: Empowering large language models to follow complex instructions (2023)
+
+=== PDF PAGE 23 ===
+Improving LLM Code Generation with Grammar Augmentation 23
+8 Appendix
+8.1 Computing Grammar Mask
+Algorithm 3 Computing Grammar Mask
+Inputs: A: set of accept sequences, r: re-
+mainder string
+1: function GrammarMask(A, r)
+2: m ← {}
+3: for Λ ∈ A do
+4: τ1 ← Λ[0]
+5: qr ← δ∗(qτ1 0 , r)
+6: if qr ∈ live(Qτ1 ) then
+7: Π ← len(Λ) − 1
+8: m ← m∪
+9:
+(
+MΠ (qr , Λ[1 :])
+)
+10: return m
+The DFA mask store M0 maps
+each DFA state to all tokens such
+that they pmatch without consider-
+ing any following accept sequence
+(0-length sequence). In this case,
+the table maps each state with a
+single mask denoting the tokens
+that match the regular expression
+of the corresponding DFA. This
+approach is equivalent to the one
+used by [28] for regular expres-
+sion guided generation. The current
+parsers can easily compute accept-
+able sequences of terminals with a
+length of 2 from partial code. We
+note that pmatch r.t with a 2-length
+sequence is equivalent to dmatch
+with a 1-length sequence, as stated in Lemma 2. Consequently, in our work, we
+opt for M0 and M1 since we have observed empirically that this combination
+is sufficient for producing syntactically valid outputs. The table is constructed
+offline by enumerating all DFA states QΩ , considering all possible terminals in
+Γ , and all tokens in V . The DFA mask store depends on the set of terminals Γ
+and the model’s vocabulary V . As a result, a unique mask store is created for
+each grammar and tokenizer combination, and to enhance efficiency, we cache
+and reuse this table for future inferences.
+Algorithm 3 presents our approach for computing the grammar mask during
+LLM generation. It computes a grammar mask based on the sets of current
+accept sequences A, and the remainder string (r). It iterates over A, considering
+each sequence Λ. The algorithm initializes an empty mask m. It iterates over each
+acceptable sequence, considering the first terminal τ1 in each. It computes the
+resulting state qr by processing τ1 from an initial state qτ1 0 and the remainder
+string r. If qr is in a live state, the algorithm updates the grammar mask by
+unifying the mask cached in Mα.
+8.2 Proofs for Theorems
+Lemma 2. Given Λ = {τf +1, τf +2 . . . τf +d}, Λp = {τf +2 . . . τf +d} and ρΛ =
+(ρf +1, ρf +2, . . . , ρf +d), dmatch(w, qτ1 0 , Λp) ⇐⇒ pmatch(w, ρΛ).
+Proof. (a) First we prove dmatch(w, qτf +1 0 , Λp) =⇒ pmatch(w, ρΛ) We prove
+this using induction on the length i of w.
+For i = 0, pmatch(w, ρΛ) is trivially true.
+
+=== PDF PAGE 24 ===
+24 Ugare et al.
+Now, we assume that for w of length i < k, dmatch(w, qτf +1 0 , Λp) =⇒
+pmatch(w, ρΛ).
+We consider w of length k and dmatch(w, qτf +1 0 , Λp).
+We consider 3 conditions from Definition 10.
+If condition 1 is true, δ∗ τf +1 (w, qτf +1 0 ) ∈ live(Qτf +1 ). Let q1 = δ∗(w, qτf +1 0 ).
+By Definition 9, ∃w1 s.t. δ∗ τf +1 (w1, q1) ∈ Fτf +1 . Hence,
+δ∗(w.w1, qτf +1 0 ) ∈ Fτf +1 =⇒ w.w1 ∈ L(ρτf +1 )
+We assume that each terminal L(τi) is non-empty. Hence,
+∃w2 ∈ L(ρΛp ) =⇒ w.w1.w2 ∈ L(ρΛ)
+Hence, by condition 2 from Definition 8, pmatch(w, ρΛ).
+If condition 2 is true, ∃w1, w2 such that w1.w2 = w, δ∗ τf +1 (w1, qτf +1 0 ) ∈
+F and Λp = {}. Here, w1 ∈ L(ρτf +1 ). Since Λp = {}, ρΛ = ρ1, and hence,
+w1 ∈ L(ρΛ). Hence by condition 1 from Definition 8, pmatch(w, ρΛ).
+If condition 3 is true, ∃w1, w2 such that w1.w2 = w, δ∗ τf +1 (w1, qτf +1 0 ) ∈ Fτf +1 ,
+and dmatch(w2, qτf +2 0 , {terminalf +3 . . . terminalf +d}) = true.
+δ∗ τf +1 (w1, qτf +1 0 ) ∈ Fτf +1 =⇒ w1 ∈ L(ρτf +1 )
+Since length of w2 < k, by our induction hypothesis, pmatch(w2, ρΛp ) = true.
+By Definition 8, there are two possibilities. Suppose ∃w2 = w3.w4 such that
+w3 ∈ L(ρΛp ).
+w1.w3 ∈ L(ρΛ) =⇒ pmatch(w, ρΛ) = true
+Alternatively, if ∃w3 such that w2.w3 ∈ L(ρΛp )
+w1.w2.w3 ∈ L(ρΛ) =⇒ pmatch(w, ρΛ) = true
+Hence, our induction proof is complete and pmatch(w, ρΛ) = true
+(b) Next we prove pmatch(w, ρΛ) =⇒ dmatch(w, qτf +1 0 , Λp) We prove this
+using induction on the length i of w.
+For i = 0, dmatch(w, qτf +1 0 , Λp) is trivially true.
+Now, we assume that for w of length i < k, pmatch(w, ρΛ) =⇒
+dmatch(w, qτf +1 0 , Λp)
+Now we consider w of length k and pmatch(w, ρΛ).
+By Definition 8, there are two possible conditions
+Case 1: ∃w1 ∈ Σ∗, w2 ∈ Σ+ such that w = w1.w2 and w1 ∈ L(ρΛ)
+Hence, ∃w3, w4 such that w1 = w3.w4 and w3 ∈ L(ρτf +1 ) and w4 ∈ L(ρΛp ).
+By induction hypothesis,
+pmatch(w4.w2, ρΛp ) =⇒ dmatch(w4w2, {τf +2, terminalf +3 . . . terminalf +d})
+Since w = w3.w4.w2 and
+w3 ∈ L(ρτf +1 ) =⇒ δ∗ τf +1 (w3, qτf +1 0 ) ∈ Fτf +1
+
+=== PDF PAGE 25 ===
+Improving LLM Code Generation with Grammar Augmentation 25
+Hence, by condition 3 in Definition 10, dmatch(w, qτf +1 0 , Λp)
+Case 2: ∃w1 such that w.w1 ∈ L(ρΛ)
+Hence, ∃w2, w3 s.t w.w1 = w2.w3 and w2 ∈ L(ρτf +1 ) and w3 ∈ L(ρΛ)
+Now there are two possibilities, either w is prefix of w2 or w2 is prefix of w2
+Supoose w is prefix of w2, then δ∗ τf +1 (w, qτf +1 0 ) ∈ live(Qτf +1 ) and hence by
+Definition 10, dmatch(w, qτf +1 0 , Λp) Alternatively, if w2 is prefix of w then
+∃w4 s.t. w = w2w4
+Hence, w4.w1 = w3 ∈ L(ρτf +1 ) and thus pmatch(w4, ρΛp )
+By induction hypothesis dmatch(w4, qτf +2 0 , {terminalf +3, τ4 . . . terminalf +d})
+and since w = w2.w4 and δ∗ τf +1 (w2, qτf +1 0 ) ∈ Fτf +1 . We get
+dmatch(w, qτf +1 0 , Λp)
+Lemma 3. If q = δ∗ τ (r, qτ 0 ) and no prefix of r is in L(τ ) i.e. ∄w1 ∈ Σ∗, w2 ∈
+Σ∗ such that w1.w2 = r and δ∗ τ (w1, qτ 0 ) ∈ Fτ then dmatch(t, q, Λ) ⇐⇒
+dmatch(r.t, qτ 0 , Λ).
+Proof. (a) First, we prove dmatch(t, q, Λ) =⇒ dmatch(r.t, qτ 0 , Λ).
+From Definition 10, either of the 3 conditions hold true for dmatch(t, q, Λ).
+If condition 1 is true then
+δ∗ τ1 (t, q) ∈ live(Qτ ) =⇒ δ∗ τ (r.t, qτ 0 ) ∈ live(Qτ ) =⇒ dmatch(r.t, qτ 0 , Λ)
+If condition 2 is true, ∃w1, w2 such that w1.w2 = t, δ∗ τ (w1, q) ∈ F and Λ =
+{}. Therefore,
+δ∗ τ (r.w1, q) ∈ F =⇒ dmatch(r.t, qτ 0 , Λ)
+If condition 3 is true, ∃w1, w2 such that w1.w2 = t, δ∗ τ (w1, q) ∈ F
+and dmatch(w2, qτ1 0 , {τ2 . . . τd}) = true. Therefore,
+δ∗ τ (r.w1, q) ∈ F =⇒ dmatch(r.t, qτ 0 , Λ)
+Therefore, in all cases, dmatch(rt, qτ 0 , Λ) must hold.
+(b) Now, we prove dmatch(rt, qτ 0 , Λ) =⇒ dmatch(t, q, Λ).
+From Definition 10, either of the 3 conditions hold true for dmatch(r.t, qτ 0 , Λ).
+If condition 1 is true then
+δ∗ τ1 (r.t, qτ 0 ) ∈ live(Qτ ) =⇒ δ∗ τ (t, q) ∈ live(Qτ ) =⇒ dmatch(t, q, Λ)
+If condition 2 is true, ∃w1, w2 such that w1.w2 = r.t, δ∗ τ (w1, qτ 0 ) ∈ F and Λ =
+{}. Since no prefix of r is accepted by L(τ ), ∃w3 s.t. w3w4 = t and
+δ∗ τ (w3, q) ∈ F =⇒ dmatch(t, q, Λ)
+If condition 3 is true, ∃w1, w2 such that w1.w2 = r.t, δ∗ τ (w1, qτ 0 ) ∈ F
+and dmatch(w2, qτ1 0 , {τ2 . . . τd}) = true. Since no prefix of r is accepted by
+L(τ ), ∃w3 s.t. w3w4 = t and
+δ∗ τ (w3, q) ∈ F =⇒ dmatch(t, q, Λ)
+Therefore, in all cases, dmatch(t, q, Λ) must hold.
+
+=== PDF PAGE 26 ===
+26 Ugare et al.
+Theorem 1. Let Ck ∈ Lp(G) be the partial code and any integer d ≥ 1, let
+Ad ⊆ Γ d contain all possible accept terminal sequences of length d and r ∈ Σ∗
+denote the remainder. If m = GrammarMask(A, r) then for any t ∈ V , if Ck.t ∈
+Lp(G) then t ∈ set(m)
+Proof. Let r, Λ0 = pparse(Ck) where Λ0 = τ1, τ2 . . . τf and let
+r1, Λ1 = pparse(Ck.t) where Λ1 = τ1, τ2 . . . τf . . . τf +g
+Hence, we can split r.t such that for w ∈ Σ∗, r.t = w.r1 and w ∈ L(τf +1 . . . τf +g )
+There are two possible cases:
+Case 1: g < d
+w ∈ L(τf +1 . . . τf +g )
+=⇒ w ∈ Lp(τf +1 . . . τf +g )
+By our assumption on Ad there must exist Λ2 = τf +1 . . . τf +d s.t. τf +1 . . . τf +g
+is prefix of Λ2. Hence,
+=⇒ w ∈ Lp(Λ2)
+=⇒ pmatch(r.t, Λ2)
+Case 2: g ≥ d
+Since we assume that Ad contains all possible accept sequence of length d, Λ2 =
+τf +1 . . . τf +d must be contained in Ad
+Hence, ∃w1, w2 ∈ Σ∗ such that w = w1.w2 and
+w1 ∈ L(Λ2)
+=⇒ w ∈ Lp(Λ2)
+=⇒ pmatch(r.t, Λ2)
+In both cases, pmatch(r.t, Λ2). Using Lemma 2,
+=⇒ dmatch(r.t, qτf +1 0 , {τf +2 . . . τf +d})
+Using Lemma 3 if q = δ∗ τf +1 (r, qτf +1 0 )
+dmatch(r.t, qτf +1 0 , {τf +2 . . . τf +d}) =⇒ dmatch(t, q, {τf +2 . . . τf +d})
+Here from Definition 12, if Md−1(q, {τf +2 . . . τf +d}) = m2 then t ∈ set(m2).
+Since m2 ⊆ m, we have our result t ∈ set(m).
+Lemma 4. Given A1 and A2 are set of accept sequences such that A1 ≼ A2 and
+m1 = GrammarMask(A1, r) and m2 = GrammarMask(A2, r) then set(m2) ⊆
+set(m1)
+Proof. Since ∀Λ2 ∈ A2∃Λ1 ∈ A1∃Λ3 ∈ Γ ∗ s.t. Λ2 = Λ1.Λ3, Hence
+pmatch(w, ρΛ2 ) =⇒ pmatch(w, ρΛ1 )
+Hence, for the mask set(m2) ⊆ set(m1)
+
+=== PDF PAGE 27 ===
+Improving LLM Code Generation with Grammar Augmentation 27
+Theorem 2. Let Ck ∈ Lp(G) be the partial code, let Ad ⊆ Γ d contain all
+possible accept terminal sequences of length d and r ∈ Σ∗ denote the remainder.
+Suppose for any t ∈ V, d > len(t) and m = GrammarMask(Ad, r) such that
+t ∈ set(m) then Ck.t ∈ Lp(G)
+For the simplicity of presenting the proof, we assume that d > 2.
+Since t ∈ set(m) for some Λ1 = {τf +1, τf +2 . . . τf +d} ∈ A
+=⇒ dmatch(t, q, {τf +2 . . . τf +d}) =⇒ dmatch(r.t, qτf +1 0 , {τf +2 . . . τf +d})
+=⇒ pmatch(r.t, {ρτf +1 .ρτf +2 . . . ρτf +d })
+By Definition 8, there are two possible cases:
+1. ∃w1 ∈ Σ∗, w2 ∈ Σ+ such that r.t = w1.w2 and w1 ∈ L(ρτf +1 .ρτf +2 . . . ρτf +d )
+We show that this case is not possible since our terminal sequence Λ1 is long
+enough that no prefix of r.t cannot be in L(ρτf +1 .ρτf +2 . . . ρτf +d )
+We can infer that len(w1) < len(r.t) =⇒ len(w1) < len(r) + len(t)
+Further, from the assumption d > len(t), we have
+len(w1) < d + len(r)
+Firstly, note that r ̸∈ L(ρτf +1 .ρτf +2 ) by the definition of remainder r
+Note that we assume no terminal contains empty string i.e. ϵ ̸∈ L(ρτi )
+Hence, every string in L(ρτf +2 . . . ρτf +d ) should have length at least d − 1
+Clearly, r is prefix of w1. Let w3 ∈ Σ∗, r.w3 = w1 and hence len(w3) > d − 1
+Hence,
+len(r) + d − 1 < len(w1)
+len(r) + d − 1 < len(w1) < d + len(r)
+This is not possible and hence such w1 cannot exist.
+2. ∃w1 ∈ Σ∗ such that r.t.w1 ∈ L(ρτf +1 .ρτf +2 . . . ρτf +d )
+By Definition 5, we have Λ0, r = pparse(Ck) s.t Ck = C 0.r, Λ0 = τ1, τ2 . . . τf
+C 0 ∈ L(ρτ1 .ρτ2 . . . ρτf ).
+Let Λ1 = τf +1, τf +2 . . . τf +d
+Since, Ck.t = C 0.r.t, C 0 ∈ L(Λ0) and r.t.w1 ∈ L(Λ1), we have
+C 0.r.t.w1 ∈ L(Λ0.Λ1)
+Ck.t.w1 ∈ L(Λ0.Λ1)
+By Definition 7 of accept sequence, Λ0.Λ1 ∈ LΓ p (G), Hence
+Ck.t.w1 ∈ Lp(G) =⇒ Ck.t ∈ Lp(G)
+Thus, our proof is complete and Ck.t ∈ Lp(G)
+
+=== PDF PAGE 28 ===
+28 Ugare et al.
+8.3 Incremental Parsing Algorithm
+Algorithm 4 Incremental Parsing
+Inputs: Ck: partial code, S: state map
+1: function Parse(Ck)
+2: l1, l2 . . . lf ← Lex (Ck)
+3: γ, Sγ ← RestoreState(S, L)
+4: P ← Initialize(Sγ )
+5: parsed ← l1.l2 . . . lγ−1
+6: for li ∈ lγ , lγ+1 . . . lf do
+7: Next(P, li)
+8: if P.state = Error then
+9: break
+10: parsed ← parsed + li
+11: A0 ← A1
+12: A1 ← Follow (P )
+13: Si ← P.state
+14: Store(S, parsed, Si)
+15: if Ck = parsed then
+16: r = lf
+17: A ← {τf , A1[0]}, {τf , A1[1]} . . . }
+18: ∪{A0[0]}, {A0[1]} . . . }
+19: else
+20: r = Ck − parsed
+21: A ← {A1[0]}, {A1[1]} . . .
+22: return A, r
+Our parsing algorithm achieves in-
+crementality in LLM generation by
+utilizing a map S to store the parser
+state. This map associates a list
+of lexical tokens with the corre-
+sponding parser state after parsing
+those tokens. Frequently, in subse-
+quent LLM generation iterations,
+the count of lexical tokens remains
+the same—either the next vocab-
+ulary token is appended to the fi-
+nal lexical token, or it increases. Al-
+though uncommon, there are cases
+where the number of parsed lexical
+tokens may decrease during itera-
+tions. For example, in Python, an
+empty pair of double quotes, ””, is
+recognized as a complete lexical to-
+ken representing an empty string.
+On the other hand, ””” serves as a
+prefix to a docstring, constituting
+an incomplete parser token. Con-
+sequently, the addition of a single
+double quote ” reduces the over-
+all count of lexical tokens in these
+iterations. We observe that while
+the total count of lexer tokens at
+the end may undergo slight changes
+during these iterations, the major-
+ity of prefixes of the parsed lexical tokens remain consistent. Hence, we establish
+a mapping between lists of prefixes of lexical tokens and the corresponding parser
+state after parsing those tokens. Subsequently, when parsing a new list of lexer
+tokens, we efficiently determine the maximum length prefix of the lexer token
+list that is already present in S. This incremental approach significantly reduces
+the complexity of our parsing algorithm.
+While it could be feasible to introduce incrementality in the lexing operation,
+our experiments revealed that lexing consumes insignificant time in comparison
+to parsing. As a result, we opted to focus only on performing parsing incremen-
+tally.
+Our incremental parsing algorithm uses a standard non-incremental base
+parser P that maintains a parser state and supports two functions Next and
+Follow . The Next function accepts the next lexer token and then updates the
+parser state. The Follow function returns a list of acceptable terminals at the
+
+=== PDF PAGE 29 ===
+Improving LLM Code Generation with Grammar Augmentation 29
+current parser state. These functions are present in common parser generator
+tools [17,4].
+The Algorithm 4 presents our incremental parsing algorithm. The algorithm
+utilizes a lexer to tokenize the partial code. The function RestoreState is used to
+restore the state of the parser to the maximal matching prefix of lexical tokens
+that exist in S. The main loop iterates through the tokens and maintains a parser
+state map. For each token, it updates the parser state, stores the mapping in
+S, and retrieves the next set of acceptable terminals. The process continues
+until the end of the partial code. The algorithm returns accept sequences A and
+remainder r.
+8.4 Handling Indentation in Python
+While the SynCode framework effectively decodes most of Python’s syntax with-
+out additional handling, the language’s indentation poses a challenge, as it can-
+not be expressed by CFGs. In SynCode, we offer users a seamless interface to
+extend the existing framework with additional syntactic rules. For Python, we
+guarantee the syntactic validity of the LLM-generated code by calculating valid
+indentation levels for the next token and generating a token mask based on
+indentation constraints.
+8.5 Evaluation Models
+CodeGen-350M-multi CodeGen-350M-Multi[21] is a member of the CodeGen
+series. With its 28-layer architecture, it boasts 350M parameters, a hidden state
+size of 4096, 16 attention heads, and a diverse vocabulary of 50400 tokens. It is
+pre-trained on the BigQuery dataset[21], which encompasses open-source code
+from six programming languages, including C, C++, Java, JavaScript, Go, and
+Python.
+WizardCoder-1B WizardCoder-1B[19] is fine-tuned from StarCoder[18]. It
+employs the Evol-Instruct[30] methodology for refining the training dataset, en-
+suring simpler and more consistent prompts. The model features 24 transformer
+layers, 2048-dimensional hidden states, 16 attention heads, over 1B parameters,
+and a vocabulary count of 49153.
+Llama-7B Llama-7B[27], from the Llama model family, is engineered for ad-
+vanced natural language processing tasks, including code synthesis. The model
+is structured with 32 transformer layers, 4096-dimensional hidden states, 32 at-
+tention heads, 7 billion parameters, and a diverse vocabulary of 32000 tokens.
+Its pre-training regime encompasses a diverse set of data sources such as Com-
+monCrawl, C4, Github, Wikipedia, Books, ArXiv, and StackExchange.
+8.6 Mask Store Overhead
+We analyze the time and memory overhead involved in generating DFA mask
+store using SynCode and present our results in Table 5. Each row shows the
+
+=== PDF PAGE 30 ===
+30 Ugare et al.
+Table 5: DFA Mask store creation time and memory
+Python Go
+Model Time(s) Memory Time(s) Memory
+CodeGen-350M 602.26 1.87GB 603.03 1.58GB
+WizardCoder-1B 588.28 1.83GB 588.84 1.54GB
+Llama-7B 382.26 1.17GB 380.49 1.06GB
+SynCode store generation time, in seconds, and memory, in GB, for a particu-
+lar LLM and programming language. We see that generating the store requires
+less than 2GB of memory and several minutes across the evaluated models and
+programming languages. Importantly, this overhead is minimal for practical Syn-
+Code use cases, as the mask store is a one-time generation task. Thereafter, the
+mask store can be rapidly loaded into memory and used for repeated inference.
+Furthermore, we observe smaller generation time and memory with Llama-7B
+compared to the WizardCoder-1B and CodeGen-350M. We attribute these re-
+sults to the fact that the size of the mask store is proportional to the product
+between the LLM’s vocabulary size and the number of terminals in the program-
+ming language, and Llama-7B has a smaller vocabulary size than the other two
+models.
+8.7 Few-Shot Prompting
+Table 6: SynCode on few-shot prompting
+Architecture Error Type Standard SynCode ↓
+CodeGen-350M Syntax 53 0 100%
+Indentation 15 3 80%
+WizardCoder-1B Syntax 40 2 95%
+Indentation 22 1 95%
+Llama-7B Syntax 110 0 100%
+Indentation 40 5 88%
+Few-shot prompting [25] refers to the idea that language models do not need
+to be specifically trained for a downstream task such as classification or question
+answering. Rather, it is sufficient to train them on broad text-sequence predic-
+tion datasets and to provide context in the form of examples when invoking
+them. We study the performance of utilizing SynCode on few-shot prompting
+code generation tasks. We selected Python few-shot examples from the MBXP
+dataset and generated code completions with Codegen-350M, Llama-7B, and
+WizardCoder-1B with SynCode and the standard no-masking generation. We
+present our results in Table 6. The columns standard and SynCode represent
+the total number of errors of a particular Error Type of LLM-generated code
+
+=== PDF PAGE 31 ===
+Improving LLM Code Generation with Grammar Augmentation 31
+completions to problems in a particular dataset when utilizing that respective
+generation approach. The column ↓ represents the percentage reduction from
+the standard column to the SynCode column. As shown in the table, SynCode
+exhibits effectiveness not only in zero-shot but also in the context of few-shot
+prompting tasks. This signifies the versatility of SynCode in enhancing code
+generation across different prompt engineering techniques.
+8.8 SynCode Syntax Errors
+Fig. 5: Syntactically Incorrect SynCode Program
+Figure 5 presents an example of when the SynCode augmented LLM fails
+to generate a complete program within the maximum token limit for a problem
+from the HumanEval dataset. While the code is a syntactically correct partial
+program, it is not a syntactically correct complete program. Recall, that SynCode
+guarantees completeness for syntactically correct partial programs but does not
+guarantee termination with a syntactically correct complete program.

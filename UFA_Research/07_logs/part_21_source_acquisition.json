@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-01",
+  "pypdf": "7.2.0",
+  "sources": [
+    {
+      "id": "P24",
+      "url": "https://homes.cs.washington.edu/~mernst/teaching/6.893/readings/necula-popl97.pdf",
+      "pages": 14,
+      "sha256": "53dc6821c9e6ec014ee4fd3dc03c919c1987fdb0f62f14f0feac3321792b572c",
+      "status": "archived; review scope to be recorded separately"
+    },
+    {
+      "id": "P25",
+      "url": "https://aclanthology.org/2021.emnlp-main.608.pdf",
+      "pages": 17,
+      "sha256": "eef54658fbec1394a87686507c5acbff5d5df547fabc2dc0758a3d5098a4e463",
+      "status": "archived; review scope to be recorded separately"
+    },
+    {
+      "id": "P26",
+      "url": "https://arxiv.org/pdf/2403.01632v1",
+      "pages": 31,
+      "sha256": "31ec7a12df30fdafb37b38bc0e0f83248911668eadf9ceb93848f9c2bf795608",
+      "status": "archived; review scope to be recorded separately"
+    },
+    {
+      "id": "P27",
+      "url": "https://ntrs.nasa.gov/api/citations/20220015734/downloads/tm-rta-guidance.pdf",
+      "pages": 20,
+      "sha256": "3ad9d7dbd0e3178c3b6d79c008fbec02efe346a41e9ba16fdfeb457fb6f3a4f2",
+      "status": "archived; review scope to be recorded separately"
+    }
+  ]
+}

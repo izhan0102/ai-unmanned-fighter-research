@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "P24": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "P25": [
+      3,
+      4
+    ],
+    "P26": [
+      2,
+      3
+    ],
+    "P27": [
+      7,
+      8
+    ]
+  },
+  "note": "P24 is scanned; pypdf extraction is blank; read selected renders instead"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "new_model_inference": false,
+  "trained_weights": false,
+  "freeze": {
+    "date": "2026-12-01",
+    "scope": "Before first challenge execution; common author; no blinding",
+    "sha256": {
+      "00_admin/span_evidence_protocol_v0_1.md": "ab342e88bd0463915844eb0600248344464c2f23283ba5373a92aa25a582d131",
+      "00_admin/build_span_evidence_cases.py": "20bb23a3a2886c8a2cdbe08ca6ddecb1b0d5922b0fe5fd59a2be1dd678b9ce6e",
+      "06_experiments/span_evidence_checker_v0_1.py": "ab7920dd9984d5023c8246c58d08426e2cebb13bdc2878d3538af4e8cfcb35af",
+      "06_experiments/run_span_evidence_v0_1.py": "b8aab1c0f82c547027fe212c0a625ff84359e8c5a463f00856fe98696c7a4946",
+      "06_experiments/test_span_evidence_v0_1.py": "7109de3053523b153c8c8e4f402be2b024f766376df35b8b2d34a6f53ebb00ee",
+      "06_experiments/pilot_scoring.py": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e",
+      "04_data/span_evidence_v0_1/cases.jsonl": "4ff5ce8bd7d09100a40fafdc7aab0e3a261fad5242c22b738729f3c3cd0f1d02",
+      "04_data/span_evidence_v0_1/provenance.json": "79d4490e22d2d5bba8beb1fb297f33a4547420caf9e1e727644d49a840b1e223",
+      "06_experiments/metadata_recognizer_v2_1.py": "f184e94aac1ec869619cd94d1eea033e2d023d20f03ca7ed4ce64d83d1009934",
+      "06_experiments/metadata_recognizer_v2_2.py": "5ad29d4eed3f1dca59ad17a3a7fdfa96ac473f33ab6227350bd1f6a60cf273c3",
+      "06_experiments/metadata_recognizer_v2_3.py": "1581b558504d36d3c7823811c0bc6ded31aa5eb3eac9091b519ef3944131113d",
+      "06_experiments/metadata_recognizer_v2_4.py": "ec6c367754882e076da5411f359bb86aa256f1d745e69b6da2dbbfa773bdc1f7",
+      "06_experiments/metadata_validation_v2_4.py": "9e0785eeb109d5c470e438db9e754b9daef41f8f20820b4fe648de7bf31710e2",
+      "06_experiments/results/qwen06b_json_development_v0_1/predictions.jsonl": "7ff310b379244510ea74d2a50930debb9ed89019f725d55e296ccac4e2b164e0",
+      "06_experiments/results/qwen4b_json_development_v0_2/predictions.jsonl": "074de4a00f24a3f4c4622249b086a78c659de350e66163113b2eb14e720e5e58",
+      "04_data/development_pilot_v0_1/inputs.jsonl": "173be604318f10946945adad933bcfd4fcc06a6fc9edfd581d92d419ff1bc62f",
+      "04_data/development_pilot_v0_1/references.jsonl": "01c03b9bd780e91547cfef6d7dfbd84578d683032df48b548967b01d5f91d5e4"
+    }
+  },
+  "python": "3.14.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "certificate_origin": "first matching literal adapter; not model-produced",
+  "timing": "five blocks, twenty passes per block; adapter plus decision time; excludes LLM generation and startup; not WCET",
+  "initial_process_rss_bytes": 29847552
+}

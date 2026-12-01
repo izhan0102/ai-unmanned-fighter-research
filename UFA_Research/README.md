@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+The latest completed experiment is [Part 22](03_notes/part_22_span_evidence_falsification.md), with [extended prior art](03_notes/part_21_extended_prior_art.md) and an [aircraft relevance map](03_notes/part_23_aircraft_relevance_and_research_tracks.md). A source-span/arithmetic checker fails the promotion gate on frozen authored challenges and saved model outputs. No weights were trained or fine-tuned, and no new model inference was needed for this falsification. Compilation remains deferred.
+
 Parts 18–20 supersede any optimistic interpretation of earlier development scores: novelty and an LLM benefit remain unestablished. The archive retains the earlier dated results without changing their measurements.
 
 - [Closest methods and source-reading scope](03_notes/part_18_closest_methods_review.md)
@@ -29,7 +31,7 @@ Measured pilot: I subsequently ran the parser and one local Qwen3-0.6B Q8 CPU co
 
 - 00_admin: research protocol and reproducible acquisition script.
 - 01_sources/original: unchanged copy of the supplied PDF.
-- 01_sources/papers: downloaded papers P01-P03, P09-P11 and P13-P23, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
+- 01_sources/papers: downloaded papers P01-P03, P09-P11 and P13-P27, plus four user-supplied documents P05-P08; P04/P12 remain literature leads.
 - 02_extractions: page-labelled text, supplied-document renders and selected closest-method page renders.
 - 03_notes: source audit, initial country comparison, limitations, and staged research agenda.
 - 04_data: source register, claim ledgers, construction-defined fixtures and published aggregate-result transcriptions.

@@ -1,0 +1,9 @@
+claim,status,evidence,limit
+No model weights trained or fine-tuned in this batch,supported procedural fact,06_experiments/results/span_evidence_v0_1/config_before_run.json,Existing pretrained outputs replayed; no new inference
+Span evidence passes 28 wrong challenge candidates,supported finite falsification,06_experiments/results/span_evidence_v0_1/candidate_audit.jsonl,Author-defined policies and authored wrong candidates; not population prevalence
+Removing broad paraphrase wording preserves failure,supported sensitivity result,06_experiments/results/span_evidence_v0_1/label_sensitivity.json,16 correct and 28 wrong accepted in remaining 84 candidates
+Candidate-generated source evidence proves English intent,rejected for tested mechanism,06_experiments/results/span_evidence_v0_1/false_acceptances.jsonl,Does not disprove richer formally specified checking
+Span checker is novel,unestablished; not claimed,03_notes/part_21_extended_prior_art.md,Producer/checker and constraints established; targeted search incomplete
+Useful error-free coverage added by this checker,not demonstrated,06_experiments/results/span_evidence_v0_1/summary.json,Added correct acceptance accompanies wrong acceptance; intersection loses coverage
+Method tested on fresh model-generated certificates,not performed,06_experiments/results/span_evidence_v0_1/config_before_run.json,Deterministic post-hoc span adapter; no constrained-decoding condition
+Aircraft solution demonstrated,unsupported,03_notes/part_23_aircraft_relevance_and_research_tracks.md,"No dynamics, flight, physical integration or onboard deadlines validated"

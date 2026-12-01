@@ -1,0 +1,64 @@
+{
+  "frozen_live_hashes": {
+    "00_admin/span_evidence_protocol_v0_1.md": true,
+    "00_admin/build_span_evidence_cases.py": true,
+    "06_experiments/span_evidence_checker_v0_1.py": true,
+    "06_experiments/run_span_evidence_v0_1.py": true,
+    "06_experiments/test_span_evidence_v0_1.py": true,
+    "06_experiments/pilot_scoring.py": true,
+    "04_data/span_evidence_v0_1/cases.jsonl": true,
+    "04_data/span_evidence_v0_1/provenance.json": true,
+    "06_experiments/metadata_recognizer_v2_1.py": true,
+    "06_experiments/metadata_recognizer_v2_2.py": true,
+    "06_experiments/metadata_recognizer_v2_3.py": true,
+    "06_experiments/metadata_recognizer_v2_4.py": true,
+    "06_experiments/metadata_validation_v2_4.py": true,
+    "06_experiments/results/qwen06b_json_development_v0_1/predictions.jsonl": true,
+    "06_experiments/results/qwen4b_json_development_v0_2/predictions.jsonl": true,
+    "04_data/development_pilot_v0_1/inputs.jsonl": true,
+    "04_data/development_pilot_v0_1/references.jsonl": true
+  },
+  "snapshot_hashes": {
+    "00_admin/span_evidence_protocol_v0_1.md": true,
+    "00_admin/build_span_evidence_cases.py": true,
+    "06_experiments/span_evidence_checker_v0_1.py": true,
+    "06_experiments/run_span_evidence_v0_1.py": true,
+    "06_experiments/test_span_evidence_v0_1.py": true,
+    "06_experiments/pilot_scoring.py": true,
+    "04_data/span_evidence_v0_1/cases.jsonl": true,
+    "04_data/span_evidence_v0_1/provenance.json": true,
+    "06_experiments/metadata_recognizer_v2_1.py": true,
+    "06_experiments/metadata_recognizer_v2_2.py": true,
+    "06_experiments/metadata_recognizer_v2_3.py": true,
+    "06_experiments/metadata_recognizer_v2_4.py": true,
+    "06_experiments/metadata_validation_v2_4.py": true,
+    "06_experiments/results/qwen06b_json_development_v0_1/predictions.jsonl": true,
+    "06_experiments/results/qwen4b_json_development_v0_2/predictions.jsonl": true,
+    "04_data/development_pilot_v0_1/inputs.jsonl": true,
+    "04_data/development_pilot_v0_1/references.jsonl": true
+  },
+  "authored_decisions_replayed": 100,
+  "cached_decisions_replayed": 72,
+  "authored_labels_independently_recomputed": true,
+  "false_acceptances_preserved": 28,
+  "sensitivity_recomputed": true,
+  "figure_source_and_script_hashes_match": true,
+  "new_claim_evidence_paths_checked": 8,
+  "new_pdf_hashes": {
+    "P24": true,
+    "P25": true,
+    "P26": true,
+    "P27": true
+  },
+  "tests": {
+    "test_span_evidence_v0_1.py": {
+      "exit_code": 0,
+      "output": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.004s\n\nOK\n"
+    },
+    "test_metadata_v2_4.py": {
+      "exit_code": 0,
+      "output": "..................................\n----------------------------------------------------------------------\nRan 34 tests in 0.017s\n\nOK\n"
+    }
+  },
+  "candidate_gate_failed_as_reported": true
+}

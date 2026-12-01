@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "queries": [
+    "proof carrying code Necula 1997 paper proof checker untrusted code",
+    "semantic parsing extractive spans typed grammar constrained decoding user intent verification paper",
+    "SynCode LLM generation grammar augmentation 2024 paper semantic correctness",
+    "NASA assured autonomy aircraft natural language requirements human machine interface research",
+    "site.aclanthology.org constrained language models yield few shot semantic parsers 2021 Shin",
+    "site.langsec.org papers input language recognizer shotgun parser",
+    "site.ntrs.nasa.gov autonomy assurance aircraft requirements runtime assurance architecture"
+  ],
+  "selected_primary_sources": [
+    "P24",
+    "P25",
+    "P26",
+    "P27"
+  ],
+  "not_exhaustive": true,
+  "leads_not_fully_reviewed": [
+    "LangSec formal input recognition; S13",
+    "PAPI 2026 workshop lead"
+  ],
+  "claim": "No novel method established; no code reproduction claimed",
+  "archive_limit": "Selected source artifacts and reviewed findings retained; not every raw web search result mirrored"
+}
