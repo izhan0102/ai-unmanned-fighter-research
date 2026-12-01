@@ -1,0 +1,11 @@
+id,claim,status,evidence,limit
+R24-01,28 prior wrong span-accepted candidates are now flagged,supported development repair,06_experiments/results/context_v3/previous_wrong_candidates.jsonl,Known visible failures; not independent evaluation
+R24-02,264 frozen construction-labelled interpretations match,supported finite construction result,06_experiments/results/context_v3/case_recognitions.jsonl,Common author knows grammar; not operator-language accuracy
+R24-03,216 declared boundary inputs remain unresolved,supported grammar-policy outcome,06_experiments/results/context_v3/case_recognitions.jsonl,Boundary abstention is not a semantic correctness label
+R24-04,120 paired role/order contrasts pass,supported finite semantic contrast check,06_experiments/results/context_v3/paired_checks.jsonl,Paired templates share contexts; not 120 independent participants
+R24-05,1128 supplied wrong labelled candidates rejected with 264 correct retained,supported finite mutation check,06_experiments/results/context_v3/candidate_decisions.jsonl,Authored candidates are not model failure prevalence
+R24-06,Original 27 matching inputs and earlier 390 matching constructions retained,supported regression,06_experiments/results/context_v3/regression_recognitions.jsonl,Earlier fixtures are development/regression material
+R24-07,Unsupported input triggers a non-executing review request with no prefilled guesses,supported JSON artifact behavior,06_experiments/results/context_v3/review_examples.jsonl,"No GUI, operator study or usable aircraft workflow demonstrated"
+R24-08,Fix establishes a new method or LLM benefit,not established,03_notes/part_24_context_repair_and_evidence.md,Deterministic recognizer supplies complete answer; established parsing ideas
+R24-09,Aircraft physical model or operational capability validated,not performed,03_notes/part_25_aircraft_source_baseline.md,Two dated NASA source descriptions only; configuration reconciliation pending
+R24-10,Training or fresh model inference performed,not performed,06_experiments/results/context_v3/config_before_run.json,Pretrained weights and original measured scores unchanged

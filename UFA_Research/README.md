@@ -2,7 +2,9 @@
 
 ## Current research status — 1 December 2026
 
-The latest completed experiment is [Part 22](03_notes/part_22_span_evidence_falsification.md), with [extended prior art](03_notes/part_21_extended_prior_art.md) and an [aircraft relevance map](03_notes/part_23_aircraft_relevance_and_research_tracks.md). A source-span/arithmetic checker fails the promotion gate on frozen authored challenges and saved model outputs. No weights were trained or fine-tuned, and no new model inference was needed for this falsification. Compilation remains deferred.
+Latest: [context repair and frozen results](03_notes/part_24_context_repair_and_evidence.md), plus [aircraft source baseline](03_notes/part_25_aircraft_source_baseline.md). Context-v3 fixes the tested failures for its declared grammar, with separate snapshot replay and retained earlier coverage. Historical failed mechanisms below remain archived; this is not a novelty or whole-aircraft claim.
+
+An earlier completed experiment is [Part 22](03_notes/part_22_span_evidence_falsification.md), with [extended prior art](03_notes/part_21_extended_prior_art.md) and an [aircraft relevance map](03_notes/part_23_aircraft_relevance_and_research_tracks.md). That source-span/arithmetic checker failed the promotion gate on frozen authored challenges and saved model outputs. No weights were trained or fine-tuned, and no new model inference was needed for the falsification or repair. Compilation remains deferred.
 
 Parts 18–20 supersede any optimistic interpretation of earlier development scores: novelty and an LLM benefit remain unestablished. The archive retains the earlier dated results without changing their measurements.
 

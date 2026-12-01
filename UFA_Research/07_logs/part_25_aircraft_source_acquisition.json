@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "S14",
+      "url": "https://www.nasa.gov/aeronautics/introducing-the-x-56a-mutt-who-let-the-dog-out/",
+      "article_date": "2012-03-06",
+      "retrieved_local_date": "2026-12-01",
+      "sha256": "18044f7c361625cc135308df23c7a60dadb2f9cf5e02a53b0943b064b457f2ed",
+      "review_scope": "Historical article body; not page navigation; no current-aircraft configuration inference",
+      "guard_present": "P200"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.nasa.gov/aeronautics/x-56a-mutt/",
+      "article_date": "2014-01-23",
+      "retrieved_local_date": "2026-12-01",
+      "sha256": "8469704bb73e1b708c64ab4bddc39910f8016c9aa77d8e73cff91f04ea8ebc5a",
+      "review_scope": "Historical article body; not page navigation; no current-aircraft configuration inference",
+      "guard_present": "P400"
+    }
+  ],
+  "blocked_primary_leads": [
+    "https://www.wpafb.af.mil/News/Article-Display/Article/399636/afrl-flight-research-vehicle-designated-x-56a/",
+    "https://www.wpafb.af.mil/News/Article-Display/Article/819368/x-56a-technology-demonstrator-achieves-first-flight/"
+  ],
+  "blocked_status": "Browser retrieval 403; not treated as full-text reviewed evidence"
+}

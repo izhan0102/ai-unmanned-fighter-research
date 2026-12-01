@@ -1,0 +1,5 @@
+method,candidates,labelled_candidates,accepted_labelled,correct_accepted,incorrect_accepted,correct_withheld,acceptance_fraction_labelled,selective_error,accepted_unlabelled_boundary
+span_evidence,1392,1392,504,192,312,72,0.3620689655172414,0.6190476190476191,0
+frozen_v2_4,1392,1392,24,24,0,240,0.017241379310344827,0.0,0
+context_v3,1392,1392,264,264,0,0,0.1896551724137931,0.0,0
+abstain_all,1392,1392,0,0,0,264,0.0,,0

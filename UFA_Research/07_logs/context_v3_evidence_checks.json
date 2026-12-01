@@ -1,0 +1,71 @@
+{
+  "live_hashes": {
+    "00_admin/context_repair_v3_spec.md": true,
+    "00_admin/context_composition_v3_protocol.md": true,
+    "00_admin/build_context_composition_v3.py": true,
+    "06_experiments/context_recognizer_v3.py": true,
+    "06_experiments/context_checker_v3.py": true,
+    "06_experiments/run_context_v3.py": true,
+    "06_experiments/test_context_v3.py": true,
+    "06_experiments/span_evidence_checker_v0_1.py": true,
+    "06_experiments/pilot_scoring.py": true,
+    "06_experiments/metadata_recognizer_v2_1.py": true,
+    "06_experiments/metadata_recognizer_v2_2.py": true,
+    "06_experiments/metadata_recognizer_v2_3.py": true,
+    "06_experiments/metadata_recognizer_v2_4.py": true,
+    "04_data/context_composition_v3/cases.jsonl": true,
+    "04_data/context_composition_v3/provenance.json": true,
+    "04_data/span_evidence_v0_1/cases.jsonl": true,
+    "04_data/development_pilot_v0_1/inputs.jsonl": true,
+    "04_data/development_pilot_v0_1/references.jsonl": true,
+    "04_data/frozen_stress_v0_1/inputs.jsonl": true,
+    "04_data/frozen_stress_v0_1/references.jsonl": true,
+    "06_experiments/results/span_evidence_v0_1/false_acceptances.jsonl": true
+  },
+  "snapshot_hashes": {
+    "00_admin/context_repair_v3_spec.md": true,
+    "00_admin/context_composition_v3_protocol.md": true,
+    "00_admin/build_context_composition_v3.py": true,
+    "06_experiments/context_recognizer_v3.py": true,
+    "06_experiments/context_checker_v3.py": true,
+    "06_experiments/run_context_v3.py": true,
+    "06_experiments/test_context_v3.py": true,
+    "06_experiments/span_evidence_checker_v0_1.py": true,
+    "06_experiments/pilot_scoring.py": true,
+    "06_experiments/metadata_recognizer_v2_1.py": true,
+    "06_experiments/metadata_recognizer_v2_2.py": true,
+    "06_experiments/metadata_recognizer_v2_3.py": true,
+    "06_experiments/metadata_recognizer_v2_4.py": true,
+    "04_data/context_composition_v3/cases.jsonl": true,
+    "04_data/context_composition_v3/provenance.json": true,
+    "04_data/span_evidence_v0_1/cases.jsonl": true,
+    "04_data/development_pilot_v0_1/inputs.jsonl": true,
+    "04_data/development_pilot_v0_1/references.jsonl": true,
+    "04_data/frozen_stress_v0_1/inputs.jsonl": true,
+    "04_data/frozen_stress_v0_1/references.jsonl": true,
+    "06_experiments/results/span_evidence_v0_1/false_acceptances.jsonl": true
+  },
+  "construction_labels_recomputed": 264,
+  "recognitions_replayed": 1062,
+  "candidate_decisions_replayed": 2472,
+  "paired_checks_recomputed": 120,
+  "previous_wrong_candidates_flagged": 28,
+  "all_original_source_spans_verified": true,
+  "tests": {
+    "test_context_v3.py": {
+      "return_code": 0,
+      "output": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.088s\n\nOK\n"
+    },
+    "test_metadata_v2_4.py": {
+      "return_code": 0,
+      "output": "..................................\n----------------------------------------------------------------------\nRan 34 tests in 0.030s\n\nOK\n"
+    }
+  },
+  "reported_gate_and_empty_case_failures_verified": true,
+  "posthoc_development_candidates_replayed": 100,
+  "claim_evidence_paths_verified": 10,
+  "new_web_source_hashes": {
+    "S14": true,
+    "S15": true
+  }
+}

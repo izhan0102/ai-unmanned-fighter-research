@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "contexts": 24,
+  "inputs": 480,
+  "labelled_inputs": 264,
+  "unresolved_inputs": 216,
+  "candidate_rows": 2472,
+  "reference_arithmetic": "Decimal; independent of recognizer Fraction arithmetic",
+  "exact_overlap_with_selected_development": 0,
+  "limits": "Same author knows grammar and known failures; new compositions are not independent or blinded evaluation",
+  "subject_imports": false,
+  "model_generated": false
+}

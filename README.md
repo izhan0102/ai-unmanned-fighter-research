@@ -6,7 +6,9 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
-- [Latest experiment: source-span checker falsification](UFA_Research/03_notes/part_22_span_evidence_falsification.md)
+- [Current repair and frozen evidence](UFA_Research/03_notes/part_24_context_repair_and_evidence.md)
+- [Aircraft source baseline and next physical-system questions](UFA_Research/03_notes/part_25_aircraft_source_baseline.md)
+- [Earlier failed source-span experiment](UFA_Research/03_notes/part_22_span_evidence_falsification.md)
 - [Aircraft relevance and remaining systems evidence](UFA_Research/03_notes/part_23_aircraft_relevance_and_research_tracks.md)
 - [Extended primary-source review](UFA_Research/03_notes/part_21_extended_prior_art.md)
 - [Current methods comparison and originality limits](UFA_Research/03_notes/part_18_closest_methods_review.md)
@@ -56,9 +58,11 @@ The source-frozen v2.4 candidate also passes a finite construction stress run: 3
 
 ## Evidence and reproduction
 
-No model training or fine-tuning has occurred. The project uses pretrained local Qwen weights for inference; parser/checker changes do not update those weights. The latest batch tests a separate literal-source/arithmetic checker on frozen author-constructed cases and replays saved model outputs. It accepts 28 wrong challenge candidates, so I reject it as a semantic-verification solution. These negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
+Context-v3 subsequently repairs the tested omission using complete, restricted role interpretation. It flags all 28 earlier wrong span-accepted candidates, matches 264 new construction-labelled inputs and withholds 216 declared boundary inputs while retaining earlier measured coverage. The result is a bounded engineering repair, not independent operator-language validation, an LLM benefit or aircraft capability. Unsupported requests generate a non-executing review artifact with no guessed values. Part 25 resumes the dated primary-source aircraft evidence track.
 
-The latest audit does not establish a novel method or an LLM benefit. On the 36 visible development instructions, recognizer-only interpretation supplies 27 reference-matching answers, versus 26 released by the checked 4B configuration. Because the current checker requires the recognizer's complete interpretation, it cannot extend released coverage beyond that recognizer. I retain this negative finding and defer compilation while investigating a more defensible research question. See the current claim ledger and research protocol above.
+No model training or fine-tuning has occurred. The project uses pretrained local Qwen weights for inference; parser/checker changes do not update those weights. An earlier batch tested a separate literal-source/arithmetic checker on frozen author-constructed cases and replayed saved model outputs. It accepted 28 wrong challenge candidates, so I rejected it as a semantic-verification solution. These negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
+
+The architecture audit does not establish a novel method or an LLM benefit. On the 36 visible development instructions, recognizer-only interpretation supplies 27 reference-matching answers, versus 26 released by the checked 4B configuration. Because the agreement checker requires the recognizer's complete interpretation, it cannot extend released coverage beyond that recognizer. I retain this negative finding and defer compilation while investigating a more defensible research question. See the claim ledger and research protocol above.
 
 I retain original papers, page-labelled extractions, source records, and file hashes under `UFA_Research`. Published numerical results remain attributed to their sources. Planning calculations are labelled as theoretical and include their generating scripts. I will add experimental graphs only when the underlying measurements exist.
 

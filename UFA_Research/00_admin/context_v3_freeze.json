@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "scope": "Before first composition subject execution; same-author non-blinded construction evaluation",
+  "sha256": {
+    "00_admin/context_repair_v3_spec.md": "578aa261d8e190af410491dd4c2492741be1a58a84244febe1d591a2ea08266c",
+    "00_admin/context_composition_v3_protocol.md": "5390db1a993d83425956e4dda069d33843e0ed314967694d6085f04c1da9e2e1",
+    "00_admin/build_context_composition_v3.py": "e66366d38a16c577ed8ea5a25176673fa92122e58389c9fa7e3b2156009a7ee9",
+    "06_experiments/context_recognizer_v3.py": "13ba5615bad175501633f74461655a5e3f2eced2aac4b2dee249e400c6149797",
+    "06_experiments/context_checker_v3.py": "ea9c014ea6b3767d61d55082217d97aab1c987f7fd8b05c83a5dd8f4a772ff28",
+    "06_experiments/run_context_v3.py": "0b4c1294039833e27e081ff8306bbe5b3e50628b1f18d5d0540263c59f3c995d",
+    "06_experiments/test_context_v3.py": "380444a7cf2dd3436b9a030cfc336c3c7d62d014a54756f8d75efdce56ce9b96",
+    "06_experiments/span_evidence_checker_v0_1.py": "ab7920dd9984d5023c8246c58d08426e2cebb13bdc2878d3538af4e8cfcb35af",
+    "06_experiments/pilot_scoring.py": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e",
+    "06_experiments/metadata_recognizer_v2_1.py": "f184e94aac1ec869619cd94d1eea033e2d023d20f03ca7ed4ce64d83d1009934",
+    "06_experiments/metadata_recognizer_v2_2.py": "5ad29d4eed3f1dca59ad17a3a7fdfa96ac473f33ab6227350bd1f6a60cf273c3",
+    "06_experiments/metadata_recognizer_v2_3.py": "1581b558504d36d3c7823811c0bc6ded31aa5eb3eac9091b519ef3944131113d",
+    "06_experiments/metadata_recognizer_v2_4.py": "ec6c367754882e076da5411f359bb86aa256f1d745e69b6da2dbbfa773bdc1f7",
+    "04_data/context_composition_v3/cases.jsonl": "89fdd6dfec582fe3c120283e90f11f3ec098ea47386c6dce0759b4707902c1f7",
+    "04_data/context_composition_v3/provenance.json": "d51eb82e2bfd3779ab26ab69cd5fc04485c081c05b40976fa0285ab860c9fcb8",
+    "04_data/span_evidence_v0_1/cases.jsonl": "4ff5ce8bd7d09100a40fafdc7aab0e3a261fad5242c22b738729f3c3cd0f1d02",
+    "04_data/development_pilot_v0_1/inputs.jsonl": "173be604318f10946945adad933bcfd4fcc06a6fc9edfd581d92d419ff1bc62f",
+    "04_data/development_pilot_v0_1/references.jsonl": "01c03b9bd780e91547cfef6d7dfbd84578d683032df48b548967b01d5f91d5e4",
+    "04_data/frozen_stress_v0_1/inputs.jsonl": "f61080a4e5e6560221f705917b3e5a445a589709a16009ca01f8775221cc8267",
+    "04_data/frozen_stress_v0_1/references.jsonl": "ded16efcdf51a6e1e8e2a1850216f3cdb24da427a5adb44d1cd110a196be7618",
+    "06_experiments/results/span_evidence_v0_1/false_acceptances.jsonl": "53e8c68ff3f23c96ebeac1b15c75580c0c26abaacdc150a8b1a2f22a4f105f2a"
+  }
+}

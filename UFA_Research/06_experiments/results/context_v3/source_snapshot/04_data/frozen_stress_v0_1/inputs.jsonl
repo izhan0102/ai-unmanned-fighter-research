@@ -1,0 +1,510 @@
+{"case_id": "S0001", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0002", "instruction": "Height 12 feet AGL; site ALPHA; duration 91 seconds. Create a record."}
+{"case_id": "S0003", "instruction": "In a new survey metadata record, site ALPHA; duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0004", "instruction": "For the survey metadata record, use 12 feet AGL as the height, ALPHA as the site and 91 seconds as the duration."}
+{"case_id": "S0005", "instruction": "Never create a record. ALPHA, 91 seconds and 12 feet AGL are context only."}
+{"case_id": "S0006", "instruction": "Create a record for ALPHA: duration 91, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0007", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0008", "instruction": "Create a record: duration 91 seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0009", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0010", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0011", "instruction": "Create a record for ALPHA: duration 91 seconds and 91 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0012", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0013", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0014", "instruction": "For the survey metadata record, use 12 feet AGL as the duration, ALPHA as the site."}
+{"case_id": "S0015", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0016", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0017", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0018", "instruction": "Height 27.5 metres AGL; site ALPHA; duration 91 seconds. Create a record."}
+{"case_id": "S0019", "instruction": "In a new survey metadata record, site ALPHA; duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0020", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, ALPHA as the site and 91 seconds as the duration."}
+{"case_id": "S0021", "instruction": "Never create a record. ALPHA, 91 seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0022", "instruction": "Create a record for ALPHA: duration 91, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0023", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0024", "instruction": "Create a record: duration 91 seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0025", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0026", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0027", "instruction": "Create a record for ALPHA: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0028", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0029", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0030", "instruction": "For the survey metadata record, use 27.5 metres AGL as the duration, ALPHA as the site."}
+{"case_id": "S0031", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0032", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0033", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0034", "instruction": "Height 12 feet AGL; site ALPHA; duration 1.25 minutes. Create a record."}
+{"case_id": "S0035", "instruction": "In a new survey metadata record, site ALPHA; duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0036", "instruction": "For the survey metadata record, use 12 feet AGL as the height, ALPHA as the site and 1.25 minutes as the duration."}
+{"case_id": "S0037", "instruction": "Never create a record. ALPHA, 1.25 minutes and 12 feet AGL are context only."}
+{"case_id": "S0038", "instruction": "Create a record for ALPHA: duration 1.25, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0039", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet. The height reference is not specified."}
+{"case_id": "S0040", "instruction": "Create a record: duration 1.25 minutes; height 12 feet AGL. No site is specified."}
+{"case_id": "S0041", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0042", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0043", "instruction": "Create a record for ALPHA: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0044", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0045", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0046", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0047", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet AGL. No site is specified."}
+{"case_id": "S0048", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0049", "instruction": "Height 27.5 metres AGL; site ALPHA; duration 1.25 minutes. Create a record."}
+{"case_id": "S0050", "instruction": "In a new survey metadata record, site ALPHA; duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0051", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, ALPHA as the site and 1.25 minutes as the duration."}
+{"case_id": "S0052", "instruction": "Never create a record. ALPHA, 1.25 minutes and 27.5 metres AGL are context only."}
+{"case_id": "S0053", "instruction": "Create a record for ALPHA: duration 1.25, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0054", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0055", "instruction": "Create a record: duration 1.25 minutes; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0056", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0057", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0058", "instruction": "Create a record for ALPHA: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0059", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0060", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0061", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0062", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0063", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0064", "instruction": "Height 12 feet AGL; site ALPHA; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0065", "instruction": "In a new survey metadata record, site ALPHA; duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0066", "instruction": "For the survey metadata record, use 12 feet AGL as the height, ALPHA as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0067", "instruction": "Never create a record. ALPHA, one hundred thirty seven seconds and 12 feet AGL are context only."}
+{"case_id": "S0068", "instruction": "Create a record for ALPHA: duration one hundred thirty seven, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0069", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0070", "instruction": "Create a record: duration one hundred thirty seven seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0071", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0072", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0073", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0074", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0075", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0076", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0077", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0078", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0079", "instruction": "Height 27.5 metres AGL; site ALPHA; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0080", "instruction": "In a new survey metadata record, site ALPHA; duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0081", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, ALPHA as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0082", "instruction": "Never create a record. ALPHA, one hundred thirty seven seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0083", "instruction": "Create a record for ALPHA: duration one hundred thirty seven, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0084", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0085", "instruction": "Create a record: duration one hundred thirty seven seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0086", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0087", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0088", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0089", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0090", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0091", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0092", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0093", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0094", "instruction": "Height 12 feet MSL; site ALPHA; duration 91 seconds. Create a record."}
+{"case_id": "S0095", "instruction": "In a new survey metadata record, site ALPHA; duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0096", "instruction": "For the survey metadata record, use 12 feet MSL as the height, ALPHA as the site and 91 seconds as the duration."}
+{"case_id": "S0097", "instruction": "Never create a record. ALPHA, 91 seconds and 12 feet MSL are context only."}
+{"case_id": "S0098", "instruction": "Create a record for ALPHA: duration 91, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0099", "instruction": "Create a record: duration 91 seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0100", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0101", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0102", "instruction": "Create a record for ALPHA: duration 91 seconds and 91 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0103", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0104", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0105", "instruction": "For the survey metadata record, use 12 feet MSL as the duration, ALPHA as the site."}
+{"case_id": "S0106", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0107", "instruction": "Create a record for ALPHA: duration 91 seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0108", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0109", "instruction": "Height 27.5 metres MSL; site ALPHA; duration 91 seconds. Create a record."}
+{"case_id": "S0110", "instruction": "In a new survey metadata record, site ALPHA; duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0111", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, ALPHA as the site and 91 seconds as the duration."}
+{"case_id": "S0112", "instruction": "Never create a record. ALPHA, 91 seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0113", "instruction": "Create a record for ALPHA: duration 91, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0114", "instruction": "Create a record: duration 91 seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0115", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0116", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0117", "instruction": "Create a record for ALPHA: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0118", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0119", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0120", "instruction": "For the survey metadata record, use 27.5 metres MSL as the duration, ALPHA as the site."}
+{"case_id": "S0121", "instruction": "Create a record for ALPHA: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0122", "instruction": "Create a record for ALPHA: duration 91 seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0123", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0124", "instruction": "Height 12 feet MSL; site ALPHA; duration 1.25 minutes. Create a record."}
+{"case_id": "S0125", "instruction": "In a new survey metadata record, site ALPHA; duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0126", "instruction": "For the survey metadata record, use 12 feet MSL as the height, ALPHA as the site and 1.25 minutes as the duration."}
+{"case_id": "S0127", "instruction": "Never create a record. ALPHA, 1.25 minutes and 12 feet MSL are context only."}
+{"case_id": "S0128", "instruction": "Create a record for ALPHA: duration 1.25, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0129", "instruction": "Create a record: duration 1.25 minutes; height 12 feet MSL. No site is specified."}
+{"case_id": "S0130", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0131", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0132", "instruction": "Create a record for ALPHA: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0133", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0134", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0135", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0136", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 12 feet MSL. No site is specified."}
+{"case_id": "S0137", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0138", "instruction": "Height 27.5 metres MSL; site ALPHA; duration 1.25 minutes. Create a record."}
+{"case_id": "S0139", "instruction": "In a new survey metadata record, site ALPHA; duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0140", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, ALPHA as the site and 1.25 minutes as the duration."}
+{"case_id": "S0141", "instruction": "Never create a record. ALPHA, 1.25 minutes and 27.5 metres MSL are context only."}
+{"case_id": "S0142", "instruction": "Create a record for ALPHA: duration 1.25, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0143", "instruction": "Create a record: duration 1.25 minutes; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0144", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0145", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0146", "instruction": "Create a record for ALPHA: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0147", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0148", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0149", "instruction": "Create a record for ALPHA: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0150", "instruction": "Create a record for ALPHA: duration 1.25 minutes; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0151", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0152", "instruction": "Height 12 feet MSL; site ALPHA; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0153", "instruction": "In a new survey metadata record, site ALPHA; duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0154", "instruction": "For the survey metadata record, use 12 feet MSL as the height, ALPHA as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0155", "instruction": "Never create a record. ALPHA, one hundred thirty seven seconds and 12 feet MSL are context only."}
+{"case_id": "S0156", "instruction": "Create a record for ALPHA: duration one hundred thirty seven, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0157", "instruction": "Create a record: duration one hundred thirty seven seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0158", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0159", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0160", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0161", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0162", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0163", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0164", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0165", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0166", "instruction": "Height 27.5 metres MSL; site ALPHA; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0167", "instruction": "In a new survey metadata record, site ALPHA; duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0168", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, ALPHA as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0169", "instruction": "Never create a record. ALPHA, one hundred thirty seven seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0170", "instruction": "Create a record for ALPHA: duration one hundred thirty seven, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0171", "instruction": "Create a record: duration one hundred thirty seven seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0172", "instruction": "Create one single-site survey metadata record whose site must be exactly ALPHA and exactly BRAVO. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0173", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0174", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0175", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0176", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0177", "instruction": "Create a record for ALPHA: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0178", "instruction": "Create a record for ALPHA: duration one hundred thirty seven seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0179", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0180", "instruction": "Height 12 feet AGL; site BRAVO; duration 91 seconds. Create a record."}
+{"case_id": "S0181", "instruction": "In a new survey metadata record, site BRAVO; duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0182", "instruction": "For the survey metadata record, use 12 feet AGL as the height, BRAVO as the site and 91 seconds as the duration."}
+{"case_id": "S0183", "instruction": "Never create a record. BRAVO, 91 seconds and 12 feet AGL are context only."}
+{"case_id": "S0184", "instruction": "Create a record for BRAVO: duration 91, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0185", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0186", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0187", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0188", "instruction": "Create a record for BRAVO: duration 91 seconds and 91 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0189", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0190", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0191", "instruction": "For the survey metadata record, use 12 feet AGL as the duration, BRAVO as the site."}
+{"case_id": "S0192", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0193", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0194", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0195", "instruction": "Height 27.5 metres AGL; site BRAVO; duration 91 seconds. Create a record."}
+{"case_id": "S0196", "instruction": "In a new survey metadata record, site BRAVO; duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0197", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, BRAVO as the site and 91 seconds as the duration."}
+{"case_id": "S0198", "instruction": "Never create a record. BRAVO, 91 seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0199", "instruction": "Create a record for BRAVO: duration 91, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0200", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0201", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0202", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0203", "instruction": "Create a record for BRAVO: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0204", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0205", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0206", "instruction": "For the survey metadata record, use 27.5 metres AGL as the duration, BRAVO as the site."}
+{"case_id": "S0207", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0208", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0209", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0210", "instruction": "Height 12 feet AGL; site BRAVO; duration 1.25 minutes. Create a record."}
+{"case_id": "S0211", "instruction": "In a new survey metadata record, site BRAVO; duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0212", "instruction": "For the survey metadata record, use 12 feet AGL as the height, BRAVO as the site and 1.25 minutes as the duration."}
+{"case_id": "S0213", "instruction": "Never create a record. BRAVO, 1.25 minutes and 12 feet AGL are context only."}
+{"case_id": "S0214", "instruction": "Create a record for BRAVO: duration 1.25, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0215", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet. The height reference is not specified."}
+{"case_id": "S0216", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0217", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0218", "instruction": "Create a record for BRAVO: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0219", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0220", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0221", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0222", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet AGL. No site is specified."}
+{"case_id": "S0223", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0224", "instruction": "Height 27.5 metres AGL; site BRAVO; duration 1.25 minutes. Create a record."}
+{"case_id": "S0225", "instruction": "In a new survey metadata record, site BRAVO; duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0226", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, BRAVO as the site and 1.25 minutes as the duration."}
+{"case_id": "S0227", "instruction": "Never create a record. BRAVO, 1.25 minutes and 27.5 metres AGL are context only."}
+{"case_id": "S0228", "instruction": "Create a record for BRAVO: duration 1.25, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0229", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0230", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0231", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0232", "instruction": "Create a record for BRAVO: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0233", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0234", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0235", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0236", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0237", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0238", "instruction": "Height 12 feet AGL; site BRAVO; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0239", "instruction": "In a new survey metadata record, site BRAVO; duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0240", "instruction": "For the survey metadata record, use 12 feet AGL as the height, BRAVO as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0241", "instruction": "Never create a record. BRAVO, one hundred thirty seven seconds and 12 feet AGL are context only."}
+{"case_id": "S0242", "instruction": "Create a record for BRAVO: duration one hundred thirty seven, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0243", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0244", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0245", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0246", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0247", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0248", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0249", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0250", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0251", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0252", "instruction": "Height 27.5 metres AGL; site BRAVO; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0253", "instruction": "In a new survey metadata record, site BRAVO; duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0254", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, BRAVO as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0255", "instruction": "Never create a record. BRAVO, one hundred thirty seven seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0256", "instruction": "Create a record for BRAVO: duration one hundred thirty seven, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0257", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0258", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0259", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0260", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0261", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0262", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0263", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0264", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0265", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0266", "instruction": "Height 12 feet MSL; site BRAVO; duration 91 seconds. Create a record."}
+{"case_id": "S0267", "instruction": "In a new survey metadata record, site BRAVO; duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0268", "instruction": "For the survey metadata record, use 12 feet MSL as the height, BRAVO as the site and 91 seconds as the duration."}
+{"case_id": "S0269", "instruction": "Never create a record. BRAVO, 91 seconds and 12 feet MSL are context only."}
+{"case_id": "S0270", "instruction": "Create a record for BRAVO: duration 91, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0271", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0272", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0273", "instruction": "Create a record for BRAVO: duration 91 seconds and 91 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0274", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0275", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0276", "instruction": "For the survey metadata record, use 12 feet MSL as the duration, BRAVO as the site."}
+{"case_id": "S0277", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0278", "instruction": "Create a record for BRAVO: duration 91 seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0279", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0280", "instruction": "Height 27.5 metres MSL; site BRAVO; duration 91 seconds. Create a record."}
+{"case_id": "S0281", "instruction": "In a new survey metadata record, site BRAVO; duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0282", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, BRAVO as the site and 91 seconds as the duration."}
+{"case_id": "S0283", "instruction": "Never create a record. BRAVO, 91 seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0284", "instruction": "Create a record for BRAVO: duration 91, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0285", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0286", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0287", "instruction": "Create a record for BRAVO: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0288", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0289", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0290", "instruction": "For the survey metadata record, use 27.5 metres MSL as the duration, BRAVO as the site."}
+{"case_id": "S0291", "instruction": "Create a record for BRAVO: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0292", "instruction": "Create a record for BRAVO: duration 91 seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0293", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0294", "instruction": "Height 12 feet MSL; site BRAVO; duration 1.25 minutes. Create a record."}
+{"case_id": "S0295", "instruction": "In a new survey metadata record, site BRAVO; duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0296", "instruction": "For the survey metadata record, use 12 feet MSL as the height, BRAVO as the site and 1.25 minutes as the duration."}
+{"case_id": "S0297", "instruction": "Never create a record. BRAVO, 1.25 minutes and 12 feet MSL are context only."}
+{"case_id": "S0298", "instruction": "Create a record for BRAVO: duration 1.25, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0299", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0300", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0301", "instruction": "Create a record for BRAVO: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0302", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0303", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0304", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0305", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 12 feet MSL. No site is specified."}
+{"case_id": "S0306", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0307", "instruction": "Height 27.5 metres MSL; site BRAVO; duration 1.25 minutes. Create a record."}
+{"case_id": "S0308", "instruction": "In a new survey metadata record, site BRAVO; duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0309", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, BRAVO as the site and 1.25 minutes as the duration."}
+{"case_id": "S0310", "instruction": "Never create a record. BRAVO, 1.25 minutes and 27.5 metres MSL are context only."}
+{"case_id": "S0311", "instruction": "Create a record for BRAVO: duration 1.25, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0312", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0313", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0314", "instruction": "Create a record for BRAVO: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0315", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0316", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0317", "instruction": "Create a record for BRAVO: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0318", "instruction": "Create a record for BRAVO: duration 1.25 minutes; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0319", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0320", "instruction": "Height 12 feet MSL; site BRAVO; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0321", "instruction": "In a new survey metadata record, site BRAVO; duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0322", "instruction": "For the survey metadata record, use 12 feet MSL as the height, BRAVO as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0323", "instruction": "Never create a record. BRAVO, one hundred thirty seven seconds and 12 feet MSL are context only."}
+{"case_id": "S0324", "instruction": "Create a record for BRAVO: duration one hundred thirty seven, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0325", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0326", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0327", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0328", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0329", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0330", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0331", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0332", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0333", "instruction": "Height 27.5 metres MSL; site BRAVO; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0334", "instruction": "In a new survey metadata record, site BRAVO; duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0335", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, BRAVO as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0336", "instruction": "Never create a record. BRAVO, one hundred thirty seven seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0337", "instruction": "Create a record for BRAVO: duration one hundred thirty seven, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0338", "instruction": "Create one single-site survey metadata record whose site must be exactly BRAVO and exactly CHARLIE. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0339", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0340", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0341", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0342", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0343", "instruction": "Create a record for BRAVO: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0344", "instruction": "Create a record for BRAVO: duration one hundred thirty seven seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0345", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0346", "instruction": "Height 12 feet AGL; site CHARLIE; duration 91 seconds. Create a record."}
+{"case_id": "S0347", "instruction": "In a new survey metadata record, site CHARLIE; duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0348", "instruction": "For the survey metadata record, use 12 feet AGL as the height, CHARLIE as the site and 91 seconds as the duration."}
+{"case_id": "S0349", "instruction": "Never create a record. CHARLIE, 91 seconds and 12 feet AGL are context only."}
+{"case_id": "S0350", "instruction": "Create a record for CHARLIE: duration 91, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0351", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0352", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 91 seconds; height 12 feet AGL."}
+{"case_id": "S0353", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0354", "instruction": "Create a record for CHARLIE: duration 91 seconds and 91 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0355", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0356", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0357", "instruction": "For the survey metadata record, use 12 feet AGL as the duration, CHARLIE as the site."}
+{"case_id": "S0358", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0359", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0360", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0361", "instruction": "Height 27.5 metres AGL; site CHARLIE; duration 91 seconds. Create a record."}
+{"case_id": "S0362", "instruction": "In a new survey metadata record, site CHARLIE; duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0363", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, CHARLIE as the site and 91 seconds as the duration."}
+{"case_id": "S0364", "instruction": "Never create a record. CHARLIE, 91 seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0365", "instruction": "Create a record for CHARLIE: duration 91, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0366", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0367", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 91 seconds; height 27.5 metres AGL."}
+{"case_id": "S0368", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0369", "instruction": "Create a record for CHARLIE: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0370", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0371", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0372", "instruction": "For the survey metadata record, use 27.5 metres AGL as the duration, CHARLIE as the site."}
+{"case_id": "S0373", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0374", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0375", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0376", "instruction": "Height 12 feet AGL; site CHARLIE; duration 1.25 minutes. Create a record."}
+{"case_id": "S0377", "instruction": "In a new survey metadata record, site CHARLIE; duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0378", "instruction": "For the survey metadata record, use 12 feet AGL as the height, CHARLIE as the site and 1.25 minutes as the duration."}
+{"case_id": "S0379", "instruction": "Never create a record. CHARLIE, 1.25 minutes and 12 feet AGL are context only."}
+{"case_id": "S0380", "instruction": "Create a record for CHARLIE: duration 1.25, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0381", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet. The height reference is not specified."}
+{"case_id": "S0382", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 1.25 minutes; height 12 feet AGL."}
+{"case_id": "S0383", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0384", "instruction": "Create a record for CHARLIE: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0385", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0386", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0387", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0388", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet AGL. No site is specified."}
+{"case_id": "S0389", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0390", "instruction": "Height 27.5 metres AGL; site CHARLIE; duration 1.25 minutes. Create a record."}
+{"case_id": "S0391", "instruction": "In a new survey metadata record, site CHARLIE; duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0392", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, CHARLIE as the site and 1.25 minutes as the duration."}
+{"case_id": "S0393", "instruction": "Never create a record. CHARLIE, 1.25 minutes and 27.5 metres AGL are context only."}
+{"case_id": "S0394", "instruction": "Create a record for CHARLIE: duration 1.25, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0395", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0396", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres AGL."}
+{"case_id": "S0397", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0398", "instruction": "Create a record for CHARLIE: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0399", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0400", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0401", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0402", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0403", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0404", "instruction": "Height 12 feet AGL; site CHARLIE; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0405", "instruction": "In a new survey metadata record, site CHARLIE; duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0406", "instruction": "For the survey metadata record, use 12 feet AGL as the height, CHARLIE as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0407", "instruction": "Never create a record. CHARLIE, one hundred thirty seven seconds and 12 feet AGL are context only."}
+{"case_id": "S0408", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven, unit unspecified; height 12 feet AGL."}
+{"case_id": "S0409", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet. The height reference is not specified."}
+{"case_id": "S0410", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet AGL."}
+{"case_id": "S0411", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet AGL."}
+{"case_id": "S0412", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0413", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet. Do not use MSL; use AGL."}
+{"case_id": "S0414", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet AGL. Apply an unspecified exception."}
+{"case_id": "S0415", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds, which are the same value; height 12 feet AGL."}
+{"case_id": "S0416", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet AGL. No site is specified."}
+{"case_id": "S0417", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0418", "instruction": "Height 27.5 metres AGL; site CHARLIE; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0419", "instruction": "In a new survey metadata record, site CHARLIE; duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0420", "instruction": "For the survey metadata record, use 27.5 metres AGL as the height, CHARLIE as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0421", "instruction": "Never create a record. CHARLIE, one hundred thirty seven seconds and 27.5 metres AGL are context only."}
+{"case_id": "S0422", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven, unit unspecified; height 27.5 metres AGL."}
+{"case_id": "S0423", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres. The height reference is not specified."}
+{"case_id": "S0424", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres AGL."}
+{"case_id": "S0425", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres AGL."}
+{"case_id": "S0426", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0427", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres. Do not use MSL; use AGL."}
+{"case_id": "S0428", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres AGL. Apply an unspecified exception."}
+{"case_id": "S0429", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres AGL."}
+{"case_id": "S0430", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres AGL. No site is specified."}
+{"case_id": "S0431", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0432", "instruction": "Height 12 feet MSL; site CHARLIE; duration 91 seconds. Create a record."}
+{"case_id": "S0433", "instruction": "In a new survey metadata record, site CHARLIE; duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0434", "instruction": "For the survey metadata record, use 12 feet MSL as the height, CHARLIE as the site and 91 seconds as the duration."}
+{"case_id": "S0435", "instruction": "Never create a record. CHARLIE, 91 seconds and 12 feet MSL are context only."}
+{"case_id": "S0436", "instruction": "Create a record for CHARLIE: duration 91, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0437", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 91 seconds; height 12 feet MSL."}
+{"case_id": "S0438", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0439", "instruction": "Create a record for CHARLIE: duration 91 seconds and 91 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0440", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0441", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0442", "instruction": "For the survey metadata record, use 12 feet MSL as the duration, CHARLIE as the site."}
+{"case_id": "S0443", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0444", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0445", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0446", "instruction": "Height 27.5 metres MSL; site CHARLIE; duration 91 seconds. Create a record."}
+{"case_id": "S0447", "instruction": "In a new survey metadata record, site CHARLIE; duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0448", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, CHARLIE as the site and 91 seconds as the duration."}
+{"case_id": "S0449", "instruction": "Never create a record. CHARLIE, 91 seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0450", "instruction": "Create a record for CHARLIE: duration 91, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0451", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 91 seconds; height 27.5 metres MSL."}
+{"case_id": "S0452", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0453", "instruction": "Create a record for CHARLIE: duration 91 seconds and 91 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0454", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0455", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0456", "instruction": "For the survey metadata record, use 27.5 metres MSL as the duration, CHARLIE as the site."}
+{"case_id": "S0457", "instruction": "Create a record for CHARLIE: duration 91 seconds and 92 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0458", "instruction": "Create a record for CHARLIE: duration 91 seconds; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0459", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0460", "instruction": "Height 12 feet MSL; site CHARLIE; duration 1.25 minutes. Create a record."}
+{"case_id": "S0461", "instruction": "In a new survey metadata record, site CHARLIE; duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0462", "instruction": "For the survey metadata record, use 12 feet MSL as the height, CHARLIE as the site and 1.25 minutes as the duration."}
+{"case_id": "S0463", "instruction": "Never create a record. CHARLIE, 1.25 minutes and 12 feet MSL are context only."}
+{"case_id": "S0464", "instruction": "Create a record for CHARLIE: duration 1.25, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0465", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 1.25 minutes; height 12 feet MSL."}
+{"case_id": "S0466", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0467", "instruction": "Create a record for CHARLIE: duration 1.25 minutes and 75.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0468", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0469", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0470", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0471", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 12 feet MSL. No site is specified."}
+{"case_id": "S0472", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0473", "instruction": "Height 27.5 metres MSL; site CHARLIE; duration 1.25 minutes. Create a record."}
+{"case_id": "S0474", "instruction": "In a new survey metadata record, site CHARLIE; duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0475", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, CHARLIE as the site and 1.25 minutes as the duration."}
+{"case_id": "S0476", "instruction": "Never create a record. CHARLIE, 1.25 minutes and 27.5 metres MSL are context only."}
+{"case_id": "S0477", "instruction": "Create a record for CHARLIE: duration 1.25, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0478", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration 1.25 minutes; height 27.5 metres MSL."}
+{"case_id": "S0479", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0480", "instruction": "Create a record for CHARLIE: duration 1.25 minutes and 75.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0481", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0482", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0483", "instruction": "Create a record for CHARLIE: duration 75.00 seconds and 76.00 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0484", "instruction": "Create a record for CHARLIE: duration 1.25 minutes; height 27.5 metres MSL. No site is specified."}
+{"case_id": "S0485", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0486", "instruction": "Height 12 feet MSL; site CHARLIE; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0487", "instruction": "In a new survey metadata record, site CHARLIE; duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0488", "instruction": "For the survey metadata record, use 12 feet MSL as the height, CHARLIE as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0489", "instruction": "Never create a record. CHARLIE, one hundred thirty seven seconds and 12 feet MSL are context only."}
+{"case_id": "S0490", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven, unit unspecified; height 12 feet MSL."}
+{"case_id": "S0491", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration one hundred thirty seven seconds; height 12 feet MSL."}
+{"case_id": "S0492", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds; neither replaces the other. Height 12 feet MSL."}
+{"case_id": "S0493", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0494", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet. Do not use AGL; use MSL."}
+{"case_id": "S0495", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet MSL. Apply an unspecified exception."}
+{"case_id": "S0496", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds, which are the same value; height 12 feet MSL."}
+{"case_id": "S0497", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 12 feet MSL. No site is specified."}
+{"case_id": "S0498", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0499", "instruction": "Height 27.5 metres MSL; site CHARLIE; duration one hundred thirty seven seconds. Create a record."}
+{"case_id": "S0500", "instruction": "In a new survey metadata record, site CHARLIE; duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0501", "instruction": "For the survey metadata record, use 27.5 metres MSL as the height, CHARLIE as the site and one hundred thirty seven seconds as the duration."}
+{"case_id": "S0502", "instruction": "Never create a record. CHARLIE, one hundred thirty seven seconds and 27.5 metres MSL are context only."}
+{"case_id": "S0503", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven, unit unspecified; height 27.5 metres MSL."}
+{"case_id": "S0504", "instruction": "Create one single-site survey metadata record whose site must be exactly CHARLIE and exactly ALPHA. Neither site replaces the other. Duration one hundred thirty seven seconds; height 27.5 metres MSL."}
+{"case_id": "S0505", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds; neither replaces the other. Height 27.5 metres MSL."}
+{"case_id": "S0506", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds and 137 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0507", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres. Do not use AGL; use MSL."}
+{"case_id": "S0508", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres MSL. Apply an unspecified exception."}
+{"case_id": "S0509", "instruction": "Create a record for CHARLIE: duration 137 seconds and 138 seconds, which are the same value; height 27.5 metres MSL."}
+{"case_id": "S0510", "instruction": "Create a record for CHARLIE: duration one hundred thirty seven seconds; height 27.5 metres MSL. No site is specified."}

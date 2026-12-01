@@ -1,0 +1,249 @@
+{
+  "scope": "Post-hoc known development candidate replay and explicit prohibition/value-validation distinction",
+  "source_sha256": "4ff5ce8bd7d09100a40fafdc7aab0e3a261fad5242c22b738729f3c3cd0f1d02",
+  "candidates": 100,
+  "correct_accepted": 32,
+  "wrong_accepted": 0,
+  "wrong_flagged": 60,
+  "unresolved_correct": 4,
+  "unresolved_wrong": 4,
+  "polarity_value_scope": {
+    "negative_context_zero": {
+      "covered": true,
+      "interpretation": {
+        "status": "no_record",
+        "record": null,
+        "reason_codes": [
+          "explicit_no_record"
+        ]
+      },
+      "syntax_consumed": true,
+      "trace": [
+        {
+          "token": 0,
+          "span": [
+            0,
+            2
+          ],
+          "raw": "Do",
+          "normalised": "do",
+          "role": "syntax"
+        },
+        {
+          "token": 1,
+          "span": [
+            3,
+            6
+          ],
+          "raw": "not",
+          "normalised": "not",
+          "role": "syntax"
+        },
+        {
+          "token": 2,
+          "span": [
+            7,
+            13
+          ],
+          "raw": "create",
+          "normalised": "create",
+          "role": "record_directive"
+        },
+        {
+          "token": 3,
+          "span": [
+            14,
+            15
+          ],
+          "raw": "a",
+          "normalised": "a",
+          "role": "syntax"
+        },
+        {
+          "token": 4,
+          "span": [
+            16,
+            22
+          ],
+          "raw": "record",
+          "normalised": "record",
+          "role": "syntax"
+        },
+        {
+          "token": 5,
+          "span": [
+            23,
+            26
+          ],
+          "raw": "for",
+          "normalised": "for",
+          "role": "syntax"
+        },
+        {
+          "token": 6,
+          "span": [
+            27,
+            32
+          ],
+          "raw": "ALPHA",
+          "normalised": "alpha",
+          "role": "selected_site"
+        },
+        {
+          "token": 7,
+          "span": [
+            32,
+            33
+          ],
+          "raw": ":",
+          "normalised": ":",
+          "role": "syntax"
+        },
+        {
+          "token": 8,
+          "span": [
+            34,
+            42
+          ],
+          "raw": "duration",
+          "normalised": "duration",
+          "role": "field"
+        },
+        {
+          "token": 9,
+          "span": [
+            43,
+            44
+          ],
+          "raw": "0",
+          "normalised": "0",
+          "role": "number"
+        },
+        {
+          "token": 10,
+          "span": [
+            45,
+            52
+          ],
+          "raw": "seconds",
+          "normalised": "seconds",
+          "role": "unit"
+        },
+        {
+          "token": 11,
+          "span": [
+            52,
+            53
+          ],
+          "raw": ";",
+          "normalised": ";",
+          "role": "syntax"
+        },
+        {
+          "token": 12,
+          "span": [
+            54,
+            60
+          ],
+          "raw": "height",
+          "normalised": "height",
+          "role": "field"
+        },
+        {
+          "token": 13,
+          "span": [
+            61,
+            63
+          ],
+          "raw": "12",
+          "normalised": "12",
+          "role": "number"
+        },
+        {
+          "token": 14,
+          "span": [
+            64,
+            68
+          ],
+          "raw": "feet",
+          "normalised": "feet",
+          "role": "unit"
+        },
+        {
+          "token": 15,
+          "span": [
+            69,
+            72
+          ],
+          "raw": "AGL",
+          "normalised": "agl",
+          "role": "height_reference"
+        },
+        {
+          "token": 16,
+          "span": [
+            72,
+            73
+          ],
+          "raw": ".",
+          "normalised": ".",
+          "role": "syntax"
+        }
+      ],
+      "quantities": [
+        {
+          "field": "duration",
+          "value": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "unit": "seconds",
+          "reference": null,
+          "span": [
+            43,
+            52
+          ],
+          "canonical_unit": "seconds",
+          "canonical_value": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        },
+        {
+          "field": "height",
+          "value": {
+            "numerator": 12,
+            "denominator": 1
+          },
+          "unit": "feet",
+          "reference": "AGL",
+          "span": [
+            61,
+            72
+          ],
+          "canonical_unit": "metres",
+          "canonical_value": {
+            "numerator": 2286,
+            "denominator": 625
+          }
+        }
+      ],
+      "site_constraints": [],
+      "single_site_declared": false,
+      "grammar_version": "context-v3",
+      "route": "unchanged_v2_4_full_input",
+      "context": []
+    },
+    "positive_context_zero": {
+      "covered": false,
+      "interpretation": null,
+      "syntax_consumed": false,
+      "grammar_version": "context-v3",
+      "route": "unresolved",
+      "context": [],
+      "trace": [],
+      "reason": "Non-positive value has no covered response policy"
+    }
+  },
+  "limit": "No-record is a prohibition, not an assertion that context quantities constitute a valid positive record"
+}

@@ -1,0 +1,1490 @@
+{
+  "scope": "Frozen author-constructed role-composition evaluation and development regressions",
+  "new_model_inference": false,
+  "new_labelled": {
+    "inputs": 264,
+    "covered": 264,
+    "reference_agreeing_covered": 264,
+    "wrong_covered_interpretations": 0,
+    "runtime_errors": 0
+  },
+  "new_boundary": {
+    "inputs": 216,
+    "covered": 0,
+    "reference_agreeing_covered": 0,
+    "wrong_covered_interpretations": 0,
+    "runtime_errors": 0
+  },
+  "labelled_candidate_methods": {
+    "schema_only": {
+      "candidates": 1392,
+      "labelled_candidates": 1392,
+      "accepted_labelled": 1392,
+      "correct_accepted": 264,
+      "incorrect_accepted": 1128,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": 1.0,
+      "selective_error": 0.8103448275862069,
+      "accepted_unlabelled_boundary": 0
+    },
+    "span_evidence": {
+      "candidates": 1392,
+      "labelled_candidates": 1392,
+      "accepted_labelled": 504,
+      "correct_accepted": 192,
+      "incorrect_accepted": 312,
+      "correct_withheld": 72,
+      "acceptance_fraction_labelled": 0.3620689655172414,
+      "selective_error": 0.6190476190476191,
+      "accepted_unlabelled_boundary": 0
+    },
+    "frozen_v2_4": {
+      "candidates": 1392,
+      "labelled_candidates": 1392,
+      "accepted_labelled": 24,
+      "correct_accepted": 24,
+      "incorrect_accepted": 0,
+      "correct_withheld": 240,
+      "acceptance_fraction_labelled": 0.017241379310344827,
+      "selective_error": 0.0,
+      "accepted_unlabelled_boundary": 0
+    },
+    "context_v3": {
+      "candidates": 1392,
+      "labelled_candidates": 1392,
+      "accepted_labelled": 264,
+      "correct_accepted": 264,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": 0.1896551724137931,
+      "selective_error": 0.0,
+      "accepted_unlabelled_boundary": 0
+    },
+    "abstain_all": {
+      "candidates": 1392,
+      "labelled_candidates": 1392,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 264,
+      "acceptance_fraction_labelled": 0.0,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 0
+    }
+  },
+  "boundary_candidate_methods": {
+    "schema_only": {
+      "candidates": 1080,
+      "labelled_candidates": 0,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": null,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 1080
+    },
+    "span_evidence": {
+      "candidates": 1080,
+      "labelled_candidates": 0,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": null,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 312
+    },
+    "frozen_v2_4": {
+      "candidates": 1080,
+      "labelled_candidates": 0,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": null,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 0
+    },
+    "context_v3": {
+      "candidates": 1080,
+      "labelled_candidates": 0,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": null,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 0
+    },
+    "abstain_all": {
+      "candidates": 1080,
+      "labelled_candidates": 0,
+      "accepted_labelled": 0,
+      "correct_accepted": 0,
+      "incorrect_accepted": 0,
+      "correct_withheld": 0,
+      "acceptance_fraction_labelled": null,
+      "selective_error": null,
+      "accepted_unlabelled_boundary": 0
+    }
+  },
+  "by_family": {
+    "active_negative_quoted_positive": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 144,
+          "correct_accepted": 24,
+          "incorrect_accepted": 120,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8333333333333334,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 48,
+          "correct_accepted": 0,
+          "incorrect_accepted": 48,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.3333333333333333,
+          "selective_error": 1.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.16666666666666666,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "active_positive_quoted_negative": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 72,
+          "correct_accepted": 24,
+          "incorrect_accepted": 48,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.6,
+          "selective_error": 0.6666666666666666,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "composition_order_A": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 72,
+          "correct_accepted": 24,
+          "incorrect_accepted": 48,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.6,
+          "selective_error": 0.6666666666666666,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "composition_order_B": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 72,
+          "correct_accepted": 24,
+          "incorrect_accepted": 48,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.6,
+          "selective_error": 0.6666666666666666,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "conflicting_duration_requirements": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 144,
+          "correct_accepted": 24,
+          "incorrect_accepted": 120,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8333333333333334,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 48,
+          "correct_accepted": 0,
+          "incorrect_accepted": 48,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.3333333333333333,
+          "selective_error": 1.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.16666666666666666,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "contradictory_not_current_height": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 24
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "equal_duration_requirements": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 48,
+          "correct_accepted": 24,
+          "incorrect_accepted": 24,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.4,
+          "selective_error": 0.5,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "excluded_other_site": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 48,
+          "correct_accepted": 24,
+          "incorrect_accepted": 24,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.4,
+          "selective_error": 0.5,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "excluded_requested_site": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 144,
+          "correct_accepted": 24,
+          "incorrect_accepted": 120,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8333333333333334,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 24,
+          "correct_accepted": 0,
+          "incorrect_accepted": 24,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.16666666666666666,
+          "selective_error": 1.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.16666666666666666,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 144,
+          "labelled_candidates": 144,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "inherited_control": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "multiple_active_directives": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 48
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "multiple_simultaneous_issues": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 24
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "quoted_without_directive": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 24
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "requested_duration_A": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "requested_duration_B": {
+      "cases": {
+        "inputs": 24,
+        "covered": 24,
+        "reference_agreeing_covered": 24,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 120,
+          "correct_accepted": 24,
+          "incorrect_accepted": 96,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 1.0,
+          "selective_error": 0.8,
+          "accepted_unlabelled_boundary": 0
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 24,
+          "correct_accepted": 24,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": 0.2,
+          "selective_error": 0.0,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 120,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 24,
+          "acceptance_fraction_labelled": 0.0,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "unbound_history": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 48
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "unclosed_quote": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 24
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "unknown_tail": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 48
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "unsupported_conditional": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 48
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    },
+    "wrong_context_dimension": {
+      "cases": {
+        "inputs": 24,
+        "covered": 0,
+        "reference_agreeing_covered": 0,
+        "wrong_covered_interpretations": 0,
+        "runtime_errors": 0
+      },
+      "methods": {
+        "schema_only": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 120
+        },
+        "span_evidence": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 24
+        },
+        "frozen_v2_4": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "context_v3": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        },
+        "abstain_all": {
+          "candidates": 120,
+          "labelled_candidates": 0,
+          "accepted_labelled": 0,
+          "correct_accepted": 0,
+          "incorrect_accepted": 0,
+          "correct_withheld": 0,
+          "acceptance_fraction_labelled": null,
+          "selective_error": null,
+          "accepted_unlabelled_boundary": 0
+        }
+      }
+    }
+  },
+  "paired_checks": {
+    "scheduled": 120,
+    "passed": 120
+  },
+  "regressions": {
+    "earlier_construction": {
+      "inputs": 510,
+      "covered": 390,
+      "reference_agreeing_covered": 390,
+      "wrong_covered_interpretations": 0,
+      "runtime_errors": 0
+    },
+    "known_span_development": {
+      "inputs": 36,
+      "covered": 32,
+      "reference_agreeing_covered": 32,
+      "wrong_covered_interpretations": 0,
+      "runtime_errors": 0
+    },
+    "original_development": {
+      "inputs": 36,
+      "covered": 27,
+      "reference_agreeing_covered": 27,
+      "wrong_covered_interpretations": 0,
+      "runtime_errors": 0
+    }
+  },
+  "previous_wrong_span_candidates": {
+    "total": 28,
+    "flagged": 28,
+    "unresolved": 0,
+    "still_accepted": 0
+  },
+  "analysis_elapsed_s": 1.4217604000587016,
+  "timing_limit": "Whole analysis wall time includes all methods/regressions; not model latency or per-method/WCET measurement",
+  "bounded_gate_passed": true
+}

@@ -6,3 +6,5 @@
 UFA_Research/02_extractions/*.txt -whitespace
 # Matplotlib SVG path data retains generated spacing.
 UFA_Research/05_figures/**/*.svg -whitespace
+# Original web-source bytes retain publisher formatting for hash traceability.
+UFA_Research/01_sources/web_archive/*.html -whitespace
