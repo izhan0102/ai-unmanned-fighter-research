@@ -1,0 +1,7 @@
+{
+  "source": "04_data\\cmapss_source_audit\\training_run_lengths.csv",
+  "sha256": "0fc88350f086ef3bff110de6d667cd9dd0236452c3b19d79cfe669548abecc0a",
+  "matplotlib": "3.11.2",
+  "model_fit": false,
+  "test_labels_used": false
+}

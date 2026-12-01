@@ -1,0 +1,24 @@
+{
+  "P28": {
+    "targeted_text_pages": [
+      1,
+      2,
+      3,
+      23,
+      24
+    ],
+    "visual_pages": [
+      2,
+      24
+    ],
+    "limit": "Pages 3 and 23 selectively inspected for context; full methods not reviewed or reproduced"
+  },
+  "P29": {
+    "text": "Text skim across 16 slides; title and continuing-work slides substantively reviewed",
+    "visual_pages": [
+      1,
+      14
+    ],
+    "limit": "No numerical model reconstruction or controller implementation"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "S18",
+  "url": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "date": "2026-12-01",
+  "sha256": "b89b2040826c313b5700cfb8ed8a26bdc25e192a08c25e17e52aab84feaef883",
+  "matching_links": [
+    "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip",
+    "https://phm-datasets.s3.amazonaws.com/NASA/17.+Turbofan+Engine+Degradation+Simulation+Data+Set+2.zip"
+  ],
+  "data_downloaded": false,
+  "model_training": false,
+  "status": "Candidate data-source audit only; no experiment selected"
+}

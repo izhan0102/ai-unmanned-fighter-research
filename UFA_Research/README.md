@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Part 27 adds [targeted primary limitations and a candidate dataset audit](03_notes/part_27_primary_limitations_and_candidate_data.md). P28/P29 PDFs are now archived with explicit reading scope. Public simulated civil-maintenance training data were descriptively audited; no estimator was trained, test-RUL values analysed or final experimental topic selected.
+
 The aircraft evidence track now includes [Part 26: chronology and data gate](03_notes/part_26_aircraft_timeline_and_data_gate.md). Dated configurations, event dates and public documents are distinguished; raw flight data/model availability remains unverified. No aircraft simulation or new model experiment is claimed.
 
 Latest: [context repair and frozen results](03_notes/part_24_context_repair_and_evidence.md), plus [aircraft source baseline](03_notes/part_25_aircraft_source_baseline.md). Context-v3 fixes the tested failures for its declared grammar, with separate snapshot replay and retained earlier coverage. Historical failed mechanisms below remain archived; this is not a novelty or whole-aircraft claim.

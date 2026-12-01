@@ -1,0 +1,31 @@
+{
+  "outer_member": "6. Turbofan Engine Degradation Simulation Data Set/CMAPSSData.zip",
+  "inner_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "inner_bytes": 12425978,
+  "zip_crc_error": null,
+  "members": [
+    "Damage Propagation Modeling.pdf",
+    "readme.txt",
+    "RUL_FD001.txt",
+    "RUL_FD002.txt",
+    "RUL_FD003.txt",
+    "RUL_FD004.txt",
+    "test_FD001.txt",
+    "test_FD002.txt",
+    "test_FD003.txt",
+    "test_FD004.txt",
+    "train_FD001.txt",
+    "train_FD002.txt",
+    "train_FD003.txt",
+    "train_FD004.txt"
+  ],
+  "documents": [
+    {
+      "name": "readme.txt",
+      "path": "02_extractions\\S18_readme.txt",
+      "sha256": "4f5270554b775c67e73aff383c5436fd329d6e4cc3d3a116913276fae511269b"
+    }
+  ],
+  "training": false,
+  "test_label_values_inspected": false
+}

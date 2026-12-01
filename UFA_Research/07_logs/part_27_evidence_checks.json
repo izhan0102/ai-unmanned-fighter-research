@@ -1,0 +1,32 @@
+{
+  "pdf_hashes": {
+    "P28": true,
+    "P29": true
+  },
+  "historical_restriction_statement_located": true,
+  "dataset_outer_and_inner_hashes_and_crcs_verified": true,
+  "original_readme_preserved": true,
+  "training_inventory_recomputed": {
+    "FD001": {
+      "rows": 20631,
+      "units": 100
+    },
+    "FD002": {
+      "rows": 53759,
+      "units": 260
+    },
+    "FD003": {
+      "rows": 24720,
+      "units": 100
+    },
+    "FD004": {
+      "rows": 61249,
+      "units": 249
+    }
+  },
+  "readme_FD004_discrepancy_verified": true,
+  "plot_source_hash_verified": true,
+  "test_values_numerically_inspected": false,
+  "model_fit": false,
+  "validation_scope": "Source/inventory checks; no prediction results or aircraft validation"
+}

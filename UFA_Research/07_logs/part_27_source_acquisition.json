@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "pypdf": "7.2.0",
+  "sources": [
+    {
+      "id": "P28",
+      "url": "https://ntrs.nasa.gov/api/citations/20200002775/downloads/20200002775.pdf",
+      "sha256": "b093803839f2ee5db15d460f8d3c25ff18c6d8ff82f3e57a348fad29f4c03c14",
+      "pages": 26,
+      "review_scope": "Selected limitations/conclusions/data statements to be logged separately"
+    },
+    {
+      "id": "P29",
+      "url": "https://ntrs.nasa.gov/api/citations/20220019228/downloads/2023_scitech_grauer.pdf",
+      "sha256": "1b2f4a0696dadac06a8a28854411c705b026d407ba6d81e8d45050588504e0be",
+      "pages": 16,
+      "review_scope": "Selected limitations/conclusions/data statements to be logged separately"
+    }
+  ]
+}
