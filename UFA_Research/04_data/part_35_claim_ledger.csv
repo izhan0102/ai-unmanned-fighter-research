@@ -1,0 +1,6 @@
+id,claim,assessment,evidence_path
+R35-01,The metadata says 240 missions.,Source claim; independent physical-flight count not verified.,01_sources/artifact_metadata/S21_fixedwing_record.json
+R35-02,Pixhawk directory has 120 grouped CSVs and 13 raw ULogs.,"Supported directory observation, not proof of leakage or a contradiction.",04_data/aircraft_candidate_audit_v0_1/pixhawk_directory.csv
+R35-03,Complete raw archives and checksums were acquired/verified.,False; bounded directory and README access only.,07_logs/part_35_remote_directory_audit.json
+R35-04,A public metadata record guarantees unrestricted file access.,False for current S20 record; no restricted access attempted.,01_sources/artifact_metadata/S20_wind_record.json
+R35-05,A new UAV algorithm or fighter capability was demonstrated.,Not established; candidate selection and provenance research only.,03_notes/part_35_aircraft_question_and_data_feasibility.md

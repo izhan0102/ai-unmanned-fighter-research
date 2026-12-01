@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "record_id": 16992976,
+  "record_access": "open",
+  "declared_license": {
+    "id": "cc-by-4.0"
+  },
+  "archives": [
+    {
+      "name": "Speedybee DataSet.zip",
+      "declared_zip_bytes": 580834225,
+      "declared_checksum": "md5:fa6210078d8f615118027a5310dfc99c",
+      "checksum_verified": false,
+      "source_url": "https://zenodo.org/api/records/16992976/files/Speedybee%20DataSet.zip/content",
+      "flight_values_loaded": false,
+      "directory_read": true,
+      "entries": 258,
+      "files": 252,
+      "declared_uncompressed_bytes": 2931795820,
+      "suffix_counts": {
+        ".csv": 222,
+        ".txt": 27,
+        ".plan": 1,
+        ".kml": 1,
+        ".md": 1
+      },
+      "directory_inventory": "04_data\\aircraft_candidate_audit_v0_1\\speedybee_directory.csv",
+      "http_ranges": [
+        {
+          "start": 580834203,
+          "end": 580834224,
+          "bytes": 22,
+          "sha256": "d2b9d26b2833615841dee1ca68c65596588567b37af4bcf4ae5c7af39e91f337"
+        },
+        {
+          "start": 580834183,
+          "end": 580834202,
+          "bytes": 20,
+          "sha256": "d4dbc6e1264f63df2e988c48abf3230aecc4fa335e3e07d8316d680ffabf7128"
+        },
+        {
+          "start": 580804389,
+          "end": 580834202,
+          "bytes": 29814,
+          "sha256": "24af52166b7fe981c7b4844f1f8819e89ff42395c5869702b4ac9d4b9c9a8c86"
+        }
+      ],
+      "downloaded_directory_bytes": 29856
+    },
+    {
+      "name": "Holybro Pixhawk.zip",
+      "declared_zip_bytes": 2121943653,
+      "declared_checksum": "md5:8b990cc4c7ec1225a16e9a28225e5162",
+      "checksum_verified": false,
+      "source_url": "https://zenodo.org/api/records/16992976/files/Holybro%20Pixhawk.zip/content",
+      "flight_values_loaded": false,
+      "directory_read": true,
+      "entries": 17353,
+      "files": 17226,
+      "declared_uncompressed_bytes": 5938557128,
+      "suffix_counts": {
+        ".csv": 17210,
+        ".ulg": 13,
+        ".plan": 1,
+        ".kml": 1,
+        ".md": 1
+      },
+      "directory_inventory": "04_data\\aircraft_candidate_audit_v0_1\\pixhawk_directory.csv",
+      "http_ranges": [
+        {
+          "start": 2121943631,
+          "end": 2121943652,
+          "bytes": 22,
+          "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f"
+        },
+        {
+          "start": 2121943611,
+          "end": 2121943630,
+          "bytes": 20,
+          "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89"
+        },
+        {
+          "start": 2118932122,
+          "end": 2121943630,
+          "bytes": 3011509,
+          "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90"
+        }
+      ],
+      "downloaded_directory_bytes": 3011551
+    }
+  ],
+  "limits": "Directory metadata only. No archive-wide checksum or member CRC verified; no numerical flight data loaded. No hardware RAM benchmark or novel method claimed."
+}

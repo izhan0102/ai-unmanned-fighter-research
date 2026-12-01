@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "archives": [
+    {
+      "archive": "Speedybee DataSet.zip",
+      "docs": [
+        {
+          "archive": "Speedybee DataSet.zip",
+          "member": "Speedybee DataSet/Readme/Readme.md",
+          "path": "02_extractions\\S21_speedybee_readme_original.txt",
+          "bytes": 1988,
+          "sha256": "f6b30e54f5f9749cb0e6b0419e6f1ed48c240266f88561732bc044cd7131c8fb",
+          "member_crc_checked_by_zipfile": true
+        }
+      ],
+      "ranges": [
+        {
+          "start": 580834203,
+          "end": 580834224,
+          "bytes": 22,
+          "sha256": "d2b9d26b2833615841dee1ca68c65596588567b37af4bcf4ae5c7af39e91f337"
+        },
+        {
+          "start": 580834183,
+          "end": 580834202,
+          "bytes": 20,
+          "sha256": "d4dbc6e1264f63df2e988c48abf3230aecc4fa335e3e07d8316d680ffabf7128"
+        },
+        {
+          "start": 580804389,
+          "end": 580834202,
+          "bytes": 29814,
+          "sha256": "24af52166b7fe981c7b4844f1f8819e89ff42395c5869702b4ac9d4b9c9a8c86"
+        },
+        {
+          "start": 580802405,
+          "end": 580802434,
+          "bytes": 30,
+          "sha256": "0ea8b9ea14dd1f134ded30fd91b4cdd9303781a21773814d435860d6857fdd56"
+        },
+        {
+          "start": 580802435,
+          "end": 580802468,
+          "bytes": 34,
+          "sha256": "61a063cbadfb70805d947b261b4da9f60e48f9b15d296a5453265aa5d18cb35e"
+        },
+        {
+          "start": 580802501,
+          "end": 580803519,
+          "bytes": 1019,
+          "sha256": "c4d3807ce9519053a1866e5665d42e2851979a8e9c16bc854afe18ce792bd730"
+        }
+      ],
+      "flight_values_loaded": false,
+      "prior_attempt_errors": [
+        "BadZipFile: File is not a zip file"
+      ]
+    },
+    {
+      "archive": "Holybro Pixhawk.zip",
+      "docs": [
+        {
+          "archive": "Holybro Pixhawk.zip",
+          "member": "Holybro Pixhawk/Readme/Readme.md",
+          "path": "02_extractions\\S21_pixhawk_readme_original.txt",
+          "bytes": 1988,
+          "sha256": "f6b30e54f5f9749cb0e6b0419e6f1ed48c240266f88561732bc044cd7131c8fb",
+          "member_crc_checked_by_zipfile": true
+        }
+      ],
+      "ranges": [
+        {
+          "start": 2121943631,
+          "end": 2121943652,
+          "bytes": 22,
+          "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f"
+        },
+        {
+          "start": 2121943611,
+          "end": 2121943630,
+          "bytes": 20,
+          "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89"
+        },
+        {
+          "start": 2118932122,
+          "end": 2121943630,
+          "bytes": 3011509,
+          "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90"
+        },
+        {
+          "start": 2118930993,
+          "end": 2118931022,
+          "bytes": 30,
+          "sha256": "f8ccfd3d30ff1fbad9e2aa10daea32e0846c59c737932c6081989910034b7475"
+        },
+        {
+          "start": 2118931023,
+          "end": 2118931054,
+          "bytes": 32,
+          "sha256": "efe121b4833f9e7fc58a35d2b123dc1a99a0cbceb2ae7579c64eb7676ffc97ae"
+        },
+        {
+          "start": 2118931087,
+          "end": 2118932105,
+          "bytes": 1019,
+          "sha256": "c4d3807ce9519053a1866e5665d42e2851979a8e9c16bc854afe18ce792bd730"
+        }
+      ],
+      "flight_values_loaded": false,
+      "prior_attempt_errors": [
+        "BadZipFile: File is not a zip file"
+      ]
+    }
+  ],
+  "limits": "README member CRCs checked; complete archive checksums unverified, no numeric flight logs read."
+}

@@ -1,0 +1,5 @@
+candidate,decision,reason,evidence_path
+X56_physical_reproduction,defer,Public model/data feasibility remains unverified; historical restrictions recorded.,03_notes/part_27_primary_limitations_and_candidate_data.md
+NASA_battery_data,defer,Landing page resource is a paper; numeric data not acquired.,01_sources/web_archive/S19_battery_page.html
+PARASITE_reference_measurements,defer,Current record says restricted and superseded; public API has no file entries.,01_sources/artifact_metadata/S20_wind_record.json
+IDF_DS_sample_independence,select_for_next_audit,Public directories and README acquired; source-recording to lap mapping remains unresolved.,07_logs/part_35_remote_directory_audit.json

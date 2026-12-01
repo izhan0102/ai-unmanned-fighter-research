@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "archives": [
+    {
+      "inventory": "speedybee_directory.csv",
+      "files": 252,
+      "grouped_csv_paths": 0,
+      "raw_ulg_paths": 0,
+      "paths_containing_lap": 222,
+      "maximum_grouped_csv_declared_bytes": 0,
+      "largest_member_declared_bytes": 36365582,
+      "independent_flights_verified": false
+    },
+    {
+      "inventory": "pixhawk_directory.csv",
+      "files": 17226,
+      "grouped_csv_paths": 120,
+      "raw_ulg_paths": 13,
+      "paths_containing_lap": 17090,
+      "maximum_grouped_csv_declared_bytes": 14427627,
+      "largest_member_declared_bytes": 165692958,
+      "independent_flights_verified": false
+    }
+  ],
+  "interpretation": "Counts are path categories only, not verified physical flights or evidence of leakage. No numeric telemetry inspected."
+}

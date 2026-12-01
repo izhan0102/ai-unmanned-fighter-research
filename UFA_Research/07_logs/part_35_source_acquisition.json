@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "id": "S19_battery_page",
+      "url": "https://data.nasa.gov/dataset/predicting-battery-life-for-electric-uavs",
+      "path": "01_sources/web_archive/S19_battery_page.html",
+      "bytes": 42518,
+      "sha256": "2debf4762b37a2dbfa1942f514595cf59ed6b850c71b7593501f0e81afbd48c3",
+      "resolved_url": "https://data.nasa.gov/dataset/predicting-battery-life-for-electric-uavs",
+      "content_type": "text/html; charset=utf-8",
+      "acquired": true
+    },
+    {
+      "id": "S20_wind_metadata",
+      "url": "https://zenodo.org/api/records/18268508",
+      "path": "01_sources/artifact_metadata/S20_wind_record.json",
+      "bytes": 20389,
+      "sha256": "014b406aadcfe24589471dd9f9f9cbf116ab1b1e93ccde44ad7878ccd82d235e",
+      "resolved_url": "https://zenodo.org/api/records/18268508",
+      "content_type": "application/json",
+      "acquired": true
+    },
+    {
+      "id": "S21_fixedwing_metadata",
+      "url": "https://zenodo.org/api/records/16992976",
+      "path": "01_sources/artifact_metadata/S21_fixedwing_record.json",
+      "bytes": 6741,
+      "sha256": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f",
+      "resolved_url": "https://zenodo.org/api/records/16992976",
+      "content_type": "application/json",
+      "acquired": true
+    },
+    {
+      "id": "P36_fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12982758/fullTextXML",
+      "acquired": false,
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "P36_reference_pdf",
+      "url": "https://www.nature.com/articles/s41597-026-06716-3_reference.pdf",
+      "acquired": false,
+      "error": "AssertionError: "
+    },
+    {
+      "id": "P37_metadata",
+      "url": "https://api.crossref.org/works/10.1109/ACCESS.2026.3728890",
+      "path": "01_sources/artifact_metadata/P37_crossref.json",
+      "bytes": 5235,
+      "sha256": "fbcb50677c615333abbed6e655bc91dc42a255760bab21717ac39778dd7c03ce",
+      "resolved_url": "https://api.crossref.org/works/10.1109/ACCESS.2026.3728890",
+      "content_type": "application/json",
+      "acquired": true
+    },
+    {
+      "id": "P36_metadata",
+      "url": "https://api.crossref.org/works/10.1038/s41597-026-06716-3",
+      "path": "01_sources\\artifact_metadata\\P36_crossref.json",
+      "bytes": 13824,
+      "sha256": "92c778c7bf408355dce48aff4e739ae604f3753ae6aaddba7dcbe23db3121e97",
+      "acquired": true,
+      "scope": "Bibliographic metadata only; fulltext attempts failed."
+    }
+  ],
+  "limits": "Metadata/documents only, no numeric flight logs, no trained models or prediction outputs."
+}

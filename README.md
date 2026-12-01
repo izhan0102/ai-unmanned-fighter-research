@@ -6,6 +6,8 @@ I am developing the project in stages. My current studies concern interpretation
 
 ## Start here
 
+- [Aircraft question selection and fixed-wing data feasibility](UFA_Research/03_notes/part_35_aircraft_question_and_data_feasibility.md)
+
 - [What the project tests, aircraft relevance and contribution gate](UFA_Research/03_notes/part_34_scope_and_contribution_audit.md)
 
 - [Official test checkpoint evaluation: coverage, cost and exclusions](UFA_Research/03_notes/part_33_official_checkpoint_evaluation.md)

@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T17:32:35.729202+00:00",
+  "manifest_generated_utc": "2026-12-01T17:45:04.659360+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -46,6 +46,11 @@
       "path": "00_admin\\archive_part_34_sources.py",
       "bytes": 1665,
       "sha256": "d5c85811e20da7280bf38950b5052e79f899fecefd1b63e3d78004ca74a0306a"
+    },
+    {
+      "path": "00_admin\\archive_part_35_candidates.py",
+      "bytes": 2503,
+      "sha256": "ca05ff18ed105fa3b976c0051afe73493a76ca83fc57f80b85be53f050ba7258"
     },
     {
       "path": "00_admin\\archive_pcoe_lead.py",
@@ -116,6 +121,11 @@
       "path": "00_admin\\check_part_27.py",
       "bytes": 3795,
       "sha256": "1043bc8565303c5b4b968c6f59adf1c92c8a7f1b720cece274ca867ec22db176"
+    },
+    {
+      "path": "00_admin\\check_part_35_sources.py",
+      "bytes": 3591,
+      "sha256": "bcc747fe7374d25dfa370e6aae64a890e2edf1e6279e01a1177c98fd2b9800c6"
     },
     {
       "path": "00_admin\\check_pilot_evidence.py",
@@ -198,6 +208,11 @@
       "sha256": "a8173c2bc85f8879abc5a506b94f6fbd13d7e5e1acda4a1cb422b6bfd4fef856"
     },
     {
+      "path": "00_admin\\inspect_part_35_remote_archives.py",
+      "bytes": 4037,
+      "sha256": "509462e2764ebbf6b2d44bb7a865b89222f55cbed14f29368155e87de1f82fa0"
+    },
+    {
       "path": "00_admin\\inventory_cmapss_training.py",
       "bytes": 2386,
       "sha256": "b223ce8ba656c3ff28e09bd4fa8ef2fad708978fe022e6cf46205d3137cddd4d"
@@ -273,6 +288,11 @@
       "sha256": "61cb72d9f4e87f60a6cd255ae7787a0c6eb785dc7582bfdf6d9c16b0e431dcc7"
     },
     {
+      "path": "00_admin\\read_part_35_archive_docs.py",
+      "bytes": 2238,
+      "sha256": "bdde5a8a4d8bd827940aef401c73936bbd92d79f3d86ade83d2e718310f900bd"
+    },
+    {
       "path": "00_admin\\refresh_manifest.py",
       "bytes": 1029,
       "sha256": "6e380922702be40325e95044cd389c2dd5a5e91a4b1f6b56cb5086bb61fb8f47"
@@ -291,6 +311,11 @@
       "path": "00_admin\\register_part_34_audit.py",
       "bytes": 16216,
       "sha256": "55d595b93903b3ec28f440542e2c8d10c4e8995e5c379696a42813021b50a16d"
+    },
+    {
+      "path": "00_admin\\register_part_35_candidates.py",
+      "bytes": 10066,
+      "sha256": "ee735f4d189dac8655aae76fb410b3268d13445b9c4f9c706bb323aada08b110"
     },
     {
       "path": "00_admin\\render_part_21_sources.py",
@@ -433,6 +458,16 @@
       "sha256": "323c75d305f72774cd2494843ac02a45f43e2bbe4d4d20610b917b397754b467"
     },
     {
+      "path": "01_sources\\artifact_metadata\\P36_crossref.json",
+      "bytes": 13824,
+      "sha256": "92c778c7bf408355dce48aff4e739ae604f3753ae6aaddba7dcbe23db3121e97"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\P37_crossref.json",
+      "bytes": 5235,
+      "sha256": "fbcb50677c615333abbed6e655bc91dc42a255760bab21717ac39778dd7c03ce"
+    },
+    {
       "path": "01_sources\\artifact_metadata\\part_21_microsoft__semantic_parsing_with_constrained_lm.json",
       "bytes": 632,
       "sha256": "046d29b9ccefb1dc5664908918246f3c6b669f101207384ce7e745b6d586732a"
@@ -441,6 +476,16 @@
       "path": "01_sources\\artifact_metadata\\part_21_uiuc-focal-lab__syncode.json",
       "bytes": 582,
       "sha256": "e255ca72717bceba149c071cd8dd760265d94c6ded6c53919137b88b3219c800"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S20_wind_record.json",
+      "bytes": 20389,
+      "sha256": "014b406aadcfe24589471dd9f9f9cbf116ab1b1e93ccde44ad7878ccd82d235e"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S21_fixedwing_record.json",
+      "bytes": 6741,
+      "sha256": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f"
     },
     {
       "path": "01_sources\\artifact_metadata\\ServiceNow__picard.json",
@@ -536,6 +581,16 @@
       "path": "01_sources\\bibliography\\P35.bib",
       "bytes": 578,
       "sha256": "06dcdbf0694a48c2a458d40d7e023c7152bb6d9287fcf51a74d8da4c58319f0c"
+    },
+    {
+      "path": "01_sources\\bibliography\\P36.bib",
+      "bytes": 451,
+      "sha256": "71decb5485dba97b2df8b9f85d4438c2fa7663c5e6eeb6ddb4938003d746befb"
+    },
+    {
+      "path": "01_sources\\bibliography\\P37.bib",
+      "bytes": 377,
+      "sha256": "8c58fb5109b4aed81389b61ca0c1e738026d813610cb54d519be21addadf78cc"
     },
     {
       "path": "01_sources\\original\\Unmanned-Fighter-Aircraft-(UFA)-Sagar-25-.pdf",
@@ -741,6 +796,11 @@
       "path": "01_sources\\web_archive\\S18.html",
       "bytes": 298870,
       "sha256": "b89b2040826c313b5700cfb8ed8a26bdc25e192a08c25e17e52aab84feaef883"
+    },
+    {
+      "path": "01_sources\\web_archive\\S19_battery_page.html",
+      "bytes": 42518,
+      "sha256": "2debf4762b37a2dbfa1942f514595cf59ed6b850c71b7593501f0e81afbd48c3"
     },
     {
       "path": "02_extractions\\methods_review_pages\\P18_page_03.png",
@@ -1713,6 +1773,16 @@
       "sha256": "e85ee6846cea2564ded2a32a60030f2c2a302497f6344b4a48dce04c8128cced"
     },
     {
+      "path": "02_extractions\\S21_pixhawk_readme_original.txt",
+      "bytes": 1988,
+      "sha256": "f6b30e54f5f9749cb0e6b0419e6f1ed48c240266f88561732bc044cd7131c8fb"
+    },
+    {
+      "path": "02_extractions\\S21_speedybee_readme_original.txt",
+      "bytes": 1988,
+      "sha256": "f6b30e54f5f9749cb0e6b0419e6f1ed48c240266f88561732bc044cd7131c8fb"
+    },
+    {
       "path": "02_extractions\\user_document.txt",
       "bytes": 14632,
       "sha256": "686a5f10eab96dfc7945bc6fe7b95e7c1024be5c81575651d986bebae0f6c884"
@@ -1898,6 +1968,26 @@
       "sha256": "601a5b56244581b3ef6b41ed8d5840d72e387f679d2116b7fa8e5325516a697f"
     },
     {
+      "path": "03_notes\\part_35_aircraft_question_and_data_feasibility.md",
+      "bytes": 9711,
+      "sha256": "12df3e23c1faef1b98a79b6aa26abbe7a55dc2c90090c7831d326d24edf34a00"
+    },
+    {
+      "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
+      "bytes": 846,
+      "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
+    },
+    {
+      "path": "04_data\\aircraft_candidate_audit_v0_1\\pixhawk_directory.csv",
+      "bytes": 2300636,
+      "sha256": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77"
+    },
+    {
+      "path": "04_data\\aircraft_candidate_audit_v0_1\\speedybee_directory.csv",
+      "bytes": 20006,
+      "sha256": "5cfe1b642274b9a25a2f38ecaa5b536a388325deef0783ceddc0cf5e967e9d07"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -2068,6 +2158,16 @@
       "sha256": "3f3dc18c30977bd7812039c452263bd54b4a9765e9876afbb692cf446c8f46a4"
     },
     {
+      "path": "04_data\\part_35_candidate_decisions.csv",
+      "bytes": 702,
+      "sha256": "06cbbe89303486c877fe8c3aff40d49338638de9d57a0d9f0b6dd015f3e52ff8"
+    },
+    {
+      "path": "04_data\\part_35_claim_ledger.csv",
+      "bytes": 930,
+      "sha256": "0a7af536b28a13c7df44b7d8c5f1af9ed39b62db1c61bf80aa0587ac6c528af4"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -2109,8 +2209,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 19482,
-      "sha256": "4c6ae8586cacf6a70bff08856f1303e310fe09090d5d7726b3b6118e1381c75e"
+      "bytes": 21075,
+      "sha256": "386f2a06e3ee007bb350950008eaf0d6ea088b215b83f16e61e6cb53b12a95d5"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -4513,6 +4613,31 @@
       "sha256": "09d24db88b0b490788e1cef4e1b2c7b8ed7d39ab83b8a94bdd4273d9771083c6"
     },
     {
+      "path": "07_logs\\part_35_archive_documentation.json",
+      "bytes": 3724,
+      "sha256": "eb6803f3843527655504ef0ce774084df0b8d582307e6ab52e3a03c380b6016c"
+    },
+    {
+      "path": "07_logs\\part_35_remote_directory_audit.json",
+      "bytes": 3067,
+      "sha256": "51cee2ee3db26994aff58a12a63f6ad5cb438eb25f4ae612ead5bd8c9b2e59ad"
+    },
+    {
+      "path": "07_logs\\part_35_source_acquisition.json",
+      "bytes": 2724,
+      "sha256": "65f8d48b9b6860b5d2faa3cdc26545fe995e3ad9d6ea754d659ebf7b866eab03"
+    },
+    {
+      "path": "07_logs\\part_35_source_checks.json",
+      "bytes": 426,
+      "sha256": "b2c1ad9fd7efa62eff6063652e54b43ffef5f34ba8af6adf381f03937e075220"
+    },
+    {
+      "path": "07_logs\\part_35_work_log.md",
+      "bytes": 2624,
+      "sha256": "09568e75b6744c648aebcc5a91879445d033af5f1cbef74697235608ce6301c3"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4534,8 +4659,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8795,
-      "sha256": "a3efa5f317acd8f296a6ab72de9f762e922e73e19b5d88efb6bf13723304947e"
+      "bytes": 9221,
+      "sha256": "044f7855930c042db970480a8dd952048a7f352da68a02289e499840b97f2de2"
     }
   ]
 }

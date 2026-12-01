@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "passed": true,
+  "acquired_source_hashes_verified": 5,
+  "directory_entries_verified": 17611,
+  "README_member_crcs_verified": 2,
+  "byte_identical_readmes": true,
+  "numeric_flight_data_loaded": false,
+  "new_models_fitted": 0,
+  "prior_evidence_preserved": true,
+  "limits": "Local metadata/hash/count checks; complete remote archives and independence of flights remain unverified."
+}

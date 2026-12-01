@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 35 question/data selection](03_notes/part_35_aircraft_question_and_data_feasibility.md) selects the public fixed-wing IDF_DS release for a source-recording versus processed-segment audit. Bounded directory and README acquisition succeeded; no numerical flight data were analysed. Flight count/independence, channel semantics and novelty remain unverified. Other candidates and access failures are documented.
+
 Newest: [Part 34 scope/contribution audit](03_notes/part_34_scope_and_contribution_audit.md) clarifies that current maintenance and metadata studies are separate pilots, not an unmanned-jet implementation. Two additional primary papers overlap allocation and interval-utility questions. A novel contribution remains unestablished; no additional adaptive FD001 fitting was performed. A sourced problem/data/contribution gate precedes further substantial experiments.
 
 Newest: [Part 33 official test evaluation](03_notes/part_33_official_checkpoint_evaluation.md) evaluates frozen models on 70 eligible cycle-100 test units, excluding 30 shorter trajectories. Primary coverage rises from 61/70 to 65/70, with wider intervals and worse RMSE. Ten-seed sensitivity still includes undercoverage. Official FD001 test outcomes are now inspected; they are no longer untouched for future adaptive work. No new model was fitted.
