@@ -1,8 +1,10 @@
 # UFA research workspace
 
-## Current research status — 1 December 2026
+## Current research status — 2 December 2026
 
-Newest: [Part 36 source associations](03_notes/part_36_fixedwing_source_associations.md) maps all 120 Pixhawk lap folders at filename level: 115 have a single named source with a raw path, lap 32 names two, and laps 117–120 name a source without a raw path. Conservative graph blocks do not prove independent flights. Prefix probes/failures are retained; no model was fitted or leakage/novelty claim established.
+Newest: [Part 37 full-path correction and clock audit](03_notes/part_37_fullpath_correction_and_clock_audit.md) retracts the Part 36 nested-path conflation. Corrected: 121 exact folders, including one nested folder; 116 top-level raw-path matches and four missing. Six complete topic samples and six grouped prefixes were checked. A conditional time-unit discrepancy requires export provenance verification; no automatic repair or new model.
+
+Historical: [Part 36 source associations](03_notes/part_36_fixedwing_source_associations.md) is superseded because its numeric-ID key collapsed distinct paths. Original outputs and a report backup are retained; do not use its mixed-source claim or graph as current evidence.
 
 Newest: [Part 35 question/data selection](03_notes/part_35_aircraft_question_and_data_feasibility.md) selects the public fixed-wing IDF_DS release for a source-recording versus processed-segment audit. Bounded directory and README acquisition succeeded; no numerical flight data were analysed. Flight count/independence, channel semantics and novelty remain unverified. Other candidates and access failures are documented.
 

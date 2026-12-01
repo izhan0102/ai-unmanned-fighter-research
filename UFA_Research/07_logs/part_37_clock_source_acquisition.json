@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "id": "S22",
+      "url": "https://docs.px4.io/main/en/dev_log/ulog_file_format",
+      "path": "01_sources\\web_archive\\S22_ulog_format.html",
+      "bytes": 1131823,
+      "sha256": "11018c6566aba9495a51dd63edabaca76643c253a8a8521d3c32b18df297aa64",
+      "scope": "Timestamp specification only; main documentation snapshot, exact dataset firmware/export version not verified."
+    },
+    {
+      "id": "S23",
+      "url": "https://docs.px4.io/main/en/msg_docs/VehicleStatus",
+      "path": "01_sources\\web_archive\\S23_vehicle_status.html",
+      "bytes": 1125542,
+      "sha256": "95641bf48324807acae76d18219b95c5540afbfefaad658424ae285b4ab939ff",
+      "scope": "Timestamp specification only; main documentation snapshot, exact dataset firmware/export version not verified."
+    }
+  ]
+}

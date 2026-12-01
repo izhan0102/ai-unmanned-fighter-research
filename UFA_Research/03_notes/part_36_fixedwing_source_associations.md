@@ -1,3 +1,5 @@
+> **Superseded on 2 December 2026:** a numeric-ID key conflated nested and root folders. The mixed-source lap-32 claim, 115/1/4 counts and source graph below are retracted. See [Part 37 correction](part_37_fullpath_correction_and_clock_audit.md). Original report bytes and outputs are preserved.
+
 # Part 36 — Source associations in the fixed-wing release
 
 Date: 1 December 2026. This is an exploratory source-provenance audit, not a prediction experiment, new algorithm or aircraft-development result.

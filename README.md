@@ -2,11 +2,13 @@
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
-I am developing the project in stages. My current studies concern interpretation of bounded, unarmed aviation instructions and uncertainty in simulated civil-engine maintenance predictions. I have not built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
+I am developing the project in stages. My current work audits sample identity and timestamp semantics in public civil fixed-wing telemetry; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
 
 ## Start here
 
-- [Fixed-wing recording associations and five unresolved lap cases](UFA_Research/03_notes/part_36_fixedwing_source_associations.md)
+- [Corrected folder identities and conditional timestamp audit](UFA_Research/03_notes/part_37_fullpath_correction_and_clock_audit.md)
+
+- [Superseded numeric-ID mapping; see Part 37 correction](UFA_Research/03_notes/part_36_fixedwing_source_associations.md)
 
 - [Aircraft question selection and fixed-wing data feasibility](UFA_Research/03_notes/part_35_aircraft_question_and_data_feasibility.md)
 

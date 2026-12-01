@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "passed": true,
+  "full_topic_member_crcs": 6,
+  "prefix_hashes_verified": 6,
+  "topic_rows_verified": 3059,
+  "schema_cases": [
+    {
+      "kind": "topic",
+      "selection": "lap_032",
+      "columns": 39,
+      "rows_checked": 555
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_005/lap_032",
+      "columns": 39,
+      "rows_checked": 501
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_117",
+      "columns": 39,
+      "rows_checked": 504
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_118",
+      "columns": 39,
+      "rows_checked": 491
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_119",
+      "columns": 39,
+      "rows_checked": 498
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_120",
+      "columns": 39,
+      "rows_checked": 510
+    },
+    {
+      "kind": "grouped",
+      "selection": 1,
+      "columns": 3003,
+      "rows_checked": 2
+    },
+    {
+      "kind": "grouped",
+      "selection": 32,
+      "columns": 3003,
+      "rows_checked": 2
+    },
+    {
+      "kind": "grouped",
+      "selection": 117,
+      "columns": 3041,
+      "rows_checked": 2
+    },
+    {
+      "kind": "grouped",
+      "selection": 118,
+      "columns": 3041,
+      "rows_checked": 2
+    },
+    {
+      "kind": "grouped",
+      "selection": 119,
+      "columns": 3041,
+      "rows_checked": 2
+    },
+    {
+      "kind": "grouped",
+      "selection": 120,
+      "columns": 3041,
+      "rows_checked": 2
+    }
+  ],
+  "paired_exact_time_comparisons": 5,
+  "unit_interpretation": "Conditional on exported topic integers retaining original ULog microseconds; export transform/firmware not independently traced.",
+  "no_new_models": true,
+  "physical_lineage_verified": false
+}

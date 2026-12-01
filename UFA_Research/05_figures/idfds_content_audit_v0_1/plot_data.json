@@ -1,0 +1,64 @@
+{
+  "folder_counts": [
+    116,
+    4,
+    1
+  ],
+  "conditional_time_comparisons": [
+    {
+      "grouped_id": "32",
+      "topic_first_integer": "1608920088",
+      "grouped_first_literal_ns": "1608920085",
+      "first_literal_ns_minus_topic_integer": "-3",
+      "topic_first_step_integer": "506061",
+      "grouped_first_step_literal_ns": "506061",
+      "topic_step_seconds_if_microseconds": "0.506061",
+      "displayed_datetime_step_seconds": "0.000506061",
+      "conditional_display_to_topic_seconds_ratio": "0.001"
+    },
+    {
+      "grouped_id": "117",
+      "topic_first_integer": "337459251",
+      "grouped_first_literal_ns": "337459247",
+      "first_literal_ns_minus_topic_integer": "-4",
+      "topic_first_step_integer": "505973",
+      "grouped_first_step_literal_ns": "505974",
+      "topic_step_seconds_if_microseconds": "0.505973",
+      "displayed_datetime_step_seconds": "0.000505974",
+      "conditional_display_to_topic_seconds_ratio": "0.001000001976390044528067703217"
+    },
+    {
+      "grouped_id": "118",
+      "topic_first_integer": "593091260",
+      "grouped_first_literal_ns": "593091257",
+      "first_literal_ns_minus_topic_integer": "-3",
+      "topic_first_step_integer": "506217",
+      "grouped_first_step_literal_ns": "506217",
+      "topic_step_seconds_if_microseconds": "0.506217",
+      "displayed_datetime_step_seconds": "0.000506217",
+      "conditional_display_to_topic_seconds_ratio": "0.001"
+    },
+    {
+      "grouped_id": "119",
+      "topic_first_integer": "841623224",
+      "grouped_first_literal_ns": "841623221",
+      "first_literal_ns_minus_topic_integer": "-3",
+      "topic_first_step_integer": "506026",
+      "grouped_first_step_literal_ns": "506026",
+      "topic_step_seconds_if_microseconds": "0.506026",
+      "displayed_datetime_step_seconds": "0.000506026",
+      "conditional_display_to_topic_seconds_ratio": "0.001"
+    },
+    {
+      "grouped_id": "120",
+      "topic_first_integer": "1093680226",
+      "grouped_first_literal_ns": "1093680223",
+      "first_literal_ns_minus_topic_integer": "-3",
+      "topic_first_step_integer": "506206",
+      "grouped_first_step_literal_ns": "506206",
+      "topic_step_seconds_if_microseconds": "0.506206",
+      "displayed_datetime_step_seconds": "0.000506206",
+      "conditional_display_to_topic_seconds_ratio": "0.001"
+    }
+  ]
+}

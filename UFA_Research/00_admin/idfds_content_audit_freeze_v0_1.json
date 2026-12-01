@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "stage": "Before targeted content access; after corrected full-path mapping",
+  "sha256": {
+    "00_admin/idfds_content_audit_protocol_v0_1.md": "82f7541cd3e93d7998b5e0bbd640a5544b8b37d8ed75e50ed69dc49b4f7fe5a4",
+    "00_admin/acquire_idfds_content_audit_v0_1.py": "971b1c1d1cf3d8e7c934b6f2f871fd1b1a99c017ba589bcc52d6c4e1708ff0a1",
+    "00_admin/probe_idfds_provenance_v0_2.py": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+    "01_sources/artifact_metadata/S21_fixedwing_record.json": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f",
+    "04_data/aircraft_candidate_audit_v0_1/pixhawk_directory.csv": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77"
+  }
+}

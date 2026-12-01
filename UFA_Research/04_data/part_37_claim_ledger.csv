@@ -1,0 +1,6 @@
+id,claim,assessment,evidence_path
+R37-01,One exact lap-32 folder contains two sources.,Retracted: numeric-ID key conflated nested and root folders.,07_logs/part_37_correction_record.json
+R37-02,"Corrected map has 121 exact folders, 116 top-level raw matches and four missing raw paths.","Verified as filename metadata, not physical identity.",04_data/idfds_fullpath_provenance_v0_2/summary.json
+R37-03,Sampled grouped headers have 3003 or 3041 columns.,Verified for six headers and two data-row widths each.,07_logs/part_37_content_checks.json
+R37-04,Five time-step comparisons yield a conditional ratio near 0.001.,Exact arithmetic if topic integers retain original microsecond units; exporter unverified.,04_data/idfds_content_audit_v0_1/time_literal_comparisons.csv
+R37-05,A publisher error or actual 1970 flight date is proved.,Not established; no automatic correction or UTC interpretation.,03_notes/part_37_fullpath_correction_and_clock_audit.md

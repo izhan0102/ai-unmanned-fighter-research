@@ -1,0 +1,7 @@
+{
+  "inputs": {
+    "04_data\\idfds_fullpath_provenance_v0_2\\summary.json": "75442832949b72c0078fd76ace8ed8ffda67f94b8071a09240a66b5a631f1d3f",
+    "04_data\\idfds_content_audit_v0_1\\time_literal_comparisons.csv": "4f287b12b014d9a9231869fc0fbbd8ac329779ac5ded9567e61f4f5b68e42fd1"
+  },
+  "script_sha256": "c7e75578ba554562942db608094c58c9e7d8dd5e639e481a307b8f83f1603a16"
+}

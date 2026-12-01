@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "supersedes": "Part 36 numeric-lap mapping; nested paths were conflated",
+  "source_sha256": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77",
+  "script_sha256": "5882f5436f6e0475db6db8ca975fd613c276facccbaeae5174803957794c372e",
+  "exact_folders": 121,
+  "top_level_folders": 120,
+  "nested_folders": [
+    "lap_005/lap_032"
+  ],
+  "distinct_named_sources": 14,
+  "raw_ulg_paths": 13,
+  "top_level_single_source_with_raw_path": 116,
+  "top_level_missing_raw_path": [
+    "lap_117",
+    "lap_118",
+    "lap_119",
+    "lap_120"
+  ],
+  "folders_with_multiple_named_sources": 0,
+  "source_folder_counts": {
+    "log_67_2025-8-21-14-24-48": 8,
+    "log_84_2025-8-22-10-27-06": 9,
+    "log_86_2025-8-22-12-18-38": 9,
+    "log_74_2025-8-21-17-46-14": 9,
+    "log_70_2025-8-21-15-57-48": 10,
+    "log_85_2025-8-22-11-19-58": 9,
+    "log_87_2025-8-22-13-09-40": 9,
+    "log_88_2025-8-22-14-04-34": 9,
+    "log_92_2025-8-23-09-54-12": 9,
+    "log_93_2025-8-23-10-43-56": 9,
+    "log_112_2025-8-23-12-26-12": 9,
+    "log_113_2025-8-23-13-14-28": 9,
+    "log_115_2025-8-23-14-06-08": 9,
+    "log_1_2025-7-3-08-59-46": 4
+  },
+  "limits": "Complete-path naming associations only; no independent-flight count or content identity established. Nested folders are retained separately, not dropped or assigned to a grouped CSV."
+}

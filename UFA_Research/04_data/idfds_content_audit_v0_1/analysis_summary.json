@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-01",
+  "selections": [
+    {
+      "kind": "topic",
+      "selection": "lap_032",
+      "columns": 39,
+      "rows_checked": 555,
+      "first_timestamp": 1608920088,
+      "last_timestamp": 1889244088,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_005/lap_032",
+      "columns": 39,
+      "rows_checked": 501,
+      "first_timestamp": 909538091,
+      "last_timestamp": 1162538091,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_117",
+      "columns": 39,
+      "rows_checked": 504,
+      "first_timestamp": 337459251,
+      "last_timestamp": 592585464,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_118",
+      "columns": 39,
+      "rows_checked": 491,
+      "first_timestamp": 593091260,
+      "last_timestamp": 841117579,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_119",
+      "columns": 39,
+      "rows_checked": 498,
+      "first_timestamp": 841623224,
+      "last_timestamp": 1093174442,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "topic",
+      "selection": "lap_120",
+      "columns": 39,
+      "rows_checked": 510,
+      "first_timestamp": 1093680226,
+      "last_timestamp": 1351308224,
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": true
+    },
+    {
+      "kind": "grouped",
+      "selection": 1,
+      "columns": 3003,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:00.148570132",
+      "last_timestamp": "1970-01-01 00:00:00.149076163",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    },
+    {
+      "kind": "grouped",
+      "selection": 32,
+      "columns": 3003,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:01.608920085",
+      "last_timestamp": "1970-01-01 00:00:01.609426146",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    },
+    {
+      "kind": "grouped",
+      "selection": 117,
+      "columns": 3041,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:00.337459247",
+      "last_timestamp": "1970-01-01 00:00:00.337965221",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    },
+    {
+      "kind": "grouped",
+      "selection": 118,
+      "columns": 3041,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:00.593091257",
+      "last_timestamp": "1970-01-01 00:00:00.593597474",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    },
+    {
+      "kind": "grouped",
+      "selection": 119,
+      "columns": 3041,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:00.841623221",
+      "last_timestamp": "1970-01-01 00:00:00.842129247",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    },
+    {
+      "kind": "grouped",
+      "selection": 120,
+      "columns": 3041,
+      "rows_checked": 2,
+      "first_timestamp": "1970-01-01 00:00:01.093680223",
+      "last_timestamp": "1970-01-01 00:00:01.094186429",
+      "nonincreasing_timestamp_steps": 0,
+      "full_member_crc_verified": false
+    }
+  ],
+  "paired_time_cases": 5,
+  "status_rows_checked": 3059,
+  "root_and_nested_lap32_bytes_identical": false,
+  "root_and_nested_lap32_first_timestamps": [
+    1608920088,
+    909538091
+  ],
+  "conditional_interpretation": "PX4 documentation specifies microseconds for original ULog/topic timestamps. If exported topic integers preserve that convention, literal datetime elapsed seconds are about 1/1000 of topic elapsed seconds in these first-step comparisons. Export/firmware provenance and transformation intent remain unverified. No automatic repair or definitive publisher-error claim.",
+  "no_utc_flight_date_inferred": true,
+  "new_fits": 0
+}

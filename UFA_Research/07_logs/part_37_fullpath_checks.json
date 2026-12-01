@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "passed": true,
+  "exact_folder_rows_verified": 121,
+  "top_level_rows": 120,
+  "nested_rows": 1,
+  "source_names": 14,
+  "top_level_raw_matches": 116,
+  "nested_collision_regression": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n",
+  "superseded_claim": "Part 36 conflated nested lap_005/lap_032 with root lap_032; its mixed-source claim and source graph must not be used.",
+  "limits": "Corrected metadata semantics; physical-flight identity and numerical grouped/ungrouped correspondence still unverified."
+}

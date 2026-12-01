@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "issue": "Both previous implementations collapsed different complete folder paths by final lap number.",
+  "retracted": [
+    "mixed-source root lap 32",
+    "115/1/4 status counts",
+    "13-component source graph as current evidence"
+  ],
+  "replacement": "121 exact folders: 120 top-level and one nested; 116 top-level raw matches and four missing raw paths.",
+  "original_report_sha256": "45921769808209ffb7373720ec0ca342e4026a785790aaee93ff1e44a8669923",
+  "preserved_copy": "07_logs\\superseded\\part_36_report_original.md",
+  "prior_machine_results_preserved": true
+}
