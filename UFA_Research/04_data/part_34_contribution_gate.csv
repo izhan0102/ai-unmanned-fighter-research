@@ -1,0 +1,8 @@
+claim,status,reason
+new_rul_estimator,not established,Standard ridge and residual conformal intervals; P31 and current code.
+new_allocation_method,not established,P34 studies allocation; our three configurations are an empirical pilot.
+frozen_selected_subset_evaluation,completed with limitations,"Part 33 frozen evaluation, locally implemented; no independent laboratory replication."
+fighter_engine_transfer,not established,Simulated civil engine source; no relevant validation data.
+whole_aircraft_design,not implemented,No validated physical model or integrated system.
+reproducible_pilot,supported within scope,"Protocols, snapshots, outputs and numerical checks archived."
+publication_readiness,not established,Specific contribution and appropriate independent evaluation still required.

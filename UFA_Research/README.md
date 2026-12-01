@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 34 scope/contribution audit](03_notes/part_34_scope_and_contribution_audit.md) clarifies that current maintenance and metadata studies are separate pilots, not an unmanned-jet implementation. Two additional primary papers overlap allocation and interval-utility questions. A novel contribution remains unestablished; no additional adaptive FD001 fitting was performed. A sourced problem/data/contribution gate precedes further substantial experiments.
+
 Newest: [Part 33 official test evaluation](03_notes/part_33_official_checkpoint_evaluation.md) evaluates frozen models on 70 eligible cycle-100 test units, excluding 30 shorter trajectories. Primary coverage rises from 61/70 to 65/70, with wider intervals and worse RMSE. Ten-seed sensitivity still includes undercoverage. Official FD001 test outcomes are now inspected; they are no longer untouched for future adaptive work. No new model was fitted.
 
 Newest: [Part 32 allocation study](03_notes/part_32_calibration_allocation_tradeoffs.md) compares 60/20, 40/40 and 20/60 fitting/calibration allocations with fixed validation engines. The combined 40/40 candidate has 94.5% mean coverage and 90% minimum here, with slightly worse mean error and wider intervals. Larger calibration is not universally better; independent confirmation and novelty remain open. All 150 fits, 9,000 predictions and prior baseline reproductions were checked.

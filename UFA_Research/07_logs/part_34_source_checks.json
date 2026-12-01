@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "checks": [
+    {
+      "id": "P34",
+      "pages": 26,
+      "pdf_hash_verified": true,
+      "complete_extraction_verified": true,
+      "targeted_reading_only": true
+    },
+    {
+      "id": "P35",
+      "pages": 14,
+      "pdf_hash_verified": true,
+      "complete_extraction_verified": true,
+      "targeted_reading_only": true
+    }
+  ],
+  "prior_source_register_bytes_preserved_as_prefix": true,
+  "earlier_non_index_non_register_evidence_unchanged": true,
+  "renders": {
+    "05_figures\\part_34_source_review\\P34_page_10.png": "53d69aee3b132a5fe4c90c79f2d1f16587c15974a2a206d4f520c06b7d4c310a",
+    "05_figures\\part_34_source_review\\P35_page_4.png": "85b69e9106a99468dcfe1440666c51fa26b796e10a01c9785fd371e17e9a0b0a",
+    "05_figures\\part_34_source_review\\P35_page_5.png": "095534616c8f133d1d0a23e349aae848943c0a70d4bf156b48b4138ded9b4c85"
+  },
+  "visual_inspection": "P34 page 10 and P35 pages 4,5 inspected; not full-paper visual review",
+  "new_fit_count": 0,
+  "search_queries": [
+    "conformal prediction remaining useful life engine calibration Javanmardi Hullermeier 2212.14612",
+    "conformal prediction calibration training split size optimal allocation regression paper"
+  ],
+  "search_limit": "Targeted current primary prior-art search; not exhaustive novelty certification."
+}

@@ -1,0 +1,5 @@
+id,claim,assessment,evidence_path
+R34-01,The current numerical experiment develops a complete unmanned fighter.,Unsupported; simulated civil maintenance pilot only.,03_notes/part_34_scope_and_contribution_audit.md
+R34-02,Exploring fitting/calibration ratios establishes a new method.,"Unsupported; prior theory and methods exist, with different assumptions.",01_sources/papers/P34.pdf
+R34-03,Coverage/width limitations in conformal turbofan maintenance are previously unknown.,"Unsupported; targeted prior paper reports related studies, not independently reproduced here.",01_sources/papers/P35.pdf
+R34-04,A new publishable contribution is established.,Not established; pilot evidence and contribution gate are distinct.,04_data/part_34_contribution_gate.csv

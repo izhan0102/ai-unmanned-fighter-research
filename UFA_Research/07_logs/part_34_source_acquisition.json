@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "id": "P34",
+      "url": "https://arxiv.org/pdf/2606.31600v1",
+      "resolved_url": "https://arxiv.org/pdf/2606.31600v1",
+      "sha256": "7836632eae0e44f7eec3e57d217f4739b221e4efdcc38f3247c44b9fb757512c",
+      "bytes": 650430,
+      "pages": 26
+    },
+    {
+      "id": "P35",
+      "url": "https://journal.hmjournals.com/index.php/JAIMLNN/article/download/6673/4910",
+      "resolved_url": "https://journal.hmjournals.com/index.php/JAIMLNN/article/download/6673/4910",
+      "sha256": "f7d9324c8b16e8e41bcfb99b81926d260ec4cb07e7b61c2345eb40a84d3378b5",
+      "bytes": 1933828,
+      "pages": 14
+    }
+  ],
+  "scope": "Extraction is not full reading; targeted reading and visual review recorded separately."
+}

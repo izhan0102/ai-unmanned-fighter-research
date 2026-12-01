@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T17:25:54.932703+00:00",
+  "manifest_generated_utc": "2026-12-01T17:32:35.729202+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -41,6 +41,11 @@
       "path": "00_admin\\archive_part_28_sources.py",
       "bytes": 1742,
       "sha256": "e670ef81e91044a66690512af56ae21f204fe5ca3692615609c886e4b2a44314"
+    },
+    {
+      "path": "00_admin\\archive_part_34_sources.py",
+      "bytes": 1665,
+      "sha256": "d5c85811e20da7280bf38950b5052e79f899fecefd1b63e3d78004ca74a0306a"
     },
     {
       "path": "00_admin\\archive_pcoe_lead.py",
@@ -283,6 +288,11 @@
       "sha256": "ac61ad434516187a7dbed7bc58a2628759e145a0d7f560399be7cf3639bc7161"
     },
     {
+      "path": "00_admin\\register_part_34_audit.py",
+      "bytes": 16216,
+      "sha256": "55d595b93903b3ec28f440542e2c8d10c4e8995e5c379696a42813021b50a16d"
+    },
+    {
       "path": "00_admin\\render_part_21_sources.py",
       "bytes": 688,
       "sha256": "d38f145596ced6ca761c4ff71b4b20fede0173d6253d726289ecc49fa313cb98"
@@ -518,6 +528,16 @@
       "sha256": "631ebb21710f9e0de95855609a6044f7ccce31f54934a5ede5efca92ae75b6b1"
     },
     {
+      "path": "01_sources\\bibliography\\P34.bib",
+      "bytes": 338,
+      "sha256": "178cb055ef965d792538bf246d71969aec1e77cf40e06499c9673f38c0dc0cdf"
+    },
+    {
+      "path": "01_sources\\bibliography\\P35.bib",
+      "bytes": 578,
+      "sha256": "06dcdbf0694a48c2a458d40d7e023c7152bb6d9287fcf51a74d8da4c58319f0c"
+    },
+    {
       "path": "01_sources\\original\\Unmanned-Fighter-Aircraft-(UFA)-Sagar-25-.pdf",
       "bytes": 289463,
       "sha256": "74f266c1557ad9c326938d61422b72d2444b5af16d48716a784e04a00e56807b"
@@ -666,6 +686,16 @@
       "path": "01_sources\\papers\\P33.pdf",
       "bytes": 5360733,
       "sha256": "c69aa191d8363c25b36685db4adb7e6980e55ee39892fd3626206c16e1e0efa1"
+    },
+    {
+      "path": "01_sources\\papers\\P34.pdf",
+      "bytes": 650430,
+      "sha256": "7836632eae0e44f7eec3e57d217f4739b221e4efdcc38f3247c44b9fb757512c"
+    },
+    {
+      "path": "01_sources\\papers\\P35.pdf",
+      "bytes": 1933828,
+      "sha256": "f7d9324c8b16e8e41bcfb99b81926d260ec4cb07e7b61c2345eb40a84d3378b5"
     },
     {
       "path": "01_sources\\papers\\remotesensing-12-03112.pdf",
@@ -1528,6 +1558,16 @@
       "sha256": "c085c1e128b286458652f8c84755842b9cfd92295c0b9706f4157c73e6b4e24e"
     },
     {
+      "path": "02_extractions\\P34_reading.txt",
+      "bytes": 69654,
+      "sha256": "885a496fda18d408bf864079ff1aaef54c7b8012731831662b4f65fd98e6261c"
+    },
+    {
+      "path": "02_extractions\\P35_reading.txt",
+      "bytes": 43887,
+      "sha256": "5609c3444832b25fdff276b6fa705d66a117285e984f7747e8ffc0c53b33a474"
+    },
+    {
       "path": "02_extractions\\page_1.png",
       "bytes": 231650,
       "sha256": "465a72b7d5784951311314ab4e600d8b211eb4e8381e4941490ce615279e8250"
@@ -1853,6 +1893,11 @@
       "sha256": "76bbefff4613e2b50c2126f5ca096109531d37f3674f9471aa3e4ff51c55a607"
     },
     {
+      "path": "03_notes\\part_34_scope_and_contribution_audit.md",
+      "bytes": 8444,
+      "sha256": "601a5b56244581b3ef6b41ed8d5840d72e387f679d2116b7fa8e5325516a697f"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -2013,6 +2058,16 @@
       "sha256": "808796e6dc9750388fec199f956d3d386a62e3c01a6459bf4ca81366f490f839"
     },
     {
+      "path": "04_data\\part_34_claim_ledger.csv",
+      "bytes": 764,
+      "sha256": "a92c68c1ff9551014de05f5811b8a8b14a02672fd3a4739ca0973ba59c590a0f"
+    },
+    {
+      "path": "04_data\\part_34_contribution_gate.csv",
+      "bytes": 802,
+      "sha256": "3f3dc18c30977bd7812039c452263bd54b4a9765e9876afbb692cf446c8f46a4"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -2054,8 +2109,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 18822,
-      "sha256": "a680d443b0f3633fcbf8df3cc208de34c7676d78dbd71e041c43d2f6b1177f16"
+      "bytes": 19482,
+      "sha256": "4c6ae8586cacf6a70bff08856f1303e310fe09090d5d7726b3b6118e1381c75e"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -2296,6 +2351,21 @@
       "path": "05_figures\\metadata_validation_development_v0_1\\validation_replay.svg",
       "bytes": 47130,
       "sha256": "f5a10e3cb4eaed41a9feeae87f5aa40d8b6efe817d5a36382f1b5b96e5233175"
+    },
+    {
+      "path": "05_figures\\part_34_source_review\\P34_page_10.png",
+      "bytes": 328164,
+      "sha256": "53d69aee3b132a5fe4c90c79f2d1f16587c15974a2a206d4f520c06b7d4c310a"
+    },
+    {
+      "path": "05_figures\\part_34_source_review\\P35_page_4.png",
+      "bytes": 387631,
+      "sha256": "85b69e9106a99468dcfe1440666c51fa26b796e10a01c9785fd371e17e9a0b0a"
+    },
+    {
+      "path": "05_figures\\part_34_source_review\\P35_page_5.png",
+      "bytes": 271889,
+      "sha256": "095534616c8f133d1d0a23e349aae848943c0a70d4bf156b48b4138ded9b4c85"
     },
     {
       "path": "05_figures\\rul_allocation_v0_1\\allocation_tradeoffs.png",
@@ -4423,6 +4493,26 @@
       "sha256": "54c84cd1c9131a211872206d65cb7af2c33e39913d3163a91a1c53d420fb5fdc"
     },
     {
+      "path": "07_logs\\part_34_reading_scope.json",
+      "bytes": 920,
+      "sha256": "a5fb05bd1c1331944e9468a1423eef484210b47b2253256d895bc610c2448a80"
+    },
+    {
+      "path": "07_logs\\part_34_source_acquisition.json",
+      "bytes": 787,
+      "sha256": "a38547905258a063979757d1be81be6afe9955952137a03bac540290919cc87b"
+    },
+    {
+      "path": "07_logs\\part_34_source_checks.json",
+      "bytes": 1364,
+      "sha256": "c4622932869d51822a6ad9af5e96956c61ea367d362da10abf5cdaf4d5bca7ff"
+    },
+    {
+      "path": "07_logs\\part_34_work_log.md",
+      "bytes": 1758,
+      "sha256": "09d24db88b0b490788e1cef4e1b2c7b8ed7d39ab83b8a94bdd4273d9771083c6"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4444,8 +4534,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8326,
-      "sha256": "bf2975338eda48d891f371b8aa4928bcf2b4af921c5452190ce5ade73141f75e"
+      "bytes": 8795,
+      "sha256": "a3efa5f317acd8f296a6ab72de9f762e922e73e19b5d88efb6bf13723304947e"
     }
   ]
 }
