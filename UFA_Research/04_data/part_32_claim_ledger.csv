@@ -1,0 +1,7 @@
+id,claim,assessment,evidence_path
+R32-01,"Combined 40/40 allocation reaches mean coverage 94.5%, minimum 90%.",Supported descriptively on the ten overlapping known-data partitions.,06_experiments/results/rul_allocation_v0_1/aggregates.csv
+R32-02,Increasing calibration always improves coverage.,Not supported: 60 calibration engines has lower combined minimum coverage; baselines do not improve universally.,06_experiments/results/rul_allocation_v0_1/aggregates.csv
+R32-03,40/40 is an independently confirmed repair.,Not established: allocation examined on known development data and both fitting/calibration change.,00_admin/rul_allocation_protocol_v0_1.md
+R32-04,150 fits and 9000 prediction rows pass numerical checks.,Verified with 50 metric groups reproducing earlier results; not independent physical verification.,07_logs/part_32_allocation_checks.json
+R32-05,Verifier correction changed production results.,False: original checker retained; only exact membership validation changed to original saved arithmetic.,07_logs/part_32_verifier_correction.json
+R32-06,These results establish new aircraft or fighter capability.,Not established; simulated civil-maintenance development study only.,03_notes/part_32_calibration_allocation_tradeoffs.md

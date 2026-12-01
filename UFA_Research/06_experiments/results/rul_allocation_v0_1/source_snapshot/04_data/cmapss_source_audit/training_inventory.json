@@ -1,0 +1,70 @@
+{
+  "scope": "Descriptive source audit of simulated training data only; no estimator fit or predictive result",
+  "outer_zip_sha256": "c9c5dec12a945a82e8bb4446589d7fb3cc057b5e5d81fa1a12e25ee9912ad3b2",
+  "subsets": {
+    "FD001": {
+      "member": "train_FD001.txt",
+      "sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+      "rows": 20631,
+      "columns": 26,
+      "engine_units": 100,
+      "cycle_sequences_start_at_one_and_contiguous": true,
+      "sensor_columns_by_count": 21,
+      "minimum_training_run_cycles": 128,
+      "maximum_training_run_cycles": 362,
+      "constant_sensor_indices_1_based": [
+        1,
+        5,
+        10,
+        16,
+        18,
+        19
+      ]
+    },
+    "FD002": {
+      "member": "train_FD002.txt",
+      "sha256": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+      "rows": 53759,
+      "columns": 26,
+      "engine_units": 260,
+      "cycle_sequences_start_at_one_and_contiguous": true,
+      "sensor_columns_by_count": 21,
+      "minimum_training_run_cycles": 128,
+      "maximum_training_run_cycles": 378,
+      "constant_sensor_indices_1_based": []
+    },
+    "FD003": {
+      "member": "train_FD003.txt",
+      "sha256": "2abbe9968cc5e8eb091980f51b20f62bb4127336d3482cb52071d53bf23329e2",
+      "rows": 24720,
+      "columns": 26,
+      "engine_units": 100,
+      "cycle_sequences_start_at_one_and_contiguous": true,
+      "sensor_columns_by_count": 21,
+      "minimum_training_run_cycles": 145,
+      "maximum_training_run_cycles": 525,
+      "constant_sensor_indices_1_based": [
+        1,
+        5,
+        16,
+        18,
+        19
+      ]
+    },
+    "FD004": {
+      "member": "train_FD004.txt",
+      "sha256": "27ef6160b6a1dcb2613a88de9c239f763b223f02cdc41dc5cdedc5dc189b6218",
+      "rows": 61249,
+      "columns": 26,
+      "engine_units": 249,
+      "cycle_sequences_start_at_one_and_contiguous": true,
+      "sensor_columns_by_count": 21,
+      "minimum_training_run_cycles": 128,
+      "maximum_training_run_cycles": 543,
+      "constant_sensor_indices_1_based": []
+    }
+  },
+  "test_data_values_analysed": false,
+  "test_RUL_values_inspected": false,
+  "readme_numbering_note": "README says 26 columns but final example calls last field sensor 26; five non-sensor columns imply 21 sensor columns; observed width checked rather than blindly copied"
+}

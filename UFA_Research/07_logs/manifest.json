@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T17:09:24.749308+00:00",
+  "manifest_generated_utc": "2026-12-01T17:14:51.514736+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -116,6 +116,16 @@
       "path": "00_admin\\check_pilot_evidence.py",
       "bytes": 2222,
       "sha256": "9a6abd40b2737ac7a4b288253d2f8388b35306cf4ea74a6eb8cf57473702c767"
+    },
+    {
+      "path": "00_admin\\check_rul_allocation_v0_1.py",
+      "bytes": 6220,
+      "sha256": "f4bb9813c4ffdb802b1282fe7cefa7537a98b771c0a6a975d8e4c1c213e596be"
+    },
+    {
+      "path": "00_admin\\check_rul_allocation_v0_2.py",
+      "bytes": 6625,
+      "sha256": "9b416efd97877ee2dc298ca2b8b9f9b42a365447ccbfe216683a6651414d8e1d"
     },
     {
       "path": "00_admin\\check_rul_checkpoint_v0_1.py",
@@ -286,6 +296,16 @@
       "path": "00_admin\\research_protocol.md",
       "bytes": 2273,
       "sha256": "e50b9dbf9223f7a4f67e085f7ad0c7363cb17ac1e6cb74e696591fb0a18a0329"
+    },
+    {
+      "path": "00_admin\\rul_allocation_freeze_v0_1.json",
+      "bytes": 1698,
+      "sha256": "356b667dbc1c8e13e850f5a42ca319381f3783d1838d27501955d7117af4c07b"
+    },
+    {
+      "path": "00_admin\\rul_allocation_protocol_v0_1.md",
+      "bytes": 2532,
+      "sha256": "2f2931603f67a33d307e69eee1d1abb96a6fc7cb3971b5096f5592fc35034bca"
     },
     {
       "path": "00_admin\\rul_checkpoint_freeze_v0_1.json",
@@ -1808,6 +1828,11 @@
       "sha256": "40539a327755442cea4ac6bd5fe7166490b360f3fa1351c29a541950f7362cf1"
     },
     {
+      "path": "03_notes\\part_32_calibration_allocation_tradeoffs.md",
+      "bytes": 5941,
+      "sha256": "ddd1eab47e30245dabcccdd53c48d67b286aff5c1c6c596f522af916ed9c0d3a"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -1958,6 +1983,11 @@
       "sha256": "a8be4efe0338acceb6a821323533827270427dd1605b05b98ea7da5df27e4052"
     },
     {
+      "path": "04_data\\part_32_claim_ledger.csv",
+      "bytes": 1257,
+      "sha256": "8ec069d369780e0f4dddab52969972cadada3a4dd84422a498e727b461bc25aa"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -1981,6 +2011,11 @@
       "path": "04_data\\reference_review_v0_1\\task_contract.md",
       "bytes": 3551,
       "sha256": "0513bf6edaf88e6d5e5572a24331a8eb284f16e4e6b226553dc90f18e8364411"
+    },
+    {
+      "path": "04_data\\rul_allocation_v0_1\\splits.json",
+      "bytes": 44238,
+      "sha256": "c39ce986bcd128008ba3f3b29b216f1fcc60649de49df54715982bff1ef7b525"
     },
     {
       "path": "04_data\\rul_checkpoint_v0_1\\split.json",
@@ -2236,6 +2271,26 @@
       "path": "05_figures\\metadata_validation_development_v0_1\\validation_replay.svg",
       "bytes": 47130,
       "sha256": "f5a10e3cb4eaed41a9feeae87f5aa40d8b6efe817d5a36382f1b5b96e5233175"
+    },
+    {
+      "path": "05_figures\\rul_allocation_v0_1\\allocation_tradeoffs.png",
+      "bytes": 299991,
+      "sha256": "1342716de15006e4450d7d324c141eb104422a39e66af198acd66391f14b362c"
+    },
+    {
+      "path": "05_figures\\rul_allocation_v0_1\\allocation_tradeoffs.svg",
+      "bytes": 203499,
+      "sha256": "fad9d217fbcd4a14d7588bdde3f6a9e82944fa30bd7d6743796e2f93f2d2e80b"
+    },
+    {
+      "path": "05_figures\\rul_allocation_v0_1\\plot_data.json",
+      "bytes": 81271,
+      "sha256": "74bc40a2e7db965ca44833b27a99979fecab3e01eab1a4b39d888a6f6ca2973e"
+    },
+    {
+      "path": "05_figures\\rul_allocation_v0_1\\provenance.json",
+      "bytes": 300,
+      "sha256": "310639596e58200131fd9b3f2ecf0497c36db4f0b74a7e5cae6f5bf74dbaca67"
     },
     {
       "path": "05_figures\\rul_checkpoint_v0_1\\checkpoint_comparison.png",
@@ -2526,6 +2581,11 @@
       "path": "06_experiments\\report_metadata_v2_4.py",
       "bytes": 10464,
       "sha256": "f1f38b092d702c7af8c9a2a5440f92134a70d13d96a0194dc4d633f4b6cc1133"
+    },
+    {
+      "path": "06_experiments\\report_rul_allocation_v0_1.py",
+      "bytes": 8644,
+      "sha256": "7f5d7710d8e885502c7266978fde31c5c08918fd683da27c256e1a5f5794aadc"
     },
     {
       "path": "06_experiments\\report_rul_checkpoint_v0_1.py",
@@ -3293,6 +3353,106 @@
       "sha256": "6eaea3e3e9421c90f73a934f1a3ee913e96eff612e00c85cf04b65b42b980ab6"
     },
     {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\aggregates.csv",
+      "bytes": 1222,
+      "sha256": "43e9bd7c7abf14806510be2d2ca34ef77ce5f225c759d7707fe08c2381baf366"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\config_before_fit.json",
+      "bytes": 2093,
+      "sha256": "f53dff43ccef41ee19922cfd541eac4266a34b76f0b067943a5d4cccd494f13d"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\fitted_models.json",
+      "bytes": 214626,
+      "sha256": "62f3a49b195e3bde5b8689d2dce3e739f03d75ce649d241b6aa37ef174d1268a"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\paired_deltas.csv",
+      "bytes": 7459,
+      "sha256": "c10a6f572245710e72b89d5a366208bce5325096b0a34b080c79e3f7d72dbe06"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\per_split_metrics.csv",
+      "bytes": 19244,
+      "sha256": "3acaffa687d64334bef2de366835beac4f866f8701eab4e7f4de4fbae163f1a7"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\predictions.csv",
+      "bytes": 810767,
+      "sha256": "31cc9df1be20139bc1a5435a8f474da54d6bfcd1f66d0220f49a22da6f3d346c"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\00_admin\\check_rul_allocation_v0_1.py",
+      "bytes": 6220,
+      "sha256": "f4bb9813c4ffdb802b1282fe7cefa7537a98b771c0a6a975d8e4c1c213e596be"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\00_admin\\check_rul_split_robustness_v0_1.py",
+      "bytes": 8600,
+      "sha256": "09593f053d385f08cf401f32ea1f06fcc58b94c31e4c5450e9d0b05494c88225"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\00_admin\\rul_allocation_protocol_v0_1.md",
+      "bytes": 2532,
+      "sha256": "2f2931603f67a33d307e69eee1d1abb96a6fc7cb3971b5096f5592fc35034bca"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\04_data\\cmapss_source_audit\\training_inventory.json",
+      "bytes": 2440,
+      "sha256": "341c1b0a25f9f5fe191403d76f0e3499bf7e283a0fb556d296c11fd9f3cf8303"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\04_data\\rul_allocation_v0_1\\splits.json",
+      "bytes": 44238,
+      "sha256": "c39ce986bcd128008ba3f3b29b216f1fcc60649de49df54715982bff1ef7b525"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\results\\rul_split_robustness_v0_1\\per_split_metrics.csv",
+      "bytes": 9789,
+      "sha256": "be4661955146d3c2542336a1815fafae1b98cd1bed4e946477436c68951ccc90"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\rul_allocation_core_v0_1.py",
+      "bytes": 528,
+      "sha256": "cbe02bc1aa526135de86986f02a945e4eb7ccf6d3837f31199305bf56b544307"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\rul_checkpoint_core_v0_1.py",
+      "bytes": 4984,
+      "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\rul_robustness_core_v0_1.py",
+      "bytes": 1946,
+      "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\run_rul_allocation_v0_1.py",
+      "bytes": 5067,
+      "sha256": "2be1abe1fa88e383e5c7cc11015b819337e21064214213d6ed77d697d273900a"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\test_rul_allocation_v0_1.py",
+      "bytes": 1630,
+      "sha256": "a9664c73b16a7f43859d66ab42bca4a60b4c8af40d0a72704d503fa8d1f427b2"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\06_experiments\\test_rul_checkpoint_v0_1.py",
+      "bytes": 2139,
+      "sha256": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\source_snapshot\\07_logs\\part_27_dataset_audit.json",
+      "bytes": 728,
+      "sha256": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742"
+    },
+    {
+      "path": "06_experiments\\results\\rul_allocation_v0_1\\summary.json",
+      "bytes": 5038,
+      "sha256": "a9b8e3cb330493c79fa7a61b3f6201f6fc3ea733101486f650d838707eed1af5"
+    },
+    {
       "path": "06_experiments\\results\\rul_checkpoint_v0_1\\config_before_fit.json",
       "bytes": 3247,
       "sha256": "3c0ba8d6a150220837f590568588c5a02d506ee016e4f186cbcaa28c06f2e939"
@@ -3608,6 +3768,11 @@
       "sha256": "c19d375af3a54e74a1dfd5398b1231e34c256093973b323d9f3039636dab19b3"
     },
     {
+      "path": "06_experiments\\rul_allocation_core_v0_1.py",
+      "bytes": 528,
+      "sha256": "cbe02bc1aa526135de86986f02a945e4eb7ccf6d3837f31199305bf56b544307"
+    },
+    {
       "path": "06_experiments\\rul_checkpoint_core_v0_1.py",
       "bytes": 4984,
       "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
@@ -3646,6 +3811,11 @@
       "path": "06_experiments\\run_parser_pilot.py",
       "bytes": 2554,
       "sha256": "a95903f8d5522c34831c6e2446360d4254a66dca7aa5d268fa1ad915a97f8ef9"
+    },
+    {
+      "path": "06_experiments\\run_rul_allocation_v0_1.py",
+      "bytes": 5067,
+      "sha256": "2be1abe1fa88e383e5c7cc11015b819337e21064214213d6ed77d697d273900a"
     },
     {
       "path": "06_experiments\\run_rul_checkpoint_v0_1.py",
@@ -3711,6 +3881,11 @@
       "path": "06_experiments\\test_pilot_scoring.py",
       "bytes": 4654,
       "sha256": "d8a14ea83f1f0837c4e480c22a0476ac6414348e0844d4709267613e812da456"
+    },
+    {
+      "path": "06_experiments\\test_rul_allocation_v0_1.py",
+      "bytes": 1630,
+      "sha256": "a9664c73b16a7f43859d66ab42bca4a60b4c8af40d0a72704d503fa8d1f427b2"
     },
     {
       "path": "06_experiments\\test_rul_checkpoint_v0_1.py",
@@ -4083,6 +4258,21 @@
       "sha256": "e7cb9e1d569ef6d0dff0c0958e7b3fd099824e4d35a2e9f47a8dda5c8eae0ed3"
     },
     {
+      "path": "07_logs\\part_32_allocation_checks.json",
+      "bytes": 463,
+      "sha256": "b929fbf5ad4684c3af3e64e03a5713166dfc4a59531818aa60813d738d3782df"
+    },
+    {
+      "path": "07_logs\\part_32_verifier_correction.json",
+      "bytes": 1081,
+      "sha256": "ab35a67f346e9c7d8ef48d10d5c98ab3b752133055b66e37037f1c9c811fabe2"
+    },
+    {
+      "path": "07_logs\\part_32_work_log.md",
+      "bytes": 2365,
+      "sha256": "c35f23f839bf324e0093358f743c1286fec436e0eb164ec17c89efbcfa837c52"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4104,8 +4294,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7383,
-      "sha256": "65059cb6b14aeaaecacd9ab501c7eb8b5a5e6cb30582f28d046b30a3e1b516b8"
+      "bytes": 7872,
+      "sha256": "8179e476a3e1aa6a941a167d43d951b643313d9f4c788d60c8ba1bf648f1c638"
     }
   ]
 }

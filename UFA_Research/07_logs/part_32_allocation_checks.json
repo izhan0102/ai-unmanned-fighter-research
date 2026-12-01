@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "independent_refits": 150,
+  "verified_predictions": 9000,
+  "baseline_metric_groups_reproduced": 50,
+  "paired_deltas": 100,
+  "aggregate_rows": 15,
+  "unique_validation_units": 87,
+  "tests": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.139s\n\nOK\n",
+  "limits": "Arithmetic/refit checks do not establish independence, causal mechanism, physical transfer or novelty."
+}

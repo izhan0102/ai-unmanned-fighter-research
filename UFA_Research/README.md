@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 32 allocation study](03_notes/part_32_calibration_allocation_tradeoffs.md) compares 60/20, 40/40 and 20/60 fitting/calibration allocations with fixed validation engines. The combined 40/40 candidate has 94.5% mean coverage and 90% minimum here, with slightly worse mean error and wider intervals. Larger calibration is not universally better; independent confirmation and novelty remain open. All 150 fits, 9,000 predictions and prior baseline reproductions were checked.
+
 Newest: [Part 31 interval diagnostic](03_notes/part_31_interval_undercoverage_diagnostic.md) identifies four misses in each direction in the weakest split. It preserves the original results and marks validation-derived radii as hindsight, not a coverage repair.
 
 Newest: [Part 30 repeated engine partitions](03_notes/part_30_repeated_engine_split_robustness.md) finds combined sensor/age improvement in 9/10 predefined splits but observed interval coverage as low as 12/20. The first run is preserved; 87 distinct known units recur in validation. This is development robustness evidence, not independent new-engine or aircraft validation.

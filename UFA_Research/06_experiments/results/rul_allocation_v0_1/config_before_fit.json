@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "freeze": {
+    "date": "2026-12-01",
+    "stage": "Before allocation-model fitting, after protocol and passing 11 tests",
+    "sha256": {
+      "00_admin/rul_allocation_protocol_v0_1.md": "2f2931603f67a33d307e69eee1d1abb96a6fc7cb3971b5096f5592fc35034bca",
+      "00_admin/check_rul_allocation_v0_1.py": "f4bb9813c4ffdb802b1282fe7cefa7537a98b771c0a6a975d8e4c1c213e596be",
+      "00_admin/check_rul_split_robustness_v0_1.py": "09593f053d385f08cf401f32ea1f06fcc58b94c31e4c5450e9d0b05494c88225",
+      "04_data/rul_allocation_v0_1/splits.json": "c39ce986bcd128008ba3f3b29b216f1fcc60649de49df54715982bff1ef7b525",
+      "06_experiments/rul_allocation_core_v0_1.py": "cbe02bc1aa526135de86986f02a945e4eb7ccf6d3837f31199305bf56b544307",
+      "06_experiments/test_rul_allocation_v0_1.py": "a9664c73b16a7f43859d66ab42bca4a60b4c8af40d0a72704d503fa8d1f427b2",
+      "06_experiments/run_rul_allocation_v0_1.py": "2be1abe1fa88e383e5c7cc11015b819337e21064214213d6ed77d697d273900a",
+      "06_experiments/rul_checkpoint_core_v0_1.py": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c",
+      "06_experiments/rul_robustness_core_v0_1.py": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237",
+      "06_experiments/test_rul_checkpoint_v0_1.py": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f",
+      "06_experiments/results/rul_split_robustness_v0_1/per_split_metrics.csv": "be4661955146d3c2542336a1815fafae1b98cd1bed4e946477436c68951ccc90",
+      "07_logs/part_27_dataset_audit.json": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742",
+      "04_data/cmapss_source_audit/training_inventory.json": "341c1b0a25f9f5fe191403d76f0e3499bf7e283a0fb556d296c11fd9f3cf8303"
+    }
+  },
+  "numpy": "2.5.5",
+  "python": "3.14.4",
+  "source_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "scope": "Development comparison on known simulated FD001 engines; joint fitting/calibration allocation effect",
+  "qwen_training": false,
+  "official_test_values_loaded": false
+}

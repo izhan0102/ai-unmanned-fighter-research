@@ -1,0 +1,11 @@
+# Part 32 work log
+
+Date: 1 December 2026. Automated research/coding assistance was used for protocol drafting, implementation, numerical analysis, verification, figures and documentation. No new literature sources were reviewed.
+
+I implemented allocation rules and ran three allocation/rank tests plus eight retained tests before fitting. I froze the protocol, all 30 engine assignments and 13 source/code inputs before running 150 small regressions. The study retains five arms, all ten seeds and three joint fitting/calibration allocations. There are 9,000 saved prediction rows; baseline 60/20 results exactly repeat earlier metrics. I retained all 150 fitted model/scaler/radius records and all numeric predictions, metrics, aggregates and paired differences, together with source snapshots.
+
+The original independent checker failed an exact boundary comparison caused by a refit-radius difference of about 2.06e-9 cycles for seed 20261202, calibration size 20, sensor-only arm, calibration unit 74. I preserved the original frozen checker and added version 0.2: independently refitted values retain tolerance checks, whereas exact boolean membership uses the saved production radius and prediction. No production result changed. The corrected checker passed all 150 independent augmented-least-squares refits, 9,000 predictions, 15 aggregate rows, 100 paired differences and 50 prior metric reproductions. Eleven tests passed again; these are reruns of the same tests, not 22 distinct tests.
+
+The combined 40/40 development allocation reaches mean coverage 94.5%, minimum 90%, versus 92% and 60% for 60/20, with slightly worse mean RMSE and slightly wider intervals. The 20/60 allocation does not preserve that minimum coverage. Other arms do not show universal gains. I therefore retain a development candidate, not a confirmed repair or optimal calibration size. Reused validation units, joint fit/calibration changes and outcome-informed selection remain explicit. No Qwen weights, official test data or aircraft system implementation were involved.
+
+I generated and visually inspected a nine-panel plot retaining all ten seed trajectories for the combined arm and two constants. All five arms remain in the complete table. Final checks cover figure provenance, archive hashes and preservation of previous non-index evidence before commit/push.

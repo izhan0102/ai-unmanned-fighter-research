@@ -2,9 +2,11 @@
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
-I am developing the project in stages. My current candidate study concerns interpretation of bounded, unarmed aviation instructions. I have not built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
+I am developing the project in stages. My current studies concern interpretation of bounded, unarmed aviation instructions and uncertainty in simulated civil-engine maintenance predictions. I have not built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
 
 ## Start here
+
+- [Calibration allocation tradeoffs and development candidate](UFA_Research/03_notes/part_32_calibration_allocation_tradeoffs.md)
 
 - [Interval undercoverage diagnostic and unresolved causes](UFA_Research/03_notes/part_31_interval_undercoverage_diagnostic.md)
 

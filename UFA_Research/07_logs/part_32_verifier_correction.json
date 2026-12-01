@@ -1,0 +1,20 @@
+{
+  "initial_verifier": "00_admin/check_rul_allocation_v0_1.py",
+  "initial_failure": "Exact coverage boolean recomputed with independently refitted residual radius failed at a floating-point interval boundary. Independent refits and saved endpoints were otherwise compared with tolerance.",
+  "correction": "Use original saved radius and saved prediction for exact saved-boolean membership; retain independent radius and endpoint numerical comparisons. Production code, allocations and result files unchanged.",
+  "corrected_verifier": "00_admin/check_rul_allocation_v0_2.py",
+  "corrected_verifier_sha256": "9b416efd97877ee2dc298ca2b8b9f9b42a365447ccbfe216683a6651414d8e1d",
+  "first_boundary_example": {
+    "seed": 20261202,
+    "calibration_size": 20,
+    "arm": "sensors",
+    "split": "calibration",
+    "unit": 74,
+    "saved_radius": 54.956832347834535,
+    "independent_refit_radius": 54.95683234577089,
+    "difference_cycles": -2.063643478322774e-09,
+    "true_rul": 66.0,
+    "saved_prediction": 120.95683234783453,
+    "saved_covered": "True"
+  }
+}
