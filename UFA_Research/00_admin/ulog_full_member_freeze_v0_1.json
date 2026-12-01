@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "stage": "After inconclusive 8-MiB prefix, before full-member access",
+  "sha256": {
+    "00_admin/ulog_full_member_protocol_v0_1.md": "050badb63a8e868fd6ffeb1f0f68a80019e0ebdb23ffa6edaf1fa573686c5702",
+    "00_admin/run_ulog_full_member_v0_1.py": "b1c61e8dc2e29b9252a3741c7d4af99ba74180d4adbf0af985d2c1661fc00fc0",
+    "00_admin/probe_idfds_provenance_v0_2.py": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+    "06_experiments/ulog_timestamp_probe_v0_1.py": "48472dc48123ce43c8405e0184d9eb2a1151eff570698fff76fd604ac7e0874f",
+    "06_experiments/test_ulog_timestamp_probe_v0_1.py": "70c5d4e1b8b9af5759dcc7b97e342101b8fdb816cb27a775bd9ef9c603b1914a",
+    "01_sources/artifact_metadata/S21_fixedwing_record.json": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f",
+    "04_data/ulog_raw_clock_probe_v0_1/result.json": "eebc8f9bb4cff3e3d99128949d1701f196e68219b7d39d0f01e9c52d709badd8",
+    "04_data/idfds_content_audit_v0_1/source_members/lap_032_vehicle_status.csv": "a8d5417335208b6728fcf4113bf923e581e13f1dfb349fe298db41f72af9b910",
+    "04_data/idfds_content_audit_v0_1/time_literal_comparisons.csv": "4f287b12b014d9a9231869fc0fbbd8ac329779ac5ded9567e61f4f5b68e42fd1",
+    "01_sources/web_archive/S22_ulog_format.html": "11018c6566aba9495a51dd63edabaca76643c253a8a8521d3c32b18df297aa64"
+  }
+}

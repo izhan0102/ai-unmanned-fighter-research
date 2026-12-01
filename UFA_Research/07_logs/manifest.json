@@ -1,7 +1,12 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T18:36:25.682936+00:00",
+  "manifest_generated_utc": "2026-12-01T21:25:30.656687+00:00",
   "files": [
+    {
+      "path": "00_admin\\acquire_clock_study_member_v0_1.py",
+      "bytes": 1946,
+      "sha256": "860d9025de266104910d2fe5b0ec5e1ddfbe00583dcda2d49a14f77535826530"
+    },
     {
       "path": "00_admin\\acquire_idfds_content_audit_v0_1.py",
       "bytes": 4741,
@@ -108,6 +113,11 @@
       "sha256": "6a44eeb64dd14eda8907eaeff65375d85c1e02e00b897fc9c7748d3654050aee"
     },
     {
+      "path": "00_admin\\check_elapsed_clock_study_v0_1.py",
+      "bytes": 4742,
+      "sha256": "649f4d6cc7cfd7ccede4884b8ba4ac51197beb1ef86ce2756b1aab9be64cb5a8"
+    },
+    {
       "path": "00_admin\\check_idfds_content_audit_v0_1.py",
       "bytes": 4116,
       "sha256": "21e297728e3da9f02f8582efa9dbedd4acd8bf6470e0418962184ad024bf822f"
@@ -183,6 +193,21 @@
       "sha256": "09593f053d385f08cf401f32ea1f06fcc58b94c31e4c5450e9d0b05494c88225"
     },
     {
+      "path": "00_admin\\check_ulog_full_member_v0_1.py",
+      "bytes": 4881,
+      "sha256": "c9dd9c7e42cb581c32a3edad3243e186056ff21a8f6bd93fbbae5ea301e0abcb"
+    },
+    {
+      "path": "00_admin\\clock_contract_study_protocol_v0_1.md",
+      "bytes": 3547,
+      "sha256": "01131aeac1b65e3a648a7244f861cc46b47213e768181f4045980ab02dc4c848"
+    },
+    {
+      "path": "00_admin\\clock_study_source_freeze_v0_1.json",
+      "bytes": 863,
+      "sha256": "eff247adbe377fe8975e0d9e60e0f276862156da4a5ffd4407fa9f5916a6ef87"
+    },
+    {
       "path": "00_admin\\context_composition_v3_protocol.md",
       "bytes": 4251,
       "sha256": "5390db1a993d83425956e4dda069d33843e0ed314967694d6085f04c1da9e2e1"
@@ -206,6 +231,11 @@
       "path": "00_admin\\download_papers.py",
       "bytes": 1112,
       "sha256": "8b70fc78fbac49e15d63e50a61d1faeb37acceece662521b4207b92d810deaa5"
+    },
+    {
+      "path": "00_admin\\elapsed_clock_study_freeze_v0_1.json",
+      "bytes": 1581,
+      "sha256": "f78da6f3f9ed70a121d4d5727e2686b20a405d1826354049d989b10ea3b40e1d"
     },
     {
       "path": "00_admin\\evaluation_protocol_v0_1.md",
@@ -383,6 +413,11 @@
       "sha256": "3e01ccf8ef7103d5bd8a12b1e5da21b91449add74833b830f9f593b960fc8082"
     },
     {
+      "path": "00_admin\\report_ulog_clock_trace_v0_1.py",
+      "bytes": 8662,
+      "sha256": "65b1a7770ecdc2e670cdb5651351355cda192d0aacba9186c896900aa2dd933e"
+    },
+    {
       "path": "00_admin\\research_brief_v0_1.md",
       "bytes": 5405,
       "sha256": "adff2a0c08c2c65972c9cd1248f6ac33677bdc6465dc6e9e28a07a59eb3e55d4"
@@ -443,6 +478,16 @@
       "sha256": "b35eea62077d8fd09e0a95fb4a18738db5947b87cf8959832c1398382b786900"
     },
     {
+      "path": "00_admin\\run_ulog_full_member_v0_1.py",
+      "bytes": 4111,
+      "sha256": "b1c61e8dc2e29b9252a3741c7d4af99ba74180d4adbf0af985d2c1661fc00fc0"
+    },
+    {
+      "path": "00_admin\\run_ulog_raw_clock_probe_v0_1.py",
+      "bytes": 3661,
+      "sha256": "2950612a96757b4ee081a1a33e4d11f8acf342881e352fc267a0bb5ff2367a4c"
+    },
+    {
       "path": "00_admin\\span_evidence_freeze_v0_1.json",
       "bytes": 2184,
       "sha256": "bb3d8cfaa919f087a359da457cd6ee001d4e32817670a2d474c56c4d17750f0f"
@@ -461,6 +506,31 @@
       "path": "00_admin\\test_reference_review.py",
       "bytes": 2142,
       "sha256": "58266a78cc38e4aff29c213a706643fb88b1fac71042dfdcfb38d97a2fc446b5"
+    },
+    {
+      "path": "00_admin\\ulog_clock_completeness_check_note.md",
+      "bytes": 863,
+      "sha256": "99ecdf75f189c702990b48e8d011d23b118ad385af29be1c95db4f5fa14f71f1"
+    },
+    {
+      "path": "00_admin\\ulog_full_member_freeze_v0_1.json",
+      "bytes": 1378,
+      "sha256": "a8366d05920d74cdd134ea961e66cbe385e3cc1573db6f3ac63b41b10bd8ff73"
+    },
+    {
+      "path": "00_admin\\ulog_full_member_protocol_v0_1.md",
+      "bytes": 1777,
+      "sha256": "050badb63a8e868fd6ffeb1f0f68a80019e0ebdb23ffa6edaf1fa573686c5702"
+    },
+    {
+      "path": "00_admin\\ulog_raw_clock_freeze_v0_1.json",
+      "bytes": 1254,
+      "sha256": "0bd5cfe87e69ef6a56dccfb29d033e428ad28b59e55c485f6a397343e9146a8a"
+    },
+    {
+      "path": "00_admin\\ulog_raw_clock_protocol_v0_1.md",
+      "bytes": 2115,
+      "sha256": "13b15d3dd247323a72222fb29dacf7bb5266f5c8b7aa6d8554ca0d125c5d429d"
     },
     {
       "path": "00_admin\\unseen_evaluation_gate_v0_1.md",
@@ -541,6 +611,16 @@
       "path": "01_sources\\artifact_metadata\\S21_fixedwing_record.json",
       "bytes": 6741,
       "sha256": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S24_VehicleStatus_at_reported_revision.msg",
+      "bytes": 5889,
+      "sha256": "249e80bba04a22ded93a08f530452398c2ec31a52747f1f205038a11fd79ede6"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S25_pint_documentation_review.json",
+      "bytes": 709,
+      "sha256": "37c8cb643b6f5cf1e8fb1cdd08656eea3675d3e82a16d73be60c361a75f94765"
     },
     {
       "path": "01_sources\\artifact_metadata\\ServiceNow__picard.json",
@@ -2048,6 +2128,16 @@
       "sha256": "872009cc5777e24f1bca9a1ce48d27e62b4a5a84d3729a8ce8286de0a79d4c1e"
     },
     {
+      "path": "03_notes\\part_38_raw_record_clock_trace.md",
+      "bytes": 5538,
+      "sha256": "c120c736823e924bc8fef900facc9defa1f5f563219ad502798d4cfc4205a537"
+    },
+    {
+      "path": "03_notes\\part_39_clock_contract_validation_and_sensitivity.md",
+      "bytes": 8031,
+      "sha256": "7704ac7d87cdd202b7c820a62283c5de10fd9611c63c1664666c9d2e881eda87"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -2071,6 +2161,11 @@
       "path": "04_data\\aircraft_source_timeline_v0_1.csv",
       "bytes": 1393,
       "sha256": "5c3374c4e30966ab27441cf1a88fe23567f24365a26a4a94141c88752ee7358b"
+    },
+    {
+      "path": "04_data\\clock_study_source_v0_1\\acquisition.json",
+      "bytes": 6376,
+      "sha256": "714cc554f6682123975791dbbf36c1715fd518355d913b24129bfef27105cae9"
     },
     {
       "path": "04_data\\closest_methods_matrix.csv",
@@ -2358,6 +2453,16 @@
       "sha256": "e557d99ef80138a09f7986ef5b57ea7f4accb898c9f3879de507ac13c91f57eb"
     },
     {
+      "path": "04_data\\part_38_claim_ledger.csv",
+      "bytes": 891,
+      "sha256": "fd2363ffd141c72fd67533df2eab5fe07f008408e6312f92a357e537cdbe80a9"
+    },
+    {
+      "path": "04_data\\part_39_claim_ledger.csv",
+      "bytes": 1135,
+      "sha256": "da68c859a04138e4b0182f54d4f1e7c9a3280fe3c1661e4fd1758c2003748a5a"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -2399,8 +2504,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 21566,
-      "sha256": "430eda05aa91085229515a226236bcd42fe2eb61f7e52eaadc91ea69261070e4"
+      "bytes": 22298,
+      "sha256": "009ebb73f0773b71a5b8cf8bf9c69753727349fc62b4d44707baf8db069e43c8"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -2411,6 +2516,36 @@
       "path": "04_data\\span_evidence_v0_1\\provenance.json",
       "bytes": 729,
       "sha256": "79d4490e22d2d5bba8beb1fb297f33a4547420caf9e1e727644d49a840b1e223"
+    },
+    {
+      "path": "04_data\\ulog_full_member_v0_1\\config_before_full_member.json",
+      "bytes": 1654,
+      "sha256": "eabc8e8f45811dfc0cc588744c9f6ece5a60d542bb56119c81345a8094209067"
+    },
+    {
+      "path": "04_data\\ulog_full_member_v0_1\\parsed_timestamp_metadata.json",
+      "bytes": 597658,
+      "sha256": "2203b7c31ea81b28a916415639fda41df45f588b6bae720f4c5010c3d4ac8e78"
+    },
+    {
+      "path": "04_data\\ulog_full_member_v0_1\\result.json",
+      "bytes": 20149,
+      "sha256": "c26cd608d88611816798d4a7113097da0ebd9dc169a554091e0bbccd10e50fcf"
+    },
+    {
+      "path": "04_data\\ulog_raw_clock_probe_v0_1\\config_before_raw_access.json",
+      "bytes": 1447,
+      "sha256": "c3427a439b614d3a0f2d0aa4ed549f8d9ff64e311834cfbace27994ccd4a457a"
+    },
+    {
+      "path": "04_data\\ulog_raw_clock_probe_v0_1\\parsed_timestamp_metadata.json",
+      "bytes": 36533,
+      "sha256": "ac1fb89eecfcd5e0917f657619695ba0f9becafe3c3e2663d0cade2de9734083"
+    },
+    {
+      "path": "04_data\\ulog_raw_clock_probe_v0_1\\result.json",
+      "bytes": 3181,
+      "sha256": "eebc8f9bb4cff3e3d99128949d1701f196e68219b7d39d0f01e9c52d709badd8"
     },
     {
       "path": "04_data\\validator_probes_v0_1\\probe_cases.jsonl",
@@ -2486,6 +2621,26 @@
       "path": "05_figures\\development_pilot_v0_1\\provenance.json",
       "bytes": 901,
       "sha256": "3c0546aecf90b78f071c8998b739d077c8ef87198a2a8590d63970eff9f389d1"
+    },
+    {
+      "path": "05_figures\\elapsed_clock_study_v0_1\\plot_data.json",
+      "bytes": 1539,
+      "sha256": "fc4eec82ac87aa39f95840283826d13de9ebaa59ae1d38a1394bcd2bc8e865d8"
+    },
+    {
+      "path": "05_figures\\elapsed_clock_study_v0_1\\provenance.json",
+      "bytes": 179,
+      "sha256": "7d13957c1d45db12c1b47de723aff56512bdaa12ae03788f13ad9c1fe50ba383"
+    },
+    {
+      "path": "05_figures\\elapsed_clock_study_v0_1\\time_interpretation_effects.png",
+      "bytes": 101035,
+      "sha256": "6a4de89cea1cb6d23085f0c0fba5b43997be62d79d8840cadd9f5dc87e44f71f"
+    },
+    {
+      "path": "05_figures\\elapsed_clock_study_v0_1\\time_interpretation_effects.svg",
+      "bytes": 93581,
+      "sha256": "e1312dbead3c179c34daa9a67d4bb8365c162213a77b6e06483f5a2080bb99da"
     },
     {
       "path": "05_figures\\frozen_stress_v0_1\\frozen_stress_outcomes.png",
@@ -2813,6 +2968,26 @@
       "sha256": "6041b1dc0e0005f5586cea175e3f585ba524cedac92da18b8d7f1e52970e33ac"
     },
     {
+      "path": "05_figures\\ulog_clock_trace_v0_1\\plot_data.json",
+      "bytes": 4613,
+      "sha256": "205b603315dcb6f6597708a930262121c8bf0a2ce4e53c5dd5c623bc7bc58e06"
+    },
+    {
+      "path": "05_figures\\ulog_clock_trace_v0_1\\provenance.json",
+      "bytes": 659,
+      "sha256": "3086d6e423d17560c55b0e857debc3a6b217f7a8438df81a5ebc5a914a58b14d"
+    },
+    {
+      "path": "05_figures\\ulog_clock_trace_v0_1\\raw_clock_trace.png",
+      "bytes": 95573,
+      "sha256": "3beecca08fa6f9480d7eb15e125e0520f9cb698a79defe5af9101ffad0d7dd58"
+    },
+    {
+      "path": "05_figures\\ulog_clock_trace_v0_1\\raw_clock_trace.svg",
+      "bytes": 79960,
+      "sha256": "b69b7699157a3c2eceb38aee1df3c043e9a6faa90dd314fdd3de7e129ed24631"
+    },
+    {
       "path": "05_figures\\validator_probes_v0_1\\plot_data.json",
       "bytes": 423,
       "sha256": "cf8de5e1210dfefe246ac5a8e9772c18b86d7885cf1266a524f1417c5e82bd27"
@@ -2901,6 +3076,11 @@
       "path": "06_experiments\\diagnose_rul_intervals_v0_1.py",
       "bytes": 6085,
       "sha256": "6ac24a737d884c14ea6e246c3a4baae2213169571ab580936df5c938fee9bb0f"
+    },
+    {
+      "path": "06_experiments\\elapsed_clock_contract_v0_1.py",
+      "bytes": 3599,
+      "sha256": "0f024bf06b2e058fc980b7df4a9b91af8ec21814cb401afc606e116bd139f9bb"
     },
     {
       "path": "06_experiments\\evaluate_metadata_v2.py",
@@ -2998,6 +3178,11 @@
       "sha256": "cc030f615d4d53832bc8c6758f30f24ac6f3b6e8d43951f44622229ef37659d6"
     },
     {
+      "path": "06_experiments\\plot_elapsed_clock_study_v0_1.py",
+      "bytes": 2178,
+      "sha256": "9314c1d5c27f1c1e0743b0b9b4660680c8190eb0542b1519d944228fd138f63c"
+    },
+    {
       "path": "06_experiments\\plot_idfds_content_audit_v0_1.py",
       "bytes": 2732,
       "sha256": "c7e75578ba554562942db608094c58c9e7d8dd5e639e481a307b8f83f1603a16"
@@ -3006,6 +3191,11 @@
       "path": "06_experiments\\plot_idfds_filename_provenance_v0_1.py",
       "bytes": 2275,
       "sha256": "53f03309f3d7c436144f2c743b8da513c66c1394437c3ee940914057cb706b74"
+    },
+    {
+      "path": "06_experiments\\plot_ulog_clock_trace_v0_1.py",
+      "bytes": 3338,
+      "sha256": "3e22a7838f0e74e980a8dea72bbbda6ad64ec4e11dd2b9810f42e21e68f4d4eb"
     },
     {
       "path": "06_experiments\\plot_validation_audit.py",
@@ -3241,6 +3431,31 @@
       "path": "06_experiments\\results\\context_v3_development_replay\\summary.json",
       "bytes": 5581,
       "sha256": "42789c94645d7aea6ecbb233bc6e01a76ef2b8675149f01680848bca6d7dafc7"
+    },
+    {
+      "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\canonical_clock.csv",
+      "bytes": 25100,
+      "sha256": "ab3035dbd97ba704e3197ab33c818a46edea0220bc0edf5c66dc98f530902caf"
+    },
+    {
+      "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\config.json",
+      "bytes": 2564,
+      "sha256": "db71ac9ac3d5a9c97ef76c8d8a0e01d30971c0d5f8955c2d3caab39bdbe758af"
+    },
+    {
+      "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\negative_controls.csv",
+      "bytes": 863,
+      "sha256": "f50dea3e6329f3a0779595f951812307ab8f62db0be0d137387f0e7646732c04"
+    },
+    {
+      "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\scenario_metrics.csv",
+      "bytes": 652,
+      "sha256": "287046757b98ce1467f94e25b0c9dd978df54b8da2d3fda6ca4091694c4138af"
+    },
+    {
+      "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\summary.json",
+      "bytes": 2176,
+      "sha256": "5f441d743ae9ecf7f4accf15ef1821f6d519bc802c65f51b1db631cb732213a8"
     },
     {
       "path": "06_experiments\\results\\frozen_stress_v0_1\\candidate_decisions.jsonl",
@@ -4353,6 +4568,11 @@
       "sha256": "0b4c1294039833e27e081ff8306bbe5b3e50628b1f18d5d0540263c59f3c995d"
     },
     {
+      "path": "06_experiments\\run_elapsed_clock_study_v0_1.py",
+      "bytes": 7302,
+      "sha256": "e5bfc8812c012f98b0fe9ffbbc791993674f0e72cfcf5d031b0e4d008b240850"
+    },
+    {
       "path": "06_experiments\\run_frozen_stress.py",
       "bytes": 9650,
       "sha256": "28d4e5c507f41e03d584df4a1e64d0ccc49aefb09ff9cf82996881c961ae4a6e"
@@ -4411,6 +4631,11 @@
       "path": "06_experiments\\test_context_v3.py",
       "bytes": 4890,
       "sha256": "380444a7cf2dd3436b9a030cfc336c3c7d62d014a54756f8d75efdce56ce9b96"
+    },
+    {
+      "path": "06_experiments\\test_elapsed_clock_contract_v0_1.py",
+      "bytes": 3308,
+      "sha256": "08a80171958c359ef5bbddb705768b2b9d4a7d368d3586c2376984ee97f9f007"
     },
     {
       "path": "06_experiments\\test_idfds_fullpath_provenance_v0_2.py",
@@ -4476,6 +4701,16 @@
       "path": "06_experiments\\test_span_evidence_v0_1.py",
       "bytes": 2476,
       "sha256": "7109de3053523b153c8c8e4f402be2b024f766376df35b8b2d34a6f53ebb00ee"
+    },
+    {
+      "path": "06_experiments\\test_ulog_timestamp_probe_v0_1.py",
+      "bytes": 1547,
+      "sha256": "70c5d4e1b8b9af5759dcc7b97e342101b8fdb816cb27a775bd9ef9c603b1914a"
+    },
+    {
+      "path": "06_experiments\\ulog_timestamp_probe_v0_1.py",
+      "bytes": 4146,
+      "sha256": "48472dc48123ce43c8405e0184d9eb2a1151eff570698fff76fd604ac7e0874f"
     },
     {
       "path": "06_experiments\\write_pilot_report.py",
@@ -4953,6 +5188,51 @@
       "sha256": "7c42514963fea09ad56e3f26b03b8d5ce3b0f520e90f297f495169cdb9aec07d"
     },
     {
+      "path": "07_logs\\part_38_39_five_step_completion.json",
+      "bytes": 1334,
+      "sha256": "d746e78d64c1883f85a8117008a342e2e9dda5de87cff0979198dad7ae5c2c7e"
+    },
+    {
+      "path": "07_logs\\part_38_39_runtime.json",
+      "bytes": 430,
+      "sha256": "9370d59bdba10b12ccb83617c75125031d2f090ce9b1e516affce393bad5fccb"
+    },
+    {
+      "path": "07_logs\\part_38_39_work_log.md",
+      "bytes": 4530,
+      "sha256": "361f76a5c8d74b6665504fc828161aac773884e39210e79d0cb782356a49639c"
+    },
+    {
+      "path": "07_logs\\part_38_data_paper_retrieval.json",
+      "bytes": 552,
+      "sha256": "33bd8447bbff8e0380f785dee829405bdfd8076a283b396e2161d20a793fe5d2"
+    },
+    {
+      "path": "07_logs\\part_38_firmware_source_attempts.json",
+      "bytes": 1204,
+      "sha256": "91f3e65d96a689099bc51b5bc35f1eac39112308a384233025e51d0ae910228e"
+    },
+    {
+      "path": "07_logs\\part_38_raw_clock_checks.json",
+      "bytes": 967,
+      "sha256": "a8ba196b385ccdb8d18b24b91ab5c8b4c154370ce943645cc369348a928295a9"
+    },
+    {
+      "path": "07_logs\\part_38_reading_scope.json",
+      "bytes": 902,
+      "sha256": "4890a439575a5c4482352d0a8dc234ef3e509b89540953c2c9319095f8393a89"
+    },
+    {
+      "path": "07_logs\\part_39_clock_study_checks.json",
+      "bytes": 684,
+      "sha256": "650ddc4453ce12bb4745df984e28839edf256e59dd1e3c6ad273e828247ee19b"
+    },
+    {
+      "path": "07_logs\\part_39_prior_art_scope.json",
+      "bytes": 1251,
+      "sha256": "5657ae2d51a14f97501056908403fbb50c5a4d50dfaefe73a8c524dc09be8344"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -4979,8 +5259,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9944,
-      "sha256": "15d6318129895ce014b1caa0b64a3d22d5bd4ebdf33b5849c48e8e73fa93faa1"
+      "bytes": 10739,
+      "sha256": "3d1f51a0c0bceb3912d9becde311e54b8fe54b36d80114f29529c14d9d443924"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-02",
+  "member": "Holybro Pixhawk/rawdata/log_86_2025-8-22-12-18-38.ulg",
+  "acquired": true,
+  "parsed": true,
+  "whole_member_crc_verified": false,
+  "whole_archive_checksum_verified": false,
+  "declared_member_bytes": 145631608,
+  "declared_crc32": "f1823b9b",
+  "prefix_bytes": 8388608,
+  "local_prefix": ".local_runtime\\idfds_provenance_cache\\part38_log86_prefix.bin",
+  "prefix_sha256": "d58299988beebf91d5fbe3a80877fca66b4ccd2d9e3d65ca49f6f65fa67271b2",
+  "format_version": 1,
+  "complete_frames": 141405,
+  "vehicle_status_timestamps": 325,
+  "anchors": [
+    1608920088,
+    1609426149
+  ],
+  "anchor_matches": {
+    "1608920088": [],
+    "1609426149": []
+  },
+  "anchors_adjacent": false,
+  "interpretation": "Raw prefix/layout/value evidence only; original ULog unit from archived PX4 specification. Export conversion code and all-channel correspondence remain unverified.",
+  "ranges": [
+    {
+      "start": 2121943631,
+      "end": 2121943652,
+      "bytes": 22,
+      "cache_hit": true,
+      "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2121943611,
+      "end": 2121943630,
+      "bytes": 20,
+      "cache_hit": true,
+      "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2118932122,
+      "end": 2121943630,
+      "bytes": 3011509,
+      "cache_hit": true,
+      "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418610,
+      "end": 1769418639,
+      "bytes": 30,
+      "cache_hit": false,
+      "sha256": "f02f8fe39e1b1da7c655f9ca68fabcf6ecab734b301707154b52a5b3ff0910d6",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418640,
+      "end": 1769418692,
+      "bytes": 53,
+      "cache_hit": false,
+      "sha256": "4b379789a136881b90b652e91d7b8f0c0a2db510f4613f993935e6a8a7bbfe96",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418725,
+      "end": 1771515876,
+      "bytes": 2097152,
+      "cache_hit": false,
+      "sha256": "15d934a2c442d1873fb1ee904556792917beeeea46c6018d25abed442c417d23",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1771515877,
+      "end": 1772526809,
+      "bytes": 1010933,
+      "cache_hit": false,
+      "sha256": "5ed12d6f2e5c2fe0f637fda5bfeb35905dfc344165e976eab86ec525477e3777",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1772526810,
+      "end": 1773553479,
+      "bytes": 1026670,
+      "cache_hit": false,
+      "sha256": "6ba3e8d2ca5287de7667814a8103f4de847c68b7e1e5b6e6a48e075f17fbeb3a",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1773553480,
+      "end": 1774572016,
+      "bytes": 1018537,
+      "cache_hit": false,
+      "sha256": "f095bf825aef4fc6b617f65e360f52e2e3478b797a635631ac4b72029a64b3f1",
+      "errors": [],
+      "success": true
+    }
+  ]
+}

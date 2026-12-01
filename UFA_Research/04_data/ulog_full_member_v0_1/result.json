@@ -1,0 +1,720 @@
+{
+  "date": "2026-12-02",
+  "member": "Holybro Pixhawk/rawdata/log_86_2025-8-22-12-18-38.ulg",
+  "acquired": true,
+  "parsed": true,
+  "whole_archive_checksum_verified": false,
+  "member_bytes": 145631608,
+  "sha256": "7b62999913ac23fd4db4116a9d8ade165e43645ad1df10dafdf79b6db55ed74f",
+  "local_source": ".local_runtime\\idfds_provenance_cache\\part38_log86_full.ulg",
+  "whole_member_crc_verified_by_zipfile": true,
+  "expected_crc32": "f1823b9b",
+  "complete_frames": 2506396,
+  "vehicle_status_timestamps": 5519,
+  "anchors": [
+    1608920088,
+    1609426149
+  ],
+  "anchor_matches": {
+    "1608920088": [
+      {
+        "frame_offset": 80471928,
+        "timestamp_integer": 1608920088,
+        "msg_id": 50
+      }
+    ],
+    "1609426149": [
+      {
+        "frame_offset": 80498950,
+        "timestamp_integer": 1609426149,
+        "msg_id": 50
+      }
+    ]
+  },
+  "anchors_adjacent": true,
+  "partial_final_frame": false,
+  "first_vehicle_timestamp": 70320125,
+  "last_vehicle_timestamp": 2861827130,
+  "limits": "One source member, timestamp-only evidence. Not full-channel lineage, export-code attribution, UTC dating or physical-flight independence.",
+  "ranges": [
+    {
+      "start": 2121943631,
+      "end": 2121943652,
+      "bytes": 22,
+      "cache_hit": true,
+      "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2121943611,
+      "end": 2121943630,
+      "bytes": 20,
+      "cache_hit": true,
+      "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2118932122,
+      "end": 2121943630,
+      "bytes": 3011509,
+      "cache_hit": true,
+      "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418610,
+      "end": 1769418639,
+      "bytes": 30,
+      "cache_hit": true,
+      "sha256": "f02f8fe39e1b1da7c655f9ca68fabcf6ecab734b301707154b52a5b3ff0910d6",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418640,
+      "end": 1769418692,
+      "bytes": 53,
+      "cache_hit": true,
+      "sha256": "4b379789a136881b90b652e91d7b8f0c0a2db510f4613f993935e6a8a7bbfe96",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1769418725,
+      "end": 1771515876,
+      "bytes": 2097152,
+      "cache_hit": true,
+      "sha256": "15d934a2c442d1873fb1ee904556792917beeeea46c6018d25abed442c417d23",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1771515877,
+      "end": 1772526809,
+      "bytes": 1010933,
+      "cache_hit": true,
+      "sha256": "5ed12d6f2e5c2fe0f637fda5bfeb35905dfc344165e976eab86ec525477e3777",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1772526810,
+      "end": 1773553479,
+      "bytes": 1026670,
+      "cache_hit": true,
+      "sha256": "6ba3e8d2ca5287de7667814a8103f4de847c68b7e1e5b6e6a48e075f17fbeb3a",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1773553480,
+      "end": 1774572016,
+      "bytes": 1018537,
+      "cache_hit": true,
+      "sha256": "f095bf825aef4fc6b617f65e360f52e2e3478b797a635631ac4b72029a64b3f1",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1774572017,
+      "end": 1775588675,
+      "bytes": 1016659,
+      "cache_hit": false,
+      "sha256": "8df73d5887d70da3fc304fe2685075f69137afc019008e0a4dc52fe436e92d10",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1775588676,
+      "end": 1776607470,
+      "bytes": 1018795,
+      "cache_hit": false,
+      "sha256": "ea3643683efbccadaf7287cda735f7495107c3b6f228f3d2f253f3475464350f",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1776607471,
+      "end": 1777626357,
+      "bytes": 1018887,
+      "cache_hit": false,
+      "sha256": "cf1aaf2796e869334ad637e0ac6c2c7118b3b75b65cd1813e9068e1d9faf3366",
+      "errors": [
+        "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR"
+      ],
+      "success": true
+    },
+    {
+      "start": 1777626358,
+      "end": 1778644053,
+      "bytes": 1017696,
+      "cache_hit": false,
+      "sha256": "a2e8b4dd520dbf00b87b5309045eadcb6e5cf6d2d3c506354b0f0ef846d0c3be",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1778644054,
+      "end": 1779659512,
+      "bytes": 1015459,
+      "cache_hit": false,
+      "sha256": "976d5d3b3e30c82fb9369d0179357778d0bd76776ac389e2722832783084e9b5",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1779659513,
+      "end": 1780675519,
+      "bytes": 1016007,
+      "cache_hit": false,
+      "sha256": "0cd00de8d3479fbe9f28026122453d6e451739edcadd44d36d562d257b9394a1",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1780675520,
+      "end": 1781690174,
+      "bytes": 1014655,
+      "cache_hit": false,
+      "sha256": "48a4a01bcaacd136f2deaf335baad606bf55c9d80ee43585851088b19efb7804",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1781690175,
+      "end": 1782708916,
+      "bytes": 1018742,
+      "cache_hit": false,
+      "sha256": "35b24e49a880cd707adb95f61f23e249632c54febb408054172f8375a2fd38eb",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1782708917,
+      "end": 1783726227,
+      "bytes": 1017311,
+      "cache_hit": false,
+      "sha256": "7a6a1a85e00b7fd55fb74c175f43a674150d4b6dcb7511092ca5c94fa1798dc4",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1783726228,
+      "end": 1784742750,
+      "bytes": 1016523,
+      "cache_hit": false,
+      "sha256": "ba03b474cd5a1e9179a92185e552540243543f2a02917166682a9e6550da86fe",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1784742751,
+      "end": 1785759787,
+      "bytes": 1017037,
+      "cache_hit": false,
+      "sha256": "216a306138f54f587410e082c29c4c841cbb1a6e62b1eb062f8461e517bb6fba",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1785759788,
+      "end": 1786775754,
+      "bytes": 1015967,
+      "cache_hit": false,
+      "sha256": "d01bd5ba7a59e8cfb21aaf170a5e8e3153145a31c40431237550ccd1b5f4b736",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1786775755,
+      "end": 1787790380,
+      "bytes": 1014626,
+      "cache_hit": false,
+      "sha256": "cf8ab05ed4e08ccd5626e65c2a13fe9d3376dfd4b6548ca333732765dddcb4d4",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1787790381,
+      "end": 1788807635,
+      "bytes": 1017255,
+      "cache_hit": false,
+      "sha256": "b14bec9b4ef0451d03fd2482e752b0c527d8e2a8ebfa4a8e0be0e2fbb3588fee",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1788807636,
+      "end": 1789825295,
+      "bytes": 1017660,
+      "cache_hit": false,
+      "sha256": "054bf1effd74042b3487fbc161596beb3695cc9301f99c3827d254f76f6dd005",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1789825296,
+      "end": 1790842283,
+      "bytes": 1016988,
+      "cache_hit": false,
+      "sha256": "1fb0cb42400f924d3375d8e3c03db426fbd5cdadd743e6120c866a17860f7b4c",
+      "errors": [
+        "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR"
+      ],
+      "success": true
+    },
+    {
+      "start": 1790842284,
+      "end": 1791860996,
+      "bytes": 1018713,
+      "cache_hit": false,
+      "sha256": "04bda03ad116d92a0d115839d3980cab9617ad650a04ef4c8914cdc9759b5ba3",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1791860997,
+      "end": 1792877315,
+      "bytes": 1016319,
+      "cache_hit": false,
+      "sha256": "a5a8503d04e67182294220f47b5a08a38b39f68a560d35e1799ed9537e7cfe14",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1792877316,
+      "end": 1793892825,
+      "bytes": 1015510,
+      "cache_hit": false,
+      "sha256": "65d6a4a633c4a2f3dbc1446c38434ec038543754971334acd262791875a7cb92",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1793892826,
+      "end": 1794910871,
+      "bytes": 1018046,
+      "cache_hit": false,
+      "sha256": "667c0048e732aa81ee328c50fccb998062e7c2bc18a5409eaac07c6425c6d03b",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1794910872,
+      "end": 1795929726,
+      "bytes": 1018855,
+      "cache_hit": false,
+      "sha256": "d014adcd7a3b4ca1b573dd8adf6f773e2af7dabb14f181f3ec5c36ded0ec248b",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1795929727,
+      "end": 1796947261,
+      "bytes": 1017535,
+      "cache_hit": false,
+      "sha256": "39ac9a1b8bfb0d32801431caa0f910fc0d720b6d9aa7f41e4005d7df72c6c83b",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1796947262,
+      "end": 1797964861,
+      "bytes": 1017600,
+      "cache_hit": false,
+      "sha256": "bdb6709e7680984f3fb4fa80ba0550a2f59bf358b22b45594f5afa2fb94c9fb2",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1797964862,
+      "end": 1798981784,
+      "bytes": 1016923,
+      "cache_hit": false,
+      "sha256": "f01800d393c8de723800c52eff57839c76c76c520a414a5580f907a42c830705",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1798981785,
+      "end": 1799996599,
+      "bytes": 1014815,
+      "cache_hit": false,
+      "sha256": "e6163407ec327ee5bcc7944fe08cdcf5cdb94bd03120a944459f163c2b699100",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1799996600,
+      "end": 1801013664,
+      "bytes": 1017065,
+      "cache_hit": false,
+      "sha256": "d889b554371e48af4c0c7dc548d55b4c4e2075ac9bbdcae81ecba701c4e4ef9d",
+      "errors": [
+        "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR"
+      ],
+      "success": true
+    },
+    {
+      "start": 1801013665,
+      "end": 1802032562,
+      "bytes": 1018898,
+      "cache_hit": false,
+      "sha256": "73c18fb0373db8c24a934ace9886dc3c2f8aac73a2865e3297b40c5d3b2c9c20",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1802032563,
+      "end": 1803050091,
+      "bytes": 1017529,
+      "cache_hit": false,
+      "sha256": "8fb49251b6629199c8f3e0f8bb8dd741eb404e48864d56eb42a3e6b2a6873fd6",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1803050092,
+      "end": 1804067461,
+      "bytes": 1017370,
+      "cache_hit": false,
+      "sha256": "907f8777368d673ba2bbf7e78018e4edf56f8837d4b2b265a50c045924390cd9",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1804067462,
+      "end": 1805082965,
+      "bytes": 1015504,
+      "cache_hit": false,
+      "sha256": "55f4f28a939aa90d2796b1834b04935f4666094d9df076ccb6dc24ac17cfbcf7",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1805082966,
+      "end": 1806097516,
+      "bytes": 1014551,
+      "cache_hit": false,
+      "sha256": "69a6ebbb1939016546370d707dade1f29785abc4db3f80aa87661ef2a3d00cde",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1806097517,
+      "end": 1807115242,
+      "bytes": 1017726,
+      "cache_hit": false,
+      "sha256": "8bd0fd29c4ec8e9a9086e6d759008420c6a011d47fe08c4e3aacbd95b9a1903c",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1807115243,
+      "end": 1808134741,
+      "bytes": 1019499,
+      "cache_hit": false,
+      "sha256": "c35f95a06af1efe8a48304b91fae782972dcb0bcd044cc74adee3ea4e76fe699",
+      "errors": [
+        "TimeoutError: The read operation timed out",
+        "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR"
+      ],
+      "success": true
+    },
+    {
+      "start": 1808134742,
+      "end": 1809149277,
+      "bytes": 1014536,
+      "cache_hit": false,
+      "sha256": "d842955d34dbf0f70c99b093d849e47ffe8e5f2e4e0afba1422d54ba317f98be",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1809149278,
+      "end": 1810163221,
+      "bytes": 1013944,
+      "cache_hit": false,
+      "sha256": "bac4fcd2d39eb6cbe8da38365b2e706dffae680b4329150039a06ca1b84901c4",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1810163222,
+      "end": 1811183394,
+      "bytes": 1020173,
+      "cache_hit": false,
+      "sha256": "8e83f1274757b6df8a786e33b71a459b5b4f8896f084ada9c7c023d23b7219d9",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1811183395,
+      "end": 1812200523,
+      "bytes": 1017129,
+      "cache_hit": false,
+      "sha256": "82d058d55d7d58677f75b9f26bc00b93e81a43958715e8e7640b51cfed2b6071",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1812200524,
+      "end": 1813216745,
+      "bytes": 1016222,
+      "cache_hit": false,
+      "sha256": "3cd6a6fce0885449c12eff832a19e3a0d45c35cafef8706c56d313350c286511",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1813216746,
+      "end": 1814234494,
+      "bytes": 1017749,
+      "cache_hit": false,
+      "sha256": "734166fd2204f01c6e58031cb9ff9dc982e8659883b7a4226a29aa708a1aaf1d",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1814234495,
+      "end": 1815254343,
+      "bytes": 1019849,
+      "cache_hit": false,
+      "sha256": "4d7f4b8cd70d1153e1195daa42f586818ac5421100f002a53071ac9e76db3312",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1815254344,
+      "end": 1816271005,
+      "bytes": 1016662,
+      "cache_hit": false,
+      "sha256": "686e2b0a16c0a811657491357d6de03201c9f4e66f38f55108926035c7cf26f6",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1816271006,
+      "end": 1817286962,
+      "bytes": 1015957,
+      "cache_hit": false,
+      "sha256": "0a381a8b21e2c0b22b50eb465cbad13ee4bb7d63be3215baef98ab18b8b78aa2",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1817286963,
+      "end": 1818305098,
+      "bytes": 1018136,
+      "cache_hit": false,
+      "sha256": "3d9b9c3cab11c8d8e5bc37504ebfa341d1cc775b71eb9bfe5d8c494641750809",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1818305099,
+      "end": 1819319672,
+      "bytes": 1014574,
+      "cache_hit": false,
+      "sha256": "a1e12197b6e14cd49ceb363ac1e264c54340b9bcd4aefb53f240ebbd52ff99d9",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1819319673,
+      "end": 1820334557,
+      "bytes": 1014885,
+      "cache_hit": false,
+      "sha256": "e8e49fa5e4943d8e116a649ef042f226675bd4d39b1a9174a7716447e7bb0514",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1820334558,
+      "end": 1821350209,
+      "bytes": 1015652,
+      "cache_hit": false,
+      "sha256": "2b114bcd88697fa6d171b2f9c235b6da8d83460465a6b287b92df7febc2b5d61",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1821350210,
+      "end": 1822367027,
+      "bytes": 1016818,
+      "cache_hit": false,
+      "sha256": "4f5b4c49bd0d0772ea86fbcf3865f504018289bf314a1df27b2a55d5addabf98",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1822367028,
+      "end": 1823383427,
+      "bytes": 1016400,
+      "cache_hit": false,
+      "sha256": "ddb7a60d3226cf6925033cef72feddc697204acadad249d0fc4e6fe35da36f15",
+      "errors": [
+        "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR"
+      ],
+      "success": true
+    },
+    {
+      "start": 1823383428,
+      "end": 1824396969,
+      "bytes": 1013542,
+      "cache_hit": false,
+      "sha256": "72f03e0dc89d914da45b45326d413e53e8ce98767c7fc40f25f4571c39aaa619",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1824396970,
+      "end": 1825414208,
+      "bytes": 1017239,
+      "cache_hit": false,
+      "sha256": "e54d1bd64bb214ed5a32da537ae9e7435dd22d0f7ad91d05c30e15cab7c0e38a",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1825414209,
+      "end": 1826428786,
+      "bytes": 1014578,
+      "cache_hit": false,
+      "sha256": "7e66ccd08c02600cfcd4b856c4dc7f4c8169f34b1f2ffbf9efb7a771d5ac5a45",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1826428787,
+      "end": 1827443154,
+      "bytes": 1014368,
+      "cache_hit": false,
+      "sha256": "21d20cb12b0b002f4cac091c5cd3bdee7a14a9b7598133dc33183cd3208e7035",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1827443155,
+      "end": 1828459732,
+      "bytes": 1016578,
+      "cache_hit": false,
+      "sha256": "5c0eb5f41bbb17fe9efc9f0c02dabc13a0ff7a47bd17aa57ddc11d2f35fe1d50",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1828459733,
+      "end": 1829476280,
+      "bytes": 1016548,
+      "cache_hit": false,
+      "sha256": "009ff6909830c2ec8e7426395dc292ac3d526de349474892677f6aa979a106d5",
+      "errors": [
+        "TimeoutError: The read operation timed out"
+      ],
+      "success": true
+    },
+    {
+      "start": 1829476281,
+      "end": 1830492474,
+      "bytes": 1016194,
+      "cache_hit": false,
+      "sha256": "a0a8e031715d89f0a78d5cd3416a272f57a4572290b8f83beeef440cf54af75f",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1830492475,
+      "end": 1831507144,
+      "bytes": 1014670,
+      "cache_hit": false,
+      "sha256": "c0a727f563a0d5c90bad59e5c3f02cc98ae7e207e3326bf05a4f4a840451d969",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1831507145,
+      "end": 1832523865,
+      "bytes": 1016721,
+      "cache_hit": false,
+      "sha256": "31bd0c396df9ed1f1acb1bc0768e739dbb5f62ebff0e7bed3cc5f25f42d031fc",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1832523866,
+      "end": 1833539230,
+      "bytes": 1015365,
+      "cache_hit": false,
+      "sha256": "bf900bdb5cc30eea436180db0992f587b73321511f421d60b5a6ff2673d79647",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1833539231,
+      "end": 1834553686,
+      "bytes": 1014456,
+      "cache_hit": false,
+      "sha256": "bf0ce26dc02259a054ab6aa8bbe5e43f004a14b291abe1493ee450bd55c5dad8",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1834553687,
+      "end": 1835570003,
+      "bytes": 1016317,
+      "cache_hit": false,
+      "sha256": "fee04e227534e7762769cd9ce74122a463a41f5528bfeb4274ecc0a27aa8bf43",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1835570004,
+      "end": 1836587787,
+      "bytes": 1017784,
+      "cache_hit": false,
+      "sha256": "5a3253437d726547ffb2c48bc4dac49c6db633a78291b91631d80bcb974630da",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1836587788,
+      "end": 1837604444,
+      "bytes": 1016657,
+      "cache_hit": false,
+      "sha256": "d862e2cb053d361982a39079ee3d53a28683384104c3c3368ed0526f0fc410e4",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1837604445,
+      "end": 1838617854,
+      "bytes": 1013410,
+      "cache_hit": false,
+      "sha256": "a638433739713c6bef077fac2bc1c779f7bfd37a005521ba050bfee8b82ab90c",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1838617855,
+      "end": 1839639238,
+      "bytes": 1021384,
+      "cache_hit": false,
+      "sha256": "a0a256655c825eafa6f114671dc5465f1eb7acf85410e55f48992e59483231e3",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 1839639239,
+      "end": 1840041072,
+      "bytes": 401834,
+      "cache_hit": false,
+      "sha256": "b415d908a2a862a459d49ebaf6c1ebbd3fb8118280e9d89c0c2f42165ab67de9",
+      "errors": [],
+      "success": true
+    }
+  ]
+}

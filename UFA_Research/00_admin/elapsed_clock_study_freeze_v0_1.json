@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "stage": "After raw lineage verification, member acquisition and nine passing unit tests; before study execution",
+  "sha256": {
+    "00_admin/clock_contract_study_protocol_v0_1.md": "01131aeac1b65e3a648a7244f861cc46b47213e768181f4045980ab02dc4c848",
+    "06_experiments/elapsed_clock_contract_v0_1.py": "0f024bf06b2e058fc980b7df4a9b91af8ec21814cb401afc606e116bd139f9bb",
+    "06_experiments/test_elapsed_clock_contract_v0_1.py": "08a80171958c359ef5bbddb705768b2b9d4a7d368d3586c2376984ee97f9f007",
+    "06_experiments/run_elapsed_clock_study_v0_1.py": "e5bfc8812c012f98b0fe9ffbbc791993674f0e72cfcf5d031b0e4d008b240850",
+    "06_experiments/analyse_idfds_content_audit_v0_1.py": "33ea4d90661025e13ebef76a0d8909a2ea5b8365c097cd7b20f7f1deffbeeab5",
+    "07_logs/part_38_raw_clock_checks.json": "a8ba196b385ccdb8d18b24b91ab5c8b4c154370ce943645cc369348a928295a9",
+    "04_data/ulog_full_member_v0_1/result.json": "c26cd608d88611816798d4a7113097da0ebd9dc169a554091e0bbccd10e50fcf",
+    "04_data/ulog_full_member_v0_1/parsed_timestamp_metadata.json": "2203b7c31ea81b28a916415639fda41df45f588b6bae720f4c5010c3d4ac8e78",
+    "04_data/idfds_content_audit_v0_1/source_members/lap_032_vehicle_status.csv": "a8d5417335208b6728fcf4113bf923e581e13f1dfb349fe298db41f72af9b910",
+    "04_data/clock_study_source_v0_1/acquisition.json": "714cc554f6682123975791dbbf36c1715fd518355d913b24129bfef27105cae9",
+    "01_sources/artifact_metadata/S24_VehicleStatus_at_reported_revision.msg": "249e80bba04a22ded93a08f530452398c2ec31a52747f1f205038a11fd79ede6"
+  }
+}

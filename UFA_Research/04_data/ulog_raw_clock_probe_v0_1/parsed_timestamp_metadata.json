@@ -1,0 +1,1679 @@
+{
+  "format_version": 1,
+  "header_timestamp_integer": 69317451,
+  "format_definitions": {
+    "vehicle_status": "uint64_t timestamp;uint64_t armed_time;uint64_t takeoff_time;uint64_t nav_state_timestamp;uint32_t valid_nav_states_mask;uint32_t can_set_nav_states_mask;uint16_t failure_detector_status;uint8_t arming_state;uint8_t latest_arming_reason;uint8_t latest_disarming_reason;uint8_t nav_state_user_intention;uint8_t nav_state;uint8_t executor_in_charge;uint8_t hil_state;uint8_t vehicle_type;bool failsafe;bool failsafe_and_user_took_over;uint8_t failsafe_defer_state;bool gcs_connection_lost;uint8_t gcs_connection_lost_counter;bool high_latency_data_link_lost;bool is_vtol;bool is_vtol_tailsitter;bool in_transition_mode;bool in_transition_to_fw;uint8_t system_type;uint8_t system_id;uint8_t component_id;bool safety_button_available;bool safety_off;bool power_input_valid;bool usb_connected;bool open_drone_id_system_present;bool open_drone_id_system_healthy;bool parachute_system_present;bool parachute_system_healthy;bool rc_calibration_in_progress;bool calibration_enabled;bool pre_flight_checks_pass;uint8_t[6] _padding0;"
+  },
+  "subscriptions": [
+    {
+      "frame_offset": 116753,
+      "msg_id": 50,
+      "multi_id": 0,
+      "topic": "vehicle_status"
+    }
+  ],
+  "version_metadata": {
+    "ver_sw": {
+      "type": "char[40]",
+      "value": "9a2a8d4d3cf3bc74956337d8da8d506073684be0"
+    },
+    "ver_sw_release": {
+      "type": "uint32_t",
+      "value": "c0001001"
+    },
+    "ver_hw": {
+      "type": "char[11]",
+      "value": "PX4_FMU_V6X"
+    },
+    "ver_sw_branch": {
+      "type": "char[4]",
+      "value": "main"
+    }
+  },
+  "vehicle_status_timestamps": [
+    {
+      "frame_offset": 126515,
+      "timestamp_integer": 70320125,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 138989,
+      "timestamp_integer": 70828558,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 162060,
+      "timestamp_integer": 71334123,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 185169,
+      "timestamp_integer": 71840119,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 208381,
+      "timestamp_integer": 72346330,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 231018,
+      "timestamp_integer": 72852119,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 254178,
+      "timestamp_integer": 73358475,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 277279,
+      "timestamp_integer": 73864117,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 300581,
+      "timestamp_integer": 74370124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 322981,
+      "timestamp_integer": 74876171,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 345971,
+      "timestamp_integer": 75382124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 368528,
+      "timestamp_integer": 75888462,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 393051,
+      "timestamp_integer": 76394122,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 414368,
+      "timestamp_integer": 76900120,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 438466,
+      "timestamp_integer": 77406146,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 460576,
+      "timestamp_integer": 77912168,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 484158,
+      "timestamp_integer": 78418484,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 505780,
+      "timestamp_integer": 78924118,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 529482,
+      "timestamp_integer": 79430124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 551000,
+      "timestamp_integer": 79936125,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 574842,
+      "timestamp_integer": 80442122,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 597636,
+      "timestamp_integer": 80948490,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 621479,
+      "timestamp_integer": 81454125,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 643320,
+      "timestamp_integer": 81960120,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 667240,
+      "timestamp_integer": 82466445,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 688975,
+      "timestamp_integer": 82972120,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 712738,
+      "timestamp_integer": 83478475,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 734297,
+      "timestamp_integer": 83984118,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 758459,
+      "timestamp_integer": 84490363,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 781450,
+      "timestamp_integer": 84996534,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 782755,
+      "timestamp_integer": 85040307,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 807286,
+      "timestamp_integer": 85546263,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 831104,
+      "timestamp_integer": 86052168,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 855519,
+      "timestamp_integer": 86558261,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 879206,
+      "timestamp_integer": 87064123,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 903715,
+      "timestamp_integer": 87570329,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 927592,
+      "timestamp_integer": 88076268,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 952041,
+      "timestamp_integer": 88582127,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 976142,
+      "timestamp_integer": 89088248,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1001946,
+      "timestamp_integer": 89594129,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1024727,
+      "timestamp_integer": 90100312,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1050173,
+      "timestamp_integer": 90606197,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1073038,
+      "timestamp_integer": 91112142,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1098516,
+      "timestamp_integer": 91618342,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1121346,
+      "timestamp_integer": 92124124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1146819,
+      "timestamp_integer": 92630323,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1169550,
+      "timestamp_integer": 93136217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1194940,
+      "timestamp_integer": 93642130,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1217790,
+      "timestamp_integer": 94148245,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1243341,
+      "timestamp_integer": 94654129,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1266143,
+      "timestamp_integer": 95160397,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1291471,
+      "timestamp_integer": 95666216,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1314537,
+      "timestamp_integer": 96172124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1332508,
+      "timestamp_integer": 96481104,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1355494,
+      "timestamp_integer": 96987088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1381765,
+      "timestamp_integer": 97493217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1405592,
+      "timestamp_integer": 97999088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1430163,
+      "timestamp_integer": 98505087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1453998,
+      "timestamp_integer": 99011374,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1478387,
+      "timestamp_integer": 99517087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1502199,
+      "timestamp_integer": 100023206,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1526718,
+      "timestamp_integer": 100529088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1550530,
+      "timestamp_integer": 101035087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1575245,
+      "timestamp_integer": 101541275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1598810,
+      "timestamp_integer": 102047105,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1623685,
+      "timestamp_integer": 102553210,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1647084,
+      "timestamp_integer": 103059087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1671904,
+      "timestamp_integer": 103565088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1695492,
+      "timestamp_integer": 104071366,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1720111,
+      "timestamp_integer": 104577087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1743711,
+      "timestamp_integer": 105083208,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1769116,
+      "timestamp_integer": 105589088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1792619,
+      "timestamp_integer": 106095087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1818407,
+      "timestamp_integer": 106601275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1840985,
+      "timestamp_integer": 107107088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1866739,
+      "timestamp_integer": 107613289,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1889272,
+      "timestamp_integer": 108119106,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1914879,
+      "timestamp_integer": 108625087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1937457,
+      "timestamp_integer": 109131278,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1963149,
+      "timestamp_integer": 109637106,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 1985682,
+      "timestamp_integer": 110143198,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2011446,
+      "timestamp_integer": 110649086,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2034005,
+      "timestamp_integer": 111155088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2059827,
+      "timestamp_integer": 111661300,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2082380,
+      "timestamp_integer": 112167087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2108105,
+      "timestamp_integer": 112673211,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2131077,
+      "timestamp_integer": 113179119,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2156288,
+      "timestamp_integer": 113685086,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2180932,
+      "timestamp_integer": 114191274,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2205167,
+      "timestamp_integer": 114697087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2229095,
+      "timestamp_integer": 115203210,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2253344,
+      "timestamp_integer": 115709112,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2277568,
+      "timestamp_integer": 116215089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2301724,
+      "timestamp_integer": 116721280,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2325844,
+      "timestamp_integer": 117227109,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2350003,
+      "timestamp_integer": 117733273,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2374357,
+      "timestamp_integer": 118239087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2398272,
+      "timestamp_integer": 118745087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2422979,
+      "timestamp_integer": 119251276,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2446621,
+      "timestamp_integer": 119757088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2471162,
+      "timestamp_integer": 120263252,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2494795,
+      "timestamp_integer": 120769087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2519697,
+      "timestamp_integer": 121275087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2543082,
+      "timestamp_integer": 121781372,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2567841,
+      "timestamp_integer": 122287130,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2593346,
+      "timestamp_integer": 122793222,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2617447,
+      "timestamp_integer": 123299088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2641739,
+      "timestamp_integer": 123805088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2666044,
+      "timestamp_integer": 124311336,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2690411,
+      "timestamp_integer": 124817110,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2715034,
+      "timestamp_integer": 125323291,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2739146,
+      "timestamp_integer": 125829087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2763997,
+      "timestamp_integer": 126335091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2788098,
+      "timestamp_integer": 126841300,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2799212,
+      "timestamp_integer": 127083489,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2814285,
+      "timestamp_integer": 127347275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2841143,
+      "timestamp_integer": 127853217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2868370,
+      "timestamp_integer": 128359088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2894319,
+      "timestamp_integer": 128865088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2921250,
+      "timestamp_integer": 129371087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2947249,
+      "timestamp_integer": 129877286,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 2974025,
+      "timestamp_integer": 130383203,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3000456,
+      "timestamp_integer": 130889089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3028591,
+      "timestamp_integer": 131395106,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3053688,
+      "timestamp_integer": 131901089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3081440,
+      "timestamp_integer": 132407448,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3106448,
+      "timestamp_integer": 132913220,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3134391,
+      "timestamp_integer": 133419088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3159052,
+      "timestamp_integer": 133925089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3186685,
+      "timestamp_integer": 134431087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3211588,
+      "timestamp_integer": 134937301,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3239604,
+      "timestamp_integer": 135443205,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3264718,
+      "timestamp_integer": 135949121,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3292840,
+      "timestamp_integer": 136455089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3318136,
+      "timestamp_integer": 136961087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3346260,
+      "timestamp_integer": 137467275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3371541,
+      "timestamp_integer": 137973218,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3399302,
+      "timestamp_integer": 138479111,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3424361,
+      "timestamp_integer": 138985088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3452557,
+      "timestamp_integer": 139491090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3478768,
+      "timestamp_integer": 139997320,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3505776,
+      "timestamp_integer": 140503248,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3531501,
+      "timestamp_integer": 141009090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3558459,
+      "timestamp_integer": 141515087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3584398,
+      "timestamp_integer": 142021090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3611623,
+      "timestamp_integer": 142527293,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3637482,
+      "timestamp_integer": 143033305,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3664525,
+      "timestamp_integer": 143539106,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3690225,
+      "timestamp_integer": 144045091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3717254,
+      "timestamp_integer": 144551087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3743127,
+      "timestamp_integer": 145057291,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3770230,
+      "timestamp_integer": 145563269,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3795760,
+      "timestamp_integer": 146069091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3822839,
+      "timestamp_integer": 146575089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3848360,
+      "timestamp_integer": 147081089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3876191,
+      "timestamp_integer": 147587294,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3901803,
+      "timestamp_integer": 148093219,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3929988,
+      "timestamp_integer": 148599087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3954493,
+      "timestamp_integer": 149105128,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 3982808,
+      "timestamp_integer": 149611087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4007435,
+      "timestamp_integer": 150117406,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4035422,
+      "timestamp_integer": 150623203,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4060014,
+      "timestamp_integer": 151129089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4088137,
+      "timestamp_integer": 151635087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4112798,
+      "timestamp_integer": 152141090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4140863,
+      "timestamp_integer": 152647278,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4165430,
+      "timestamp_integer": 153153219,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4193949,
+      "timestamp_integer": 153659088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4218493,
+      "timestamp_integer": 154165090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4246707,
+      "timestamp_integer": 154671087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4271450,
+      "timestamp_integer": 155177401,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4299342,
+      "timestamp_integer": 155683203,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4324934,
+      "timestamp_integer": 156189111,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4353349,
+      "timestamp_integer": 156695087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4379187,
+      "timestamp_integer": 157201092,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4405965,
+      "timestamp_integer": 157707279,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4432161,
+      "timestamp_integer": 158213230,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4458875,
+      "timestamp_integer": 158719088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4484804,
+      "timestamp_integer": 159225089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4511885,
+      "timestamp_integer": 159731086,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4538312,
+      "timestamp_integer": 160237289,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4564743,
+      "timestamp_integer": 160743283,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4591149,
+      "timestamp_integer": 161249090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4617666,
+      "timestamp_integer": 161755145,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4644111,
+      "timestamp_integer": 162261091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4670325,
+      "timestamp_integer": 162767301,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4696865,
+      "timestamp_integer": 163273220,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4722977,
+      "timestamp_integer": 163779088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4750026,
+      "timestamp_integer": 164285091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4777824,
+      "timestamp_integer": 164791087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4804278,
+      "timestamp_integer": 165297296,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4830818,
+      "timestamp_integer": 165803224,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4857184,
+      "timestamp_integer": 166309091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4883836,
+      "timestamp_integer": 166815089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4910387,
+      "timestamp_integer": 167321089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4937146,
+      "timestamp_integer": 167827406,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4963807,
+      "timestamp_integer": 168333207,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 4990583,
+      "timestamp_integer": 168839088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5017322,
+      "timestamp_integer": 169345090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5044098,
+      "timestamp_integer": 169851087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5070555,
+      "timestamp_integer": 170357375,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5097216,
+      "timestamp_integer": 170863268,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5123572,
+      "timestamp_integer": 171369090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5149970,
+      "timestamp_integer": 171875087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5176271,
+      "timestamp_integer": 172381089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5203113,
+      "timestamp_integer": 172887275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5231185,
+      "timestamp_integer": 173393219,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5256717,
+      "timestamp_integer": 173899088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5283958,
+      "timestamp_integer": 174405127,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5309662,
+      "timestamp_integer": 174911088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5336950,
+      "timestamp_integer": 175417280,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5362498,
+      "timestamp_integer": 175923205,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5389588,
+      "timestamp_integer": 176429088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5415203,
+      "timestamp_integer": 176935088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5442544,
+      "timestamp_integer": 177441089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5468659,
+      "timestamp_integer": 177947298,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5496189,
+      "timestamp_integer": 178453412,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5521883,
+      "timestamp_integer": 178959087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5549261,
+      "timestamp_integer": 179465088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5574705,
+      "timestamp_integer": 179971087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5602227,
+      "timestamp_integer": 180477275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5627687,
+      "timestamp_integer": 180983249,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5655482,
+      "timestamp_integer": 181489087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5682091,
+      "timestamp_integer": 181995087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5709028,
+      "timestamp_integer": 182501089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5735388,
+      "timestamp_integer": 183007276,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5761628,
+      "timestamp_integer": 183513208,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5788116,
+      "timestamp_integer": 184019142,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5814356,
+      "timestamp_integer": 184525087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5840725,
+      "timestamp_integer": 185031088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5867303,
+      "timestamp_integer": 185537447,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5893383,
+      "timestamp_integer": 186043204,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5920032,
+      "timestamp_integer": 186549088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5946644,
+      "timestamp_integer": 187055087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5973356,
+      "timestamp_integer": 187561088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 5999284,
+      "timestamp_integer": 188067278,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6026137,
+      "timestamp_integer": 188573211,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6052123,
+      "timestamp_integer": 189079087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6078811,
+      "timestamp_integer": 189585087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6105597,
+      "timestamp_integer": 190091087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6133130,
+      "timestamp_integer": 190597276,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6158561,
+      "timestamp_integer": 191103212,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6186043,
+      "timestamp_integer": 191609087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6211370,
+      "timestamp_integer": 192115090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6238814,
+      "timestamp_integer": 192621087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6263984,
+      "timestamp_integer": 193127299,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6291529,
+      "timestamp_integer": 193633206,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6316791,
+      "timestamp_integer": 194139087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6344255,
+      "timestamp_integer": 194645087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6369762,
+      "timestamp_integer": 195151088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6397361,
+      "timestamp_integer": 195657275,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6422584,
+      "timestamp_integer": 196163318,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6450015,
+      "timestamp_integer": 196670088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6475467,
+      "timestamp_integer": 197176372,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6502594,
+      "timestamp_integer": 197682087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6529266,
+      "timestamp_integer": 198188223,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6556654,
+      "timestamp_integer": 198694088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6583193,
+      "timestamp_integer": 199200123,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6609417,
+      "timestamp_integer": 199706180,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6636009,
+      "timestamp_integer": 200212130,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6662180,
+      "timestamp_integer": 200718205,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6688789,
+      "timestamp_integer": 201224091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6715139,
+      "timestamp_integer": 201730087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6742219,
+      "timestamp_integer": 202236259,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6767955,
+      "timestamp_integer": 202742106,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6795115,
+      "timestamp_integer": 203248217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6820566,
+      "timestamp_integer": 203754087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6847812,
+      "timestamp_integer": 204260090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6873650,
+      "timestamp_integer": 204766113,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6901012,
+      "timestamp_integer": 205272090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6926423,
+      "timestamp_integer": 205778205,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6953803,
+      "timestamp_integer": 206284091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 6980922,
+      "timestamp_integer": 206790091,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7007741,
+      "timestamp_integer": 207296637,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7034012,
+      "timestamp_integer": 207802087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7060811,
+      "timestamp_integer": 208308309,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7087030,
+      "timestamp_integer": 208814088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7114036,
+      "timestamp_integer": 209320150,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7140297,
+      "timestamp_integer": 209826126,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7167686,
+      "timestamp_integer": 210332110,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7193686,
+      "timestamp_integer": 210838205,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7220875,
+      "timestamp_integer": 211344089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7246818,
+      "timestamp_integer": 211850088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7274010,
+      "timestamp_integer": 212356164,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7300238,
+      "timestamp_integer": 212862107,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7327049,
+      "timestamp_integer": 213368217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7353436,
+      "timestamp_integer": 213874088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7380170,
+      "timestamp_integer": 214380090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7406231,
+      "timestamp_integer": 214886132,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7433569,
+      "timestamp_integer": 215392123,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7459835,
+      "timestamp_integer": 215898213,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7487560,
+      "timestamp_integer": 216404092,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7512684,
+      "timestamp_integer": 216910089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7540775,
+      "timestamp_integer": 217416217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7565815,
+      "timestamp_integer": 217922112,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7593391,
+      "timestamp_integer": 218428224,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7618505,
+      "timestamp_integer": 218934127,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7646369,
+      "timestamp_integer": 219440090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7671681,
+      "timestamp_integer": 219946192,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7699581,
+      "timestamp_integer": 220452089,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7725349,
+      "timestamp_integer": 220958217,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7752972,
+      "timestamp_integer": 221464143,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7778247,
+      "timestamp_integer": 221970088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7806069,
+      "timestamp_integer": 222476388,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7831133,
+      "timestamp_integer": 222982088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7859694,
+      "timestamp_integer": 223488208,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7885885,
+      "timestamp_integer": 223994088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7912993,
+      "timestamp_integer": 224500122,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7938789,
+      "timestamp_integer": 225006124,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7965885,
+      "timestamp_integer": 225512117,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 7991709,
+      "timestamp_integer": 226018349,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8019035,
+      "timestamp_integer": 226524090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8044762,
+      "timestamp_integer": 227030088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8071664,
+      "timestamp_integer": 227536187,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8097344,
+      "timestamp_integer": 228042087,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8124537,
+      "timestamp_integer": 228548213,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8150509,
+      "timestamp_integer": 229054088,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8177722,
+      "timestamp_integer": 229560090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8203149,
+      "timestamp_integer": 230066174,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8230660,
+      "timestamp_integer": 230572105,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8255988,
+      "timestamp_integer": 231078206,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8283377,
+      "timestamp_integer": 231584090,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8309378,
+      "timestamp_integer": 232090273,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8338001,
+      "timestamp_integer": 232596247,
+      "msg_id": 50
+    },
+    {
+      "frame_offset": 8362454,
+      "timestamp_integer": 233102115,
+      "msg_id": 50
+    }
+  ],
+  "complete_frames": 141405,
+  "partial_final_frame": true,
+  "limits": "Prefix only; not a general ULog parser or full log integrity check.",
+  "incompatibility_flags_hex": "0000000000000000",
+  "appended_offsets": [],
+  "parsed_prefix_bytes": 8388576,
+  "frame_type_counts": {
+    "B": 1,
+    "I": 17,
+    "F": 130,
+    "P": 1197,
+    "Q": 135,
+    "M": 254,
+    "A": 181,
+    "D": 139151,
+    "L": 11,
+    "S": 326,
+    "O": 2
+  }
+}

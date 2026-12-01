@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "matplotlib": "3.11.2",
+  "calculation_policy": "Exact Python integers/Fraction for study metrics; floating point used for plot rendering only.",
+  "hardware_performance_claim": false,
+  "new_models_fitted": 0,
+  "new_runtime_or_model_installed": false
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "S22": {
+    "reviewed": "Archived ULog header, frame definition, flags, F/I/A/R/D structures and timestamp-unit/partial-frame requirements only",
+    "not_claimed": "Complete format conformance or full message decoder"
+  },
+  "S24": {
+    "revision": "9a2a8d4d3cf3bc74956337d8da8d506073684be0",
+    "reviewed": "Versioned VehicleStatus timestamp field type/comment only",
+    "not_claimed": "Operational state interpretation or cryptographic firmware attestation"
+  },
+  "P36": {
+    "status": "Fulltext still not acquired in this batch",
+    "retrieval_record": "07_logs/part_38_data_paper_retrieval.json",
+    "inference_limit": "Retrieval failures do not show that the publication lacks an export description."
+  },
+  "search_scope": "Targeted source search, not a systematic novelty audit. Secondary search results were not used as methods evidence."
+}

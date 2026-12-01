@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-02",
+  "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_32_sync.csv",
+  "acquired": true,
+  "whole_archive_checksum_verified": false,
+  "bytes": 11340248,
+  "sha256": "f2be41f51a4a846780b0dc71b2295222eecd9070c032fe8788aa789fcc7e6c67",
+  "expected_crc32": "b84bb504",
+  "whole_member_crc_verified_by_zipfile": true,
+  "local_source": ".local_runtime\\idfds_provenance_cache\\part38_grouped32_full.csv",
+  "ranges": [
+    {
+      "start": 2121943631,
+      "end": 2121943652,
+      "bytes": 22,
+      "cache_hit": true,
+      "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2121943611,
+      "end": 2121943630,
+      "bytes": 20,
+      "cache_hit": true,
+      "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 2118932122,
+      "end": 2121943630,
+      "bytes": 3011509,
+      "cache_hit": true,
+      "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 123665232,
+      "end": 123665261,
+      "bytes": 30,
+      "cache_hit": true,
+      "sha256": "53541c2bcf7a829d4203acfedd7be054c5b482e053e8a25442de9754b707ef1c",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 123665262,
+      "end": 123665320,
+      "bytes": 59,
+      "cache_hit": true,
+      "sha256": "02b59880ce47a4929126ddc7a490584e089f238ff89ff1b3bf7b473ebbfc6e56",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 123665353,
+      "end": 124189640,
+      "bytes": 524288,
+      "cache_hit": true,
+      "sha256": "6801a02230c09e96342de9f1679646faa07847429ed9e44861009e8c32f1a3bb",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124189641,
+      "end": 124329518,
+      "bytes": 139878,
+      "cache_hit": false,
+      "sha256": "bac97964b6788e2f324ef6960aff559924c23789c7ccb9985e3d44da01a1c34e",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124329519,
+      "end": 124470142,
+      "bytes": 140624,
+      "cache_hit": false,
+      "sha256": "3ed31165fd0cb14cc3771442e2f77ed46329652668beb1f8e4f0556e05d53867",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124470143,
+      "end": 124612341,
+      "bytes": 142199,
+      "cache_hit": false,
+      "sha256": "2748d53e581793212a875069bd75049cd32702498bcd7c42125907a7821f2cb7",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124612342,
+      "end": 124753076,
+      "bytes": 140735,
+      "cache_hit": false,
+      "sha256": "a8c8836df96be2505c8211d331d65efc1bfe02e70975e47da6f1b09f40e77040",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124753077,
+      "end": 124894178,
+      "bytes": 141102,
+      "cache_hit": false,
+      "sha256": "838763bf8626c5d827739b0d92e188d181824eab095d84bde1c08eb330b8ee22",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 124894179,
+      "end": 125035025,
+      "bytes": 140847,
+      "cache_hit": false,
+      "sha256": "3089ce1394f5984793bff35027cdd547eca3b3673bfcdc45605227d9a0be7960",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125035026,
+      "end": 125175273,
+      "bytes": 140248,
+      "cache_hit": false,
+      "sha256": "e88cb7c524f7cdf3ad7eb457eb9fb27fec03b1e69ee0c41c3884355a6f778f32",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125175274,
+      "end": 125317468,
+      "bytes": 142195,
+      "cache_hit": false,
+      "sha256": "201949d4f1de500b39f824fd9c1faac0ebc8218aadb7c0bcfcd02db1095114a7",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125317469,
+      "end": 125458750,
+      "bytes": 141282,
+      "cache_hit": false,
+      "sha256": "06d81a1cf440e6c8b75024f79b64a7ea6341963540b15b08592d385b4eb171f3",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125458751,
+      "end": 125600372,
+      "bytes": 141622,
+      "cache_hit": false,
+      "sha256": "9981f9dd7e050849bbf60b5f23079ca7ea16b658357eec4cc7f999b785591728",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125600373,
+      "end": 125742342,
+      "bytes": 141970,
+      "cache_hit": false,
+      "sha256": "f46c792d243c65cdfb5886b26e184b8992d2795cc596517c80f61e6629f29ba0",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125742343,
+      "end": 125884008,
+      "bytes": 141666,
+      "cache_hit": false,
+      "sha256": "fc49c40e2801ea8017bce4093aa8f680b6d4c3ff3eb863b5baa931acdb67e4ac",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 125884009,
+      "end": 126024558,
+      "bytes": 140550,
+      "cache_hit": false,
+      "sha256": "c40e258b016947110109a93fa65ea5a6c443d658f9b8bb345433bc9fca88c6a8",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 126024559,
+      "end": 126165397,
+      "bytes": 140839,
+      "cache_hit": false,
+      "sha256": "1a4fd7b5f08c766b5284d8532d44373ec7014d06e0b24e7a0eaa988c2eb1878e",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 126165398,
+      "end": 126306892,
+      "bytes": 141495,
+      "cache_hit": false,
+      "sha256": "03cd67b05744e109c4bd56c776fef891ab4e0f4abe89ae86fb897c1e797c82d1",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 126306893,
+      "end": 126447949,
+      "bytes": 141057,
+      "cache_hit": false,
+      "sha256": "9368e184ad781d103bf6ede31f6d3da1795732d30bf147d01a03c3e6dadad5c4",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 126447950,
+      "end": 126588635,
+      "bytes": 140686,
+      "cache_hit": false,
+      "sha256": "e0c5ea052b72b00f9feb55c3dd4ac084879a5a36999b768e2fad80eccf87206d",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 126588636,
+      "end": 126714117,
+      "bytes": 125482,
+      "cache_hit": false,
+      "sha256": "1fb36fadf177be2c8b2f833d9ecd2e7320c111738207cbf71771b7168ecfcfed",
+      "errors": [],
+      "success": true
+    }
+  ]
+}

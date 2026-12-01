@@ -1,0 +1,6 @@
+id,claim,assessment,evidence_path
+R38-01,The 8-MiB probe proved anchor absence from the whole recording.,False: the prefix covers an earlier range and is retained as inconclusive.,04_data/ulog_raw_clock_probe_v0_1/result.json
+R38-02,Frozen raw timestamp anchors match the selected source.,True; scope limited to timestamp lineage in one source member.,04_data/ulog_full_member_v0_1/result.json
+R38-03,All archived topic-32 timestamps form a contiguous raw sequence.,"True; additional completeness verification, not the original endpoint.",07_logs/part_38_raw_clock_checks.json
+R38-04,The CSV exporter code or intent was established.,Not established; no automatic correction or UTC dating.,03_notes/part_38_raw_record_clock_trace.md
+R38-05,A new method or aircraft capability was demonstrated.,Not established; clock/source verification only.,03_notes/part_38_raw_record_clock_trace.md

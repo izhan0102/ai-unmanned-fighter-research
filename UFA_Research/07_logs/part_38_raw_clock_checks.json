@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "passed": true,
+  "whole_member_sha256_verified": true,
+  "whole_member_crc_verified": true,
+  "prefix_matches_first_8MiB": true,
+  "frame_count": 2506396,
+  "vehicle_status_timestamps_checked": 5519,
+  "original_two_anchor_matches": {
+    "1608920088": 1,
+    "1609426149": 1
+  },
+  "additional_complete_csv_timestamp_check": {
+    "rows": 555,
+    "all_present": true,
+    "contiguous": true,
+    "start_indices": [
+      3041
+    ],
+    "note": "Additional completeness verification of the existing full topic sample; original frozen endpoint was the first two anchors."
+  },
+  "tests": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+  "raw_byte_witnesses_verified": true,
+  "limits": "No sensor/state/control values interpreted. Exact timestamp matching is not complete channel lineage, physical-flight independence or exporter-code attribution."
+}

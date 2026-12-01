@@ -2,6 +2,10 @@
 
 ## Current research status — 2 December 2026
 
+Newest: [Part 39 clock-contract study](03_notes/part_39_clock_contract_validation_and_sensitivity.md) completes an explicit-unit source-bound helper, nine unit tests, a 555-point raw-backed case, eight negative controls and exact timing/rate sensitivity calculations. The raw-backed segment is 280.324 seconds; grouped literal spacing is 0.280324 seconds. Same-case reuse and unresolved exporter intent are explicit; no model training or novel-method claim.
+
+[Part 38 raw trace](03_notes/part_38_raw_record_clock_trace.md) verifies the complete selected member CRC/SHA and all 555 topic timestamps as a contiguous raw sequence. The initial inconclusive prefix probe is retained. Source timestamps follow documented microseconds; actual UTC dates and full-channel lineage remain unverified.
+
 Newest: [Part 37 full-path correction and clock audit](03_notes/part_37_fullpath_correction_and_clock_audit.md) retracts the Part 36 nested-path conflation. Corrected: 121 exact folders, including one nested folder; 116 top-level raw-path matches and four missing. Six complete topic samples and six grouped prefixes were checked. A conditional time-unit discrepancy requires export provenance verification; no automatic repair or new model.
 
 Historical: [Part 36 source associations](03_notes/part_36_fixedwing_source_associations.md) is superseded because its numeric-ID key collapsed distinct paths. Original outputs and a report backup are retained; do not use its mixed-source claim or graph as current evidence.

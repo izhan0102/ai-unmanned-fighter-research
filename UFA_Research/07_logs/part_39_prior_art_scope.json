@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "S25": {
+    "date": "2026-12-02",
+    "id": "S25",
+    "url": "https://pint.readthedocs.io/en/stable/getting/tutorial.html",
+    "primary_web_view": "Successfully read through web tool",
+    "local_raw_HTML_acquisition": "HTTP 403; no HTML snapshot acquired",
+    "reviewed": "Quantity representation, explicit units, conversion and incompatible-dimension handling sections only.",
+    "evidence_summary": "The official tutorial describes existing representations of physical quantities, unit conversion and checks on compatible dimensions.",
+    "limits": "No installation, benchmark, full library review or release-version recommendation; this is a targeted novelty counterexample, not a systematic literature review."
+  },
+  "P37": "Prior targeted publisher abstract supports existing UAV provenance/benchmark concern; full methods not reproduced.",
+  "P36": "Full methods/export description still not acquired; failed routes retained, no claim that the publication omits it.",
+  "conclusion": "Unit conversion, typed declarations, hashes and source checks do not establish a new method. One verified case can support a reproducibility finding, while novelty and broader validity remain unestablished."
+}

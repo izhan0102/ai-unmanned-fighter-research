@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "passed": true,
+  "canonical_rows_checked": 555,
+  "complete_grouped_rows_checked": 555,
+  "scenario_metrics_checked": 3,
+  "negative_control_results_checked": 8,
+  "unit_tests": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nOK\n",
+  "raw_duration_seconds": "280.324",
+  "grouped_literal_duration_seconds": "0.280324",
+  "exact_duration_ratio": "1/1000",
+  "exact_interval_rate_ratio": "1000",
+  "limits": "One known-case development check and authored failures; not empirical error prevalence, reference authentication, independent new-flight validation or novel-method proof."
+}

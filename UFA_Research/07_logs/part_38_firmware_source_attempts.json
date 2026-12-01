@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "reported_ver_sw": "9a2a8d4d3cf3bc74956337d8da8d506073684be0",
+  "first_attempt_url": "https://raw.githubusercontent.com/PX4/PX4-Autopilot/9a2a8d4d3cf3bc74956337d8da8d506073684be0/msg/VehicleStatus.msg",
+  "first_attempt_result": "HTTP 404 in web retrieval",
+  "interpretation": "Reported identifier is retained as log metadata, not independently verified upstream firmware identity. A missing URL is not proof of false metadata or invalid data.",
+  "versioned_path_result": {
+    "url": "https://raw.githubusercontent.com/PX4/PX4-Autopilot/9a2a8d4d3cf3bc74956337d8da8d506073684be0/msg/versioned/VehicleStatus.msg",
+    "path": "01_sources\\artifact_metadata\\S24_VehicleStatus_at_reported_revision.msg",
+    "sha256": "249e80bba04a22ded93a08f530452398c2ec31a52747f1f205038a11fd79ede6",
+    "bytes": 5889,
+    "review_scope": "Timestamp field declaration/unit only"
+  },
+  "upstream_commit_api": "Not accessible via web tool",
+  "current_interpretation": "Message source was retrieved from the official repository at the log-reported revision using its versioned path. This does not cryptographically attest the running firmware or identify the CSV exporter."
+}

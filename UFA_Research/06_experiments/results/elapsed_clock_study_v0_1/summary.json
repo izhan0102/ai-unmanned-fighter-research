@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02",
+  "accepted_source_points": 555,
+  "canonical_rows": 555,
+  "negative_controls": 8,
+  "expected_negative_controls_rejected": 8,
+  "grouped_rows": 555,
+  "grouped_columns": 3003,
+  "scenarios": [
+    {
+      "scenario": "source_backed_raw_microseconds",
+      "points": 555,
+      "intervals": 554,
+      "elapsed_seconds_exact": "70081/250",
+      "first_step_seconds_exact": "506061/1000000",
+      "mean_interval_rate_hz_exact": "500/253",
+      "first_step_rate_hz_exact": "1000000/506061",
+      "nonincreasing_steps": 0,
+      "interpretation": "Original raw-backed units; not UTC."
+    },
+    {
+      "scenario": "actual_grouped_datetime_literals",
+      "points": 555,
+      "intervals": 554,
+      "elapsed_seconds_exact": "70081/250000",
+      "first_step_seconds_exact": "506061/1000000000",
+      "mean_interval_rate_hz_exact": "500000/253",
+      "first_step_rate_hz_exact": "1000000000/506061",
+      "nonincreasing_steps": 0,
+      "interpretation": "Literal calendar spacing only; intended export interpretation unresolved."
+    },
+    {
+      "scenario": "controlled_raw_ticks_as_nanoseconds",
+      "points": 555,
+      "intervals": 554,
+      "elapsed_seconds_exact": "70081/250000",
+      "first_step_seconds_exact": "506061/1000000000",
+      "mean_interval_rate_hz_exact": "500000/253",
+      "first_step_rate_hz_exact": "1000000000/506061",
+      "nonincreasing_steps": 0,
+      "interpretation": "Deterministic wrong-unit sensitivity scenario; not another physical recording."
+    }
+  ],
+  "ratios": [
+    {
+      "scenario": "actual_grouped_datetime_literals",
+      "duration_ratio_exact": "1/1000",
+      "interval_rate_ratio_exact": "1000"
+    },
+    {
+      "scenario": "controlled_raw_ticks_as_nanoseconds",
+      "duration_ratio_exact": "1/1000",
+      "interval_rate_ratio_exact": "1000"
+    }
+  ],
+  "new_models_fitted": 0,
+  "automatic_repairs": 0,
+  "limits": "Trusted reference metadata and timestamp-series binding only; no reference authentication, all-channel accuracy, exporter intent, physical-flight independence or publication novelty established."
+}

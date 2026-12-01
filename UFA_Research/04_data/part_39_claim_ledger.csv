@@ -1,0 +1,7 @@
+id,claim,assessment,evidence_path
+R39-01,The raw-backed 555-point clock was preserved exactly,Supported for one verified source sequence,07_logs/part_39_clock_study_checks.json
+R39-02,All eight fixed negative controls were rejected,Supported authored implementation cases; not empirical error prevalence,06_experiments/results/elapsed_clock_study_v0_1/negative_controls.csv
+R39-03,Elapsed-time representations differ by exactly 1000,Supported for this complete segment; exporter intent unresolved,06_experiments/results/elapsed_clock_study_v0_1/scenario_metrics.csv
+R39-04,Three scenarios are three independent flights,False; same source data reused and one deterministic controlled misinterpretation,03_notes/part_39_clock_contract_validation_and_sensitivity.md
+R39-05,The helper authenticates arbitrary reference metadata,False; reference trust and physical provenance are supplied separately,06_experiments/elapsed_clock_contract_v0_1.py
+R39-06,A novel method or complete aircraft solution is established,Not established; contribution and broader validation remain open,03_notes/part_39_clock_contract_validation_and_sensitivity.md

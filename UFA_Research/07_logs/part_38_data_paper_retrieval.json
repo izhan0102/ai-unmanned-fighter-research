@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "routes": [
+    {
+      "route": "europepmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12982758/fullTextXML",
+      "acquired": false,
+      "error": "HTTPError: HTTP Error 500: "
+    },
+    {
+      "route": "nlm_oa_metadata",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC12982758",
+      "acquired": false,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+  ],
+  "scope": "Public primary fulltext/metadata retrieval; no authentication bypass."
+}

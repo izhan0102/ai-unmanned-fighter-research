@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-02",
+  "steps": [
+    {
+      "step": 1,
+      "task": "Raw-recording timestamp trace",
+      "status": "complete",
+      "evidence": "07_logs/part_38_raw_clock_checks.json"
+    },
+    {
+      "step": 2,
+      "task": "Explicit-unit source-bound offline contract",
+      "status": "complete",
+      "evidence": "06_experiments/elapsed_clock_contract_v0_1.py"
+    },
+    {
+      "step": 3,
+      "task": "Source case, negative controls and unit tests",
+      "status": "complete",
+      "evidence": "07_logs/part_39_clock_study_checks.json"
+    },
+    {
+      "step": 4,
+      "task": "Exact sensitivity metrics and graphs",
+      "status": "complete",
+      "evidence": "05_figures/elapsed_clock_study_v0_1/provenance.json"
+    },
+    {
+      "step": 5,
+      "task": "Contribution/readiness review and documentation",
+      "status": "complete",
+      "evidence": "03_notes/part_39_clock_contract_validation_and_sensitivity.md"
+    }
+  ],
+  "publication_readiness": "Not established; review completed with explicit open gates.",
+  "raw_source_policy": "Original large raw/grouped members stay in ignored local cache; pinned source/member paths, hashes, CRCs, derived outputs and code are tracked.",
+  "github_publication": "Commit/push verified separately at end of batch."
+}

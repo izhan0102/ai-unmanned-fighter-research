@@ -6,6 +6,10 @@ I am developing the project in stages. My current work audits sample identity an
 
 ## Start here
 
+- [Clock contract, complete-series effects and five-step evidence review](UFA_Research/03_notes/part_39_clock_contract_validation_and_sensitivity.md)
+
+- [Raw-recording timestamp trace](UFA_Research/03_notes/part_38_raw_record_clock_trace.md)
+
 - [Corrected folder identities and conditional timestamp audit](UFA_Research/03_notes/part_37_fullpath_correction_and_clock_audit.md)
 
 - [Superseded numeric-ID mapping; see Part 37 correction](UFA_Research/03_notes/part_36_fixedwing_source_associations.md)

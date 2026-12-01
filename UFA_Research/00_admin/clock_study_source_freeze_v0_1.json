@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "stage": "Before complete grouped-member access for sensitivity study",
+  "sha256": {
+    "00_admin/clock_contract_study_protocol_v0_1.md": "01131aeac1b65e3a648a7244f861cc46b47213e768181f4045980ab02dc4c848",
+    "00_admin/acquire_clock_study_member_v0_1.py": "860d9025de266104910d2fe5b0ec5e1ddfbe00583dcda2d49a14f77535826530",
+    "00_admin/probe_idfds_provenance_v0_2.py": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+    "01_sources/artifact_metadata/S21_fixedwing_record.json": "e12617ad30018ed4b88b8b77dfa4f542b68a87f430cfa7f6c941ea0dcdfc8e1f",
+    "04_data/aircraft_candidate_audit_v0_1/pixhawk_directory.csv": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77",
+    "07_logs/part_38_raw_clock_checks.json": "a8ba196b385ccdb8d18b24b91ab5c8b4c154370ce943645cc369348a928295a9"
+  }
+}

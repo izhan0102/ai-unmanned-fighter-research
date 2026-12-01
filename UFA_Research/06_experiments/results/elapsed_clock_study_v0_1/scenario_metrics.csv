@@ -1,0 +1,4 @@
+scenario,points,intervals,elapsed_seconds_exact,first_step_seconds_exact,mean_interval_rate_hz_exact,first_step_rate_hz_exact,nonincreasing_steps,interpretation
+source_backed_raw_microseconds,555,554,70081/250,506061/1000000,500/253,1000000/506061,0,Original raw-backed units; not UTC.
+actual_grouped_datetime_literals,555,554,70081/250000,506061/1000000000,500000/253,1000000000/506061,0,Literal calendar spacing only; intended export interpretation unresolved.
+controlled_raw_ticks_as_nanoseconds,555,554,70081/250000,506061/1000000000,500000/253,1000000000/506061,0,Deterministic wrong-unit sensitivity scenario; not another physical recording.
