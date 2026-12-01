@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "url": "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip",
+  "local_zip": ".local_runtime\\data_audit\\NASA_PCoE_turbofan_dataset_6.zip",
+  "bytes": 12429152,
+  "sha256": "c9c5dec12a945a82e8bb4446589d7fb3cc057b5e5d81fa1a12e25ee9912ad3b2",
+  "zip_crc_error": null,
+  "members": [
+    "6. Turbofan Engine Degradation Simulation Data Set/",
+    "6. Turbofan Engine Degradation Simulation Data Set/CMAPSSData.zip"
+  ],
+  "documentation": [],
+  "model_training": false,
+  "experiment_performed": false,
+  "raw_archive_in_git": false,
+  "reason": "Initial local source audit; documentation and hashes retained; no redistribution assertion"
+}

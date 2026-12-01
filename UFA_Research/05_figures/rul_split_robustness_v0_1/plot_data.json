@@ -1,0 +1,1443 @@
+{
+  "per_split": [
+    {
+      "seed": "20261202",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "36.60274731643939",
+      "mae_cycles": "27.883333333333333",
+      "bias_cycles": "-9.86666666666667",
+      "late_prediction_count": "11",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "172.33333333333337",
+      "fit_rows": "12160",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "86.16666666666667",
+      "calibration_mean_true_rul": "112.85",
+      "validation_mean_true_rul": "110.7",
+      "fit_elapsed_s": "0.0024150999961420894"
+    },
+    {
+      "seed": "20261202",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "36.26786294670204",
+      "mae_cycles": "28.015904673231596",
+      "bias_cycles": "-8.540953267684042",
+      "late_prediction_count": "11",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "169.68190653536806",
+      "fit_rows": "12160",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "84.84095326768404",
+      "calibration_mean_true_rul": "112.85",
+      "validation_mean_true_rul": "110.7",
+      "fit_elapsed_s": "0.004346499918028712"
+    },
+    {
+      "seed": "20261202",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "28.497463914768755",
+      "mae_cycles": "23.129724381794812",
+      "bias_cycles": "7.548914840505911",
+      "late_prediction_count": "14",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "109.91366469566906",
+      "fit_rows": "12160",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "54.956832347834535",
+      "calibration_mean_true_rul": "112.85",
+      "validation_mean_true_rul": "110.7",
+      "fit_elapsed_s": "0.014828600105829537"
+    },
+    {
+      "seed": "20261202",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "27.75028553554123",
+      "mae_cycles": "21.27704477540738",
+      "bias_cycles": "0.37003347691129634",
+      "late_prediction_count": "12",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "111.93141008506377",
+      "fit_rows": "12160",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "55.96570504253188",
+      "calibration_mean_true_rul": "112.85",
+      "validation_mean_true_rul": "110.7",
+      "fit_elapsed_s": "0.015077200019732118"
+    },
+    {
+      "seed": "20261202",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "36.15168660580644",
+      "mae_cycles": "28.06666666666667",
+      "bias_cycles": "-8.033333333333328",
+      "late_prediction_count": "11",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "168.66666666666663",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "84.33333333333333",
+      "calibration_mean_true_rul": "112.85",
+      "validation_mean_true_rul": "110.7",
+      "fit_elapsed_s": "0.0007166999857872725"
+    },
+    {
+      "seed": "20261203",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "41.92251864385589",
+      "mae_cycles": "31.95416666666667",
+      "bias_cycles": "-5.408333333333343",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "236.0",
+      "fit_rows": "11945",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "136.95833333333334",
+      "calibration_mean_true_rul": "129.85",
+      "validation_mean_true_rul": "104.45",
+      "fit_elapsed_s": "0.0017761000199243426"
+    },
+    {
+      "seed": "20261203",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "41.918395418974505",
+      "mae_cycles": "31.9573721128745",
+      "bias_cycles": "-5.376278871255008",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "236.0",
+      "fit_rows": "11945",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "136.92627887125502",
+      "calibration_mean_true_rul": "129.85",
+      "validation_mean_true_rul": "104.45",
+      "fit_elapsed_s": "0.0022091000573709607"
+    },
+    {
+      "seed": "20261203",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "42.80591854724333",
+      "mae_cycles": "37.575320328316764",
+      "bias_cycles": "12.408688855210329",
+      "late_prediction_count": "14",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "197.49890777356012",
+      "fit_rows": "11945",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "101.13426997626746",
+      "calibration_mean_true_rul": "129.85",
+      "validation_mean_true_rul": "104.45",
+      "fit_elapsed_s": "0.015184100018814206"
+    },
+    {
+      "seed": "20261203",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "38.92849807076686",
+      "mae_cycles": "32.835454115807714",
+      "bias_cycles": "3.9520914943305554",
+      "late_prediction_count": "14",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "221.62223764052436",
+      "fit_rows": "11945",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "116.8352242703497",
+      "calibration_mean_true_rul": "129.85",
+      "validation_mean_true_rul": "104.45",
+      "fit_elapsed_s": "0.014891200000420213"
+    },
+    {
+      "seed": "20261203",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "41.917163681612706",
+      "mae_cycles": "31.958333333333325",
+      "bias_cycles": "-5.366666666666672",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "236.0",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "136.91666666666669",
+      "calibration_mean_true_rul": "129.85",
+      "validation_mean_true_rul": "104.45",
+      "fit_elapsed_s": "0.0007182999979704618"
+    },
+    {
+      "seed": "20261204",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "45.28899869480201",
+      "mae_cycles": "31.0",
+      "bias_cycles": "-9.65833333333335",
+      "late_prediction_count": "10",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "162.7166666666667",
+      "fit_rows": "12257",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "81.35833333333335",
+      "calibration_mean_true_rul": "107.4",
+      "validation_mean_true_rul": "111.3",
+      "fit_elapsed_s": "0.0016591999446973205"
+    },
+    {
+      "seed": "20261204",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "44.90435130800507",
+      "mae_cycles": "31.16455394446939",
+      "bias_cycles": "-7.65446055530609",
+      "late_prediction_count": "11",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "158.70892111061218",
+      "fit_rows": "12257",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "79.35446055530609",
+      "calibration_mean_true_rul": "107.4",
+      "validation_mean_true_rul": "111.3",
+      "fit_elapsed_s": "0.002281300025060773"
+    },
+    {
+      "seed": "20261204",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "41.25409095784732",
+      "mae_cycles": "31.940670540134",
+      "bias_cycles": "6.7833755372949325",
+      "late_prediction_count": "14",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "164.83430868353807",
+      "fit_rows": "12257",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "82.52242025054909",
+      "calibration_mean_true_rul": "107.4",
+      "validation_mean_true_rul": "111.3",
+      "fit_elapsed_s": "0.015798900043591857"
+    },
+    {
+      "seed": "20261204",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "40.593198713325506",
+      "mae_cycles": "29.713654247347336",
+      "bias_cycles": "1.4512385592028536",
+      "late_prediction_count": "14",
+      "covered_engines": "18",
+      "empirical_coverage": "0.9",
+      "average_interval_width_cycles": "138.19187835060444",
+      "fit_rows": "12257",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "69.09593917530222",
+      "calibration_mean_true_rul": "107.4",
+      "validation_mean_true_rul": "111.3",
+      "fit_elapsed_s": "0.01592879998497665"
+    },
+    {
+      "seed": "20261204",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "44.80004030256124",
+      "mae_cycles": "31.228333333333335",
+      "bias_cycles": "-7.016666666666668",
+      "late_prediction_count": "11",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "157.43333333333334",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "78.71666666666667",
+      "calibration_mean_true_rul": "107.4",
+      "validation_mean_true_rul": "111.3",
+      "fit_elapsed_s": "0.0007870000554248691"
+    },
+    {
+      "seed": "20261205",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "46.37713457201847",
+      "mae_cycles": "33.08166666666666",
+      "bias_cycles": "-14.666666666666663",
+      "late_prediction_count": "9",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "146.6333333333333",
+      "fit_rows": "12262",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "73.31666666666666",
+      "calibration_mean_true_rul": "102.1",
+      "validation_mean_true_rul": "116.35",
+      "fit_elapsed_s": "0.0018054000101983547"
+    },
+    {
+      "seed": "20261205",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "45.78941935627311",
+      "mae_cycles": "33.05",
+      "bias_cycles": "-12.686347976649477",
+      "late_prediction_count": "10",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "142.67269595329896",
+      "fit_rows": "12262",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "71.33634797664948",
+      "calibration_mean_true_rul": "102.1",
+      "validation_mean_true_rul": "116.35",
+      "fit_elapsed_s": "0.002206800039857626"
+    },
+    {
+      "seed": "20261205",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "39.94602355472548",
+      "mae_cycles": "34.39934297041775",
+      "bias_cycles": "-0.5578276489254748",
+      "late_prediction_count": "12",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "158.41037841008855",
+      "fit_rows": "12262",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "79.943063656027",
+      "calibration_mean_true_rul": "102.1",
+      "validation_mean_true_rul": "116.35",
+      "fit_elapsed_s": "0.015357699943706393"
+    },
+    {
+      "seed": "20261205",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "39.28290275957717",
+      "mae_cycles": "32.01860905709151",
+      "bias_cycles": "-5.089502274236571",
+      "late_prediction_count": "12",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "152.8474020198534",
+      "fit_rows": "12262",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "76.58299922195421",
+      "calibration_mean_true_rul": "102.1",
+      "validation_mean_true_rul": "116.35",
+      "fit_elapsed_s": "0.01560859999153763"
+    },
+    {
+      "seed": "20261205",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "45.599646684791075",
+      "mae_cycles": "33.05",
+      "bias_cycles": "-11.98333333333334",
+      "late_prediction_count": "10",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "141.2666666666667",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "70.63333333333334",
+      "calibration_mean_true_rul": "102.1",
+      "validation_mean_true_rul": "116.35",
+      "fit_elapsed_s": "0.0007405000505968928"
+    },
+    {
+      "seed": "20261206",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "34.162561745279",
+      "mae_cycles": "28.442499999999995",
+      "bias_cycles": "4.425000000000026",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "169.14999999999998",
+      "fit_rows": "12351",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "84.57499999999997",
+      "calibration_mean_true_rul": "116.0",
+      "validation_mean_true_rul": "98.0",
+      "fit_elapsed_s": "0.0015838999534025788"
+    },
+    {
+      "seed": "20261206",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "34.58159260702183",
+      "mae_cycles": "28.69560439358896",
+      "bias_cycles": "6.956043935889625",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "164.0879121282207",
+      "fit_rows": "12351",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "82.04395606411038",
+      "calibration_mean_true_rul": "116.0",
+      "validation_mean_true_rul": "98.0",
+      "fit_elapsed_s": "0.0026115000946447253"
+    },
+    {
+      "seed": "20261206",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "32.89093496909109",
+      "mae_cycles": "28.648410510569523",
+      "bias_cycles": "17.206576024636384",
+      "late_prediction_count": "15",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "157.45239794755017",
+      "fit_rows": "12351",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "79.49337868197892",
+      "calibration_mean_true_rul": "116.0",
+      "validation_mean_true_rul": "98.0",
+      "fit_elapsed_s": "0.014959199936129153"
+    },
+    {
+      "seed": "20261206",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "29.45504334234703",
+      "mae_cycles": "24.933370978078166",
+      "bias_cycles": "13.886863550948732",
+      "late_prediction_count": "15",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "147.83744103889018",
+      "fit_rows": "12351",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "73.91872051944509",
+      "calibration_mean_true_rul": "116.0",
+      "validation_mean_true_rul": "98.0",
+      "fit_elapsed_s": "0.022625400102697313"
+    },
+    {
+      "seed": "20261206",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "34.77243879856574",
+      "mae_cycles": "28.78499999999999",
+      "bias_cycles": "7.849999999999994",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "162.30000000000004",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "81.15",
+      "calibration_mean_true_rul": "116.0",
+      "validation_mean_true_rul": "98.0",
+      "fit_elapsed_s": "0.0007040000054985285"
+    },
+    {
+      "seed": "20261207",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "50.60170451674528",
+      "mae_cycles": "40.925",
+      "bias_cycles": "17.15",
+      "late_prediction_count": "15",
+      "covered_engines": "18",
+      "empirical_coverage": "0.9",
+      "average_interval_width_cycles": "155.69999999999996",
+      "fit_rows": "12762",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "77.85",
+      "calibration_mean_true_rul": "104.75",
+      "validation_mean_true_rul": "88.7",
+      "fit_elapsed_s": "0.0017176000401377678"
+    },
+    {
+      "seed": "20261207",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "52.692667535719046",
+      "mae_cycles": "43.64277658538656",
+      "bias_cycles": "22.58555317077313",
+      "late_prediction_count": "15",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "166.57110634154623",
+      "fit_rows": "12762",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "83.28555317077313",
+      "calibration_mean_true_rul": "104.75",
+      "validation_mean_true_rul": "88.7",
+      "fit_elapsed_s": "0.0034612000454217196"
+    },
+    {
+      "seed": "20261207",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "49.06836142536861",
+      "mae_cycles": "42.859794155666286",
+      "bias_cycles": "28.639317469199767",
+      "late_prediction_count": "16",
+      "covered_engines": "18",
+      "empirical_coverage": "0.9",
+      "average_interval_width_cycles": "166.99711932515822",
+      "fit_rows": "12762",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "84.00474963845303",
+      "calibration_mean_true_rul": "104.75",
+      "validation_mean_true_rul": "88.7",
+      "fit_elapsed_s": "0.01830990007147193"
+    },
+    {
+      "seed": "20261207",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "49.64621273573235",
+      "mae_cycles": "43.076005780785295",
+      "bias_cycles": "26.161112429125",
+      "late_prediction_count": "16",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "142.70180677879878",
+      "fit_rows": "12762",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "71.35090338939939",
+      "calibration_mean_true_rul": "104.75",
+      "validation_mean_true_rul": "88.7",
+      "fit_elapsed_s": "0.022239999962039292"
+    },
+    {
+      "seed": "20261207",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "53.31425700504509",
+      "mae_cycles": "44.35",
+      "bias_cycles": "24.000000000000007",
+      "late_prediction_count": "15",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "169.40000000000003",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "84.7",
+      "calibration_mean_true_rul": "104.75",
+      "validation_mean_true_rul": "88.7",
+      "fit_elapsed_s": "0.0007974000182002783"
+    },
+    {
+      "seed": "20261208",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "55.450766450969816",
+      "mae_cycles": "42.8",
+      "bias_cycles": "-5.6",
+      "late_prediction_count": "12",
+      "covered_engines": "15",
+      "empirical_coverage": "0.75",
+      "average_interval_width_cycles": "125.5",
+      "fit_rows": "12570",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "62.75",
+      "calibration_mean_true_rul": "93.2",
+      "validation_mean_true_rul": "109.85",
+      "fit_elapsed_s": "0.001791900023818016"
+    },
+    {
+      "seed": "20261208",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "55.190878371148074",
+      "mae_cycles": "43.59716534393846",
+      "bias_cycles": "-1.6141732803077162",
+      "late_prediction_count": "12",
+      "covered_engines": "15",
+      "empirical_coverage": "0.75",
+      "average_interval_width_cycles": "122.4716534393846",
+      "fit_rows": "12570",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "61.235826719692284",
+      "calibration_mean_true_rul": "93.2",
+      "validation_mean_true_rul": "109.85",
+      "fit_elapsed_s": "0.0029268000507727265"
+    },
+    {
+      "seed": "20261208",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "45.86365764392333",
+      "mae_cycles": "39.92525759705374",
+      "bias_cycles": "16.67238639143405",
+      "late_prediction_count": "14",
+      "covered_engines": "17",
+      "empirical_coverage": "0.85",
+      "average_interval_width_cycles": "124.60179164071405",
+      "fit_rows": "12570",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "62.30089582035703",
+      "calibration_mean_true_rul": "93.2",
+      "validation_mean_true_rul": "109.85",
+      "fit_elapsed_s": "0.01684739999473095"
+    },
+    {
+      "seed": "20261208",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "47.91768928141412",
+      "mae_cycles": "41.02354069830922",
+      "bias_cycles": "10.08909455832961",
+      "late_prediction_count": "14",
+      "covered_engines": "18",
+      "empirical_coverage": "0.9",
+      "average_interval_width_cycles": "121.74956531508182",
+      "fit_rows": "12570",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "60.87478265754092",
+      "calibration_mean_true_rul": "93.2",
+      "validation_mean_true_rul": "109.85",
+      "fit_elapsed_s": "0.020820199977606535"
+    },
+    {
+      "seed": "20261208",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "55.168378623990755",
+      "mae_cycles": "43.85",
+      "bias_cycles": "-0.35",
+      "late_prediction_count": "12",
+      "covered_engines": "15",
+      "empirical_coverage": "0.75",
+      "average_interval_width_cycles": "125.0",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "62.5",
+      "calibration_mean_true_rul": "93.2",
+      "validation_mean_true_rul": "109.85",
+      "fit_elapsed_s": "0.0007914999732747674"
+    },
+    {
+      "seed": "20261209",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "40.95248008362864",
+      "mae_cycles": "30.7175",
+      "bias_cycles": "-7.325000000000017",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "185.65000000000003",
+      "fit_rows": "12081",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "92.82500000000002",
+      "calibration_mean_true_rul": "120.0",
+      "validation_mean_true_rul": "107.5",
+      "fit_elapsed_s": "0.0018124999478459358"
+    },
+    {
+      "seed": "20261209",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "40.80942324084063",
+      "mae_cycles": "30.80224213435834",
+      "bias_cycles": "-6.4775786564165685",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "183.95515731283317",
+      "fit_rows": "12081",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "91.97757865641657",
+      "calibration_mean_true_rul": "120.0",
+      "validation_mean_true_rul": "107.5",
+      "fit_elapsed_s": "0.002036400022916496"
+    },
+    {
+      "seed": "20261209",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "46.161025640119455",
+      "mae_cycles": "38.353579379067824",
+      "bias_cycles": "15.429038758145868",
+      "late_prediction_count": "12",
+      "covered_engines": "15",
+      "empirical_coverage": "0.75",
+      "average_interval_width_cycles": "109.50094422726154",
+      "fit_rows": "12081",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "54.750472113630764",
+      "calibration_mean_true_rul": "120.0",
+      "validation_mean_true_rul": "107.5",
+      "fit_elapsed_s": "0.015367600019089878"
+    },
+    {
+      "seed": "20261209",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "41.63036879587327",
+      "mae_cycles": "34.238062372958844",
+      "bias_cycles": "6.806182384994481",
+      "late_prediction_count": "12",
+      "covered_engines": "12",
+      "empirical_coverage": "0.6",
+      "average_interval_width_cycles": "91.76696434884188",
+      "fit_rows": "12081",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "45.88348217442095",
+      "calibration_mean_true_rul": "120.0",
+      "validation_mean_true_rul": "107.5",
+      "fit_elapsed_s": "0.0208802999695763"
+    },
+    {
+      "seed": "20261209",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "40.7587107254388",
+      "mae_cycles": "30.834999999999997",
+      "bias_cycles": "-6.150000000000006",
+      "late_prediction_count": "11",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "183.30000000000004",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "91.65",
+      "calibration_mean_true_rul": "120.0",
+      "validation_mean_true_rul": "107.5",
+      "fit_elapsed_s": "0.001126800081692636"
+    },
+    {
+      "seed": "20261210",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "50.94389342971126",
+      "mae_cycles": "38.9",
+      "bias_cycles": "-13.783333333333331",
+      "late_prediction_count": "10",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "147.56666666666666",
+      "fit_rows": "12566",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "73.78333333333333",
+      "calibration_mean_true_rul": "85.25",
+      "validation_mean_true_rul": "118.0",
+      "fit_elapsed_s": "0.0025858000153675675"
+    },
+    {
+      "seed": "20261210",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "50.01343830707267",
+      "mae_cycles": "38.91997953442102",
+      "bias_cycles": "-9.800204655789798",
+      "late_prediction_count": "11",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "142.39959068842035",
+      "fit_rows": "12566",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "71.1997953442102",
+      "calibration_mean_true_rul": "85.25",
+      "validation_mean_true_rul": "118.0",
+      "fit_elapsed_s": "0.0026638000272214413"
+    },
+    {
+      "seed": "20261210",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "33.42797388484853",
+      "mae_cycles": "28.110690243797457",
+      "bias_cycles": "2.3534198344855404",
+      "late_prediction_count": "10",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "146.88761845567265",
+      "fit_rows": "12566",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "73.5210064271501",
+      "calibration_mean_true_rul": "85.25",
+      "validation_mean_true_rul": "118.0",
+      "fit_elapsed_s": "0.02272619993891567"
+    },
+    {
+      "seed": "20261210",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "37.77568952861846",
+      "mae_cycles": "30.96433486570289",
+      "bias_cycles": "-1.7470993198785294",
+      "late_prediction_count": "10",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "132.58274839057194",
+      "fit_rows": "12566",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "66.29137419528598",
+      "calibration_mean_true_rul": "85.25",
+      "validation_mean_true_rul": "118.0",
+      "fit_elapsed_s": "0.02084589994046837"
+    },
+    {
+      "seed": "20261210",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "49.78642162053603",
+      "mae_cycles": "39.086666666666666",
+      "bias_cycles": "-8.566666666666663",
+      "late_prediction_count": "12",
+      "covered_engines": "16",
+      "empirical_coverage": "0.8",
+      "average_interval_width_cycles": "144.8666666666667",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "72.43333333333334",
+      "calibration_mean_true_rul": "85.25",
+      "validation_mean_true_rul": "118.0",
+      "fit_elapsed_s": "0.000764199998229742"
+    },
+    {
+      "seed": "20261211",
+      "arm": "constant",
+      "engines": "20",
+      "rmse_cycles": "40.118987088409895",
+      "mae_cycles": "30.182499999999994",
+      "bias_cycles": "-10.324999999999998",
+      "late_prediction_count": "11",
+      "covered_engines": "17",
+      "empirical_coverage": "0.85",
+      "average_interval_width_cycles": "132.65000000000003",
+      "fit_rows": "12459",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "66.325",
+      "calibration_mean_true_rul": "94.95",
+      "validation_mean_true_rul": "113.65",
+      "fit_elapsed_s": "0.0019769000355154276"
+    },
+    {
+      "seed": "20261211",
+      "arm": "age",
+      "engines": "20",
+      "rmse_cycles": "39.41661757534267",
+      "mae_cycles": "30.50266411657974",
+      "bias_cycles": "-7.1233588342026",
+      "late_prediction_count": "11",
+      "covered_engines": "17",
+      "empirical_coverage": "0.85",
+      "average_interval_width_cycles": "139.0532823315948",
+      "fit_rows": "12459",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "69.5266411657974",
+      "calibration_mean_true_rul": "94.95",
+      "validation_mean_true_rul": "113.65",
+      "fit_elapsed_s": "0.002477100002579391"
+    },
+    {
+      "seed": "20261211",
+      "arm": "sensors",
+      "engines": "20",
+      "rmse_cycles": "41.666497041276195",
+      "mae_cycles": "35.325156081682564",
+      "bias_cycles": "20.00162469971274",
+      "late_prediction_count": "14",
+      "covered_engines": "19",
+      "empirical_coverage": "0.95",
+      "average_interval_width_cycles": "148.328995966229",
+      "fit_rows": "12459",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "74.16449798311453",
+      "calibration_mean_true_rul": "94.95",
+      "validation_mean_true_rul": "113.65",
+      "fit_elapsed_s": "0.028032399946823716"
+    },
+    {
+      "seed": "20261211",
+      "arm": "age_sensors",
+      "engines": "20",
+      "rmse_cycles": "36.636316565530144",
+      "mae_cycles": "30.526321823905942",
+      "bias_cycles": "9.741263997777967",
+      "late_prediction_count": "14",
+      "covered_engines": "20",
+      "empirical_coverage": "1.0",
+      "average_interval_width_cycles": "132.36671727388102",
+      "fit_rows": "12459",
+      "fitting_rule": "all fit cycles; engine balanced",
+      "calibration_radius_cycles": "66.18335863694051",
+      "calibration_mean_true_rul": "94.95",
+      "validation_mean_true_rul": "113.65",
+      "fit_elapsed_s": "0.02165520004928112"
+    },
+    {
+      "seed": "20261211",
+      "arm": "checkpoint_constant",
+      "engines": "20",
+      "rmse_cycles": "39.229166445388564",
+      "mae_cycles": "30.68",
+      "bias_cycles": "-5.999999999999995",
+      "late_prediction_count": "12",
+      "covered_engines": "17",
+      "empirical_coverage": "0.85",
+      "average_interval_width_cycles": "141.30000000000004",
+      "fit_rows": "60",
+      "fitting_rule": "one cycle-100 row per fit unit",
+      "calibration_radius_cycles": "70.65",
+      "calibration_mean_true_rul": "94.95",
+      "validation_mean_true_rul": "113.65",
+      "fit_elapsed_s": "0.0007104999385774136"
+    }
+  ],
+  "paired_rmse": [
+    {
+      "seed": "20261202",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-7.770399031933284"
+    },
+    {
+      "seed": "20261202",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-8.105283401670636"
+    },
+    {
+      "seed": "20261202",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-7.654222691037685"
+    },
+    {
+      "seed": "20261202",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-8.517577411160808"
+    },
+    {
+      "seed": "20261202",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-8.85246178089816"
+    },
+    {
+      "seed": "20261202",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-8.401401070265209"
+    },
+    {
+      "seed": "20261203",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "0.8875231282688247"
+    },
+    {
+      "seed": "20261203",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "0.883399903387442"
+    },
+    {
+      "seed": "20261203",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "0.8887548656306237"
+    },
+    {
+      "seed": "20261203",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-2.9898973482076485"
+    },
+    {
+      "seed": "20261203",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-2.9940205730890312"
+    },
+    {
+      "seed": "20261203",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-2.9886656108458496"
+    },
+    {
+      "seed": "20261204",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-3.650260350157751"
+    },
+    {
+      "seed": "20261204",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-4.034907736954693"
+    },
+    {
+      "seed": "20261204",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-3.545949344713925"
+    },
+    {
+      "seed": "20261204",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-4.311152594679562"
+    },
+    {
+      "seed": "20261204",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-4.695799981476505"
+    },
+    {
+      "seed": "20261204",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-4.2068415892357365"
+    },
+    {
+      "seed": "20261205",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-5.843395801547629"
+    },
+    {
+      "seed": "20261205",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-6.4311110172929915"
+    },
+    {
+      "seed": "20261205",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-5.653623130065597"
+    },
+    {
+      "seed": "20261205",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-6.506516596695938"
+    },
+    {
+      "seed": "20261205",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-7.094231812441301"
+    },
+    {
+      "seed": "20261205",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-6.316743925213906"
+    },
+    {
+      "seed": "20261206",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-1.690657637930741"
+    },
+    {
+      "seed": "20261206",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-1.271626776187908"
+    },
+    {
+      "seed": "20261206",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-1.8815038294746458"
+    },
+    {
+      "seed": "20261206",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-5.126549264674804"
+    },
+    {
+      "seed": "20261206",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-4.707518402931971"
+    },
+    {
+      "seed": "20261206",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-5.3173954562187085"
+    },
+    {
+      "seed": "20261207",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-3.624306110350439"
+    },
+    {
+      "seed": "20261207",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-1.533343091376672"
+    },
+    {
+      "seed": "20261207",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-4.2458955796764855"
+    },
+    {
+      "seed": "20261207",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-3.046454799986698"
+    },
+    {
+      "seed": "20261207",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-0.9554917810129311"
+    },
+    {
+      "seed": "20261207",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-3.6680442693127446"
+    },
+    {
+      "seed": "20261208",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-9.327220727224741"
+    },
+    {
+      "seed": "20261208",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-9.587108807046484"
+    },
+    {
+      "seed": "20261208",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-9.304720980067422"
+    },
+    {
+      "seed": "20261208",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-7.273189089733954"
+    },
+    {
+      "seed": "20261208",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-7.533077169555696"
+    },
+    {
+      "seed": "20261208",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-7.250689342576635"
+    },
+    {
+      "seed": "20261209",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "5.351602399278825"
+    },
+    {
+      "seed": "20261209",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "5.208545556490812"
+    },
+    {
+      "seed": "20261209",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "5.402314914680652"
+    },
+    {
+      "seed": "20261209",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "0.8209455550326368"
+    },
+    {
+      "seed": "20261209",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "0.6778887122446235"
+    },
+    {
+      "seed": "20261209",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "0.8716580704344636"
+    },
+    {
+      "seed": "20261210",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-16.585464422224142"
+    },
+    {
+      "seed": "20261210",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-17.515919544862733"
+    },
+    {
+      "seed": "20261210",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-16.358447735687506"
+    },
+    {
+      "seed": "20261210",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-12.237748778454211"
+    },
+    {
+      "seed": "20261210",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-13.168203901092802"
+    },
+    {
+      "seed": "20261210",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-12.010732091917575"
+    },
+    {
+      "seed": "20261211",
+      "arm": "sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "2.2498794659335246"
+    },
+    {
+      "seed": "20261211",
+      "arm": "sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "1.5475099528662994"
+    },
+    {
+      "seed": "20261211",
+      "arm": "sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "2.43733059588763"
+    },
+    {
+      "seed": "20261211",
+      "arm": "age_sensors",
+      "baseline": "age",
+      "delta_rmse_cycles": "-2.7803010098125256"
+    },
+    {
+      "seed": "20261211",
+      "arm": "age_sensors",
+      "baseline": "constant",
+      "delta_rmse_cycles": "-3.4826705228797508"
+    },
+    {
+      "seed": "20261211",
+      "arm": "age_sensors",
+      "baseline": "checkpoint_constant",
+      "delta_rmse_cycles": "-2.59284987985842"
+    }
+  ],
+  "aggregate": {
+    "constant": {
+      "splits": 10,
+      "validation_appearances": 200,
+      "rmse_cycles": {
+        "mean_of_splits": 44.24217925418596,
+        "median_of_splits": 43.60575866932895,
+        "minimum_split": 34.162561745279,
+        "maximum_split": 55.450766450969816
+      },
+      "mae_cycles": {
+        "mean_of_splits": 33.58866666666667,
+        "median_of_splits": 31.477083333333333,
+        "minimum_split": 27.883333333333333,
+        "maximum_split": 42.8
+      },
+      "bias_cycles": {
+        "mean_of_splits": -5.505833333333334,
+        "median_of_splits": -8.491666666666683,
+        "minimum_split": -14.666666666666663,
+        "maximum_split": 17.15
+      },
+      "empirical_coverage": {
+        "mean_of_splits": 0.9,
+        "median_of_splits": 0.925,
+        "minimum_split": 0.75,
+        "maximum_split": 1.0
+      },
+      "average_interval_width_cycles": {
+        "mean_of_splits": 163.39000000000001,
+        "median_of_splits": 159.20833333333331,
+        "minimum_split": 125.5,
+        "maximum_split": 236.0
+      },
+      "splits_below_nominal_coverage": 4
+    },
+    "age": {
+      "splits": 10,
+      "validation_appearances": 200,
+      "rmse_cycles": {
+        "mean_of_splits": 44.15846466670996,
+        "median_of_splits": 43.41137336348979,
+        "minimum_split": 34.58159260702183,
+        "maximum_split": 55.190878371148074
+      },
+      "mae_cycles": {
+        "mean_of_splits": 34.03482628388486,
+        "median_of_splits": 31.560963028671942,
+        "minimum_split": 28.015904673231596,
+        "maximum_split": 43.64277658538656
+      },
+      "bias_cycles": {
+        "mean_of_splits": -2.973175899094854,
+        "median_of_splits": -6.800468745309584,
+        "minimum_split": -12.686347976649477,
+        "maximum_split": 22.58555317077313
+      },
+      "empirical_coverage": {
+        "mean_of_splits": 0.905,
+        "median_of_splits": 0.95,
+        "minimum_split": 0.75,
+        "maximum_split": 1.0
+      },
+      "average_interval_width_cycles": {
+        "mean_of_splits": 162.5602225841279,
+        "median_of_splits": 161.39841661941642,
+        "minimum_split": 122.4716534393846,
+        "maximum_split": 236.0
+      },
+      "splits_below_nominal_coverage": 4
+    },
+    "sensors": {
+      "splits": 10,
+      "validation_appearances": 200,
+      "rmse_cycles": {
+        "mean_of_splits": 40.15819475792121,
+        "median_of_splits": 41.460293999561756,
+        "minimum_split": 28.497463914768755,
+        "maximum_split": 49.06836142536861
+      },
+      "mae_cycles": {
+        "mean_of_splits": 34.026794618850076,
+        "median_of_splits": 34.86224952605016,
+        "minimum_split": 23.129724381794812,
+        "maximum_split": 42.859794155666286
+      },
+      "bias_cycles": {
+        "mean_of_splits": 12.648551476170004,
+        "median_of_splits": 13.918863806678099,
+        "minimum_split": -0.5578276489254748,
+        "maximum_split": 28.639317469199767
+      },
+      "empirical_coverage": {
+        "mean_of_splits": 0.9249999999999998,
+        "median_of_splits": 0.95,
+        "minimum_split": 0.75,
+        "maximum_split": 1.0
+      },
+      "average_interval_width_cycles": {
+        "mean_of_splits": 148.44261271254416,
+        "median_of_splits": 152.8906969568896,
+        "minimum_split": 109.50094422726154,
+        "maximum_split": 197.49890777356012
+      },
+      "splits_below_nominal_coverage": 2
+    },
+    "age_sensors": {
+      "splits": 10,
+      "validation_appearances": 200,
+      "rmse_cycles": {
+        "mean_of_splits": 38.96162053287261,
+        "median_of_splits": 39.10570041517201,
+        "minimum_split": 27.75028553554123,
+        "maximum_split": 49.64621273573235
+      },
+      "mae_cycles": {
+        "mean_of_splits": 32.060639871539436,
+        "median_of_splits": 31.491471961397203,
+        "minimum_split": 21.27704477540738,
+        "maximum_split": 43.076005780785295
+      },
+      "bias_cycles": {
+        "mean_of_splits": 6.562127885750539,
+        "median_of_splits": 5.379136939662518,
+        "minimum_split": -5.089502274236571,
+        "maximum_split": 26.161112429125
+      },
+      "empirical_coverage": {
+        "mean_of_splits": 0.9199999999999999,
+        "median_of_splits": 0.95,
+        "minimum_split": 0.6,
+        "maximum_split": 1.0
+      },
+      "average_interval_width_cycles": {
+        "mean_of_splits": 139.35981712421116,
+        "median_of_splits": 135.38731337058817,
+        "minimum_split": 91.76696434884188,
+        "maximum_split": 221.62223764052436
+      },
+      "splits_below_nominal_coverage": 1
+    },
+    "checkpoint_constant": {
+      "splits": 10,
+      "validation_appearances": 200,
+      "rmse_cycles": {
+        "mean_of_splits": 44.14979104937364,
+        "median_of_splits": 43.358601992086975,
+        "minimum_split": 34.77243879856574,
+        "maximum_split": 55.168378623990755
+      },
+      "mae_cycles": {
+        "mean_of_splits": 34.189,
+        "median_of_splits": 31.59333333333333,
+        "minimum_split": 28.06666666666667,
+        "maximum_split": 44.35
+      },
+      "bias_cycles": {
+        "mean_of_splits": -2.1616666666666666,
+        "median_of_splits": -6.075,
+        "minimum_split": -11.98333333333334,
+        "maximum_split": 24.000000000000007
+      },
+      "empirical_coverage": {
+        "mean_of_splits": 0.905,
+        "median_of_splits": 0.95,
+        "minimum_split": 0.75,
+        "maximum_split": 1.0
+      },
+      "average_interval_width_cycles": {
+        "mean_of_splits": 162.95333333333335,
+        "median_of_splits": 159.86666666666667,
+        "minimum_split": 125.0,
+        "maximum_split": 236.0
+      },
+      "splits_below_nominal_coverage": 4
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "live_hashes": {
+    "00_admin/rul_split_robustness_protocol_v0_1.md": true,
+    "00_admin/rul_checkpoint_freeze_v0_1.json": true,
+    "06_experiments/rul_checkpoint_core_v0_1.py": true,
+    "06_experiments/test_rul_checkpoint_v0_1.py": true,
+    "06_experiments/rul_robustness_core_v0_1.py": true,
+    "06_experiments/test_rul_robustness_v0_1.py": true,
+    "06_experiments/run_rul_split_robustness_v0_1.py": true,
+    "04_data/rul_split_robustness_v0_1/splits.json": true,
+    "04_data/cmapss_source_audit/training_inventory.json": true,
+    "07_logs/part_27_dataset_audit.json": true,
+    "06_experiments/results/rul_checkpoint_v0_1/summary.json": true
+  },
+  "snapshot_hashes": {
+    "00_admin/rul_split_robustness_protocol_v0_1.md": true,
+    "00_admin/rul_checkpoint_freeze_v0_1.json": true,
+    "06_experiments/rul_checkpoint_core_v0_1.py": true,
+    "06_experiments/test_rul_checkpoint_v0_1.py": true,
+    "06_experiments/rul_robustness_core_v0_1.py": true,
+    "06_experiments/test_rul_robustness_v0_1.py": true,
+    "06_experiments/run_rul_split_robustness_v0_1.py": true,
+    "04_data/rul_split_robustness_v0_1/splits.json": true,
+    "04_data/cmapss_source_audit/training_inventory.json": true,
+    "07_logs/part_27_dataset_audit.json": true,
+    "06_experiments/results/rul_checkpoint_v0_1/summary.json": true
+  },
+  "same_source_member_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "independent_augmented_least_squares_refits": 50,
+  "predictions_verified": 2000,
+  "per_split_metric_rows_verified": 50,
+  "paired_comparisons_verified": 60,
+  "unique_validation_units": 87,
+  "validation_appearances_per_arm": 200,
+  "engine_disjoint_within_every_split": true,
+  "tests": {
+    "exit_code": 0,
+    "output": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.194s\n\nOK\n"
+  },
+  "figure_sources_verified": true
+}

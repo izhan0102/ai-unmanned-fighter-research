@@ -1,0 +1,11 @@
+{
+  "source_directory": "06_experiments\\results\\rul_split_robustness_v0_1",
+  "source_hashes": {
+    "summary.json": "6c110e5630886bab1e2ad823daec6beb46156f345726c1ec382f561ca3acf8c3",
+    "per_split_metrics.csv": "be4661955146d3c2542336a1815fafae1b98cd1bed4e946477436c68951ccc90",
+    "paired_rmse.csv": "97b4d19427c7375201c833ff160e938e4cfd53834daac34bf6f089fdf85bb0cb"
+  },
+  "script_sha256": "052f416bbd46124f6af4ed674088eedc59f3c009d30230dc6312873d511d2720",
+  "matplotlib": "3.11.2",
+  "refit": false
+}

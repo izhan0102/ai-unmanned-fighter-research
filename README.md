@@ -6,6 +6,7 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [Repeated engine-split robustness and remaining interval weakness](UFA_Research/03_notes/part_30_repeated_engine_split_robustness.md)
 - [First fitted maintenance baselines and negative comparisons](UFA_Research/03_notes/part_29_first_fitted_maintenance_baselines.md)
 - [Closest maintenance literature and frozen feasibility question](UFA_Research/03_notes/part_28_literature_and_frozen_feasibility_question.md)
 - [Primary limitations and audited civil-maintenance data candidate](UFA_Research/03_notes/part_27_primary_limitations_and_candidate_data.md)
@@ -64,7 +65,7 @@ The source-frozen v2.4 candidate also passes a finite construction stress run: 3
 
 Context-v3 subsequently repairs the tested omission using complete, restricted role interpretation. It flags all 28 earlier wrong span-accepted candidates, matches 264 new construction-labelled inputs and withholds 216 declared boundary inputs while retaining earlier measured coverage. The result is a bounded engineering repair, not independent operator-language validation, an LLM benefit or aircraft capability. Unsupported requests generate a non-executing review artifact with no guessed values. Part 25 resumes the dated primary-source aircraft evidence track.
 
-The pretrained local Qwen weights have not been trained or fine-tuned; parser/checker changes do not update them. Part 29 subsequently fits four small numerical civil-maintenance predictors under a frozen internal protocol. That is regression-model training, not Qwen training. Neither sensor-containing arm beats the constant baseline on the 20-engine internal validation; all negative results and interval misses are retained. No official test evaluation or aircraft capability is claimed.
+The pretrained local Qwen weights have not been trained or fine-tuned; parser/checker changes do not update them. Part 29 fits four small numerical civil-maintenance predictors under a frozen internal protocol. Neither sensor-containing arm beats the constant on that first 20-engine internal validation. Part 30 retains that result and fits 50 predictors across ten further predefined partitions; the combined arm beats both constants in 9/10 splits, while interval coverage still falls to 60% in one split. These are repeated known source units, not independent new engines. This is regression-model training, not Qwen training; no official test evaluation, novel method or aircraft capability is claimed.
 
 An earlier batch tested a separate literal-source/arithmetic checker on frozen author-constructed cases and replayed saved model outputs. It accepted 28 wrong challenge candidates, so I rejected it as a semantic-verification solution. Those negative results and the aircraft systems evidence gaps are retained in Parts 21–23; no whole-aircraft capability or new method is established.
 

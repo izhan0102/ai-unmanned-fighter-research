@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "scope": "Before any new split model fits",
+  "sha256": {
+    "00_admin/rul_split_robustness_protocol_v0_1.md": "b35eea62077d8fd09e0a95fb4a18738db5947b87cf8959832c1398382b786900",
+    "00_admin/rul_checkpoint_freeze_v0_1.json": "5a8aabd54d40342a8b2bef0a4ea099a57c9d3263f1990a6b8627d512ddfbefc2",
+    "06_experiments/rul_checkpoint_core_v0_1.py": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c",
+    "06_experiments/test_rul_checkpoint_v0_1.py": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f",
+    "06_experiments/rul_robustness_core_v0_1.py": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237",
+    "06_experiments/test_rul_robustness_v0_1.py": "0637dd090de87d56f97420dd4d5b658ef59fa2da1313b3833fe1acda4ca4f70e",
+    "06_experiments/run_rul_split_robustness_v0_1.py": "583561a41b31acff276abed9e3102b59da530c40e30701a97a1dd6ee2c8f42da",
+    "04_data/rul_split_robustness_v0_1/splits.json": "b31c788c766622c84d64d82c2d3def5fdefc02b2d81035843b22d82f1fcc9ef1",
+    "04_data/cmapss_source_audit/training_inventory.json": "341c1b0a25f9f5fe191403d76f0e3499bf7e283a0fb556d296c11fd9f3cf8303",
+    "07_logs/part_27_dataset_audit.json": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742",
+    "06_experiments/results/rul_checkpoint_v0_1/summary.json": "96d9faead14f08fa974cd21cf5e0c27b79285068ecf4ad4a761ad8ed16da0c91"
+  }
+}

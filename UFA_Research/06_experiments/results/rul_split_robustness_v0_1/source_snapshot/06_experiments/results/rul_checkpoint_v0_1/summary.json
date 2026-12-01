@@ -1,0 +1,73 @@
+{
+  "scope": "Internal FD001 common-age feasibility check; not official test or novel-method evidence",
+  "first_numerical_baseline_fit": true,
+  "qwen_training": false,
+  "official_test_loaded": false,
+  "fit_engines": 60,
+  "fit_rows": 12730,
+  "calibration_engines": 20,
+  "validation_engines": 20,
+  "models": {
+    "constant": {
+      "engines": 20,
+      "rmse_cycles": 40.64417069040912,
+      "mae_cycles": 33.10000000000001,
+      "bias_cycles": 22.83333333333335,
+      "late_prediction_count": 16,
+      "covered_engines": 19,
+      "empirical_coverage": 0.95,
+      "average_interval_width_cycles": 154.83333333333334,
+      "fitted_predictor_count": 0,
+      "calibration_radius_cycles": 77.41666666666666,
+      "calibration_rank": 19,
+      "fit_elapsed_s": 0.00026869995053857565
+    },
+    "age": {
+      "engines": 20,
+      "rmse_cycles": 43.53691649967865,
+      "mae_cycles": 36.13446908277691,
+      "bias_cycles": 27.656384403967024,
+      "late_prediction_count": 17,
+      "covered_engines": 18,
+      "empirical_coverage": 0.9,
+      "average_interval_width_cycles": 145.18723119206598,
+      "fitted_predictor_count": 1,
+      "calibration_radius_cycles": 72.59361559603298,
+      "calibration_rank": 19,
+      "fit_elapsed_s": 0.0007209000177681446
+    },
+    "sensors": {
+      "engines": 20,
+      "rmse_cycles": 41.57376779492891,
+      "mae_cycles": 35.63090997359397,
+      "bias_cycles": 29.155962271100616,
+      "late_prediction_count": 17,
+      "covered_engines": 16,
+      "empirical_coverage": 0.8,
+      "average_interval_width_cycles": 110.76836806254013,
+      "fitted_predictor_count": 24,
+      "calibration_radius_cycles": 55.38418403127008,
+      "calibration_rank": 19,
+      "fit_elapsed_s": 0.015658599906601012
+    },
+    "age_sensors": {
+      "engines": 20,
+      "rmse_cycles": 41.136586873350225,
+      "mae_cycles": 35.63364293812682,
+      "bias_cycles": 28.922660106072705,
+      "late_prediction_count": 17,
+      "covered_engines": 13,
+      "empirical_coverage": 0.65,
+      "average_interval_width_cycles": 89.9539499215307,
+      "fitted_predictor_count": 25,
+      "calibration_radius_cycles": 44.97697496076535,
+      "calibration_rank": 19,
+      "fit_elapsed_s": 0.014756300020962954
+    }
+  },
+  "sensor_hypothesis_descriptively_supported": true,
+  "analysis_elapsed_s": 0.03571249998640269,
+  "whole_process_peak_working_set_bytes": 72691712,
+  "process_rss_after_analysis_bytes": 51445760,
+  "limit": "Single internal split, one checkpoint, simulated engines; no significance, safety, novelty or generalization guarantee"
+}

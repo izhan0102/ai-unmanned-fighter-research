@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T16:48:52.624882+00:00",
+  "manifest_generated_utc": "2026-12-01T17:01:48.843861+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -121,6 +121,11 @@
       "path": "00_admin\\check_rul_checkpoint_v0_1.py",
       "bytes": 6030,
       "sha256": "9f4d40dde79d05d3c60022a0033eec94afc78461c6bda49bb523a7b9a2af7462"
+    },
+    {
+      "path": "00_admin\\check_rul_split_robustness_v0_1.py",
+      "bytes": 8600,
+      "sha256": "09593f053d385f08cf401f32ea1f06fcc58b94c31e4c5450e9d0b05494c88225"
     },
     {
       "path": "00_admin\\context_composition_v3_protocol.md",
@@ -291,6 +296,16 @@
       "path": "00_admin\\rul_checkpoint_protocol_v0_1.md",
       "bytes": 5983,
       "sha256": "7c7c729800d9244ce83e9d4f9e67519e43d8c910695aec7451a2429f3c69b544"
+    },
+    {
+      "path": "00_admin\\rul_split_robustness_freeze_v0_1.json",
+      "bytes": 1428,
+      "sha256": "121be12bf15175820c3054d90eb9cb9b1ea6adb8148ac40e53f18468b297bd74"
+    },
+    {
+      "path": "00_admin\\rul_split_robustness_protocol_v0_1.md",
+      "bytes": 4454,
+      "sha256": "b35eea62077d8fd09e0a95fb4a18738db5947b87cf8959832c1398382b786900"
     },
     {
       "path": "00_admin\\span_evidence_freeze_v0_1.json",
@@ -1773,6 +1788,11 @@
       "sha256": "7636ab152f0aad023f214672b6a8d491c940600859e4134644c1d7296f75a0bb"
     },
     {
+      "path": "03_notes\\part_30_repeated_engine_split_robustness.md",
+      "bytes": 7184,
+      "sha256": "50c66676eb7a8349078e901c462c43825d54740c23a9dcc2b521c28cac8d4ff8"
+    },
+    {
       "path": "04_data\\aircraft_document_availability_v0_1.json",
       "bytes": 1043,
       "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
@@ -1918,6 +1938,11 @@
       "sha256": "b3d3708692451dbe41df01ca749ded19ba3cba4620ea71eaa53a9e901c2a0415"
     },
     {
+      "path": "04_data\\part_30_claim_ledger.csv",
+      "bytes": 1529,
+      "sha256": "a8be4efe0338acceb6a821323533827270427dd1605b05b98ea7da5df27e4052"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -1946,6 +1971,11 @@
       "path": "04_data\\rul_checkpoint_v0_1\\split.json",
       "bytes": 1290,
       "sha256": "e64f650df1ae9f2b4918b3bc688a2f947c3ddd52860f2e8cf878a52e2ba5da10"
+    },
+    {
+      "path": "04_data\\rul_split_robustness_v0_1\\splits.json",
+      "bytes": 14799,
+      "sha256": "b31c788c766622c84d64d82c2d3def5fdefc02b2d81035843b22d82f1fcc9ef1"
     },
     {
       "path": "04_data\\source_register.csv",
@@ -2213,6 +2243,26 @@
       "sha256": "ffa1cc1ffa48144d835314659c91a5892206f3f2979f9bc935846b0415237c32"
     },
     {
+      "path": "05_figures\\rul_split_robustness_v0_1\\plot_data.json",
+      "bytes": 48209,
+      "sha256": "29aa0ed023c3e7f16cc26d0063356f5777134358adef8db0b7fa8b8ea9488161"
+    },
+    {
+      "path": "05_figures\\rul_split_robustness_v0_1\\provenance.json",
+      "bytes": 520,
+      "sha256": "40f0b677394a711d4cff9c8fdc1e3dcf2429c5d531bb14b41cebc7b6ee9f5c9a"
+    },
+    {
+      "path": "05_figures\\rul_split_robustness_v0_1\\repeated_split_results.png",
+      "bytes": 182232,
+      "sha256": "e322006d692493d076b090c7c910da35a8afc6e6658f1736674cde4c376952e3"
+    },
+    {
+      "path": "05_figures\\rul_split_robustness_v0_1\\repeated_split_results.svg",
+      "bytes": 105648,
+      "sha256": "e73acfca01d05cc50ac713f404ccbff2e8c6cc1b2da3e88ed8759d3a0f9778cb"
+    },
+    {
       "path": "05_figures\\span_evidence_v0_1\\acceptance_counts.png",
       "bytes": 117195,
       "sha256": "3a2d505a95abdd9d70f16b6c3b6dc1696fbf01a1e1ad2152faf3bfe4a399e6c7"
@@ -2446,6 +2496,11 @@
       "path": "06_experiments\\report_rul_checkpoint_v0_1.py",
       "bytes": 3771,
       "sha256": "9ef090b5bb2b2545d10f23df787178ddf2b628c3f5bd2d5a4476d9b4cf13002a"
+    },
+    {
+      "path": "06_experiments\\report_rul_split_robustness_v0_1.py",
+      "bytes": 3588,
+      "sha256": "052f416bbd46124f6af4ed674088eedc59f3c009d30230dc6312873d511d2720"
     },
     {
       "path": "06_experiments\\report_span_evidence_v0_1.py",
@@ -3258,6 +3313,91 @@
       "sha256": "96d9faead14f08fa974cd21cf5e0c27b79285068ecf4ad4a761ad8ed16da0c91"
     },
     {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\config_before_fit.json",
+      "bytes": 19211,
+      "sha256": "aeabdcffd8f880b93f44a3f55873ee4cdf295915e1828a6227d10da81c01f558"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\fitted_models.json",
+      "bytes": 71821,
+      "sha256": "3bd93cdd2d3d818f1a8d8ae2c3979bc569d1d9719b2ddbbc4566fd5e1c70672a"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\paired_rmse.csv",
+      "bytes": 3047,
+      "sha256": "97b4d19427c7375201c833ff160e938e4cfd53834daac34bf6f089fdf85bb0cb"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\per_split_metrics.csv",
+      "bytes": 9789,
+      "sha256": "be4661955146d3c2542336a1815fafae1b98cd1bed4e946477436c68951ccc90"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\predictions.csv",
+      "bytes": 221093,
+      "sha256": "1617d7915b908d6279c4ff7a51d5d2e2c035503ba7c8705da6e3d07056168169"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\00_admin\\rul_checkpoint_freeze_v0_1.json",
+      "bytes": 962,
+      "sha256": "5a8aabd54d40342a8b2bef0a4ea099a57c9d3263f1990a6b8627d512ddfbefc2"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\00_admin\\rul_split_robustness_protocol_v0_1.md",
+      "bytes": 4454,
+      "sha256": "b35eea62077d8fd09e0a95fb4a18738db5947b87cf8959832c1398382b786900"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\04_data\\cmapss_source_audit\\training_inventory.json",
+      "bytes": 2440,
+      "sha256": "341c1b0a25f9f5fe191403d76f0e3499bf7e283a0fb556d296c11fd9f3cf8303"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\04_data\\rul_split_robustness_v0_1\\splits.json",
+      "bytes": 14799,
+      "sha256": "b31c788c766622c84d64d82c2d3def5fdefc02b2d81035843b22d82f1fcc9ef1"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\results\\rul_checkpoint_v0_1\\summary.json",
+      "bytes": 2665,
+      "sha256": "96d9faead14f08fa974cd21cf5e0c27b79285068ecf4ad4a761ad8ed16da0c91"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\rul_checkpoint_core_v0_1.py",
+      "bytes": 4984,
+      "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\rul_robustness_core_v0_1.py",
+      "bytes": 1946,
+      "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\run_rul_split_robustness_v0_1.py",
+      "bytes": 7017,
+      "sha256": "583561a41b31acff276abed9e3102b59da530c40e30701a97a1dd6ee2c8f42da"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\test_rul_checkpoint_v0_1.py",
+      "bytes": 2139,
+      "sha256": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\06_experiments\\test_rul_robustness_v0_1.py",
+      "bytes": 1784,
+      "sha256": "0637dd090de87d56f97420dd4d5b658ef59fa2da1313b3833fe1acda4ca4f70e"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\source_snapshot\\07_logs\\part_27_dataset_audit.json",
+      "bytes": 728,
+      "sha256": "b2ef551c8f57f7546c2421786fb98b8cc999dfff360fb3eec7996e9312ffa742"
+    },
+    {
+      "path": "06_experiments\\results\\rul_split_robustness_v0_1\\summary.json",
+      "bytes": 10220,
+      "sha256": "6c110e5630886bab1e2ad823daec6beb46156f345726c1ec382f561ca3acf8c3"
+    },
+    {
       "path": "06_experiments\\results\\span_evidence_v0_1\\cached_model_audit.jsonl",
       "bytes": 41362,
       "sha256": "424c853f68970fc4139fc6dfc437c6c3c7fd46620bb05ee7b4b289319bd30790"
@@ -3418,6 +3558,11 @@
       "sha256": "36fba7ad0f7934d978e82f09ec4e0562d24a95c069f2e84f8f4ead7206ffd63c"
     },
     {
+      "path": "06_experiments\\rul_robustness_core_v0_1.py",
+      "bytes": 1946,
+      "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
+    },
+    {
       "path": "06_experiments\\run_context_v3.py",
       "bytes": 11174,
       "sha256": "0b4c1294039833e27e081ff8306bbe5b3e50628b1f18d5d0540263c59f3c995d"
@@ -3451,6 +3596,11 @@
       "path": "06_experiments\\run_rul_checkpoint_v0_1.py",
       "bytes": 4845,
       "sha256": "1878172a0fa0b7bc0d499a596b5c49fbc0050fec82eb36e249d4e86cffab261f"
+    },
+    {
+      "path": "06_experiments\\run_rul_split_robustness_v0_1.py",
+      "bytes": 7017,
+      "sha256": "583561a41b31acff276abed9e3102b59da530c40e30701a97a1dd6ee2c8f42da"
     },
     {
       "path": "06_experiments\\run_span_evidence_v0_1.py",
@@ -3511,6 +3661,11 @@
       "path": "06_experiments\\test_rul_checkpoint_v0_1.py",
       "bytes": 2139,
       "sha256": "49072485d15f9b666d35761ecbe9ad2931660fd6de4c8533d0dea8a6da2a4d5f"
+    },
+    {
+      "path": "06_experiments\\test_rul_robustness_v0_1.py",
+      "bytes": 1784,
+      "sha256": "0637dd090de87d56f97420dd4d5b658ef59fa2da1313b3833fe1acda4ca4f70e"
     },
     {
       "path": "06_experiments\\test_span_evidence_v0_1.py",
@@ -3858,6 +4013,11 @@
       "sha256": "b6072ce73978994bf345b747d07889951106dba1282269ff488eff4cebae2fe2"
     },
     {
+      "path": "07_logs\\part_30_work_log.md",
+      "bytes": 2417,
+      "sha256": "a4d14b61b9bd9ccb406a1badac73e29b9bb98c4aed5235045e2c05e1698fda1c"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -3868,14 +4028,19 @@
       "sha256": "47f5344f1c471fe9e752770afa86a8303c6dc95a1cac876f3413a78c03a720bf"
     },
     {
+      "path": "07_logs\\rul_split_robustness_checks_v0_1.json",
+      "bytes": 1957,
+      "sha256": "85126ed5686b994752d64a7d3663aadb2f4869bfbb402761dbcc3d94b6073dc5"
+    },
+    {
       "path": "07_logs\\work_log.md",
       "bytes": 2442,
       "sha256": "bd26afd9871ed36c6d023836713b75ad8aa646fd5e60ceb0219bbb88d89ebae2"
     },
     {
       "path": "README.md",
-      "bytes": 6685,
-      "sha256": "9f10624e5c30b3b2c9b968446f802395ffa65fbcc77aae624f1558cc042186bf"
+      "bytes": 7062,
+      "sha256": "89d619c11a9793411d39afacea516acbeac0e2301de8d153a20d3f8496711540"
     }
   ]
 }

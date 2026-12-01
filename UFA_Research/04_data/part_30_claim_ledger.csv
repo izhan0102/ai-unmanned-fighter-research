@@ -1,0 +1,8 @@
+id,claim,status,evidence,limit
+R30-01,Combined age/sensor arm beats both constants in 9 of 10 predefined splits,supported descriptive robustness result,06_experiments/results/rul_split_robustness_v0_1/paired_rmse.csv,"Not superiority on every split, significance or new external data"
+R30-02,Mean split RMSE is 38.96 cycles versus 44.24 inherited constant,supported mean of ten split metrics,06_experiments/results/rul_split_robustness_v0_1/per_split_metrics.csv,Mean split RMSE differs from a pooled metric; no leaderboard comparison
+R30-03,Combined mean coverage 92 percent includes a 60-percent split,supported descriptive interval result,06_experiments/results/rul_split_robustness_v0_1/summary.json,Average is not a per-engine or per-split guarantee
+R30-04,Each arm supplies 200 independent validation engines,false,04_data/rul_split_robustness_v0_1/splits.json,200 appearances involve 87 distinct units from same known 100-unit fleet
+R30-05,50 standard predictors fitted and 2000 predictions checked,supported fitting/replay record,07_logs/rul_split_robustness_checks_v0_1.json,Independent numerical refit is not independent physical truth
+R30-06,Earlier core/experimental result was overwritten,false,00_admin/rul_split_robustness_freeze_v0_1.json,Prior SHA-identified core and first result retained
+R30-07,A new prognostic method or unmanned-jet solution is established,not established,03_notes/part_30_repeated_engine_split_robustness.md,Standard methods and simulated civil maintenance; final contribution open

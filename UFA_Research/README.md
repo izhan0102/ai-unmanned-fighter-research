@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 30 repeated engine partitions](03_notes/part_30_repeated_engine_split_robustness.md) finds combined sensor/age improvement in 9/10 predefined splits but observed interval coverage as low as 12/20. The first run is preserved; 87 distinct known units recur in validation. This is development robustness evidence, not independent new-engine or aircraft validation.
+
 Latest: [Part 28 literature/feasibility question](03_notes/part_28_literature_and_frozen_feasibility_question.md) and [Part 29 first numerical-model fits](03_notes/part_29_first_fitted_maintenance_baselines.md). Four small maintenance predictors were fitted after freezing the protocol and engine split; Qwen remains unchanged. Neither sensor-containing model beats the constant baseline in this one internal run. Interval misses and source/validation limitations are retained; no novel method or aircraft capability is established.
 
 Part 27 adds [targeted primary limitations and a candidate dataset audit](03_notes/part_27_primary_limitations_and_candidate_data.md). P28/P29 PDFs are now archived with explicit reading scope. Public simulated civil-maintenance training data were descriptively audited; no estimator was trained, test-RUL values analysed or final experimental topic selected.
