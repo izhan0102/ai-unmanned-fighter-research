@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+The aircraft evidence track now includes [Part 26: chronology and data gate](03_notes/part_26_aircraft_timeline_and_data_gate.md). Dated configurations, event dates and public documents are distinguished; raw flight data/model availability remains unverified. No aircraft simulation or new model experiment is claimed.
+
 Latest: [context repair and frozen results](03_notes/part_24_context_repair_and_evidence.md), plus [aircraft source baseline](03_notes/part_25_aircraft_source_baseline.md). Context-v3 fixes the tested failures for its declared grammar, with separate snapshot replay and retained earlier coverage. Historical failed mechanisms below remain archived; this is not a novelty or whole-aircraft claim.
 
 An earlier completed experiment is [Part 22](03_notes/part_22_span_evidence_falsification.md), with [extended prior art](03_notes/part_21_extended_prior_art.md) and an [aircraft relevance map](03_notes/part_23_aircraft_relevance_and_research_tracks.md). That source-span/arithmetic checker failed the promotion gate on frozen authored challenges and saved model outputs. No weights were trained or fine-tuned, and no new model inference was needed for the falsification or repair. Compilation remains deferred.

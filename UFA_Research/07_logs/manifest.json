@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-01T14:53:17.152494+00:00",
+  "manifest_generated_utc": "2026-12-01T15:02:26.992501+00:00",
   "files": [
     {
       "path": "00_admin\\archive_closest_methods.py",
@@ -21,6 +21,16 @@
       "path": "00_admin\\archive_part_25_aircraft_sources.py",
       "bytes": 2626,
       "sha256": "e29130aa3d098fe2009a71a8feb3d5db5874a551763dc9243c9e555ff437019c"
+    },
+    {
+      "path": "00_admin\\archive_part_26_sources.py",
+      "bytes": 2409,
+      "sha256": "4707277e8d3f820e2030f1e64a8ff74c31334d6af23664bf206902c80ed762aa"
+    },
+    {
+      "path": "00_admin\\build_aircraft_source_timeline.py",
+      "bytes": 4751,
+      "sha256": "f869f6cf5065fd8cba2b729faf9633b393b1bb6efa91ceb2001f834a787cc772"
     },
     {
       "path": "00_admin\\build_context_composition_v3.py",
@@ -61,6 +71,11 @@
       "path": "00_admin\\check_part_21_23.py",
       "bytes": 5854,
       "sha256": "f570f0a79f890297ee84cab5585d6ea84c0ca2ada560bebb3a6e9cba4d0d01a3"
+    },
+    {
+      "path": "00_admin\\check_part_26.py",
+      "bytes": 2483,
+      "sha256": "4f6059eccfc62f06c119941f8c544f3d475c22cb881f6aa5da06410f48ee01fb"
     },
     {
       "path": "00_admin\\check_pilot_evidence.py",
@@ -468,6 +483,16 @@
       "sha256": "0f8e8ba5f190264f81055dad72440918fc448f24e220da14556338e7c69a2eb6"
     },
     {
+      "path": "01_sources\\web_archive\\P28.json",
+      "bytes": 4270,
+      "sha256": "5e1c2e0d1d0029e8b13f1615a27ff9bff4c7e5397b43b3449590aea5c4bcaae0"
+    },
+    {
+      "path": "01_sources\\web_archive\\P29.json",
+      "bytes": 3009,
+      "sha256": "dab7f7088d8c3caaa5535dba0302641e4c9a42513879b60477d6483c4b9b68aa"
+    },
+    {
       "path": "01_sources\\web_archive\\S14.html",
       "bytes": 302699,
       "sha256": "18044f7c361625cc135308df23c7a60dadb2f9cf5e02a53b0943b064b457f2ed"
@@ -476,6 +501,16 @@
       "path": "01_sources\\web_archive\\S15.html",
       "bytes": 291637,
       "sha256": "8469704bb73e1b708c64ab4bddc39910f8016c9aa77d8e73cff91f04ea8ebc5a"
+    },
+    {
+      "path": "01_sources\\web_archive\\S16.html",
+      "bytes": 270217,
+      "sha256": "1900244c7927ce0c7cb8cba057f31e23eda854902703e3733fc23676f736c7a5"
+    },
+    {
+      "path": "01_sources\\web_archive\\S17.html",
+      "bytes": 304830,
+      "sha256": "34259a2fbc1f0d6828090b6528bc1f31380eaf382a2be7a2c8a844a9df891592"
     },
     {
       "path": "02_extractions\\methods_review_pages\\P18_page_03.png",
@@ -1253,6 +1288,16 @@
       "sha256": "195631d6b5fb71d47d2a42727586693f55ecbf9c9ff3992032f50b546132e8c3"
     },
     {
+      "path": "02_extractions\\P28_metadata.json",
+      "bytes": 3439,
+      "sha256": "5e4c2b1366b9616c2ab6d9a73f1701efe8bf61493de9f0bc7af6766ecf6ef0d9"
+    },
+    {
+      "path": "02_extractions\\P29_metadata.json",
+      "bytes": 2587,
+      "sha256": "9cdfafa8e3fcf8543cf7be151b08e702692a2b67a34ec1eda658e3af3b03ca5a"
+    },
+    {
       "path": "02_extractions\\page_1.png",
       "bytes": 231650,
       "sha256": "465a72b7d5784951311314ab4e600d8b211eb4e8381e4941490ce615279e8250"
@@ -1326,6 +1371,16 @@
       "path": "02_extractions\\S15_web_text.txt",
       "bytes": 11949,
       "sha256": "4ae9a74abe5ffe8c67d4718aff4e39adecaec586b5df91c93aba54d8a10c6ac5"
+    },
+    {
+      "path": "02_extractions\\S16_web_text.txt",
+      "bytes": 7907,
+      "sha256": "db6fc459656c57b4feb8e725cf997587f072f7786b13a84802b543363826b117"
+    },
+    {
+      "path": "02_extractions\\S17_web_text.txt",
+      "bytes": 9596,
+      "sha256": "f949240fc4ecc4cd5d69e465b2972bb078bbf6efaed89b6a826d11b49b0259aa"
     },
     {
       "path": "02_extractions\\user_document.txt",
@@ -1466,6 +1521,21 @@
       "path": "03_notes\\part_25_aircraft_source_baseline.md",
       "bytes": 3993,
       "sha256": "dfafb885693200867a77ef570b44c5f86c6e0ce0e9b30e9711b84b12f6cf3704"
+    },
+    {
+      "path": "03_notes\\part_26_aircraft_timeline_and_data_gate.md",
+      "bytes": 5460,
+      "sha256": "baa913fd2d4e0f833f85ee7206eab0df8f7983b78fba2755c2c2fed9f9466288"
+    },
+    {
+      "path": "04_data\\aircraft_document_availability_v0_1.json",
+      "bytes": 1043,
+      "sha256": "44f9682fae019dc111b1c26366ad73dce981304ec656e142543a4b611d735938"
+    },
+    {
+      "path": "04_data\\aircraft_source_timeline_v0_1.csv",
+      "bytes": 1393,
+      "sha256": "5c3374c4e30966ab27441cf1a88fe23567f24365a26a4a94141c88752ee7358b"
     },
     {
       "path": "04_data\\closest_methods_matrix.csv",
@@ -1614,8 +1684,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 15873,
-      "sha256": "1d63d2efd7b52edf29495242f869f8b3f920c94ce033ce0671197121624f534a"
+      "bytes": 17150,
+      "sha256": "8aec45363b6dd9eb4cad8b3d661f652e0f5f496a3fddf7182fe5860158f23584"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -3338,6 +3408,21 @@
       "sha256": "7e0c738c2f73bd0e067ff82fdf453dc8f6334e869f8b63a3e116268e1524fa46"
     },
     {
+      "path": "07_logs\\part_26_evidence_checks.json",
+      "bytes": 280,
+      "sha256": "915af1d35ca78c98fe2628f3ece9fa9705ab412611dd26058950d432ebe5179e"
+    },
+    {
+      "path": "07_logs\\part_26_source_acquisition.json",
+      "bytes": 1120,
+      "sha256": "2629a44d5bcacc1c6b9ca360fe5aa95555330bdefa6c00126375e871ca8486b5"
+    },
+    {
+      "path": "07_logs\\part_26_work_log.md",
+      "bytes": 1758,
+      "sha256": "5b9172f94f8bd374a50c8c82cc507e78d5e65b476fec0579fb4e146b410e3d4a"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -3349,8 +3434,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5470,
-      "sha256": "682324d53160f1206427de4b62ea77c0bd9551ea82869f6496e2fef6007c0fd6"
+      "bytes": 5790,
+      "sha256": "a10cd6a154ddd9c661abfacb3cf2cb09d0f68f6cf2c976b46a0f2792d3de26c7"
     }
   ]
 }

@@ -1,0 +1,71 @@
+{
+  "id": 20200002775,
+  "title": "System Identification of Flexible Aircraft: Lessons Learned from the X-56A Phase 1 Flight Tests",
+  "abstract": "The X-56A Multi-Utility Technology Testbed (MUTT) is a subscale airplane that was de-signed as an experimental flight research platform for improving aeroelastic modeling and control technologies. The Phase 1 flight tests, conducted from 2017 to 2019 at the NASA Arm-strong Flight Research Center (AFRC), included 39 flights and approximately 1000 research maneuvers, some of which demonstrated stable closed-loop flight beyond the open-loop flutter speed. This paper summarizes the system identification effort to extract nondimensional stability and control derivatives from the flight test data for constructing aeroelastic models of the flight dynamics. Topics discussed include instrumentation, experiment design, model postulation and reduction, parameter estimation, and others. Throughout the paper, unique challenges for the identification of flexible aircraft, practical aspects of the analysis, and lessons learned are presented.",
+  "stiType": "CONFERENCE_PAPER",
+  "distribution": "PUBLIC",
+  "copyright": {
+    "thirdPartyPermissionsProduced": false,
+    "disclosedToPublic": false,
+    "containsIndication": false,
+    "publisherPermissionOrRightsToDistribute": false,
+    "belongsToUsGov": false,
+    "determinationType": "GOV_PUBLIC_USE_PERMITTED",
+    "thirdPartyContentCondition": "NOT_SET",
+    "belongsToContractor": false,
+    "disclosedInvention": false,
+    "licenseType": "NO",
+    "submissionId": 20200002775,
+    "containsThirdPartyMaterial": false,
+    "belongsToPublisher": false,
+    "id": "7bf8e5d8718d4768b7283f376d861b1e",
+    "belongsToAuthors": false
+  },
+  "created": "2020-04-20T09:33:17.9800000+00:00",
+  "modified": "2025-08-31T18:39:21.7150190+00:00",
+  "submittedDate": "2020-04-20T09:33:17.9800000+00:00",
+  "distributionDate": "2020-05-27T09:19:15.8670000+00:00",
+  "meetings": [
+    {
+      "country": "US",
+      "submissionId": 20200002775,
+      "endDate": "2020-01-10T05:00:00.0000000+00:00",
+      "sponsors": [
+        {
+          "organizationId": "71fb4af96d4a59b5a0a2084db7b4ce35",
+          "meta": {
+            "organization": {
+              "name": "American Institute of Aeronautics and Astronautics",
+              "location": "Reston, Virginia, United States"
+            }
+          },
+          "meetingId": "212262d73b3344448b36317a53376cbb",
+          "id": "2bd0b6710de94dd89493e10a87e18305"
+        }
+      ],
+      "name": "AIAA SciTech 2020",
+      "location": "Orlando, FL",
+      "id": "212262d73b3344448b36317a53376cbb",
+      "startDate": "2020-01-06T05:00:00.0000000+00:00"
+    }
+  ],
+  "downloads": [
+    {
+      "draft": false,
+      "mimetype": "application/pdf",
+      "name": "20200002775.pdf",
+      "type": "STI",
+      "links": {
+        "original": "/api/citations/20200002775/downloads/20200002775.pdf",
+        "pdf": "/api/citations/20200002775/downloads/20200002775.pdf",
+        "fulltext": "/api/citations/20200002775/downloads/20200002775.txt"
+      }
+    }
+  ],
+  "downloadsAvailable": true,
+  "related": [],
+  "subjectCategories": [
+    "Aircraft Stability And Control"
+  ],
+  "_extraction_note": "Only fields actually present in archived record; omitted abstract is not fabricated; repository dates are not publication dates."
+}

@@ -1,0 +1,13 @@
+{
+  "source_hashes": {
+    "S16": true,
+    "S17": true,
+    "P28": true,
+    "P29": true
+  },
+  "timeline_references": 6,
+  "document_records_verified": 2,
+  "article_date_distinctions_verified": true,
+  "no_dataset_absence_claim": true,
+  "no_new_experiment": true
+}

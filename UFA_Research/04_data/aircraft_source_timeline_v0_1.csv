@@ -1,0 +1,7 @@
+source,document_date,document_date_kind,event_date,event_date_kind,configuration_label,supported_observation,limit
+S14,2012-03-06,article date,2012-03-06,planned research description,X-56A,Planned vehicle description; no measured present-day configuration,Prospective statements remain plans
+S15,2014-01-23,article date,2014-01-23,programme description,X-56A,Historical modular research configuration differs from earlier propulsion description,Do not merge configurations or convert goals into achieved efficiency
+S16,2019-12-11,article date,2019-06-11,photo caption date,X-56A,NASA reports flutter suppression; image date is distinct from publication date,Does not provide reproducible raw signals or establish current status
+S17,2021-05-06,article date,2021-04-19,flight date in article context,X-56B,NASA says same centerbody as earlier A and new flight series,Shared centerbody does not establish identical entire vehicle/model
+P28,2020-04-20,repository created date,2020-01-06/2020-01-10,meeting interval,X-56A Phase 1,Record describes conference paper and phase-1 campaign in abstract,Creation date is not publication date; full methods not read
+P29,2022-12-23,repository created date,2023-01-21/2023-01-22,meeting interval,X-56A status presentation,Metadata identifies 2023 meeting and later public distribution,Identifier year and upload year do not establish publication date

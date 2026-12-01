@@ -1,0 +1,71 @@
+{
+  "id": 20220019228,
+  "title": "System Identification of the X-56A from Flight Test Data --- Status Update",
+  "stiType": "PRESENTATION",
+  "distribution": "PUBLIC",
+  "copyright": {
+    "thirdPartyPermissionsProduced": false,
+    "disclosedToPublic": false,
+    "containsIndication": false,
+    "publisherPermissionOrRightsToDistribute": false,
+    "belongsToUsGov": false,
+    "determinationType": "GOV_PUBLIC_USE_PERMITTED",
+    "thirdPartyContentCondition": "NOT_SET",
+    "belongsToContractor": false,
+    "disclosedInvention": false,
+    "licenseType": "NO",
+    "submissionId": 20220019228,
+    "containsThirdPartyMaterial": false,
+    "belongsToPublisher": false,
+    "id": "186d8210f6a7470eb15d32007b8a9f89",
+    "belongsToAuthors": false
+  },
+  "created": "2022-12-23T09:43:04.9482250+00:00",
+  "modified": "2025-08-31T18:39:21.7150190+00:00",
+  "submittedDate": "2022-12-23T09:50:22.2581990+00:00",
+  "distributionDate": "2023-01-31T05:00:00.0000000+00:00",
+  "meetings": [
+    {
+      "country": "US",
+      "submissionId": 20220019228,
+      "endDate": "2023-01-22T05:00:00.0000000+00:00",
+      "sponsors": [
+        {
+          "organizationId": "71fb4af96d4a59b5a0a2084db7b4ce35",
+          "meta": {
+            "organization": {
+              "name": "American Institute of Aeronautics and Astronautics",
+              "location": "Reston, Virginia, United States"
+            }
+          },
+          "meetingId": "e327b30ff2d142b2b0c7321069eed996",
+          "id": "8e7ff70d92984ede94ad4868ae2ba0c2"
+        }
+      ],
+      "name": "AIAA SciTech / 3rd Aeroelastic Prediction Workshop (AePW-3)",
+      "location": "National Harbor, MD",
+      "id": "e327b30ff2d142b2b0c7321069eed996",
+      "url": "https://www.aiaa.org/SciTech",
+      "startDate": "2023-01-21T05:00:00.0000000+00:00"
+    }
+  ],
+  "downloads": [
+    {
+      "draft": false,
+      "mimetype": "application/pdf",
+      "name": "2023_scitech_grauer.pdf",
+      "type": "STI",
+      "links": {
+        "original": "/api/citations/20220019228/downloads/2023_scitech_grauer.pdf",
+        "pdf": "/api/citations/20220019228/downloads/2023_scitech_grauer.pdf",
+        "fulltext": "/api/citations/20220019228/downloads/2023_scitech_grauer.pdf.txt"
+      }
+    }
+  ],
+  "downloadsAvailable": true,
+  "related": [],
+  "subjectCategories": [
+    "Aircraft Stability and Control"
+  ],
+  "_extraction_note": "Only fields actually present in archived record; omitted abstract is not fabricated; repository dates are not publication dates."
+}

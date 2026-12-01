@@ -1,0 +1,26 @@
+[
+  {
+    "source": "P28",
+    "record_type": "CONFERENCE_PAPER",
+    "record_distribution": "PUBLIC",
+    "filename": "20200002775.pdf",
+    "mime_type": "application/pdf",
+    "download_type": "STI",
+    "url": "https://ntrs.nasa.gov/api/citations/20200002775/downloads/20200002775.pdf",
+    "review_level": "Record metadata only; document not read",
+    "raw_timeseries_dataset_verified": false,
+    "limit": "False means not verified in this inspection, not proof that no public dataset exists"
+  },
+  {
+    "source": "P29",
+    "record_type": "PRESENTATION",
+    "record_distribution": "PUBLIC",
+    "filename": "2023_scitech_grauer.pdf",
+    "mime_type": "application/pdf",
+    "download_type": "STI",
+    "url": "https://ntrs.nasa.gov/api/citations/20220019228/downloads/2023_scitech_grauer.pdf",
+    "review_level": "Record metadata only; document not read",
+    "raw_timeseries_dataset_verified": false,
+    "limit": "False means not verified in this inspection, not proof that no public dataset exists"
+  }
+]

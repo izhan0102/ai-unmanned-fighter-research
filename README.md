@@ -6,6 +6,7 @@ I am developing the project in stages. My current candidate study concerns inter
 
 ## Start here
 
+- [Aircraft chronology and document/data availability gate](UFA_Research/03_notes/part_26_aircraft_timeline_and_data_gate.md)
 - [Current repair and frozen evidence](UFA_Research/03_notes/part_24_context_repair_and_evidence.md)
 - [Aircraft source baseline and next physical-system questions](UFA_Research/03_notes/part_25_aircraft_source_baseline.md)
 - [Earlier failed source-span experiment](UFA_Research/03_notes/part_22_span_evidence_falsification.md)

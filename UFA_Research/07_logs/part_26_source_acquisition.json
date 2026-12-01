@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    {
+      "id": "S16",
+      "url": "https://www.nasa.gov/image-article/x-56a-completes-flight-series/",
+      "sha256": "1900244c7927ce0c7cb8cba057f31e23eda854902703e3733fc23676f736c7a5",
+      "bytes": 270217,
+      "kind": "html",
+      "status": "archived"
+    },
+    {
+      "id": "S17",
+      "url": "https://www.nasa.gov/aeronautics/x-56b-begins-new-flight-series/",
+      "sha256": "34259a2fbc1f0d6828090b6528bc1f31380eaf382a2be7a2c8a844a9df891592",
+      "bytes": 304830,
+      "kind": "html",
+      "status": "archived"
+    },
+    {
+      "id": "P28",
+      "url": "https://ntrs.nasa.gov/api/citations/20200002775",
+      "sha256": "5e1c2e0d1d0029e8b13f1615a27ff9bff4c7e5397b43b3449590aea5c4bcaae0",
+      "bytes": 4270,
+      "kind": "json",
+      "status": "archived"
+    },
+    {
+      "id": "P29",
+      "url": "https://ntrs.nasa.gov/api/citations/20220019228",
+      "sha256": "dab7f7088d8c3caaa5535dba0302641e4c9a42513879b60477d6483c4b9b68aa",
+      "bytes": 3009,
+      "kind": "json",
+      "status": "archived"
+    }
+  ]
+}
