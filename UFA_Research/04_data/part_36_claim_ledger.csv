@@ -1,0 +1,6 @@
+id,claim,assessment,evidence_path
+R36-01,115 laps have one named source with a matching raw path.,"Supported as filename metadata, not verified numerical lineage or physical independence.",04_data/idfds_filename_provenance_v0_1/lap_map.csv
+R36-02,"Lap 32 names two sources, with 141 topic paths from each.",Supported; the grouped CSV source remains unresolved.,07_logs/part_36_filename_checks.json
+R36-03,Laps 117–120 name a source absent from raw ULog paths.,Supported for this inspected archive; does not establish nonexistence or fabrication.,04_data/idfds_filename_provenance_v0_1/source_edges.csv
+R36-04,Thirteen graph components prove thirteen independent flights.,False; graph grouping preserves naming associations only.,04_data/idfds_filename_provenance_v0_1/summary.json
+R36-05,The audit has proved model leakage or improved prediction.,Not established; no model or performance comparison was run.,03_notes/part_36_fixedwing_source_associations.md

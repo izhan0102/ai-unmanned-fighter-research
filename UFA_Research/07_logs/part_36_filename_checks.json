@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "passed": true,
+  "verified_lap_rows": 120,
+  "verified_source_edges": 121,
+  "graph_components_verified_by_independent_BFS": 13,
+  "status_counts": {
+    "single_named_source_with_raw_path": 115,
+    "multiple_named_sources": 1,
+    "single_named_source_without_raw_path": 4
+  },
+  "lap32_source_topic_counts": {
+    "log_84_2025-8-22-10-27-06": 141,
+    "log_86_2025-8-22-12-18-38": 141
+  },
+  "new_fits": 0,
+  "limits": "Separately implemented metadata checks; neither source-content identity nor independence of physical flights is verified."
+}

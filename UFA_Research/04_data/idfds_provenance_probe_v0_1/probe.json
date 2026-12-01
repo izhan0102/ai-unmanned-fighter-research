@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-01",
+  "source_record": 16992976,
+  "protocol_sha256": "769b71ee1de1e40cc34208eac9c048179dba189f7e0bb284f5fcba809fb6fb54",
+  "archives": [
+    {
+      "archive": "Speedybee DataSet.zip",
+      "acquired": true,
+      "selected_members": [],
+      "documents": [
+        {
+          "member": "Speedybee DataSet/Readme/Readme.txt",
+          "path": "04_data\\idfds_provenance_probe_v0_1\\speedybee_additional_readme_original.txt",
+          "sha256": "9607ceb0d67f87bc501c665d046988c5f389a617f44092f6bc3205792d67d56f",
+          "crc_verified": true
+        }
+      ],
+      "ranges": [
+        {
+          "start": 580834203,
+          "end": 580834224,
+          "bytes": 22,
+          "cache_hit": false,
+          "sha256": "d2b9d26b2833615841dee1ca68c65596588567b37af4bcf4ae5c7af39e91f337",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 580834183,
+          "end": 580834202,
+          "bytes": 20,
+          "cache_hit": false,
+          "sha256": "d4dbc6e1264f63df2e988c48abf3230aecc4fa335e3e07d8316d680ffabf7128",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580804389,
+          "end": 580834202,
+          "bytes": 29814,
+          "cache_hit": false,
+          "sha256": "24af52166b7fe981c7b4844f1f8819e89ff42395c5869702b4ac9d4b9c9a8c86",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580803536,
+          "end": 580803565,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "e2bb13fb4ba0baff3e0670598ed116a62d8fce75315f0dd81cea55d53d9e6642",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580803566,
+          "end": 580803600,
+          "bytes": 35,
+          "cache_hit": false,
+          "sha256": "579c002b13464c77a49aece3257a87caa0799ad03e6fef0f83b7a09cbae9711c",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 580803633,
+          "end": 580804372,
+          "bytes": 740,
+          "cache_hit": false,
+          "sha256": "513041fd0f8d2e7e7149a7faeaacf1cd384c0baa5c12b8fd210a8967ca9bea8d",
+          "errors": [],
+          "success": true
+        }
+      ]
+    },
+    {
+      "archive": "Holybro Pixhawk.zip",
+      "acquired": false,
+      "selected_members": [],
+      "documents": [],
+      "error": "RuntimeError: ['TimeoutError: The read operation timed out', 'TimeoutError: The read operation timed out', 'TimeoutError: The read operation timed out']",
+      "ranges": [
+        {
+          "start": 2121943631,
+          "end": 2121943652,
+          "bytes": 22,
+          "cache_hit": false,
+          "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 2121943611,
+          "end": 2121943630,
+          "bytes": 20,
+          "cache_hit": false,
+          "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89",
+          "errors": [
+            "HTTPError: HTTP Error 500: INTERNAL SERVER ERROR",
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 2118932122,
+          "end": 2121943630,
+          "errors": [
+            "TimeoutError: The read operation timed out",
+            "TimeoutError: The read operation timed out",
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": false
+        }
+      ]
+    }
+  ],
+  "new_models_fitted": 0,
+  "limits": "Six-file prefix probe; whole archives unverified. No sample independence or recording groups inferred without explicit evidence."
+}

@@ -2,6 +2,8 @@
 
 ## Current research status — 1 December 2026
 
+Newest: [Part 36 source associations](03_notes/part_36_fixedwing_source_associations.md) maps all 120 Pixhawk lap folders at filename level: 115 have a single named source with a raw path, lap 32 names two, and laps 117–120 name a source without a raw path. Conservative graph blocks do not prove independent flights. Prefix probes/failures are retained; no model was fitted or leakage/novelty claim established.
+
 Newest: [Part 35 question/data selection](03_notes/part_35_aircraft_question_and_data_feasibility.md) selects the public fixed-wing IDF_DS release for a source-recording versus processed-segment audit. Bounded directory and README acquisition succeeded; no numerical flight data were analysed. Flight count/independence, channel semantics and novelty remain unverified. Other candidates and access failures are documented.
 
 Newest: [Part 34 scope/contribution audit](03_notes/part_34_scope_and_contribution_audit.md) clarifies that current maintenance and metadata studies are separate pilots, not an unmanned-jet implementation. Two additional primary papers overlap allocation and interval-utility questions. A novel contribution remains unestablished; no additional adaptive FD001 fitting was performed. A sourced problem/data/contribution gate precedes further substantial experiments.

@@ -1,0 +1,22 @@
+{
+  "status_counts": {
+    "single_named_source_with_raw_path": 115,
+    "multiple_named_sources": 1,
+    "single_named_source_without_raw_path": 4
+  },
+  "candidate_component_sizes": {
+    "C001": 8,
+    "C002": 17,
+    "C003": 9,
+    "C004": 10,
+    "C005": 9,
+    "C006": 9,
+    "C007": 9,
+    "C008": 9,
+    "C009": 9,
+    "C010": 9,
+    "C011": 9,
+    "C012": 9,
+    "C013": 4
+  }
+}

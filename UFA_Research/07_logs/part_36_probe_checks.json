@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "passed": true,
+  "selected_members": [
+    {
+      "selected_number": 1,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    },
+    {
+      "selected_number": 2,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    },
+    {
+      "selected_number": 60,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    },
+    {
+      "selected_number": 61,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    },
+    {
+      "selected_number": 117,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    },
+    {
+      "selected_number": 120,
+      "acquired": true,
+      "prefix_bytes": 32768,
+      "newline_bytes": 0,
+      "complete_header": false,
+      "whole_member_crc_verified": false
+    }
+  ],
+  "additional_readme_crc_checked": 1,
+  "all_six_selected_ids_reached": true,
+  "complete_headers": 0,
+  "clock_units_verified": false,
+  "source_content_identity_verified": false,
+  "new_fits": 0,
+  "limits": "Prefix/hash checks only. Local raw prefixes are ignored source cache; derived evidence tracked. No coverage or aircraft capability claim."
+}

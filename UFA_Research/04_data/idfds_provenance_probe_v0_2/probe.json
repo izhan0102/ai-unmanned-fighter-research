@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-01",
+  "source_record": 16992976,
+  "protocol_sha256": "769b71ee1de1e40cc34208eac9c048179dba189f7e0bb284f5fcba809fb6fb54",
+  "script_sha256": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+  "archives": [
+    {
+      "archive": "Speedybee DataSet.zip",
+      "acquired": true,
+      "selected_members": [],
+      "documents": [
+        {
+          "member": "Speedybee DataSet/Readme/Readme.txt",
+          "path": "04_data\\idfds_provenance_probe_v0_2\\speedybee_additional_readme_original.txt",
+          "sha256": "9607ceb0d67f87bc501c665d046988c5f389a617f44092f6bc3205792d67d56f",
+          "crc_verified": true
+        }
+      ],
+      "ranges": [
+        {
+          "start": 580834203,
+          "end": 580834224,
+          "bytes": 22,
+          "cache_hit": true,
+          "sha256": "d2b9d26b2833615841dee1ca68c65596588567b37af4bcf4ae5c7af39e91f337",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580834183,
+          "end": 580834202,
+          "bytes": 20,
+          "cache_hit": true,
+          "sha256": "d4dbc6e1264f63df2e988c48abf3230aecc4fa335e3e07d8316d680ffabf7128",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580804389,
+          "end": 580834202,
+          "bytes": 29814,
+          "cache_hit": true,
+          "sha256": "24af52166b7fe981c7b4844f1f8819e89ff42395c5869702b4ac9d4b9c9a8c86",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580803536,
+          "end": 580803565,
+          "bytes": 30,
+          "cache_hit": true,
+          "sha256": "e2bb13fb4ba0baff3e0670598ed116a62d8fce75315f0dd81cea55d53d9e6642",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580803566,
+          "end": 580803600,
+          "bytes": 35,
+          "cache_hit": true,
+          "sha256": "579c002b13464c77a49aece3257a87caa0799ad03e6fef0f83b7a09cbae9711c",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 580803633,
+          "end": 580804372,
+          "bytes": 740,
+          "cache_hit": true,
+          "sha256": "513041fd0f8d2e7e7149a7faeaacf1cd384c0baa5c12b8fd210a8967ca9bea8d",
+          "errors": [],
+          "success": true
+        }
+      ]
+    },
+    {
+      "archive": "Holybro Pixhawk.zip",
+      "acquired": true,
+      "selected_members": [
+        {
+          "selected_number": 1,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_1_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "ef7aa2e2f470858f67cac5f87ecba5907fe5aee01b5edc32c1370896ea025d44",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_001_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        },
+        {
+          "selected_number": 2,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_2_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "ef7aa2e2f470858f67cac5f87ecba5907fe5aee01b5edc32c1370896ea025d44",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_002_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        },
+        {
+          "selected_number": 60,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_60_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "ef7aa2e2f470858f67cac5f87ecba5907fe5aee01b5edc32c1370896ea025d44",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_060_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        },
+        {
+          "selected_number": 61,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_61_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "ef7aa2e2f470858f67cac5f87ecba5907fe5aee01b5edc32c1370896ea025d44",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_061_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        },
+        {
+          "selected_number": 117,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_117_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "f796694ca3a950c8d9ecc8f2b96ccffa33abe465ffc2d6d0cc976075a3651521",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_117_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        },
+        {
+          "selected_number": 120,
+          "member": "Holybro Pixhawk/processed/Grouped flights/vuelo_120_sync.csv",
+          "prefix_bytes": 32768,
+          "prefix_sha256": "f796694ca3a950c8d9ecc8f2b96ccffa33abe465ffc2d6d0cc976075a3651521",
+          "local_prefix": ".local_runtime\\idfds_provenance_cache\\grouped_120_prefix.bin",
+          "whole_member_crc_verified": false,
+          "columns": null,
+          "first_two_identifier_time_rows": [],
+          "note": "Prefix contains numeric telemetry; only header and identifier/time fields analysed."
+        }
+      ],
+      "documents": [],
+      "ranges": [
+        {
+          "start": 2121943631,
+          "end": 2121943652,
+          "bytes": 22,
+          "cache_hit": true,
+          "sha256": "403228c16958c4a378c8d4fc84066d8e2f514bde549f0f35b8b623caeb3e954f",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 2121943611,
+          "end": 2121943630,
+          "bytes": 20,
+          "cache_hit": true,
+          "sha256": "48b3637a41ab628ce79e42264693631ca9ebc778b3eafe12caa0d52173d8ee89",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 2118932122,
+          "end": 2121943630,
+          "bytes": 3011509,
+          "cache_hit": false,
+          "sha256": "c3c24516b55e13ee78af726173d4a4c6f6f12263cb525ff7e11f54e0880b5e90",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 82571717,
+          "end": 82571746,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "4f4030f0fe8e80e418e20a239c3acee4d8c0c71b76a1a511f594f3435f76c4cf",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 82571747,
+          "end": 82571804,
+          "bytes": 58,
+          "cache_hit": false,
+          "sha256": "6e4484e8cb94f09317f0d946dee20c7a7e745ab9cff16883fd6bd7364bd38b2c",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 82571837,
+          "end": 82604604,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "ba3177e5300d83f56d92baf38347a8ceacb49045a42e566382963824d5cbfb40",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 115506584,
+          "end": 115506613,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "4f4030f0fe8e80e418e20a239c3acee4d8c0c71b76a1a511f594f3435f76c4cf",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 115506614,
+          "end": 115506671,
+          "bytes": 58,
+          "cache_hit": false,
+          "sha256": "2430eb9d04af2306e6b52cab53206587ff3ffbb8bb61a9187f910ed73373d13d",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 115506704,
+          "end": 115539471,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "3e774221952cfc4233752f10d03012ada48b6604e5c0e6fed99417a65622cdf5",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 209962954,
+          "end": 209962983,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "2570bec5ed37a98c4494f2f7ed91be2db5b56714082f549c16e1f76e77891f1c",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 209962984,
+          "end": 209963042,
+          "bytes": 59,
+          "cache_hit": false,
+          "sha256": "e39dd603b78ae4b185d680fc8d8dd8157ac636ece9cdbecc5b8a7731453b3984",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 209963075,
+          "end": 209995842,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "37fa390a7cedadded4fa88e32674884a8f8dc7927d82dccc563cc9cfd705572f",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 212762240,
+          "end": 212762269,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "2570bec5ed37a98c4494f2f7ed91be2db5b56714082f549c16e1f76e77891f1c",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 212762270,
+          "end": 212762328,
+          "bytes": 59,
+          "cache_hit": false,
+          "sha256": "ff763cda74e59f81fffa8df33b7b102686651f7b53e47c7076f28ee947a66e80",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 212762361,
+          "end": 212795128,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "a69155cb19dae767b1797a4a77c1e427a531d2acd6303ae59f0679e1b8458b44",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 45120939,
+          "end": 45120968,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "7a67c33810b88947d78988c226f20a347b23a9141449402bfca9b8421f4638a2",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 45120969,
+          "end": 45121028,
+          "bytes": 60,
+          "cache_hit": false,
+          "sha256": "fa1b53b8b2ee5239864401125c5fdd78040fa7dcb71d8188e1655f939785b8f6",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 45121061,
+          "end": 45153828,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "041aa3a5ac045d2361e6f300a56b6169eecae0f7e8097b62b4d444e256c7ed3e",
+          "errors": [
+            "TimeoutError: The read operation timed out"
+          ],
+          "success": true
+        },
+        {
+          "start": 56538801,
+          "end": 56538830,
+          "bytes": 30,
+          "cache_hit": false,
+          "sha256": "7a67c33810b88947d78988c226f20a347b23a9141449402bfca9b8421f4638a2",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 56538831,
+          "end": 56538890,
+          "bytes": 60,
+          "cache_hit": false,
+          "sha256": "3a0acfc714f4f2a8e0228965c455959d8ebfe11650a3e8c19cb45ff31c93b511",
+          "errors": [],
+          "success": true
+        },
+        {
+          "start": 56538923,
+          "end": 56571690,
+          "bytes": 32768,
+          "cache_hit": false,
+          "sha256": "cf8de4b90a455c23731ab97522eca1354590d6afeb19158d505424bd98f70c4c",
+          "errors": [],
+          "success": true
+        }
+      ]
+    }
+  ],
+  "new_models_fitted": 0,
+  "limits": "Six-file prefix probe; whole archives unverified. No sample independence or recording groups inferred without explicit evidence."
+}

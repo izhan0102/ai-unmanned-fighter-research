@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "probes": [
+    {
+      "version": "v0_1",
+      "archive": "Speedybee DataSet.zip",
+      "acquired": true,
+      "selected_numbers": [],
+      "header_complete": [],
+      "identifier_rows": [],
+      "error": null
+    },
+    {
+      "version": "v0_1",
+      "archive": "Holybro Pixhawk.zip",
+      "acquired": false,
+      "selected_numbers": [],
+      "header_complete": [],
+      "identifier_rows": [],
+      "error": "RuntimeError: ['TimeoutError: The read operation timed out', 'TimeoutError: The read operation timed out', 'TimeoutError: The read operation timed out']"
+    },
+    {
+      "version": "v0_2",
+      "archive": "Speedybee DataSet.zip",
+      "acquired": true,
+      "selected_numbers": [],
+      "header_complete": [],
+      "identifier_rows": [],
+      "error": null
+    },
+    {
+      "version": "v0_2",
+      "archive": "Holybro Pixhawk.zip",
+      "acquired": true,
+      "selected_numbers": [
+        1,
+        2,
+        60,
+        61,
+        117,
+        120
+      ],
+      "header_complete": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "identifier_rows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "error": null
+    }
+  ],
+  "note": "Acquisition success is not a verified clock definition or source mapping. Complete raw archives unverified."
+}

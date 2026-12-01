@@ -11,3 +11,6 @@ UFA_Research/01_sources/web_archive/*.html -whitespace
 
 # The frozen copy retains the same original source spacing as the extraction.
 UFA_Research/06_experiments/results/rul_official_checkpoint_v0_1/source_snapshot/02_extractions/S18_readme.txt -whitespace
+
+# Preserve the additional source README bytes in versioned acquisition probes.
+UFA_Research/04_data/idfds_provenance_probe_v0_*/speedybee_additional_readme_original.txt -whitespace

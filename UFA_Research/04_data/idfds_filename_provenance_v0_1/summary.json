@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "source_inventory_sha256": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77",
+  "script_sha256": "acf3724a91d33b642a5b78e70e7cd023e56d92f5511eab6eaf3848ce38915368",
+  "grouped_csvs": 120,
+  "lap_folders": 120,
+  "raw_ulg_paths": 13,
+  "named_source_prefixes": 14,
+  "association_edges": 121,
+  "status_counts": {
+    "single_named_source_with_raw_path": 115,
+    "multiple_named_sources": 1,
+    "single_named_source_without_raw_path": 4
+  },
+  "unparsed_paths": [],
+  "candidate_graph_components": 13,
+  "candidate_component_sizes": {
+    "C001": 8,
+    "C002": 17,
+    "C003": 9,
+    "C004": 10,
+    "C005": 9,
+    "C006": 9,
+    "C007": 9,
+    "C008": 9,
+    "C009": 9,
+    "C010": 9,
+    "C011": 9,
+    "C012": 9,
+    "C013": 4
+  },
+  "ambiguous_laps": [
+    32
+  ],
+  "missing_raw_path_laps": [
+    117,
+    118,
+    119,
+    120
+  ],
+  "limits": "Filename-level associations only. Content identity and physical flight identity unverified; components are candidate source-nonoverlap blocks, not proven independent flights. No predictor, numerical telemetry or operational capability evaluated."
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "initial_script": "00_admin/probe_idfds_provenance_v0_1.py",
+  "corrected_script": "00_admin/probe_idfds_provenance_v0_2.py",
+  "reason": "An overescaped CSV filename regular expression would not select intended members; caught and six corrected matches checked against archived directory metadata. The initial Pixhawk access also timed out before CSV inspection.",
+  "other_changes": [
+    "Output directory version incremented to preserve first probe.",
+    "Per-request network timeout increased from 20 to 35 seconds, still bounded to three attempts.",
+    "Corrected script SHA-256 recorded in its output."
+  ],
+  "hashes": {
+    "00_admin/probe_idfds_provenance_v0_1.py": "23e15779e701a567a97a204fb6135033f656e68785bc87f348f020490f36858f",
+    "00_admin/probe_idfds_provenance_v0_2.py": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+    "00_admin/idfds_provenance_probe_protocol_v0_1.md": "769b71ee1de1e40cc34208eac9c048179dba189f7e0bb284f5fcba809fb6fb54"
+  },
+  "not_changed": "Selected file IDs, prefix cap and no-fitting/clock-interpretation constraints."
+}
