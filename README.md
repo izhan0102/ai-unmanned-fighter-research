@@ -2,9 +2,13 @@
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
-I am developing the project in stages. My current work screens a public, labelled civil-UAV dataset and closest prior work for a possible offline fault-review study. Sample-identity and timestamp audits remain supporting work; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not selected a novel contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
+I am developing the project in stages. My current work replays published preprocessing and examines unknown-label handling in public civil-UAV recordings. Sample-identity and timestamp audits remain supporting work; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not selected a novel main contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
 
 ## Start here
+
+- [Full-population annotation-policy effect and fold-label-invariant result](UFA_Research/03_notes/part_50_population_policy_and_fold_topology.md)
+
+- [Actual-input replay of the unknown-to-zero-label branch](UFA_Research/03_notes/part_49_annotation_function_replay.md)
 
 - [Evidence manifest and the annotation-policy question](UFA_Research/03_notes/part_48_evidence_manifest_and_annotation_question.md)
 

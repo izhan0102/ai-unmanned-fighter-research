@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    49,
+    50
+  ],
+  "automated_assistance": "Codex assisted frozen protocols, source acquisition, reviewed-function replay, independent standard-library checks, policy views, plotting and documentation.",
+  "source_register_original_bytes": 28205,
+  "source_register_original_sha256": "e76948fef55938c7f9261a6532afe1a41ff8f7f49ef8acad9d60223f0866040c",
+  "completed_steps": [
+    "Freeze and acquire two real CSV inputs; match data dependencies in isolated Python 3.13 runtime",
+    "Execute only reviewed data/label functions and independently verify 2054 unknown zero-labelled rows",
+    "Freeze population follow-up; verify complete processed ZIP and all 1590 CSV members",
+    "Replay 47-sequence preprocessing and pure fold function; preserve global-renumbering negative result",
+    "Independently verify all 49165 grid/label rows; save separate unknown policy manifests and reviewed figures"
+  ],
+  "reviewed_author_functions_executed": [
+    "read_topic",
+    "failure_onsets",
+    "build_flight",
+    "assign_folds"
+  ],
+  "full_author_module_main_executed": false,
+  "model_training_or_scoring_executed": false,
+  "new_model_fits": 0,
+  "new_model_weight_downloads": 0,
+  "local_data_dependencies_installed": {
+    "python": "existing Python 3.13 installation",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "location": ".local_runtime/annotation_replay_deps",
+    "full_transitive_report": "07_logs/part_49_environment_install.json"
+  },
+  "source_storage": "Large complete archive and original CSVs kept only in ignored local storage; hashes and derived research evidence versioned.",
+  "known_before_followup": [
+    "Two-input replay outcomes",
+    "Published 49165-row aggregate"
+  ],
+  "not_established": [
+    "True condition of unannotated sequence",
+    "Original historical author manifest or metrics",
+    "Detector-performance change",
+    "Novel main scientific contribution",
+    "Unmanned-aircraft implementation"
+  ],
+  "visual_quality_log": {
+    "v0_1": "Failed visual review: legend and table text overlapped; retained with original script in logs/superseded",
+    "v0_2": "Corrected layout visually inspected; all numeric sources unchanged"
+  }
+}

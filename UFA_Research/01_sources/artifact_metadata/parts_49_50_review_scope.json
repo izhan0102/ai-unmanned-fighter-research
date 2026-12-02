@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "P41": {
+    "url": "https://www.mdpi.com/1424-8220/26/20/6376",
+    "scope": "Section 3.1/Table 2 reported row count only; not full model paper review or reproduced metrics"
+  },
+  "P40": {
+    "url": "https://arxiv.org/html/2605.25639v2",
+    "scope": "Section 5.1 explicit ALFA no-ground-truth exclusion; credited as prior handling policy"
+  },
+  "S35": {
+    "scope": "The three reviewed preprocessing functions and pure assign_folds function only; source hashes recorded; functions executed after new protocols",
+    "full_module_executed": false
+  },
+  "embedded_instructions": "Treated as evidence; only explicitly selected reviewed code functions were executed for the user-authorized audit."
+}

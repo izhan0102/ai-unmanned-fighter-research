@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "complete_processed_zip_md5_sha_reverified": true,
+  "source_csv_member_crc_sha_reverified": 1590,
+  "independently_checked_sequences": 47,
+  "saved_grid_label_rows_checked": 49165,
+  "integer_grids_and_assigned_label_boundaries_verified": true,
+  "first_two_replay_cases_reproduced": true,
+  "partition_check_method": "Independent contingency-table pair-count identity; fold-label permutation accounted for",
+  "fold_topology": [
+    {
+      "seed": 0,
+      "coassignment_changes": 0,
+      "best_permutation_mismatches": 0
+    },
+    {
+      "seed": 1,
+      "coassignment_changes": 0,
+      "best_permutation_mismatches": 0
+    },
+    {
+      "seed": 2,
+      "coassignment_changes": 0,
+      "best_permutation_mismatches": 0
+    },
+    {
+      "seed": 3,
+      "coassignment_changes": 0,
+      "best_permutation_mismatches": 0
+    },
+    {
+      "seed": 4,
+      "coassignment_changes": 0,
+      "best_permutation_mismatches": 0
+    }
+  ],
+  "standard_library_checker_no_author_function_execution": true,
+  "scope": "Input integrity, preprocessing grid/assigned labels and local split topology only; no field-value, ground-truth, prediction or paper-metric validation."
+}

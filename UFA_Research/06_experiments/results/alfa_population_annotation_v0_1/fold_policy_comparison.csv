@@ -1,0 +1,6 @@
+seed,common_sequences,common_sequence_pairs,raw_fold_id_differences,coassignment_pair_changes,best_old_to_new_fold_permutation_json,sequence_differences_after_best_permutation
+0,46,1035,46,0,"[2, 0, 1]",0
+1,46,1035,46,0,"[2, 0, 1]",0
+2,46,1035,46,0,"[2, 0, 1]",0
+3,46,1035,46,0,"[2, 0, 1]",0
+4,46,1035,46,0,"[2, 0, 1]",0

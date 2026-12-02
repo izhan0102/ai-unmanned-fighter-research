@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "39ae6a103b3c7f72b5e8e8324041ecc3c0436d0bf99385ce427462e0876308f1",
+  "acquisition_sha256": "47dca82384b01ec25c4e9f0c75a556346dc7207baa1171e5ec72f22b896a813a",
+  "code_archive_sha256": "f5d51e3d7d86b7a54fcb0c1ae9435d9c6693c14f83dfd162b2661a451fb7c577",
+  "code_member": "src/prepare_data.py",
+  "code_member_sha256": "d16790bfaf4a84f1f536906c3c5dc157f7476b745717ae1dfbda8331442a3f31",
+  "executed_function_spans": [
+    {
+      "function": "read_topic",
+      "start_line": 14,
+      "end_line": 27,
+      "source_sha256": "114a7c3b6c52a9d22db49eaf9e3a267c799c2fc475523c88f0c318d38ffcbe8e"
+    },
+    {
+      "function": "failure_onsets",
+      "start_line": 29,
+      "end_line": 37,
+      "source_sha256": "913cc1d88ff0aeeeaa1563c64aae59b68ecca123bd8048e81f0f98114f79f0e0"
+    },
+    {
+      "function": "build_flight",
+      "start_line": 39,
+      "end_line": 73,
+      "source_sha256": "97f9c2f86edc9957a9068b3c053cc6df2bf4dd096043b80de38a80ba1d14f326"
+    }
+  ],
+  "driver_sha256": "d5d0385f2fd964e45bba2246095967e25f9349123aa20651f3ee5dd6db5003eb",
+  "hz": 10,
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\muham\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+  "full_author_module_or_main_executed": false,
+  "reviewed_author_preprocessing_functions_executed": true,
+  "new_model_fits": 0,
+  "source_payload_values_saved": false
+}

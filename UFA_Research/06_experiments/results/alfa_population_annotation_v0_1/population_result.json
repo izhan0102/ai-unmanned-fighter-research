@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "input_folders": 47,
+  "usable_folders": 47,
+  "failures": [],
+  "warnings": [],
+  "policies": [
+    {
+      "policy": "artifact_all_usable",
+      "sequences": 47,
+      "rows": 49165,
+      "zero_label_rows": 41413,
+      "nonzero_label_rows": 7752,
+      "date_hour_keys": 13,
+      "raw_name_candidates": 31
+    },
+    {
+      "policy": "exclude_explicit_unknown",
+      "sequences": 46,
+      "rows": 47111,
+      "zero_label_rows": 39359,
+      "nonzero_label_rows": 7752,
+      "date_hour_keys": 12,
+      "raw_name_candidates": 30
+    }
+  ],
+  "scope": "Locally replayed preprocessing and assigned labels; no independent ground truth, predictions or published metric reproduction."
+}

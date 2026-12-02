@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "policies": [
+    {
+      "policy": "artifact_all_usable",
+      "sequences": 47,
+      "rows": 49165,
+      "zero_label_rows": 41413,
+      "nonzero_label_rows": 7752,
+      "date_hour_keys": 13,
+      "raw_name_candidates": 31
+    },
+    {
+      "policy": "exclude_explicit_unknown",
+      "sequences": 46,
+      "rows": 47111,
+      "zero_label_rows": 39359,
+      "nonzero_label_rows": 7752,
+      "date_hour_keys": 12,
+      "raw_name_candidates": 30
+    }
+  ],
+  "explicit_unknown_rows": 2054,
+  "unknown_share_of_artifact_zero_exact": "2054/41413",
+  "unknown_sample_grid_mass_seconds_exact": "1027/5",
+  "sources": [
+    {
+      "path": "06_experiments\\results\\alfa_population_annotation_v0_1\\population_result.json",
+      "sha256": "c35d313c3490c9c3ed9edeb30a5f071145c8bd9c1651313101b987e1dd311274"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_population_annotation_v0_1\\fold_policy_comparison.csv",
+      "sha256": "98ee5cba2860a3c6b749b8ad830aef3ff7f35b6d1341373f9ebe7d20574edddb"
+    }
+  ],
+  "plot_script_sha256": "72537de5ca56fae8ac04a609b4833813d34d825f04bb7301df39a114a834096b",
+  "layout_revision": "v0_2 fixes overlapping legend/table text; all source values unchanged",
+  "scope": "Local preprocessing and split-function replay only; not true healthy exposure, model accuracy or historical paper result reproduction."
+}

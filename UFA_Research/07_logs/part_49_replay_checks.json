@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "source_csv_members_crc_sha_reverified": 66,
+  "standard_library_only_no_author_function_execution": true,
+  "independent_cases": [
+    {
+      "role": "unknown",
+      "mapped_topics": 13,
+      "rows": 2054,
+      "raw_topic_extent_start_ns": 1531930511209591976,
+      "raw_topic_extent_end_ns": 1531930716676973896,
+      "first_grid_ns": 1531930511300000000,
+      "last_grid_ns": 1531930716600000000,
+      "sample_grid_mass_seconds": "205.4",
+      "timestamp_span_seconds": "205.3",
+      "zero_label_count": 2054,
+      "unknown_quarantine_included_rows": 0
+    },
+    {
+      "role": "normal_named_control",
+      "mapped_topics": 13,
+      "rows": 264,
+      "raw_topic_extent_start_ns": 1539875881014379336,
+      "raw_topic_extent_end_ns": 1539875907406479816,
+      "first_grid_ns": 1539875881100000000,
+      "last_grid_ns": 1539875907400000000,
+      "sample_grid_mass_seconds": "26.4",
+      "timestamp_span_seconds": "26.3",
+      "zero_label_count": 264,
+      "unknown_quarantine_included_rows": 264
+    }
+  ],
+  "integer_grid_and_label_histograms_verified": true,
+  "relative_float_tolerance_seconds": "1e-9",
+  "scope": "Independent CSV/time-grid/label-count verification; not healthy-state certification, feature-value validation, full paper replay or detector metrics."
+}

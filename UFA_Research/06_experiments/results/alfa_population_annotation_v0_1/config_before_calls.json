@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02",
+  "followup_after_known_two_case_results": true,
+  "protocol_sha256": "6a5302fdd6ce375867518ab64307a75a58a28aefcd1f828a741ae66abad2926b",
+  "acquisition_sha256": "ba94de94ee4a5b4440c571b692b50e7f4302aa475975193dbd9ba7b3d34666db",
+  "archive_sha256": "f5d51e3d7d86b7a54fcb0c1ae9435d9c6693c14f83dfd162b2661a451fb7c577",
+  "driver_sha256": "8b6bae707da201f92578e399dc645bc2078882d26f24951b46fa016968575907",
+  "data_function_helper_sha256": "d5d0385f2fd964e45bba2246095967e25f9349123aa20651f3ee5dd6db5003eb",
+  "prepare_function_spans": [
+    {
+      "function": "read_topic",
+      "start_line": 14,
+      "end_line": 27,
+      "source_sha256": "114a7c3b6c52a9d22db49eaf9e3a267c799c2fc475523c88f0c318d38ffcbe8e"
+    },
+    {
+      "function": "failure_onsets",
+      "start_line": 29,
+      "end_line": 37,
+      "source_sha256": "913cc1d88ff0aeeeaa1563c64aae59b68ecca123bd8048e81f0f98114f79f0e0"
+    },
+    {
+      "function": "build_flight",
+      "start_line": 39,
+      "end_line": 73,
+      "source_sha256": "97f9c2f86edc9957a9068b3c053cc6df2bf4dd096043b80de38a80ba1d14f326"
+    }
+  ],
+  "split_function_span": {
+    "start": 38,
+    "end": 46,
+    "source_sha256": "16869f3085c44b998ffcd3232e1cfd25b21293ee7217fc6dd1ddf2c02859fff3"
+  },
+  "hz": 10,
+  "folds": 3,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "reviewed_author_functions_executed": [
+    "read_topic",
+    "failure_onsets",
+    "build_flight",
+    "assign_folds"
+  ],
+  "full_author_module_or_model_execution": false,
+  "new_model_fits": 0
+}

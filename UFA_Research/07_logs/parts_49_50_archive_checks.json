@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "prior_artifacts_checked": 1191,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "source_register_prefix_preserved_and_ids_unique": true,
+  "first_acquisition_range_cache_hashes_verified": 203,
+  "first_acquisition_requested_bytes": 4222734,
+  "both_local_source_acquisitions_agree_on_66_member_hashes": true,
+  "frozen_selection_and_protocol_hashes_verified": true,
+  "author_data_dependency_pins_verified": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "reviewed_function_replay_driver_hashes_verified": true,
+  "population_policy_counts_verified": true,
+  "separate_quarantine_manifests_verified": true,
+  "figure_v0_2_visually_approved_and_source_hashes_verified": true,
+  "first_layout_failure_retained": true,
+  "new_model_fits": 0,
+  "full_model_paper_reproduction": false,
+  "scope": "Local preprocessing/annotation policy and pure split-function metadata replay; no independent health truth, prediction scores, physical-flight independence or novelty claim."
+}

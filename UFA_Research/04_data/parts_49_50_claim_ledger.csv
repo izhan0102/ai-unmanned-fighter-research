@@ -1,0 +1,12 @@
+claim,status,evidence,limit
+Unknown input usability and zero-label conversion,measured_local_replay,2054 returned rows all labelled zero,True healthy/fault state remains unknown
+Normal-named control,measured_local_control,264 returned zero-labelled rows,Not independent healthy-state certification
+Full processed archive integrity,verified_complete,271996798 bytes with registry MD5 and new SHA256,Raw archive not verified in full
+CSV member integrity,verified_complete,1590 allowlisted CSV members size CRC SHA checked,Integrity is not label validity
+Population preprocessing row count,locally_reproduced,49165 rows matches published aggregate,Not every original environment intermediate model or metric
+Unknown quarantine population effect,measured_local_policy,2054 fewer rows and 46 retained sequences,Policy does not resolve unknown ground truth
+Unknown share of artifact-zero rows,descriptive_fraction,2054 of 41413 or approximately 4.9598 percent,Not an error rate or false-alarm exposure
+Fold ID differences,observed_with_equivalence_check,46 changed IDs per seed but global fold permutation,Do not call this retained-partition reshuffling
+Retained coassignment change,negative_result,0 of 1035 pair relationships per seed across five seeds,Does not prove unchanged model performance
+Eligibility view,implemented_separate_manifest,46 provisionally eligible sequences plus one quarantined sequence,Source labels and grouping still need review
+Novel main contribution or detector improvement,not_established,No fitted detector or score comparison,Supporting reproducible research only

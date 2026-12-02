@@ -1,0 +1,2 @@
+flight,source_folder,date,hour,client,condition,onset_s,rows,zero_labels,nonzero_labels,first_grid_ns,last_grid_ns,column_count,explicit_unknown,raw_name_candidate
+carbonZ_2018-07-18-12-10-11_no_ground_truth,processed/carbonZ_2018-07-18-12-10-11_no_ground_truth,2018-07-18,12,2018-07-18-12,no_ground_truth,,2054,2054,0,1531930511300000000,1531930716600000000,58,True,raw/carbonZ_2018-07-18-12-10-11.bag

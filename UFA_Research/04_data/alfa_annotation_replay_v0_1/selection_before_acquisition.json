@@ -1,0 +1,2761 @@
+{
+  "date": "2026-12-02",
+  "selections": [
+    {
+      "role": "unknown",
+      "folder": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth",
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "211107",
+          "compressed_bytes": "10998",
+          "crc32": "555d5dd4"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "543328",
+          "compressed_bytes": "82608",
+          "crc32": "d5968e9a"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "680698",
+          "compressed_bytes": "82264",
+          "crc32": "38e7418b"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "5404083",
+          "compressed_bytes": "1610565",
+          "crc32": "b44368b8"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "450758",
+          "compressed_bytes": "65356",
+          "crc32": "3d17595a"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "22129",
+          "compressed_bytes": "8225",
+          "crc32": "c6928a31"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "138844",
+          "compressed_bytes": "26976",
+          "crc32": "4d6d9fc6"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "438390",
+          "compressed_bytes": "58952",
+          "crc32": "267e2ffb"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "170209",
+          "compressed_bytes": "32669",
+          "crc32": "2beae6e0"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "97032",
+          "compressed_bytes": "32335",
+          "crc32": "a64324f8"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "22560",
+          "compressed_bytes": "8245",
+          "crc32": "a00a7fdc"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "151885",
+          "compressed_bytes": "44117",
+          "crc32": "a2433dfa"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "188469",
+          "compressed_bytes": "46752",
+          "crc32": "5b071b66"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "579290",
+          "compressed_bytes": "81005",
+          "crc32": "3c1be5d7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "249435",
+          "compressed_bytes": "48809",
+          "crc32": "92261b4f"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "135509",
+          "compressed_bytes": "34099",
+          "crc32": "4b70fe57"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "483935",
+          "compressed_bytes": "86348",
+          "crc32": "3c3cf87e"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "130793",
+          "compressed_bytes": "48277",
+          "crc32": "8c491da3"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "118365",
+          "compressed_bytes": "44678",
+          "crc32": "ab2879b7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "227114",
+          "compressed_bytes": "58938",
+          "crc32": "289d6a73"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "379969",
+          "compressed_bytes": "98975",
+          "crc32": "ff813657"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "307953",
+          "compressed_bytes": "78882",
+          "crc32": "395ce54a"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "305293",
+          "compressed_bytes": "78269",
+          "crc32": "8ef304c0"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "538126",
+          "compressed_bytes": "156058",
+          "crc32": "5a5b1ac5"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "272126",
+          "compressed_bytes": "68797",
+          "crc32": "c0ffd2cb"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "78315",
+          "compressed_bytes": "10366",
+          "crc32": "78176dc1"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "52996",
+          "compressed_bytes": "14316",
+          "crc32": "8b85f5f9"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "1264773",
+          "compressed_bytes": "179533",
+          "crc32": "3c38a0b6"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "736780",
+          "compressed_bytes": "163186",
+          "crc32": "ed81fa25"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "12641",
+          "compressed_bytes": "3352",
+          "crc32": "46c55742"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "30682",
+          "compressed_bytes": "8627",
+          "crc32": "7304f93a"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "58033",
+          "compressed_bytes": "20642",
+          "crc32": "82302c04"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth/carbonZ_2018-07-18-12-10-11_no_ground_truth-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "40293",
+          "compressed_bytes": "13491",
+          "crc32": "31110cc6"
+        }
+      ]
+    },
+    {
+      "role": "normal_named_control",
+      "folder": "processed/carbonZ_2018-10-18-11-08-24_no_failure",
+      "compressed_bytes": 439297,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "29782",
+          "compressed_bytes": "2392",
+          "crc32": "5c653265"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "70015",
+          "compressed_bytes": "10758",
+          "crc32": "3b93c204"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "86819",
+          "compressed_bytes": "10632",
+          "crc32": "a86a577c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "702479",
+          "compressed_bytes": "206374",
+          "crc32": "8241b3aa"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "58934",
+          "compressed_bytes": "8806",
+          "crc32": "28597607"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "2979",
+          "compressed_bytes": "1067",
+          "crc32": "c1462406"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "18462",
+          "compressed_bytes": "3757",
+          "crc32": "cf703db1"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "59421",
+          "compressed_bytes": "8180",
+          "crc32": "dedbe6cf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "22082",
+          "compressed_bytes": "4418",
+          "crc32": "cc450b5b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "12573",
+          "compressed_bytes": "4125",
+          "crc32": "b4ca12ae"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "2979",
+          "compressed_bytes": "1107",
+          "crc32": "a705de1b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "19332",
+          "compressed_bytes": "5658",
+          "crc32": "aad5101d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "25166",
+          "compressed_bytes": "6488",
+          "crc32": "0ab219bf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "75158",
+          "compressed_bytes": "10897",
+          "crc32": "9a3b1dd5"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "32276",
+          "compressed_bytes": "6253",
+          "crc32": "e76e1e01"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "17225",
+          "compressed_bytes": "4629",
+          "crc32": "a0057c6b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "65677",
+          "compressed_bytes": "11916",
+          "crc32": "e8cc26ef"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "17423",
+          "compressed_bytes": "6614",
+          "crc32": "ac5a9c51"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "15736",
+          "compressed_bytes": "6029",
+          "crc32": "e3007dc2"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "28269",
+          "compressed_bytes": "7590",
+          "crc32": "f98e85d9"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "48435",
+          "compressed_bytes": "13362",
+          "crc32": "0f80becd"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "39538",
+          "compressed_bytes": "10291",
+          "crc32": "97d981ae"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "38790",
+          "compressed_bytes": "10269",
+          "crc32": "ac82da9e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "66475",
+          "compressed_bytes": "18956",
+          "crc32": "7f81b839"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "35267",
+          "compressed_bytes": "8851",
+          "crc32": "b6c4b6d7"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "10577",
+          "compressed_bytes": "1438",
+          "crc32": "88e09ba0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "7072",
+          "compressed_bytes": "2023",
+          "crc32": "3eed322b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "137113",
+          "compressed_bytes": "20590",
+          "crc32": "78034273"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "92282",
+          "compressed_bytes": "19437",
+          "crc32": "a1ed875f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "1756",
+          "compressed_bytes": "546",
+          "crc32": "01fe2db8"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "4012",
+          "compressed_bytes": "1165",
+          "crc32": "652aa544"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "7615",
+          "compressed_bytes": "2857",
+          "crc32": "8af09efd"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "5395",
+          "compressed_bytes": "1822",
+          "crc32": "285ec32a"
+        }
+      ]
+    }
+  ],
+  "control_ranking": [
+    {
+      "folder": "processed/carbonZ_2018-10-18-11-08-24_no_failure",
+      "compressed_bytes": 439297,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "29782",
+          "compressed_bytes": "2392",
+          "crc32": "5c653265"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "70015",
+          "compressed_bytes": "10758",
+          "crc32": "3b93c204"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "86819",
+          "compressed_bytes": "10632",
+          "crc32": "a86a577c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "702479",
+          "compressed_bytes": "206374",
+          "crc32": "8241b3aa"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "58934",
+          "compressed_bytes": "8806",
+          "crc32": "28597607"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "2979",
+          "compressed_bytes": "1067",
+          "crc32": "c1462406"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "18462",
+          "compressed_bytes": "3757",
+          "crc32": "cf703db1"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "59421",
+          "compressed_bytes": "8180",
+          "crc32": "dedbe6cf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "22082",
+          "compressed_bytes": "4418",
+          "crc32": "cc450b5b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "12573",
+          "compressed_bytes": "4125",
+          "crc32": "b4ca12ae"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "2979",
+          "compressed_bytes": "1107",
+          "crc32": "a705de1b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "19332",
+          "compressed_bytes": "5658",
+          "crc32": "aad5101d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "25166",
+          "compressed_bytes": "6488",
+          "crc32": "0ab219bf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "75158",
+          "compressed_bytes": "10897",
+          "crc32": "9a3b1dd5"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "32276",
+          "compressed_bytes": "6253",
+          "crc32": "e76e1e01"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "17225",
+          "compressed_bytes": "4629",
+          "crc32": "a0057c6b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "65677",
+          "compressed_bytes": "11916",
+          "crc32": "e8cc26ef"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "17423",
+          "compressed_bytes": "6614",
+          "crc32": "ac5a9c51"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "15736",
+          "compressed_bytes": "6029",
+          "crc32": "e3007dc2"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "28269",
+          "compressed_bytes": "7590",
+          "crc32": "f98e85d9"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "48435",
+          "compressed_bytes": "13362",
+          "crc32": "0f80becd"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "39538",
+          "compressed_bytes": "10291",
+          "crc32": "97d981ae"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "38790",
+          "compressed_bytes": "10269",
+          "crc32": "ac82da9e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "66475",
+          "compressed_bytes": "18956",
+          "crc32": "7f81b839"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "35267",
+          "compressed_bytes": "8851",
+          "crc32": "b6c4b6d7"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "10577",
+          "compressed_bytes": "1438",
+          "crc32": "88e09ba0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "7072",
+          "compressed_bytes": "2023",
+          "crc32": "3eed322b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "137113",
+          "compressed_bytes": "20590",
+          "crc32": "78034273"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "92282",
+          "compressed_bytes": "19437",
+          "crc32": "a1ed875f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "1756",
+          "compressed_bytes": "546",
+          "crc32": "01fe2db8"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "4012",
+          "compressed_bytes": "1165",
+          "crc32": "652aa544"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "7615",
+          "compressed_bytes": "2857",
+          "crc32": "8af09efd"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-18-11-08-24_no_failure/carbonZ_2018-10-18-11-08-24_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "5395",
+          "compressed_bytes": "1822",
+          "crc32": "285ec32a"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure",
+      "compressed_bytes": 479708,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "32210",
+          "compressed_bytes": "2445",
+          "crc32": "0aaf205b"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "811552",
+          "compressed_bytes": "247355",
+          "crc32": "d4dfb872"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "67682",
+          "compressed_bytes": "10562",
+          "crc32": "8d7f6343"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "3349",
+          "compressed_bytes": "1304",
+          "crc32": "a80ce929"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "21282",
+          "compressed_bytes": "4281",
+          "crc32": "00080796"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "67702",
+          "compressed_bytes": "9379",
+          "crc32": "010fcfe7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "25595",
+          "compressed_bytes": "5079",
+          "crc32": "5efb5881"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "14446",
+          "compressed_bytes": "5075",
+          "crc32": "eaed2a93"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "3405",
+          "compressed_bytes": "1257",
+          "crc32": "df2dd846"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "22545",
+          "compressed_bytes": "6995",
+          "crc32": "d5ed9d8f"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "28216",
+          "compressed_bytes": "7330",
+          "crc32": "ba56df44"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "86862",
+          "compressed_bytes": "12776",
+          "crc32": "d32282b6"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "37385",
+          "compressed_bytes": "7644",
+          "crc32": "618b1200"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "20133",
+          "compressed_bytes": "5417",
+          "crc32": "49b8f013"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "74679",
+          "compressed_bytes": "13520",
+          "crc32": "1039d5b4"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "19798",
+          "compressed_bytes": "7555",
+          "crc32": "48773219"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "17913",
+          "compressed_bytes": "7033",
+          "crc32": "624fdcbe"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "39151",
+          "compressed_bytes": "11484",
+          "crc32": "03940580"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "56421",
+          "compressed_bytes": "16270",
+          "crc32": "e687f858"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "45608",
+          "compressed_bytes": "12607",
+          "crc32": "bf713269"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "45212",
+          "compressed_bytes": "12298",
+          "crc32": "35865103"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "78216",
+          "compressed_bytes": "22999",
+          "crc32": "a34514c8"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "40888",
+          "compressed_bytes": "11254",
+          "crc32": "046af58c"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "11767",
+          "compressed_bytes": "1730",
+          "crc32": "5bd66859"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "7932",
+          "compressed_bytes": "2362",
+          "crc32": "0edc65fd"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "114028",
+          "compressed_bytes": "25835",
+          "crc32": "e3ac17b9"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "1966",
+          "compressed_bytes": "603",
+          "crc32": "d6a306f5"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "4572",
+          "compressed_bytes": "1344",
+          "crc32": "12fbb21c"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "9293",
+          "compressed_bytes": "3810",
+          "crc32": "91b4f067"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "6007",
+          "compressed_bytes": "2105",
+          "crc32": "b34bed75"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-09-11-14-16-55_no_failure",
+      "compressed_bytes": 523666,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "37744",
+          "compressed_bytes": "2688",
+          "crc32": "cff9998c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "902534",
+          "compressed_bytes": "271612",
+          "crc32": "142fe0ac"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "74702",
+          "compressed_bytes": "11600",
+          "crc32": "bb04dab7"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "3716",
+          "compressed_bytes": "1451",
+          "crc32": "2518ab52"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "23185",
+          "compressed_bytes": "4700",
+          "crc32": "bb2b7e6d"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "74278",
+          "compressed_bytes": "10416",
+          "crc32": "16f36b13"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "27919",
+          "compressed_bytes": "5567",
+          "crc32": "e130d012"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "15939",
+          "compressed_bytes": "5582",
+          "crc32": "0919a767"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "3760",
+          "compressed_bytes": "1400",
+          "crc32": "43e6ebf8"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "24773",
+          "compressed_bytes": "7703",
+          "crc32": "47614822"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "32448",
+          "compressed_bytes": "8334",
+          "crc32": "19efb1da"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "95408",
+          "compressed_bytes": "13798",
+          "crc32": "9aa3afc6"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "41175",
+          "compressed_bytes": "8359",
+          "crc32": "e478ff24"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "22109",
+          "compressed_bytes": "6022",
+          "crc32": "cfe2adfc"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "82049",
+          "compressed_bytes": "15062",
+          "crc32": "f03e19db"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "21794",
+          "compressed_bytes": "8467",
+          "crc32": "e4ba27f2"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "19733",
+          "compressed_bytes": "7814",
+          "crc32": "96c65bcc"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "37911",
+          "compressed_bytes": "10411",
+          "crc32": "7fef213c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "63052",
+          "compressed_bytes": "16978",
+          "crc32": "be3821e4"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "51631",
+          "compressed_bytes": "14091",
+          "crc32": "6f1cbd11"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "50752",
+          "compressed_bytes": "13341",
+          "crc32": "94f0ec3d"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "93260",
+          "compressed_bytes": "26015",
+          "crc32": "d6005176"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "46039",
+          "compressed_bytes": "12498",
+          "crc32": "81e4f59c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "13393",
+          "compressed_bytes": "1868",
+          "crc32": "10910f70"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "8964",
+          "compressed_bytes": "2550",
+          "crc32": "f6f6e6aa"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "126604",
+          "compressed_bytes": "26927",
+          "crc32": "09537645"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "2210",
+          "compressed_bytes": "670",
+          "crc32": "c79245b1"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "5272",
+          "compressed_bytes": "1523",
+          "crc32": "7ac469b1"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "9825",
+          "compressed_bytes": "3796",
+          "crc32": "f526cccf"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-16-55_no_failure/carbonZ_2018-09-11-14-16-55_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "6964",
+          "compressed_bytes": "2423",
+          "crc32": "09d68fae"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-09-11-14-41-38_no_failure",
+      "compressed_bytes": 649941,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "46993",
+          "compressed_bytes": "3100",
+          "crc32": "c0aa4c64"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "1131942",
+          "compressed_bytes": "339258",
+          "crc32": "dcf90e57"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "96518",
+          "compressed_bytes": "14193",
+          "crc32": "85fae0c0"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "4770",
+          "compressed_bytes": "1847",
+          "crc32": "ab314d0d"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "30089",
+          "compressed_bytes": "5859",
+          "crc32": "f130c601"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "95280",
+          "compressed_bytes": "12946",
+          "crc32": "d07b3803"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "36391",
+          "compressed_bytes": "6974",
+          "crc32": "7f508a60"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "20544",
+          "compressed_bytes": "7058",
+          "crc32": "0bf5e21e"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "4829",
+          "compressed_bytes": "1749",
+          "crc32": "bbbbda5e"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "31640",
+          "compressed_bytes": "9142",
+          "crc32": "248127f0"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "41001",
+          "compressed_bytes": "10424",
+          "crc32": "7e3ebc70"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "122817",
+          "compressed_bytes": "16815",
+          "crc32": "6288b73b"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "52967",
+          "compressed_bytes": "10173",
+          "crc32": "3fe7f713"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "28197",
+          "compressed_bytes": "7531",
+          "crc32": "a64f3e24"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "105009",
+          "compressed_bytes": "18876",
+          "crc32": "ed406d26"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "27900",
+          "compressed_bytes": "10644",
+          "crc32": "2a7e970c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "25425",
+          "compressed_bytes": "9871",
+          "crc32": "408f78ff"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "48409",
+          "compressed_bytes": "12703",
+          "crc32": "3ca34a0e"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "81199",
+          "compressed_bytes": "21199",
+          "crc32": "751f09f7"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "66434",
+          "compressed_bytes": "17119",
+          "crc32": "e2d9b931"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "64921",
+          "compressed_bytes": "16046",
+          "crc32": "9062c499"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "89266",
+          "compressed_bytes": "31960",
+          "crc32": "dd80b10e"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "58920",
+          "compressed_bytes": "15558",
+          "crc32": "127b181c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "17105",
+          "compressed_bytes": "2276",
+          "crc32": "ddbe28f8"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "11458",
+          "compressed_bytes": "3077",
+          "crc32": "e27dc6e7"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "131778",
+          "compressed_bytes": "33257",
+          "crc32": "1e444896"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "2776",
+          "compressed_bytes": "816",
+          "crc32": "db3b1edb"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "6602",
+          "compressed_bytes": "1860",
+          "crc32": "37a43897"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "12564",
+          "compressed_bytes": "4599",
+          "crc32": "7cdf3f23"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-41-38_no_failure/carbonZ_2018-09-11-14-41-38_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "8780",
+          "compressed_bytes": "3011",
+          "crc32": "0eeef315"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure",
+      "compressed_bytes": 798141,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "52354",
+          "compressed_bytes": "3562",
+          "crc32": "617b7a26"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "128067",
+          "compressed_bytes": "19488",
+          "crc32": "da36e712"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "162323",
+          "compressed_bytes": "19530",
+          "crc32": "b80dde90"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "1266530",
+          "compressed_bytes": "376463",
+          "crc32": "267acf63"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "105050",
+          "compressed_bytes": "15458",
+          "crc32": "d0a3dc04"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "5246",
+          "compressed_bytes": "1957",
+          "crc32": "85befb65"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "33027",
+          "compressed_bytes": "6687",
+          "crc32": "c728dd16"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "104757",
+          "compressed_bytes": "14433",
+          "crc32": "5b388fcf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "40466",
+          "compressed_bytes": "7965",
+          "crc32": "d8266c9a"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "22871",
+          "compressed_bytes": "7658",
+          "crc32": "ac016ad4"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "5311",
+          "compressed_bytes": "1919",
+          "crc32": "443964f5"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "35439",
+          "compressed_bytes": "10579",
+          "crc32": "af0dd030"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "44635",
+          "compressed_bytes": "11359",
+          "crc32": "2c040b54"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "137135",
+          "compressed_bytes": "19123",
+          "crc32": "f7a1202a"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "58809",
+          "compressed_bytes": "11401",
+          "crc32": "627bde1a"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "31571",
+          "compressed_bytes": "7976",
+          "crc32": "f92fcc7e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "115540",
+          "compressed_bytes": "20851",
+          "crc32": "1d6650ee"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "30867",
+          "compressed_bytes": "11807",
+          "crc32": "88bf0080"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "27985",
+          "compressed_bytes": "10852",
+          "crc32": "de42d759"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "53270",
+          "compressed_bytes": "13984",
+          "crc32": "402a4353"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "88348",
+          "compressed_bytes": "24069",
+          "crc32": "195ea99b"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "72293",
+          "compressed_bytes": "18689",
+          "crc32": "13378ee8"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "71225",
+          "compressed_bytes": "18389",
+          "crc32": "597d3bbb"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "127817",
+          "compressed_bytes": "35315",
+          "crc32": "33438a61"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "63755",
+          "compressed_bytes": "16236",
+          "crc32": "176cd83c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "18769",
+          "compressed_bytes": "2495",
+          "crc32": "8e78d8de"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "12576",
+          "compressed_bytes": "3547",
+          "crc32": "e6963937"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "325350",
+          "compressed_bytes": "38154",
+          "crc32": "b36f65d3"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "175257",
+          "compressed_bytes": "36830",
+          "crc32": "a341e753"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "3076",
+          "compressed_bytes": "886",
+          "crc32": "8fd865c5"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "7442",
+          "compressed_bytes": "2127",
+          "crc32": "45a284f0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "13701",
+          "compressed_bytes": "5023",
+          "crc32": "f6992a34"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "9937",
+          "compressed_bytes": "3329",
+          "crc32": "f9c754e3"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure",
+      "compressed_bytes": 1004478,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "70910",
+          "compressed_bytes": "4311",
+          "crc32": "829702b0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "1759208",
+          "compressed_bytes": "528309",
+          "crc32": "01cc7796"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "148358",
+          "compressed_bytes": "21799",
+          "crc32": "f73ed195"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "7353",
+          "compressed_bytes": "2807",
+          "crc32": "aee86ba0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "45965",
+          "compressed_bytes": "8914",
+          "crc32": "5a5fd1e0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "145304",
+          "compressed_bytes": "18626",
+          "crc32": "c8a60d38"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "55735",
+          "compressed_bytes": "10609",
+          "crc32": "efe60345"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "31558",
+          "compressed_bytes": "10807",
+          "crc32": "a9802be0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "7421",
+          "compressed_bytes": "2625",
+          "crc32": "6fd64e72"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "48834",
+          "compressed_bytes": "14424",
+          "crc32": "c8c0748c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "63282",
+          "compressed_bytes": "15838",
+          "crc32": "03a93818"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "188892",
+          "compressed_bytes": "25944",
+          "crc32": "12790871"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "81414",
+          "compressed_bytes": "15828",
+          "crc32": "bffb07ea"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "43533",
+          "compressed_bytes": "11127",
+          "crc32": "b3411219"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "159854",
+          "compressed_bytes": "28895",
+          "crc32": "cda7d77e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "42622",
+          "compressed_bytes": "16323",
+          "crc32": "e84c5b18"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "38805",
+          "compressed_bytes": "15137",
+          "crc32": "1f7c402e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "75261",
+          "compressed_bytes": "19686",
+          "crc32": "88f73cc3"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "125635",
+          "compressed_bytes": "32605",
+          "crc32": "320678c1"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "103075",
+          "compressed_bytes": "26493",
+          "crc32": "ee6a7149"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "100686",
+          "compressed_bytes": "25447",
+          "crc32": "f4f0a145"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "138039",
+          "compressed_bytes": "48958",
+          "crc32": "21f7ef80"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "91375",
+          "compressed_bytes": "23955",
+          "crc32": "4d08f925"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "26449",
+          "compressed_bytes": "3556",
+          "crc32": "b5bf7627"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "17736",
+          "compressed_bytes": "4777",
+          "crc32": "4fe6e260"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "202950",
+          "compressed_bytes": "50915",
+          "crc32": "084d98ef"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "4194",
+          "compressed_bytes": "1186",
+          "crc32": "34b1b959"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "10166",
+          "compressed_bytes": "2890",
+          "crc32": "b07cc101"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "19465",
+          "compressed_bytes": "7097",
+          "crc32": "c4966ccb"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-34-20_1_no_failure/carbonZ_2018-10-05-14-34-20_1_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "13704",
+          "compressed_bytes": "4590",
+          "crc32": "7b10dfa8"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure",
+      "compressed_bytes": 1094888,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "75915",
+          "compressed_bytes": "4544",
+          "crc32": "0a3fc0bf"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "1905851",
+          "compressed_bytes": "573886",
+          "crc32": "49d4289c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "158864",
+          "compressed_bytes": "23303",
+          "crc32": "ca25a4f4"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "7954",
+          "compressed_bytes": "3029",
+          "crc32": "91fd66e6"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "49590",
+          "compressed_bytes": "9749",
+          "crc32": "3d39620d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "156807",
+          "compressed_bytes": "21636",
+          "crc32": "8bd9e351"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "60470",
+          "compressed_bytes": "11668",
+          "crc32": "6fae87ed"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "34383",
+          "compressed_bytes": "11750",
+          "crc32": "d09ceda2"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "8031",
+          "compressed_bytes": "2899",
+          "crc32": "1b456162"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "53089",
+          "compressed_bytes": "15824",
+          "crc32": "08a2819e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "68190",
+          "compressed_bytes": "17176",
+          "crc32": "bbd8d99d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "205352",
+          "compressed_bytes": "28654",
+          "crc32": "82c8b795"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "87820",
+          "compressed_bytes": "17430",
+          "crc32": "dc4bc7e3"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "47275",
+          "compressed_bytes": "12506",
+          "crc32": "8ec8a177"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "172931",
+          "compressed_bytes": "31256",
+          "crc32": "a8d0e927"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "46071",
+          "compressed_bytes": "17588",
+          "crc32": "e4eecee4"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "42112",
+          "compressed_bytes": "16401",
+          "crc32": "bf9cf18a"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-mission-reached.csv",
+          "is_directory": "False",
+          "bytes": "122",
+          "compressed_bytes": "81",
+          "crc32": "8d6abf33"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "81384",
+          "compressed_bytes": "21449",
+          "crc32": "fb472ed5"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "135680",
+          "compressed_bytes": "35570",
+          "crc32": "e55c0022"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "110486",
+          "compressed_bytes": "28735",
+          "crc32": "6ed8d3da"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "109370",
+          "compressed_bytes": "27785",
+          "crc32": "fcc40557"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "150801",
+          "compressed_bytes": "53905",
+          "crc32": "d604d64f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "98536",
+          "compressed_bytes": "25975",
+          "crc32": "cc64d735"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "28369",
+          "compressed_bytes": "3787",
+          "crc32": "c78dc85c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "19026",
+          "compressed_bytes": "5133",
+          "crc32": "1b4eb3fa"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "213142",
+          "compressed_bytes": "55935",
+          "crc32": "7e366312"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "4516",
+          "compressed_bytes": "1251",
+          "crc32": "071ee0e0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "11247",
+          "compressed_bytes": "3176",
+          "crc32": "9784c392"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "20965",
+          "compressed_bytes": "7712",
+          "crc32": "aba4a53d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "14999",
+          "compressed_bytes": "5095",
+          "crc32": "43c0c6e0"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure",
+      "compressed_bytes": 1123897,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "72397",
+          "compressed_bytes": "4364",
+          "crc32": "53969f43"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "177289",
+          "compressed_bytes": "27005",
+          "crc32": "df9691fb"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "225653",
+          "compressed_bytes": "27033",
+          "crc32": "e1a124c5"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "1782797",
+          "compressed_bytes": "528035",
+          "crc32": "5e4e3011"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "147818",
+          "compressed_bytes": "21640",
+          "crc32": "01b70de1"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "7311",
+          "compressed_bytes": "2694",
+          "crc32": "2ece7a16"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "46162",
+          "compressed_bytes": "8887",
+          "crc32": "51158d30"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "146020",
+          "compressed_bytes": "19398",
+          "crc32": "1cb90480"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "56265",
+          "compressed_bytes": "10670",
+          "crc32": "aa5a60b1"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "32011",
+          "compressed_bytes": "10767",
+          "crc32": "e9bab937"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "7428",
+          "compressed_bytes": "2663",
+          "crc32": "e5d7a82d"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "49300",
+          "compressed_bytes": "14627",
+          "crc32": "bd2a1764"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "63239",
+          "compressed_bytes": "15742",
+          "crc32": "9ab64733"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "190043",
+          "compressed_bytes": "25687",
+          "crc32": "63f4f8a5"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "82371",
+          "compressed_bytes": "15837",
+          "crc32": "9c5e5bff"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "43910",
+          "compressed_bytes": "11054",
+          "crc32": "aa4ff059"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "161414",
+          "compressed_bytes": "28837",
+          "crc32": "f8e5dd30"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "43303",
+          "compressed_bytes": "16235",
+          "crc32": "481fed86"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "39482",
+          "compressed_bytes": "15144",
+          "crc32": "58fb3114"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "75993",
+          "compressed_bytes": "19921",
+          "crc32": "3f4294cd"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "126704",
+          "compressed_bytes": "33216",
+          "crc32": "41caa31c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "102404",
+          "compressed_bytes": "26026",
+          "crc32": "d3c5408d"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "101380",
+          "compressed_bytes": "26071",
+          "crc32": "c1307ef4"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "180541",
+          "compressed_bytes": "51937",
+          "crc32": "d9e3999a"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "91234",
+          "compressed_bytes": "23105",
+          "crc32": "40ce158f"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "26449",
+          "compressed_bytes": "3504",
+          "crc32": "5dc95db1"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "17736",
+          "compressed_bytes": "4870",
+          "crc32": "f19d3f86"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "415478",
+          "compressed_bytes": "59066",
+          "crc32": "e760ac8a"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "246424",
+          "compressed_bytes": "54370",
+          "crc32": "99df1263"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "4216",
+          "compressed_bytes": "1184",
+          "crc32": "51027924"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "10382",
+          "compressed_bytes": "2936",
+          "crc32": "0f95f024"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "19154",
+          "compressed_bytes": "6863",
+          "crc32": "17889219"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "13391",
+          "compressed_bytes": "4509",
+          "crc32": "5f3cdf80"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure",
+      "compressed_bytes": 1336504,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "84440",
+          "compressed_bytes": "5123",
+          "crc32": "52960d6b"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "209064",
+          "compressed_bytes": "31906",
+          "crc32": "9f9a7a8e"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "265806",
+          "compressed_bytes": "31849",
+          "crc32": "4f0ddfb7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "2101416",
+          "compressed_bytes": "627932",
+          "crc32": "dde87686"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "173198",
+          "compressed_bytes": "25418",
+          "crc32": "561082b2"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "8600",
+          "compressed_bytes": "3175",
+          "crc32": "ad07e235"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "53866",
+          "compressed_bytes": "10595",
+          "crc32": "e5a02409"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "170841",
+          "compressed_bytes": "22983",
+          "crc32": "1e057afb"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "65752",
+          "compressed_bytes": "12716",
+          "crc32": "e60fe11f"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "37550",
+          "compressed_bytes": "12621",
+          "crc32": "9e8227a6"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "8731",
+          "compressed_bytes": "3223",
+          "crc32": "ce039ca7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "58547",
+          "compressed_bytes": "16975",
+          "crc32": "8d133291"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "72393",
+          "compressed_bytes": "18247",
+          "crc32": "c01bb2b2"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "223620",
+          "compressed_bytes": "30998",
+          "crc32": "93afb2f7"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "96841",
+          "compressed_bytes": "18409",
+          "crc32": "58341444"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "52225",
+          "compressed_bytes": "13019",
+          "crc32": "294deafd"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "188859",
+          "compressed_bytes": "33768",
+          "crc32": "686fccdb"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "50773",
+          "compressed_bytes": "19027",
+          "crc32": "f74ae353"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "46102",
+          "compressed_bytes": "17646",
+          "crc32": "79234eed"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "101466",
+          "compressed_bytes": "28822",
+          "crc32": "49809117"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "145785",
+          "compressed_bytes": "41011",
+          "crc32": "038a40aa"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "117760",
+          "compressed_bytes": "30275",
+          "crc32": "d558caa8"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "118140",
+          "compressed_bytes": "30290",
+          "crc32": "64ada52c"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "206445",
+          "compressed_bytes": "59154",
+          "crc32": "791faa17"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "105682",
+          "compressed_bytes": "26465",
+          "crc32": "539afd72"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "30545",
+          "compressed_bytes": "4084",
+          "crc32": "65715924"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "20488",
+          "compressed_bytes": "5685",
+          "crc32": "0e834dcf"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "505902",
+          "compressed_bytes": "68531",
+          "crc32": "623e6a54"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "296427",
+          "compressed_bytes": "67032",
+          "crc32": "a79e25c0"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "4955",
+          "compressed_bytes": "1379",
+          "crc32": "206ff09e"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "11852",
+          "compressed_bytes": "3354",
+          "crc32": "a1e29c7b"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "24009",
+          "compressed_bytes": "9427",
+          "crc32": "af4b7216"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-30-16-39-00_3_no_failure/carbonZ_2018-07-30-16-39-00_3_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "15691",
+          "compressed_bytes": "5365",
+          "crc32": "7411ed01"
+        }
+      ]
+    },
+    {
+      "folder": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure",
+      "compressed_bytes": 1471860,
+      "members": [
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-diagnostics.csv",
+          "is_directory": "False",
+          "bytes": "96168",
+          "compressed_bytes": "5608",
+          "crc32": "69ec603d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavctrl-path_dev.csv",
+          "is_directory": "False",
+          "bytes": "237742",
+          "compressed_bytes": "35770",
+          "crc32": "d3aa0b8f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavctrl-rpy.csv",
+          "is_directory": "False",
+          "bytes": "299362",
+          "compressed_bytes": "35900",
+          "crc32": "c4971276"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavlink-from.csv",
+          "is_directory": "False",
+          "bytes": "2354681",
+          "compressed_bytes": "698149",
+          "crc32": "4da6dff7"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-battery.csv",
+          "is_directory": "False",
+          "bytes": "194388",
+          "compressed_bytes": "28483",
+          "crc32": "55269cb3"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-compass_hdg.csv",
+          "is_directory": "False",
+          "bytes": "9819",
+          "compressed_bytes": "3657",
+          "crc32": "5b088013"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-global.csv",
+          "is_directory": "False",
+          "bytes": "61165",
+          "compressed_bytes": "11992",
+          "crc32": "ca7e9b5f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-local.csv",
+          "is_directory": "False",
+          "bytes": "193217",
+          "compressed_bytes": "26191",
+          "crc32": "c07de6dc"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-raw-fix.csv",
+          "is_directory": "False",
+          "bytes": "74714",
+          "compressed_bytes": "14372",
+          "crc32": "67c645b2"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-raw-gps_vel.csv",
+          "is_directory": "False",
+          "bytes": "42350",
+          "compressed_bytes": "14172",
+          "crc32": "8caba6d8"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-global_position-rel_alt.csv",
+          "is_directory": "False",
+          "bytes": "9895",
+          "compressed_bytes": "3559",
+          "crc32": "872f9750"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-imu-atm_pressure.csv",
+          "is_directory": "False",
+          "bytes": "65385",
+          "compressed_bytes": "19235",
+          "crc32": "c8971931"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-imu-data.csv",
+          "is_directory": "False",
+          "bytes": "81901",
+          "compressed_bytes": "20460",
+          "crc32": "03eab7b1"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-imu-data_raw.csv",
+          "is_directory": "False",
+          "bytes": "252294",
+          "compressed_bytes": "34707",
+          "crc32": "62ac465e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-imu-mag.csv",
+          "is_directory": "False",
+          "bytes": "108470",
+          "compressed_bytes": "21014",
+          "crc32": "59dc4dbd"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-imu-temperature.csv",
+          "is_directory": "False",
+          "bytes": "58252",
+          "compressed_bytes": "14903",
+          "crc32": "4b1806f4"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-local_position-odom.csv",
+          "is_directory": "False",
+          "bytes": "213090",
+          "compressed_bytes": "38166",
+          "crc32": "e715d7d8"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-local_position-pose.csv",
+          "is_directory": "False",
+          "bytes": "57204",
+          "compressed_bytes": "21530",
+          "crc32": "433e5501"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-local_position-velocity.csv",
+          "is_directory": "False",
+          "bytes": "52019",
+          "compressed_bytes": "19919",
+          "crc32": "9cb419a9"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-airspeed.csv",
+          "is_directory": "False",
+          "bytes": "100309",
+          "compressed_bytes": "26119",
+          "crc32": "6aa4ab7f"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-errors.csv",
+          "is_directory": "False",
+          "bytes": "164275",
+          "compressed_bytes": "43914",
+          "crc32": "7fd4d1d1"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-pitch.csv",
+          "is_directory": "False",
+          "bytes": "134726",
+          "compressed_bytes": "34546",
+          "crc32": "4241586e"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-roll.csv",
+          "is_directory": "False",
+          "bytes": "132735",
+          "compressed_bytes": "33731",
+          "crc32": "83b5f175"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-velocity.csv",
+          "is_directory": "False",
+          "bytes": "238527",
+          "compressed_bytes": "65649",
+          "crc32": "5fdfcde9"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-nav_info-yaw.csv",
+          "is_directory": "False",
+          "bytes": "119127",
+          "compressed_bytes": "30184",
+          "crc32": "663cd1a9"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-rc-in.csv",
+          "is_directory": "False",
+          "bytes": "34769",
+          "compressed_bytes": "4644",
+          "crc32": "af98eead"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-rc-out.csv",
+          "is_directory": "False",
+          "bytes": "23326",
+          "compressed_bytes": "6408",
+          "crc32": "bd68ea58"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-setpoint_raw-local.csv",
+          "is_directory": "False",
+          "bytes": "601159",
+          "compressed_bytes": "70041",
+          "crc32": "9597044d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-setpoint_raw-target_global.csv",
+          "is_directory": "False",
+          "bytes": "328320",
+          "compressed_bytes": "68339",
+          "crc32": "81ee5386"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-state.csv",
+          "is_directory": "False",
+          "bytes": "5536",
+          "compressed_bytes": "1533",
+          "crc32": "b23e2e6c"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-time_reference.csv",
+          "is_directory": "False",
+          "bytes": "13498",
+          "compressed_bytes": "3813",
+          "crc32": "df0cda74"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-vfr_hud.csv",
+          "is_directory": "False",
+          "bytes": "25275",
+          "compressed_bytes": "9087",
+          "crc32": "4cd44d87"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure-mavros-wind_estimation.csv",
+          "is_directory": "False",
+          "bytes": "17972",
+          "compressed_bytes": "6065",
+          "crc32": "5d574e5a"
+        }
+      ]
+    }
+  ],
+  "cap_bytes": 12000000,
+  "input_hashes": {
+    "04_data\\alfa_directory_audit_v0_1\\processed_directory.csv": "fff4ea2a9a787a62767d5fd8b8ff7bf91d429b7cf6e4ecc22802cf4ad234c5b1",
+    "04_data\\alfa_evidence_manifest_v0_1\\manifest.csv": "e6ae0c33e21ab67d81c68b4e96309045cfbcbcf0cbf391a8f32ce170cad1a5a0",
+    "00_admin\\alfa_annotation_replay_protocol_v0_1.md": "39ae6a103b3c7f72b5e8e8324041ecc3c0436d0bf99385ce427462e0876308f1"
+  },
+  "new_model_fits": 0
+}
