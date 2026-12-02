@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "clean_exit_code": 0,
+  "tamper_exit_code": 1,
+  "tamper_stderr": "REPLAY FAILED: Checksum mismatch: inputs/result.json",
+  "outside_checkout": true,
+  "isolated_interpreter_flags": [
+    "-I",
+    "-S"
+  ],
+  "third_party_packages_required": false,
+  "local_feature_cache_required": false,
+  "network_calls_in_replay_code": false,
+  "os_network_sandbox_enforced": false,
+  "scratch_directory": "C:\\Users\\muham\\AppData\\Local\\Temp\\ufa_score_replay_xf9ffzlk",
+  "original_zip_sha256_unchanged": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767",
+  "scope": "Local isolated recalculation, not independent personnel or fresh model training."
+}

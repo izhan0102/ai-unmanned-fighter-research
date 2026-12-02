@@ -1,0 +1,10 @@
+{
+  "package_directory": "08_reproducibility\\uav_policy_score_replay_v0_1",
+  "zip_path": "08_reproducibility\\uav_policy_score_replay_v0_1.zip",
+  "zip_bytes": 1545781,
+  "zip_sha256": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767",
+  "manifest_input_files": 10,
+  "source_inputs": 7,
+  "fixed_zip_timestamps": "2026-12-02 00:00:00 as deterministic format metadata, not file creation evidence",
+  "model_fits": 0
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted standalone artifact development, hand-derived ranking fixtures, isolated local replay, integrity-failure check and numerical sensitivity reporting.",
+  "new_model_fits": 0,
+  "new_model_or_package_downloads": 0,
+  "new_source_acquisition": false,
+  "prior_artifacts_preserved_except_documented_index": 1536,
+  "standalone_zip": "08_reproducibility/uav_policy_score_replay_v0_1.zip",
+  "standalone_zip_sha256": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767",
+  "runs_outside_checkout_with_site_packages_disabled": true,
+  "feature_cache_required": false,
+  "tampered_reference_rejected": true,
+  "precision_levels": [
+    "full",
+    12,
+    10,
+    8,
+    6,
+    4
+  ],
+  "qualitative_mean_and_deletion_conclusion_stable": true,
+  "max_mean_change_ap_percentage_points": 0.00286201857230637,
+  "novelty_goal_achieved": false,
+  "external_validation": false,
+  "scope": "Useful saved-score reproducibility artifact; not a new scientific contribution or aircraft-development solution."
+}

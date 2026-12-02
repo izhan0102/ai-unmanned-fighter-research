@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-02",
+  "study_fits": 36,
+  "fixture_fits_separate": 5,
+  "evaluation_rows": 46967,
+  "macro_session_ap": {
+    "Q": 0.7684863520219181,
+    "U": 0.7836260927673853,
+    "W": 0.7682124713601729
+  },
+  "comparisons": {
+    "U_minus_W_ap": {
+      "mean": 0.01541362140721221,
+      "median": 1.4747522301739036e-05,
+      "positive": 6,
+      "negative": 4,
+      "tied": 2,
+      "leave_one_session_mean_range": [
+        -0.006661528104713094,
+        0.023110520501103383
+      ],
+      "min_session": "2018-09-11-15",
+      "min_effect": -0.0692522686255907,
+      "max_session": "2018-07-30-16",
+      "max_effect": 0.25824026603839056
+    },
+    "U_minus_Q_ap": {
+      "mean": 0.015139740745467067,
+      "median": 1.4747522301739036e-05,
+      "positive": 6,
+      "negative": 4,
+      "tied": 2,
+      "leave_one_session_mean_range": [
+        -0.0070391070837874554,
+        0.022983938746729368
+      ],
+      "min_session": "2018-09-11-15",
+      "min_effect": -0.07114643726841824,
+      "max_session": "2018-07-30-16",
+      "max_effect": 0.2591070668672668
+    },
+    "W_minus_Q_ap": {
+      "mean": -0.0002738806617451443,
+      "median": 9.395493920649756e-07,
+      "positive": 6,
+      "negative": 3,
+      "tied": 3,
+      "leave_one_session_mean_range": [
+        -0.0003775789790743616,
+        -0.00012658175437401715
+      ],
+      "min_session": "2018-09-11-15",
+      "min_effect": -0.0018941686428275428,
+      "max_session": "2018-07-30-16",
+      "max_effect": 0.0008668008288762463
+    }
+  },
+  "pooled_secondary": {
+    "Q": {
+      "n": 46967,
+      "positives": 7680,
+      "negatives": 39287,
+      "ap": 0.5988130103604627,
+      "auc": 0.7526068611807553,
+      "constant_score_ap": 0.1635190665786616
+    },
+    "U": {
+      "n": 46967,
+      "positives": 7680,
+      "negatives": 39287,
+      "ap": 0.6187501170902912,
+      "auc": 0.7487675365472888,
+      "constant_score_ap": 0.1635190665786616
+    },
+    "W": {
+      "n": 46967,
+      "positives": 7680,
+      "negatives": 39287,
+      "ap": 0.5989450898427866,
+      "auc": 0.7522284493227192,
+      "constant_score_ap": 0.1635190665786616
+    }
+  },
+  "elapsed_seconds": 6.704475000035018,
+  "novelty_established": false,
+  "external_validation": false,
+  "scope": "Adaptive same-corpus diagnostic with common quarantine preprocessing and a standard weighted ridge control. No true unknown label, independent physical flights or universal policy superiority established."
+}
