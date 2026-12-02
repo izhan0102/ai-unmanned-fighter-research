@@ -1,0 +1,6 @@
+{
+  "reviewed": true,
+  "method": "Rendered PNG inspected visually through view_image",
+  "findings": "All four mean bars and all 48 effects visible; units, common aggregation, proxy labels, negative effects and descriptive limitations legible; no clipping observed.",
+  "png_sha256": "14642ca333cf80f98de521d4cef2929a9107d6b219e984af14338ce4a1dacba2"
+}

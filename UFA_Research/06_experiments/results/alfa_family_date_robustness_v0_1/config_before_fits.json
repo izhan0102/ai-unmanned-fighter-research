@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "bff1c02f0b14deb1cc41aa0e0c1967ae9da09899dc799fe64f4b3ace9aa2b92f",
+  "feature_cache_sha256": "f271ef64c773f1a3b28b9d1ec112d04f35a12c1205853e2f27a5804ba273b596",
+  "export_metadata_sha256": "9391a85e5a3ce0a036d135b601f6982842369ed0678900386a2bc175ae0a734e",
+  "driver_sha256": "e59a46b3c960341599d685b6fb606596a7256521c28ae474680c7d3c2f65a23f",
+  "ridge_methods_sha256": "2b16fee1c2e7569ca5544d4b214baa0839fdf1130856882d8fc852446ff3b908",
+  "logistic_methods_sha256": "1a5d10cc27a831658497b90b61c1348c0e01ae14b590239da6a2f234487383ff",
+  "solver_fixture_sha256": "b6bbc144cf97de095b406ef9b423a49d2d3a1973d7186c3467186795d1040397",
+  "prior_reference_hashes": {
+    "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\result.json": "4e725bea34459933794897243190de972545ff347f00f2e3745c2abb886039b4",
+    "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\paired_predictions.csv.gz": "9f16e905a4289113c7048bdac37ac13dca2beaac6ea8df7ed9684896a87a9054",
+    "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\session_metrics.csv": "5a70359436636e1cc70aef49e02f2e36c588f3afff22eb3f6e56833bfbbe1167"
+  },
+  "new_blocks": [
+    [
+      "logistic",
+      "session"
+    ],
+    [
+      "ridge",
+      "date"
+    ],
+    [
+      "logistic",
+      "date"
+    ]
+  ],
+  "planned_new_study_fits": 44,
+  "evaluation_rows": 46967,
+  "primary_aggregation": "Same 12 original session-proxy AP units for every block",
+  "same_corpus_outcomes_previously_inspected": true,
+  "external_validation": false,
+  "numpy": "2.2.6"
+}

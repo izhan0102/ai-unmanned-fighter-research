@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-02",
+  "new_study_fits": 44,
+  "reused_prior_study_fits": 24,
+  "synthetic_fixture_fits_separate": 4,
+  "evaluation_rows_common_to_all_blocks": 46967,
+  "primary_aggregation_fixed_to_original_12_sessions": true,
+  "elapsed_wall_seconds": 20.514125099987723,
+  "comparisons": [
+    {
+      "family": "logistic",
+      "grouping": "date",
+      "source": "new_fits",
+      "primary_eligible_session_units": 12,
+      "macro_session_ap_quarantine": 0.736455617245109,
+      "macro_session_ap_include": 0.7548947983777957,
+      "mean_paired_delta_ap": 0.018439181132686944,
+      "median_paired_delta_ap": 0.0013302795485570784,
+      "positive": 7,
+      "negative": 3,
+      "tied": 2,
+      "leave_one_session_mean_range": [
+        0.0015009869856087129,
+        0.020769284535435716
+      ],
+      "pooled_secondary": {
+        "quarantine": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.5504428705847427,
+          "auc": 0.6550652622580837,
+          "constant_score_ap": 0.1635190665786616
+        },
+        "include_assumed_zero": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.562138717586672,
+          "auc": 0.6484994439954692,
+          "constant_score_ap": 0.1635190665786616
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "grouping": "session",
+      "source": "new_fits",
+      "primary_eligible_session_units": 12,
+      "macro_session_ap_quarantine": 0.7484125465902246,
+      "macro_session_ap_include": 0.766156598971703,
+      "mean_paired_delta_ap": 0.017744052381478373,
+      "median_paired_delta_ap": 0.0013094415149979555,
+      "positive": 7,
+      "negative": 4,
+      "tied": 1,
+      "leave_one_session_mean_range": [
+        0.0008194839507880691,
+        0.02046492285829361
+      ],
+      "pooled_secondary": {
+        "quarantine": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.5759691808222275,
+          "auc": 0.7143056890107838,
+          "constant_score_ap": 0.1635190665786616
+        },
+        "include_assumed_zero": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.5890662427953086,
+          "auc": 0.7096935890052689,
+          "constant_score_ap": 0.1635190665786616
+        }
+      }
+    },
+    {
+      "family": "ridge",
+      "grouping": "date",
+      "source": "new_fits",
+      "primary_eligible_session_units": 12,
+      "macro_session_ap_quarantine": 0.7394512739158104,
+      "macro_session_ap_include": 0.7597503596910805,
+      "mean_paired_delta_ap": 0.020299085775270093,
+      "median_paired_delta_ap": 0.0,
+      "positive": 5,
+      "negative": 3,
+      "tied": 4,
+      "leave_one_session_mean_range": [
+        -0.0011137590180605576,
+        0.023370648791595873
+      ],
+      "pooled_secondary": {
+        "quarantine": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.564891540128243,
+          "auc": 0.6996682599099787,
+          "constant_score_ap": 0.1635190665786616
+        },
+        "include_assumed_zero": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.5860860579209872,
+          "auc": 0.6913290271485054,
+          "constant_score_ap": 0.1635190665786616
+        }
+      }
+    },
+    {
+      "family": "ridge",
+      "grouping": "session",
+      "source": "frozen_prior_reference",
+      "primary_eligible_session_units": 12,
+      "macro_session_ap_quarantine": 0.7684863520219181,
+      "macro_session_ap_include": 0.7843283139320251,
+      "mean_paired_delta_ap": 0.015841961910106773,
+      "median_paired_delta_ap": 5.592844782698059e-05,
+      "positive": 6,
+      "negative": 4,
+      "tied": 2,
+      "leave_one_session_mean_range": [
+        -0.006126546318660033,
+        0.02323288335033753
+      ],
+      "pooled_secondary": {
+        "quarantine": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.5988130069150159,
+          "auc": 0.7526068611807553,
+          "constant_score_ap": 0.1635190665786616
+        },
+        "include_assumed_zero": {
+          "n": 46967,
+          "positives": 7680,
+          "negatives": 39287,
+          "ap": 0.619332960292553,
+          "auc": 0.7495156834639958,
+          "constant_score_ap": 0.1635190665786616
+        }
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "family": "ridge",
+      "heldout_date_key": "2018-07-18",
+      "identical_training_indices": true,
+      "max_prediction_difference": 0.0,
+      "evaluation_rows": 5126,
+      "unknown_training_rows_both_arms": 0
+    },
+    {
+      "family": "logistic",
+      "heldout_date_key": "2018-07-18",
+      "identical_training_indices": true,
+      "max_prediction_difference": 0.0,
+      "evaluation_rows": 5126,
+      "unknown_training_rows_both_arms": 0
+    }
+  ],
+  "external_confirmation_performed": false,
+  "scope": "Same-corpus robustness with standard baselines. Filename-derived keys are not verified physical independence; no unknown-truth, novel-method, deployed-detector or fighter-capability claim."
+}

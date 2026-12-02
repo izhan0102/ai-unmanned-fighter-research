@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "new_models_reconstructed_without_refitting": 44,
+  "prediction_rows": 46967,
+  "primary_metric_rows_checked": 96,
+  "secondary_metric_rows_checked": 20,
+  "membership_rows_checked": 2068,
+  "max_prediction_difference": 0.0,
+  "max_ridge_normal_equation_residual": 8.326672684688674e-17,
+  "max_logistic_gradient_infinity_norm": 5.477601308903555e-12,
+  "negative_controls": [
+    {
+      "family": "ridge",
+      "max_prediction_difference": 0.0
+    },
+    {
+      "family": "logistic",
+      "max_prediction_difference": 0.0
+    }
+  ],
+  "prior_reference_hashes_unchanged": true,
+  "metric_checker_shared_with_part_52": true,
+  "scope": "Independent calculations in the same workspace, not independent personnel or external validation."
+}

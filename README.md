@@ -1,5 +1,7 @@
 # AI-driven unmanned aircraft research
 
+Latest completed batch: [Parts 53–55 robustness results](UFA_Research/03_notes/part_54_robustness_results.md) extends the offline uncertain-label study with 44 new fixed statistical fits, 24 reused reference fits and two passing negative controls. Independent calculations reproduce saved predictions exactly. Mean AP effects persist across families/grouping rules, but individual harms and lower pooled ROC-AUC prevent policy-superiority claims. [External dataset screening](UFA_Research/03_notes/part_55_external_dataset_feasibility.md) records unresolved compatibility gates; no external validation or novelty is established. Qwen weights remain unchanged.
+
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
 I am developing the project in stages. My current work measures unknown-input policy sensitivity with a fixed offline statistical baseline on public civil-UAV recordings, following preprocessing and source-identity audits. Earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not established a novel main contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.

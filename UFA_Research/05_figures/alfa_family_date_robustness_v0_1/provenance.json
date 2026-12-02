@@ -1,0 +1,10 @@
+{
+  "script_sha256": "c29ddb0f2b00a4b20296db040387f3c626c36bb9f12ae51b59f3c8a3df32a5b9",
+  "sources": {
+    "06_experiments\\results\\alfa_family_date_robustness_v0_1\\result.json": "03e366b6389d4a86951e7a2daa716bb7c2219f20fbaf780b6f879b9b2c2b1925",
+    "06_experiments\\results\\alfa_family_date_robustness_v0_1\\paired_session_effects.csv": "d12e57996a57974fa2dce0041c819af78a88ad67f9792c580aee391e83729c7e"
+  },
+  "includes_all_48_effects": true,
+  "units": "AP percentage points; 100 times raw AP difference",
+  "prior_reference": "Ridge/session reused; other three cells newly fitted."
+}

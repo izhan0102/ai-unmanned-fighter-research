@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "fixtures": [
+    {
+      "fixture": "balanced_zero_features",
+      "expected_intercept": 0.0,
+      "observed_intercept": 0.0,
+      "max_abs_coefficient": 0.0,
+      "gradient_infinity": 0.0
+    },
+    {
+      "fixture": "imbalanced_zero_features",
+      "expected_intercept": -1.0986122886681098,
+      "observed_intercept": -1.0986122886681098,
+      "max_abs_coefficient": 0.0,
+      "gradient_infinity": 2.7755575615628914e-17
+    },
+    {
+      "fixture": "symmetric_and_scale_invariant",
+      "positive_beta": 0.40105813754154707,
+      "analytic_scalar_residual": 1.1102230246251565e-16,
+      "max_scaled_prediction_difference": 0.0
+    }
+  ],
+  "passed": true,
+  "small_fixture_fits": 4,
+  "study_fits_before_check": 0
+}

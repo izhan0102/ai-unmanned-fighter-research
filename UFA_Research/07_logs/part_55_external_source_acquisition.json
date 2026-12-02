@@ -1,0 +1,36 @@
+{
+  "accessed_utc": "2026-12-02T13:13:20.671165+00:00",
+  "dataset_revision": "774a336a1d1d06b248927a35c2ea1f6869e9e1a4",
+  "records": [
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset",
+      "file": "01_sources\\artifact_metadata\\S37_uav_sead\\dataset_api.json",
+      "bytes": 223303,
+      "sha256": "65b3577dfa3235c81ddd639cb6021ffc4c2518c328cdceb0ef9a389e4ed35970"
+    },
+    {
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/README.md",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/README.md?%2Fdatasets%2Faykutkabaoglu%2Fuav-flight-anomaly-dataset%2Fresolve%2F774a336a1d1d06b248927a35c2ea1f6869e9e1a4%2FREADME.md=&etag=%22d83ee7e2757712b464d4933386f77cb4ad6d6de7%22",
+      "file": "01_sources\\artifact_metadata\\S37_uav_sead\\README_source.md",
+      "bytes": 30655,
+      "sha256": "e76f14dba2ff7b11121aecd7f3d59c94dcda17bc49d1ea1c105b32f2b221e439"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.13900v1",
+      "resolved_url": "https://arxiv.org/abs/2602.13900v1",
+      "file": "01_sources\\artifact_metadata\\S37_uav_sead\\P43_arxiv_abstract.html",
+      "bytes": 41783,
+      "sha256": "a79633a8979539b31276c31c802e1fd00ab84c5181dac43971750af44c961e7a"
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?recursive=false&expand=false",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?recursive=false&expand=false",
+      "file": "01_sources\\artifact_metadata\\S37_uav_sead\\root_tree.json",
+      "bytes": 400,
+      "sha256": "9feb98fe3f4893a4a69d57bbf15f6a58dbd23acae4aaa4f5434c90af445416c7"
+    }
+  ],
+  "review_scope": "Creator card, registry metadata, first root tree page, paper abstract only; no full-paper methods review, telemetry download, annotation parsing, external fitting or confirmation.",
+  "pagination": "Only first root listing page; not asserted exhaustive."
+}

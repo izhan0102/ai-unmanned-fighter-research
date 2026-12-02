@@ -1,0 +1,15 @@
+{
+  "source_sha256": "e76f14dba2ff7b11121aecd7f3d59c94dcda17bc49d1ea1c105b32f2b221e439",
+  "class_counts": {
+    "Normal": 900,
+    "Mechanical and Electrical": 47,
+    "External Position": 197,
+    "Global Position": 41,
+    "Altitude": 78,
+    "Uncategorized": 141
+  },
+  "sum": 1404,
+  "declared_annotated_count": 1396,
+  "difference": 8,
+  "interpretation": "Class exclusivity/version alignment not established; discrepancy is unresolved, not demonstrated data corruption."
+}

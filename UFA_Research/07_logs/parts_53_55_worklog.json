@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted design, fixed statistical fits, independent calculations, creator-document screening, plots and documentation.",
+  "steps_completed": [
+    "Freeze same-corpus model-family and grouping robustness protocol before new fits",
+    "Add fixed logistic baseline and pass four synthetic solver fits",
+    "Complete 44 new study fits and two negative controls; reuse 24 prior fits",
+    "Reconstruct predictions and independently check metrics; render and inspect all-effect figure",
+    "Screen external dataset suitability; archive source evidence and document unresolved gates"
+  ],
+  "new_study_fits": 44,
+  "synthetic_fixture_fits_separate": 4,
+  "prior_fits_reused_without_refitting": 24,
+  "new_llm_training_or_downloads": 0,
+  "qwen_weights_changed": false,
+  "external_validation_performed": false,
+  "novelty_established": false,
+  "scope": "Offline public unarmed UAV data-policy evaluation; no combat system or operational flight/control implementation.",
+  "source_register_original_bytes": 29949,
+  "source_register_original_sha256": "8b0bd6b514311760031e55e72da2fe87ac5cbd83a6297c5b1fb0fc9f42d4f855",
+  "source_register_prefix_preserved": true,
+  "prior_manifest_artifacts_preserved_except_documented_index_and_register_updates": 1301,
+  "verification_report": "07_logs/part_54_robustness_checks.json",
+  "external_gate": "03_notes/part_55_external_dataset_feasibility.md",
+  "next_evidence_needed": "Full external methods/annotation review and population reconciliation before a prospective independent dataset-policy audit."
+}

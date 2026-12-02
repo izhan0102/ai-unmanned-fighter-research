@@ -21,3 +21,7 @@ UFA_Research/01_sources/artifact_metadata/S27_alfa_README.txt -whitespace
 UFA_Research/01_sources/artifact_metadata/S28_alfa_tools_README.md -whitespace
 UFA_Research/01_sources/artifact_metadata/S28_alfa-python_README_part42.md -whitespace
 UFA_Research/01_sources/artifact_metadata/S28_alfa-cpp_README_part42.md -whitespace
+
+# Preserve creator-source snapshots byte-for-byte, including source whitespace.
+UFA_Research/01_sources/artifact_metadata/S37_uav_sead/README_source.md -whitespace
+UFA_Research/01_sources/artifact_metadata/S37_uav_sead/P43_arxiv_abstract.html -whitespace
