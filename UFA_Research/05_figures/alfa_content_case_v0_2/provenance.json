@@ -1,0 +1,28 @@
+{
+  "source": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\result.json",
+  "source_sha256": "89b376f4336950de91a0b6df76ca90cae4a27669b10be5005ddf41be9ea381f9",
+  "time_arithmetic": "Integer timestamp differences, exact Fraction seconds; float conversion for drawing only",
+  "comparisons": [
+    {
+      "cut": "cut_1",
+      "all_messages": 78965,
+      "comparable_messages": 78965,
+      "exact_raw_matches": 78832,
+      "missing_comparable_messages": 133,
+      "messages_on_raw_absent_identities": 0,
+      "match_fraction_numerator": 78832,
+      "match_fraction_denominator": 78965
+    },
+    {
+      "cut": "cut_2",
+      "all_messages": 53079,
+      "comparable_messages": 53079,
+      "exact_raw_matches": 52990,
+      "missing_comparable_messages": 89,
+      "messages_on_raw_absent_identities": 0,
+      "match_fraction_numerator": 52990,
+      "match_fraction_denominator": 53079
+    }
+  ],
+  "scope": "Receive-time extents and source-message containment; no aircraft motion, detector performance or independent-flight count."
+}

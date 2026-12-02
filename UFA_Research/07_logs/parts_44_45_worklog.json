@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    44,
+    45
+  ],
+  "automated_assistance": "Codex assisted source acquisition, frozen protocol, passive fingerprint comparison, exploratory byte-offset diagnostic, plotting and verification.",
+  "source_register_original_bytes": 25265,
+  "source_register_original_sha256": "88ddea47437c39a70086576a6f0a4dde1040cace1e730e2a75ce498ba895b994",
+  "completed_steps": [
+    "Freeze one source case and endpoints before member acquisition",
+    "Acquire three complete CRC/SHA-verified source members within range budget",
+    "Compare all recorded message fingerprints and preserve 222 nonmatches",
+    "Freeze and execute exploratory exact-envelope/opaque-byte follow-up",
+    "Recheck source bytes and saved aggregates; render and inspect scientific figures; document research gate"
+  ],
+  "primary_endpoint_preserved": true,
+  "new_model_fits": 0,
+  "new_model_weight_downloads": 0,
+  "source_case_count": 1,
+  "processed_cut_count": 2,
+  "numeric_aircraft_state_fields_decoded": false,
+  "packages_installed_locally": [
+    "rosbags 0.11.11 and recorded dependencies"
+  ],
+  "visual_review": {
+    "v0_1": "Inspected; first layout retained",
+    "v0_2": "Inspected; explicit nonmatch counts added without changing data"
+  },
+  "remaining": [
+    "Gap and benchmark selection before further predictive work",
+    "Multiple verified source groups for any unseen-recording generalisation study",
+    "No original discovery or integrated unmanned-aircraft solution established"
+  ]
+}

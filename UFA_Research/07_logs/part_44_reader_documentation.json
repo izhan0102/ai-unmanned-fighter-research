@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "url": "https://rosbags-science-team-8051a8739dc7a060ecb508316666c79658d9928617.pages.debian.net/api/rosbags.rosbag1.html",
+  "path": "01_sources\\web_archive\\S33_rosbags_reader_api.html",
+  "bytes": 40370,
+  "sha256": "27c04c59b0c0d4085bacab9a930fd976681189c12b588d9fed4aa1920f282e7a",
+  "reviewed": "Reader messages and metadata; timestamps are integer nanoseconds. No writer functionality used."
+}

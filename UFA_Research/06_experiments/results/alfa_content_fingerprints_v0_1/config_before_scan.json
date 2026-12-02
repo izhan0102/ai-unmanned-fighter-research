@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "1361e8091b490528b58755ac593846c347ee3199054d47c4de51940dd8669003",
+  "acquisition_sha256": "85a4e08ac385636600553c3f28ddc3bb01b7009637a72bf07c8ed4a52560b019",
+  "script_sha256": "365d0d3063c07d959f364c0c189e770306aa635e253c8e4d075d907c19a7620c",
+  "packages": {
+    "rosbags": "0.11.11",
+    "numpy": "2.5.5",
+    "lz4": "4.4.5",
+    "apsw": "3.54.1.0",
+    "ruamel.yaml": "0.19.1"
+  },
+  "fingerprint_fields": [
+    "topic",
+    "msgtype",
+    "type_digest",
+    "timestamp_ns",
+    "payload_sha256",
+    "payload_bytes"
+  ],
+  "comparison": "Exact multiset containment; no time shifts or payload decoding",
+  "new_model_fits": 0
+}

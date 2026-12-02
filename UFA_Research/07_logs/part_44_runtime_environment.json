@@ -1,0 +1,11 @@
+{
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "rosbags": "0.11.11",
+    "numpy": "2.5.5",
+    "apsw": "3.54.1.0",
+    "lz4": "4.4.5",
+    "ruamel.yaml": "0.19.1"
+  },
+  "installation_scope": "Ignored .local_runtime/rosbagsdeps only; global environment not modified; no model weights downloaded or trained."
+}

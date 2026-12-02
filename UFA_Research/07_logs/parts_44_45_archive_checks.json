@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "prior_artifacts_checked": 1106,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "source_register_prefix_preserved": true,
+  "source_ids_unique": true,
+  "range_cache_hashes_verified": 164,
+  "requested_range_body_bytes_verified": 25609768,
+  "frozen_acquisition_protocol_hash_verified": true,
+  "followup_protocol_and_script_hashes_verified": true,
+  "saved_fingerprint_rows_reaggregated_by_part44_checker": 681357,
+  "direct_payload_pairs_checked_by_part45_checker": 222,
+  "two_figure_versions_visually_reviewed": true,
+  "new_model_fits": 0,
+  "scope": "Source/content correspondence and exploratory opaque byte differences; one raw case; no independent-flight count, named-paper leakage or detector performance established."
+}

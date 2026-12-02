@@ -6,6 +6,10 @@ I am developing the project in stages. My current work screens a public, labelle
 
 ## Start here
 
+- [Payload mismatch follow-up and research decision](UFA_Research/03_notes/part_45_payload_diagnostic_and_research_decision.md)
+
+- [Verified message-content correspondence case](UFA_Research/03_notes/part_44_verified_content_correspondence_case.md)
+
 - [Raw-name correspondence and the reproduction gate](UFA_Research/03_notes/part_43_raw_name_correspondence_and_reproduction_gate.md)
 
 - [Evaluation-method review and bounded ALFA directory audit](UFA_Research/03_notes/part_42_evaluation_review_and_alfa_directory_audit.md)

@@ -1,0 +1,885 @@
+{
+  "date": "2026-12-02",
+  "recordings": [
+    {
+      "role": "raw",
+      "member_sha256": "149ebb8c79b56a6f12492aece1a34b90cd130185d18efa304b02b676cb4decf5",
+      "message_count": 549313,
+      "unique_fingerprints": 549313,
+      "first_receive_timestamp_ns": 1531943612182294901,
+      "last_receive_timestamp_ns": 1531944420284888211,
+      "elapsed_receive_ns": 808102593310,
+      "reader_declared_message_count": 549313,
+      "connections": [
+        {
+          "id": 0,
+          "topic": "/mavros/nav_info/velocity",
+          "msgtype": "mavros_msgs/msg/NavVector3",
+          "type_digest": "ebd64e0e97f7e9ea3c06536125cec453",
+          "declared_message_count": 7770
+        },
+        {
+          "id": 1,
+          "topic": "/mavros/imu/mag",
+          "msgtype": "sensor_msgs/msg/MagneticField",
+          "type_digest": "2f3b0b43eed0c9501de0fa3ff89a45aa",
+          "declared_message_count": 8061
+        },
+        {
+          "id": 2,
+          "topic": "/failure_status/engines",
+          "msgtype": "std_msgs/msg/Bool",
+          "type_digest": "8b94c1b53db61fb6aed406028ad6332a",
+          "declared_message_count": 4044
+        },
+        {
+          "id": 3,
+          "topic": "/sysid/roll/data",
+          "msgtype": "sysid/msg/SignalData",
+          "type_digest": "f3087d4568f2b9a6bf9b49237de0657b",
+          "declared_message_count": 7966
+        },
+        {
+          "id": 4,
+          "topic": "/rosout_agg",
+          "msgtype": "rosgraph_msgs/msg/Log",
+          "type_digest": "acffd30cd6b6de30f120938c17c593fb",
+          "declared_message_count": 65449
+        },
+        {
+          "id": 5,
+          "topic": "/mavctrl/rpy",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 40377
+        },
+        {
+          "id": 6,
+          "topic": "/mavros/imu/atm_pressure",
+          "msgtype": "sensor_msgs/msg/FluidPressure",
+          "type_digest": "804dc5cea1c5306d6a2eb80b9833befe",
+          "declared_message_count": 8058
+        },
+        {
+          "id": 7,
+          "topic": "/mavlink/from",
+          "msgtype": "mavros_msgs/msg/Mavlink",
+          "type_digest": "41093e1fd0f3eea1da2aa33a177e5ba6",
+          "declared_message_count": 147623
+        },
+        {
+          "id": 8,
+          "topic": "/sysid/airspeed/data",
+          "msgtype": "sysid/msg/SignalData",
+          "type_digest": "f3087d4568f2b9a6bf9b49237de0657b",
+          "declared_message_count": 7766
+        },
+        {
+          "id": 9,
+          "topic": "/mavros/global_position/global",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 3379
+        },
+        {
+          "id": 10,
+          "topic": "/mavros/global_position/compass_hdg",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 3379
+        },
+        {
+          "id": 11,
+          "topic": "/mavros/local_position/pose",
+          "msgtype": "geometry_msgs/msg/PoseStamped",
+          "type_digest": "d3812c3cbc69362b77dc0b19b345f8f5",
+          "declared_message_count": 3379
+        },
+        {
+          "id": 12,
+          "topic": "/tf_static",
+          "msgtype": "tf2_msgs/msg/TFMessage",
+          "type_digest": "94810edda583a504dfda3829e70d7eec",
+          "declared_message_count": 1
+        },
+        {
+          "id": 13,
+          "topic": "/mavros/setpoint_raw/target_global",
+          "msgtype": "mavros_msgs/msg/GlobalPositionTarget",
+          "type_digest": "076ded0190b9e045f9c55264659ef102",
+          "declared_message_count": 7764
+        },
+        {
+          "id": 14,
+          "topic": "/sysid/pitch/data",
+          "msgtype": "sysid/msg/SignalData",
+          "type_digest": "f3087d4568f2b9a6bf9b49237de0657b",
+          "declared_message_count": 7962
+        },
+        {
+          "id": 15,
+          "topic": "/mavros/imu/data",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 2146
+        },
+        {
+          "id": 16,
+          "topic": "/rosout",
+          "msgtype": "rosgraph_msgs/msg/Log",
+          "type_digest": "acffd30cd6b6de30f120938c17c593fb",
+          "declared_message_count": 20
+        },
+        {
+          "id": 17,
+          "topic": "/mavros/imu/temperature",
+          "msgtype": "sensor_msgs/msg/Temperature",
+          "type_digest": "ff71b307acdbe7c871a5a6d7ed359100",
+          "declared_message_count": 8056
+        },
+        {
+          "id": 18,
+          "topic": "/mavros/wind_estimation",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 1793
+        },
+        {
+          "id": 19,
+          "topic": "/mavros/nav_info/roll",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 7960
+        },
+        {
+          "id": 20,
+          "topic": "/mavros/mission/waypoints",
+          "msgtype": "mavros_msgs/msg/WaypointList",
+          "type_digest": "2cacdc0c2c212eb99fdee9f12d2e1fa4",
+          "declared_message_count": 1
+        },
+        {
+          "id": 21,
+          "topic": "/mavros/state",
+          "msgtype": "mavros_msgs/msg/State",
+          "type_digest": "63d9a29b6abd9e0beeba06109556d062",
+          "declared_message_count": 810
+        },
+        {
+          "id": 22,
+          "topic": "/mavros/battery",
+          "msgtype": "sensor_msgs/msg/BatteryState",
+          "type_digest": "476f837fa6771f6e16e3bf4ef96f8770",
+          "declared_message_count": 16654
+        },
+        {
+          "id": 23,
+          "topic": "/mavros/global_position/raw/fix",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 4042
+        },
+        {
+          "id": 24,
+          "topic": "/mavros/imu/data_raw",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 8057
+        },
+        {
+          "id": 25,
+          "topic": "/mavros/nav_info/airspeed",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 7760
+        },
+        {
+          "id": 26,
+          "topic": "/rosout",
+          "msgtype": "rosgraph_msgs/msg/Log",
+          "type_digest": "acffd30cd6b6de30f120938c17c593fb",
+          "declared_message_count": 7
+        },
+        {
+          "id": 27,
+          "topic": "/rosout",
+          "msgtype": "rosgraph_msgs/msg/Log",
+          "type_digest": "acffd30cd6b6de30f120938c17c593fb",
+          "declared_message_count": 40354
+        },
+        {
+          "id": 28,
+          "topic": "/mavros/nav_info/errors",
+          "msgtype": "mavros_msgs/msg/NavErrors",
+          "type_digest": "c62db753d6d71a3a5c1a811ba92d6db8",
+          "declared_message_count": 7956
+        },
+        {
+          "id": 29,
+          "topic": "/mavros/vfr_hud",
+          "msgtype": "mavros_msgs/msg/VFR_HUD",
+          "type_digest": "1f55e210c3d39fe105d44d8dc963655f",
+          "declared_message_count": 2145
+        },
+        {
+          "id": 30,
+          "topic": "/mavros/nav_info/yaw",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 7955
+        },
+        {
+          "id": 31,
+          "topic": "/mavros/global_position/local",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 3377
+        },
+        {
+          "id": 32,
+          "topic": "/mavros/global_position/rel_alt",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 3377
+        },
+        {
+          "id": 33,
+          "topic": "/mavros/local_position/odom",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 3377
+        },
+        {
+          "id": 34,
+          "topic": "/mavros/home_position/home",
+          "msgtype": "mavros_msgs/msg/HomePosition",
+          "type_digest": "c1167922de8c97acdb0ec714c1dba774",
+          "declared_message_count": 1
+        },
+        {
+          "id": 35,
+          "topic": "/mavctrl/path_dev",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 40344
+        },
+        {
+          "id": 36,
+          "topic": "/mavros/nav_info/pitch",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 7953
+        },
+        {
+          "id": 37,
+          "topic": "/mavros/rc/out",
+          "msgtype": "mavros_msgs/msg/RCOut",
+          "type_digest": "52cacf104bab5ae3b103cfe176590713",
+          "declared_message_count": 2497
+        },
+        {
+          "id": 38,
+          "topic": "/mavros/rc/in",
+          "msgtype": "mavros_msgs/msg/RCIn",
+          "type_digest": "1c3eafdb5efbcda3c334e1788bbcfe39",
+          "declared_message_count": 2497
+        },
+        {
+          "id": 39,
+          "topic": "/mavros/global_position/raw/gps_vel",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 4040
+        },
+        {
+          "id": 40,
+          "topic": "/mavros/local_position/velocity",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 3376
+        },
+        {
+          "id": 41,
+          "topic": "/diagnostics",
+          "msgtype": "diagnostic_msgs/msg/DiagnosticArray",
+          "type_digest": "60810da900de1dd6ddd437c3503511da",
+          "declared_message_count": 613
+        },
+        {
+          "id": 42,
+          "topic": "/mavros/time_reference",
+          "msgtype": "sensor_msgs/msg/TimeReference",
+          "type_digest": "fded64a0265108ba86c3d38fb11c0c16",
+          "declared_message_count": 1791
+        },
+        {
+          "id": 43,
+          "topic": "/mavros/mission/reached",
+          "msgtype": "mavros_msgs/msg/WaypointReached",
+          "type_digest": "1cf64d072d9f6aa0a6715922bdde6a35",
+          "declared_message_count": 4
+        },
+        {
+          "id": 44,
+          "topic": "/mavros/setpoint_raw/local",
+          "msgtype": "mavros_msgs/msg/PositionTarget",
+          "type_digest": "dedb0081aaf8cb20209737746bb49117",
+          "declared_message_count": 12296
+        },
+        {
+          "id": 45,
+          "topic": "/rosout",
+          "msgtype": "rosgraph_msgs/msg/Log",
+          "type_digest": "acffd30cd6b6de30f120938c17c593fb",
+          "declared_message_count": 25031
+        },
+        {
+          "id": 46,
+          "topic": "/sysid/pitch/fault",
+          "msgtype": "sysid/msg/FaultData",
+          "type_digest": "48dac2dfe1a05c01146cbcfdb3022c21",
+          "declared_message_count": 2
+        },
+        {
+          "id": 47,
+          "topic": "/sysid/roll/fault",
+          "msgtype": "sysid/msg/FaultData",
+          "type_digest": "48dac2dfe1a05c01146cbcfdb3022c21",
+          "declared_message_count": 4
+        },
+        {
+          "id": 48,
+          "topic": "/sysid/airspeed/fault",
+          "msgtype": "sysid/msg/FaultData",
+          "type_digest": "48dac2dfe1a05c01146cbcfdb3022c21",
+          "declared_message_count": 39
+        }
+      ]
+    },
+    {
+      "role": "cut_1",
+      "member_sha256": "3c69125a2f29d921ad36fb333ddd4a4aeb98e5c7276447a666b20c0f84c254cc",
+      "message_count": 78965,
+      "unique_fingerprints": 78965,
+      "first_receive_timestamp_ns": 1531943810820851320,
+      "last_receive_timestamp_ns": 1531943943207966970,
+      "elapsed_receive_ns": 132387115650,
+      "reader_declared_message_count": 78965,
+      "connections": [
+        {
+          "id": 0,
+          "topic": "/mavctrl/rpy",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 6619
+        },
+        {
+          "id": 1,
+          "topic": "/mavctrl/path_dev",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 6619
+        },
+        {
+          "id": 2,
+          "topic": "/mavlink/from",
+          "msgtype": "mavros_msgs/msg/Mavlink",
+          "type_digest": "41093e1fd0f3eea1da2aa33a177e5ba6",
+          "declared_message_count": 26183
+        },
+        {
+          "id": 3,
+          "topic": "/mavros/nav_info/airspeed",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 2471
+        },
+        {
+          "id": 4,
+          "topic": "/mavros/nav_info/velocity",
+          "msgtype": "mavros_msgs/msg/NavVector3",
+          "type_digest": "ebd64e0e97f7e9ea3c06536125cec453",
+          "declared_message_count": 2471
+        },
+        {
+          "id": 5,
+          "topic": "/mavros/setpoint_raw/target_global",
+          "msgtype": "mavros_msgs/msg/GlobalPositionTarget",
+          "type_digest": "076ded0190b9e045f9c55264659ef102",
+          "declared_message_count": 2471
+        },
+        {
+          "id": 6,
+          "topic": "/mavros/battery",
+          "msgtype": "sensor_msgs/msg/BatteryState",
+          "type_digest": "476f837fa6771f6e16e3bf4ef96f8770",
+          "declared_message_count": 2692
+        },
+        {
+          "id": 7,
+          "topic": "/mavros/nav_info/roll",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 2531
+        },
+        {
+          "id": 8,
+          "topic": "/mavros/nav_info/pitch",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 2531
+        },
+        {
+          "id": 9,
+          "topic": "/mavros/nav_info/yaw",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 2531
+        },
+        {
+          "id": 10,
+          "topic": "/mavros/nav_info/errors",
+          "msgtype": "mavros_msgs/msg/NavErrors",
+          "type_digest": "c62db753d6d71a3a5c1a811ba92d6db8",
+          "declared_message_count": 2531
+        },
+        {
+          "id": 11,
+          "topic": "/mavros/imu/data_raw",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 1324
+        },
+        {
+          "id": 12,
+          "topic": "/mavros/imu/mag",
+          "msgtype": "sensor_msgs/msg/MagneticField",
+          "type_digest": "2f3b0b43eed0c9501de0fa3ff89a45aa",
+          "declared_message_count": 1324
+        },
+        {
+          "id": 13,
+          "topic": "/mavros/imu/temperature",
+          "msgtype": "sensor_msgs/msg/Temperature",
+          "type_digest": "ff71b307acdbe7c871a5a6d7ed359100",
+          "declared_message_count": 1323
+        },
+        {
+          "id": 14,
+          "topic": "/mavros/imu/atm_pressure",
+          "msgtype": "sensor_msgs/msg/FluidPressure",
+          "type_digest": "804dc5cea1c5306d6a2eb80b9833befe",
+          "declared_message_count": 1323
+        },
+        {
+          "id": 15,
+          "topic": "/mavros/global_position/global",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 544
+        },
+        {
+          "id": 16,
+          "topic": "/mavros/global_position/local",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 544
+        },
+        {
+          "id": 17,
+          "topic": "/mavros/global_position/rel_alt",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 544
+        },
+        {
+          "id": 18,
+          "topic": "/mavros/global_position/compass_hdg",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 544
+        },
+        {
+          "id": 19,
+          "topic": "/mavros/local_position/pose",
+          "msgtype": "geometry_msgs/msg/PoseStamped",
+          "type_digest": "d3812c3cbc69362b77dc0b19b345f8f5",
+          "declared_message_count": 544
+        },
+        {
+          "id": 20,
+          "topic": "/mavros/local_position/odom",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 544
+        },
+        {
+          "id": 21,
+          "topic": "/mavros/local_position/velocity",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 544
+        },
+        {
+          "id": 22,
+          "topic": "/mavros/rc/out",
+          "msgtype": "mavros_msgs/msg/RCOut",
+          "type_digest": "52cacf104bab5ae3b103cfe176590713",
+          "declared_message_count": 388
+        },
+        {
+          "id": 23,
+          "topic": "/mavros/rc/in",
+          "msgtype": "mavros_msgs/msg/RCIn",
+          "type_digest": "1c3eafdb5efbcda3c334e1788bbcfe39",
+          "declared_message_count": 388
+        },
+        {
+          "id": 24,
+          "topic": "/mavros/global_position/raw/fix",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 662
+        },
+        {
+          "id": 25,
+          "topic": "/mavros/global_position/raw/gps_vel",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 662
+        },
+        {
+          "id": 26,
+          "topic": "/mavros/vfr_hud",
+          "msgtype": "mavros_msgs/msg/VFR_HUD",
+          "type_digest": "1f55e210c3d39fe105d44d8dc963655f",
+          "declared_message_count": 328
+        },
+        {
+          "id": 27,
+          "topic": "/mavros/imu/data",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 328
+        },
+        {
+          "id": 28,
+          "topic": "/mavros/wind_estimation",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 270
+        },
+        {
+          "id": 29,
+          "topic": "/mavros/time_reference",
+          "msgtype": "sensor_msgs/msg/TimeReference",
+          "type_digest": "fded64a0265108ba86c3d38fb11c0c16",
+          "declared_message_count": 270
+        },
+        {
+          "id": 30,
+          "topic": "/mavros/state",
+          "msgtype": "mavros_msgs/msg/State",
+          "type_digest": "63d9a29b6abd9e0beeba06109556d062",
+          "declared_message_count": 133
+        },
+        {
+          "id": 31,
+          "topic": "/mavros/setpoint_raw/local",
+          "msgtype": "mavros_msgs/msg/PositionTarget",
+          "type_digest": "dedb0081aaf8cb20209737746bb49117",
+          "declared_message_count": 6604
+        },
+        {
+          "id": 32,
+          "topic": "/diagnostics",
+          "msgtype": "diagnostic_msgs/msg/DiagnosticArray",
+          "type_digest": "60810da900de1dd6ddd437c3503511da",
+          "declared_message_count": 99
+        },
+        {
+          "id": 33,
+          "topic": "/failure_status/engines",
+          "msgtype": "std_msgs/msg/Bool",
+          "type_digest": "8b94c1b53db61fb6aed406028ad6332a",
+          "declared_message_count": 81
+        }
+      ]
+    },
+    {
+      "role": "cut_2",
+      "member_sha256": "108708e4d844f483b82089f6635522f21e34e207d3064ce47b20a4b10b1304a7",
+      "message_count": 53079,
+      "unique_fingerprints": 53079,
+      "first_receive_timestamp_ns": 1531944031308999215,
+      "last_receive_timestamp_ns": 1531944120077521686,
+      "elapsed_receive_ns": 88768522471,
+      "reader_declared_message_count": 53079,
+      "connections": [
+        {
+          "id": 0,
+          "topic": "/mavros/setpoint_raw/local",
+          "msgtype": "mavros_msgs/msg/PositionTarget",
+          "type_digest": "dedb0081aaf8cb20209737746bb49117",
+          "declared_message_count": 4439
+        },
+        {
+          "id": 1,
+          "topic": "/mavctrl/rpy",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 4439
+        },
+        {
+          "id": 2,
+          "topic": "/mavctrl/path_dev",
+          "msgtype": "geometry_msgs/msg/Vector3",
+          "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+          "declared_message_count": 4439
+        },
+        {
+          "id": 3,
+          "topic": "/mavlink/from",
+          "msgtype": "mavros_msgs/msg/Mavlink",
+          "type_digest": "41093e1fd0f3eea1da2aa33a177e5ba6",
+          "declared_message_count": 17613
+        },
+        {
+          "id": 4,
+          "topic": "/mavros/global_position/raw/gps_vel",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 444
+        },
+        {
+          "id": 5,
+          "topic": "/mavros/global_position/raw/fix",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 444
+        },
+        {
+          "id": 6,
+          "topic": "/mavros/nav_info/roll",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 1698
+        },
+        {
+          "id": 7,
+          "topic": "/mavros/nav_info/pitch",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 1698
+        },
+        {
+          "id": 8,
+          "topic": "/mavros/nav_info/yaw",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 1698
+        },
+        {
+          "id": 9,
+          "topic": "/mavros/nav_info/errors",
+          "msgtype": "mavros_msgs/msg/NavErrors",
+          "type_digest": "c62db753d6d71a3a5c1a811ba92d6db8",
+          "declared_message_count": 1698
+        },
+        {
+          "id": 10,
+          "topic": "/mavros/imu/data_raw",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 889
+        },
+        {
+          "id": 11,
+          "topic": "/mavros/imu/mag",
+          "msgtype": "sensor_msgs/msg/MagneticField",
+          "type_digest": "2f3b0b43eed0c9501de0fa3ff89a45aa",
+          "declared_message_count": 889
+        },
+        {
+          "id": 12,
+          "topic": "/mavros/imu/temperature",
+          "msgtype": "sensor_msgs/msg/Temperature",
+          "type_digest": "ff71b307acdbe7c871a5a6d7ed359100",
+          "declared_message_count": 888
+        },
+        {
+          "id": 13,
+          "topic": "/mavros/imu/atm_pressure",
+          "msgtype": "sensor_msgs/msg/FluidPressure",
+          "type_digest": "804dc5cea1c5306d6a2eb80b9833befe",
+          "declared_message_count": 888
+        },
+        {
+          "id": 14,
+          "topic": "/mavros/global_position/global",
+          "msgtype": "sensor_msgs/msg/NavSatFix",
+          "type_digest": "2d3a8cd499b9b4a0249fb98fd05cfa48",
+          "declared_message_count": 366
+        },
+        {
+          "id": 15,
+          "topic": "/mavros/global_position/local",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 366
+        },
+        {
+          "id": 16,
+          "topic": "/mavros/global_position/rel_alt",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 366
+        },
+        {
+          "id": 17,
+          "topic": "/mavros/global_position/compass_hdg",
+          "msgtype": "std_msgs/msg/Float64",
+          "type_digest": "fdb28210bfa9d7c91146260178d9a584",
+          "declared_message_count": 366
+        },
+        {
+          "id": 18,
+          "topic": "/mavros/local_position/pose",
+          "msgtype": "geometry_msgs/msg/PoseStamped",
+          "type_digest": "d3812c3cbc69362b77dc0b19b345f8f5",
+          "declared_message_count": 366
+        },
+        {
+          "id": 19,
+          "topic": "/mavros/local_position/odom",
+          "msgtype": "nav_msgs/msg/Odometry",
+          "type_digest": "cd5e73d190d741a2f92e81eda573aca7",
+          "declared_message_count": 366
+        },
+        {
+          "id": 20,
+          "topic": "/mavros/local_position/velocity",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 366
+        },
+        {
+          "id": 21,
+          "topic": "/mavros/battery",
+          "msgtype": "sensor_msgs/msg/BatteryState",
+          "type_digest": "476f837fa6771f6e16e3bf4ef96f8770",
+          "declared_message_count": 1800
+        },
+        {
+          "id": 22,
+          "topic": "/mavros/nav_info/airspeed",
+          "msgtype": "mavros_msgs/msg/NavDataPair",
+          "type_digest": "0ced2aa9cab9d3c1ca6728255975b09a",
+          "declared_message_count": 1655
+        },
+        {
+          "id": 23,
+          "topic": "/mavros/nav_info/velocity",
+          "msgtype": "mavros_msgs/msg/NavVector3",
+          "type_digest": "ebd64e0e97f7e9ea3c06536125cec453",
+          "declared_message_count": 1655
+        },
+        {
+          "id": 24,
+          "topic": "/mavros/setpoint_raw/target_global",
+          "msgtype": "mavros_msgs/msg/GlobalPositionTarget",
+          "type_digest": "076ded0190b9e045f9c55264659ef102",
+          "declared_message_count": 1655
+        },
+        {
+          "id": 25,
+          "topic": "/mavros/rc/out",
+          "msgtype": "mavros_msgs/msg/RCOut",
+          "type_digest": "52cacf104bab5ae3b103cfe176590713",
+          "declared_message_count": 265
+        },
+        {
+          "id": 26,
+          "topic": "/mavros/rc/in",
+          "msgtype": "mavros_msgs/msg/RCIn",
+          "type_digest": "1c3eafdb5efbcda3c334e1788bbcfe39",
+          "declared_message_count": 265
+        },
+        {
+          "id": 27,
+          "topic": "/mavros/vfr_hud",
+          "msgtype": "mavros_msgs/msg/VFR_HUD",
+          "type_digest": "1f55e210c3d39fe105d44d8dc963655f",
+          "declared_message_count": 226
+        },
+        {
+          "id": 28,
+          "topic": "/mavros/imu/data",
+          "msgtype": "sensor_msgs/msg/Imu",
+          "type_digest": "6a62c6daae103f4ff57a132d6f95cec2",
+          "declared_message_count": 226
+        },
+        {
+          "id": 29,
+          "topic": "/mavros/wind_estimation",
+          "msgtype": "geometry_msgs/msg/TwistStamped",
+          "type_digest": "98d34b0043a2093cf9d9345ab6eef12e",
+          "declared_message_count": 187
+        },
+        {
+          "id": 30,
+          "topic": "/mavros/time_reference",
+          "msgtype": "sensor_msgs/msg/TimeReference",
+          "type_digest": "fded64a0265108ba86c3d38fb11c0c16",
+          "declared_message_count": 187
+        },
+        {
+          "id": 31,
+          "topic": "/mavros/state",
+          "msgtype": "mavros_msgs/msg/State",
+          "type_digest": "63d9a29b6abd9e0beeba06109556d062",
+          "declared_message_count": 89
+        },
+        {
+          "id": 32,
+          "topic": "/diagnostics",
+          "msgtype": "diagnostic_msgs/msg/DiagnosticArray",
+          "type_digest": "60810da900de1dd6ddd437c3503511da",
+          "declared_message_count": 66
+        },
+        {
+          "id": 33,
+          "topic": "/failure_status/engines",
+          "msgtype": "std_msgs/msg/Bool",
+          "type_digest": "8b94c1b53db61fb6aed406028ad6332a",
+          "declared_message_count": 77
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "cut": "cut_1",
+      "all_messages": 78965,
+      "comparable_messages": 78965,
+      "exact_raw_matches": 78832,
+      "missing_comparable_messages": 133,
+      "messages_on_raw_absent_identities": 0,
+      "match_fraction_numerator": 78832,
+      "match_fraction_denominator": 78965
+    },
+    {
+      "cut": "cut_2",
+      "all_messages": 53079,
+      "comparable_messages": 53079,
+      "exact_raw_matches": 52990,
+      "missing_comparable_messages": 89,
+      "messages_on_raw_absent_identities": 0,
+      "match_fraction_numerator": 52990,
+      "match_fraction_denominator": 53079
+    }
+  ],
+  "sibling_comparable_message_multiset_intersection": 0,
+  "elapsed_wall_seconds": 12.19460769998841,
+  "scope": "One raw member and two cuts; exact opaque payload/time provenance only. No physical-flight independence, benchmark leakage, detector performance or novelty established."
+}

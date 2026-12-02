@@ -1,0 +1,52 @@
+[
+  {
+    "topic": "/mavros/setpoint_raw/local",
+    "msgtype": "mavros_msgs/msg/PositionTarget",
+    "type_digest": "dedb0081aaf8cb20209737746bb49117",
+    "timestamp_ns": 1531944031308999215,
+    "payload_sha256": "d73f6cce242eb5a118e167c338e7dca0ccd5eb2923d2fc5f988d03ef7aa381d5",
+    "payload_bytes": 100,
+    "processed_occurrences": 1,
+    "raw_occurrences": 1
+  },
+  {
+    "topic": "/mavctrl/rpy",
+    "msgtype": "geometry_msgs/msg/Vector3",
+    "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+    "timestamp_ns": 1531944031309057518,
+    "payload_sha256": "ad13a5c7bcc132e4a0b36203afdcd8af6f4ecfe48366fbdc1bb35102b74840ef",
+    "payload_bytes": 24,
+    "processed_occurrences": 1,
+    "raw_occurrences": 1
+  },
+  {
+    "topic": "/mavctrl/path_dev",
+    "msgtype": "geometry_msgs/msg/Vector3",
+    "type_digest": "4a842b65f413084dc2b10fb484ea7f17",
+    "timestamp_ns": 1531944031309081742,
+    "payload_sha256": "c46af20008fd7d21b089f1fde3bb340b2effe3d9595fc5bbab173375f3e4788e",
+    "payload_bytes": 24,
+    "processed_occurrences": 1,
+    "raw_occurrences": 1
+  },
+  {
+    "topic": "/mavlink/from",
+    "msgtype": "mavros_msgs/msg/Mavlink",
+    "type_digest": "41093e1fd0f3eea1da2aa33a177e5ba6",
+    "timestamp_ns": 1531944031311250521,
+    "payload_sha256": "bb9aca8c13fe0967d523f79a8ae9cada7a9da14a99760c6feef66f0265c56ec8",
+    "payload_bytes": 54,
+    "processed_occurrences": 1,
+    "raw_occurrences": 1
+  },
+  {
+    "topic": "/mavlink/from",
+    "msgtype": "mavros_msgs/msg/Mavlink",
+    "type_digest": "41093e1fd0f3eea1da2aa33a177e5ba6",
+    "timestamp_ns": 1531944031314014653,
+    "payload_sha256": "2bfb07ccf961d54be0117f3d66a95b31551729f4815511ff112f7f178e438786",
+    "payload_bytes": 46,
+    "processed_occurrences": 1,
+    "raw_occurrences": 1
+  }
+]

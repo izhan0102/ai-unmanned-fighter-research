@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "source_payload_pairs_reread_and_checked": {
+    "cut_1": 133,
+    "cut_2": 89
+  },
+  "unique_exact_receive_envelope_counterparts": true,
+  "equal_lengths_checked": true,
+  "only_differing_byte_offsets_zero_based": [
+    17,
+    18
+  ],
+  "first_12_bytes_equal": true,
+  "original_primary_result_hash_preserved": true,
+  "limits": "Opaque byte comparison only; no field semantics, author intent or independent second ROS parser."
+}

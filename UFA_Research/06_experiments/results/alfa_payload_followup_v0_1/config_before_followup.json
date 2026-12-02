@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "exploratory_after_primary_result": true,
+  "topic": "/mavros/state",
+  "protocol_sha256": "193a772e08c56c2e2be395454351b464442b301e284a4c1a668a91dffda1b43f",
+  "script_sha256": "3869245864bea97e3d681226f21881928a04b7ccc8bd0d8640d95466454f0b29",
+  "primary_result_sha256": "89b376f4336950de91a0b6df76ca90cae4a27669b10be5005ddf41be9ea381f9"
+}

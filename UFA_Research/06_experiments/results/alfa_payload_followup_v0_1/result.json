@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "exploratory": true,
+  "topic": "/mavros/state",
+  "cuts": [
+    {
+      "cut": "cut_1",
+      "messages": 133,
+      "unique_exact_envelope_counterparts": 133,
+      "equal_payloads": 0,
+      "same_payload_length": 133,
+      "first_12_bytes_equal": 133,
+      "difference_offset_patterns": {
+        "[17, 18]": 133
+      }
+    },
+    {
+      "cut": "cut_2",
+      "messages": 89,
+      "unique_exact_envelope_counterparts": 89,
+      "equal_payloads": 0,
+      "same_payload_length": 89,
+      "first_12_bytes_equal": 89,
+      "difference_offset_patterns": {
+        "[17, 18]": 89
+      }
+    }
+  ],
+  "scope": "Exact receive-envelope matching and byte offsets only. No state-field meaning or exporter intent inferred. Original primary endpoint unchanged."
+}

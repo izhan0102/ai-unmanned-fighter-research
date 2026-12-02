@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rosbags.rosbag1 &mdash; Rosbags  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=19f00094" />
+
+  
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+        <script src="../_static/doctools.js?v=9a2dae69"></script>
+        <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="rosbags.rosbag2" href="rosbags.rosbag2.html" />
+    <link rel="prev" title="rosbags.highlevel" href="rosbags.highlevel.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Rosbags
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Documentation</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../topics/highlevel.html">Highlevel APIs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../topics/typesys.html">Type System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../topics/rosbag1.html">Rosbag1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../topics/rosbag2.html">Rosbag2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../topics/serde.html">Serde</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../topics/convert.html">Convert rosbag versions</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Usage examples</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../examples/edit_message_definition.html">Edit message definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/edit_rosbags.html">Edit rosbags</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/register_types.html">Register custom message types</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/save_images.html">Save images as rosbag</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/use_with_native.html">Use with native stack</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="rosbags.html">Rosbags namespace</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="rosbags.convert.html">rosbags.convert</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rosbags.highlevel.html">rosbags.highlevel</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">rosbags.rosbag1</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#rosbags.rosbag1.Reader"><code class="docutils literal notranslate"><span class="pre">Reader</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.close"><code class="docutils literal notranslate"><span class="pre">Reader.close()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.duration"><code class="docutils literal notranslate"><span class="pre">Reader.duration</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.end_time"><code class="docutils literal notranslate"><span class="pre">Reader.end_time</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.message_count"><code class="docutils literal notranslate"><span class="pre">Reader.message_count</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.messages"><code class="docutils literal notranslate"><span class="pre">Reader.messages()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.open"><code class="docutils literal notranslate"><span class="pre">Reader.open()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.read_chunk"><code class="docutils literal notranslate"><span class="pre">Reader.read_chunk()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.read_chunk_info"><code class="docutils literal notranslate"><span class="pre">Reader.read_chunk_info()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.read_connection"><code class="docutils literal notranslate"><span class="pre">Reader.read_connection()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.read_index_data"><code class="docutils literal notranslate"><span class="pre">Reader.read_index_data()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.start_time"><code class="docutils literal notranslate"><span class="pre">Reader.start_time</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Reader.topics"><code class="docutils literal notranslate"><span class="pre">Reader.topics</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#rosbags.rosbag1.ReaderError"><code class="docutils literal notranslate"><span class="pre">ReaderError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#rosbags.rosbag1.Writer"><code class="docutils literal notranslate"><span class="pre">Writer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.CompressionFormat"><code class="docutils literal notranslate"><span class="pre">Writer.CompressionFormat</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.add_connection"><code class="docutils literal notranslate"><span class="pre">Writer.add_connection()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.close"><code class="docutils literal notranslate"><span class="pre">Writer.close()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.open"><code class="docutils literal notranslate"><span class="pre">Writer.open()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.set_compression"><code class="docutils literal notranslate"><span class="pre">Writer.set_compression()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.write"><code class="docutils literal notranslate"><span class="pre">Writer.write()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.write_chunk"><code class="docutils literal notranslate"><span class="pre">Writer.write_chunk()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#rosbags.rosbag1.Writer.write_connection"><code class="docutils literal notranslate"><span class="pre">Writer.write_connection()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#rosbags.rosbag1.WriterError"><code class="docutils literal notranslate"><span class="pre">WriterError</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="rosbags.rosbag2.html">rosbags.rosbag2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rosbags.serde.html">rosbags.serde</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rosbags.typesys.html">rosbags.typesys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rosbags.typesys.stores.html">rosbags.typesys.stores</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Changes</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../changes.html">Changes</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Links</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="https://gitlab.com/ternaris/rosbags">Source Code</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://gitlab.com/ternaris/rosbags/issues">Issues</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Rosbags</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="rosbags.html">Rosbags namespace</a></li>
+      <li class="breadcrumb-item active">rosbags.rosbag1</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/rosbags.rosbag1.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="module-rosbags.rosbag1">
+<span id="rosbags-rosbag1"></span><h1>rosbags.rosbag1<a class="headerlink" href="#module-rosbags.rosbag1" title="Link to this heading"></a></h1>
+<p>Rosbags support for rosbag1 files.</p>
+<p>Readers and writers provide access to metadata and raw message content saved
+in the rosbag1 format.</p>
+<dl class="simple">
+<dt>Supported versions:</dt><dd><ul class="simple">
+<li><p>Rosbag1 v2.0</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py class">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rosbags.rosbag1.</span></span><span class="sig-name descname"><span class="pre">Reader</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Rosbag 1 version 2.0 reader.</p>
+<p>This class is designed for a ROS2 world, it will automatically normalize
+message type names to be in line with their ROS2 counterparts.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>path</strong> (<em>str</em><em> | </em><em>Path</em>)</p>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.close" title="Link to this definition"></a></dt>
+<dd><p>Close rosbag.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.duration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">duration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#rosbags.rosbag1.Reader.duration" title="Link to this definition"></a></dt>
+<dd><p>Duration in nanoseconds between earliest and latest messages.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.end_time">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">end_time</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#rosbags.rosbag1.Reader.end_time" title="Link to this definition"></a></dt>
+<dd><p>Timestamp in nanoseconds after the latest message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.message_count">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">message_count</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#rosbags.rosbag1.Reader.message_count" title="Link to this definition"></a></dt>
+<dd><p>Total message count.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.messages">
+<span class="sig-name descname"><span class="pre">messages</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">connections</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stop</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.messages" title="Link to this definition"></a></dt>
+<dd><p>Read messages from bag.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>connections</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Iterable</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">Connection</span></code>]</span>) – Iterable with connections to filter for. An empty
+iterable disables filtering on connections.</p></li>
+<li><p><strong>start</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Yield only messages at or after this timestamp (ns).</p></li>
+<li><p><strong>stop</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Yield only messages before this timestamp (ns).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Yields<span class="colon">:</span></dt>
+<dd class="field-even"><p>Tuples of connection, timestamp (ns), and rawdata.</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#rosbags.rosbag1.ReaderError" title="rosbags.rosbag1.ReaderError"><strong>ReaderError</strong></a> – Bag not open or data corrupt.</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Generator</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">Connection</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code>]</span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.open" title="Link to this definition"></a></dt>
+<dd><p>Open rosbag and read metadata.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.read_chunk">
+<span class="sig-name descname"><span class="pre">read_chunk</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.read_chunk" title="Link to this definition"></a></dt>
+<dd><p>Read chunk record header from current position.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Chunk</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.read_chunk_info">
+<span class="sig-name descname"><span class="pre">read_chunk_info</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.read_chunk_info" title="Link to this definition"></a></dt>
+<dd><p>Read chunk info record from current position.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">ChunkInfo</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.read_connection">
+<span class="sig-name descname"><span class="pre">read_connection</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.read_connection" title="Link to this definition"></a></dt>
+<dd><p>Read connection record from current position.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Connection</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.read_index_data">
+<span class="sig-name descname"><span class="pre">read_index_data</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">indexes</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Reader.read_index_data" title="Link to this definition"></a></dt>
+<dd><p>Read index data from position.</p>
+<p>The implementation purposely avoids the generic Header class and
+its costly string processing.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pos</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></span>) – Seek position.</p></li>
+<li><p><strong>indexes</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">IndexData</span></code>]]</span>) – Accumulated index data.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#rosbags.rosbag1.ReaderError" title="rosbags.rosbag1.ReaderError"><strong>ReaderError</strong></a> – Record unreadable.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.start_time">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">start_time</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#rosbags.rosbag1.Reader.start_time" title="Link to this definition"></a></dt>
+<dd><p>Timestamp in nanoseconds of the earliest message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Reader.topics">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">topics</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">TopicInfo</span><span class="p"><span class="pre">]</span></span></em><a class="headerlink" href="#rosbags.rosbag1.Reader.topics" title="Link to this definition"></a></dt>
+<dd><p>Topic information.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="rosbags.rosbag1.ReaderError">
+<em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rosbags.rosbag1.</span></span><span class="sig-name descname"><span class="pre">ReaderError</span></span><a class="headerlink" href="#rosbags.rosbag1.ReaderError" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Exception</span></code></p>
+<p>Reader Error.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rosbags.rosbag1.</span></span><span class="sig-name descname"><span class="pre">Writer</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Rosbag1 writer.</p>
+<p>This class implements writing of rosbag1 files in version 2.0. It should be
+used as a contextmanager.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>path</strong> (<em>Path</em><em> | </em><em>str</em>)</p>
+</dd>
+</dl>
+<dl class="py class">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.CompressionFormat">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompressionFormat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">names=&lt;not</span> <span class="pre">given&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">*values</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module=None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qualname=None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">type=None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start=1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">boundary=None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.CompressionFormat" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">IntEnum</span></code></p>
+<p>Compession formats.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.add_connection">
+<span class="sig-name descname"><span class="pre">add_connection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">topic</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">msgtype</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">typestore</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">msgdef</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">md5sum</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">callerid</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">latching</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.add_connection" title="Link to this definition"></a></dt>
+<dd><p>Add a connection.</p>
+<p>This function can only be called after opening a bag.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>topic</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – Topic name.</p></li>
+<li><p><strong>msgtype</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – Message type.</p></li>
+<li><p><strong>typestore</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Typestore</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Typestore.</p></li>
+<li><p><strong>msgdef</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Message definiton.</p></li>
+<li><p><strong>md5sum</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Message hash.</p></li>
+<li><p><strong>callerid</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Caller id.</p></li>
+<li><p><strong>latching</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Latching information.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Connection</span></code></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Connection id.</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#rosbags.rosbag1.WriterError" title="rosbags.rosbag1.WriterError"><strong>WriterError</strong></a> – Bag not open or identical topic previously registered.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.close" title="Link to this definition"></a></dt>
+<dd><p>Close rosbag1 after writing.</p>
+<p>Closes open chunks and writes index.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.open" title="Link to this definition"></a></dt>
+<dd><p>Open rosbag1 for writing.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.set_compression">
+<span class="sig-name descname"><span class="pre">set_compression</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fmt</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.set_compression" title="Link to this definition"></a></dt>
+<dd><p>Enable compression on rosbag1.</p>
+<p>This function has to be called before opening.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>fmt</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="#rosbags.rosbag1.Writer.CompressionFormat" title="rosbags.rosbag1.writer.Writer.CompressionFormat"><code class="xref py py-class docutils literal notranslate"><span class="pre">CompressionFormat</span></code></a></span>) – Compressor to use, bz2 or lz4</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#rosbags.rosbag1.WriterError" title="rosbags.rosbag1.WriterError"><strong>WriterError</strong></a> – Bag already open.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.write">
+<span class="sig-name descname"><span class="pre">write</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">connection</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timestamp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.write" title="Link to this definition"></a></dt>
+<dd><p>Write message to rosbag1.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>connection</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Connection</span></code></span>) – Connection to write message to.</p></li>
+<li><p><strong>timestamp</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></span>) – Message timestamp (ns).</p></li>
+<li><p><strong>data</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">memoryview</span></code></span>) – Serialized message data.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#rosbags.rosbag1.WriterError" title="rosbags.rosbag1.WriterError"><strong>WriterError</strong></a> – Bag not open or connection not registered.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.write_chunk">
+<span class="sig-name descname"><span class="pre">write_chunk</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chunk</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.write_chunk" title="Link to this definition"></a></dt>
+<dd><p>Write open chunk to file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>chunk</strong> (<em>WriteChunk</em>)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rosbags.rosbag1.Writer.write_connection">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">write_connection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">connection</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bio</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#rosbags.rosbag1.Writer.write_connection" title="Link to this definition"></a></dt>
+<dd><p>Write connection record.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><strong>connection</strong> (<em>Connection</em>)</p></li>
+<li><p><strong>bio</strong> (<em>BinaryIO</em>)</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="rosbags.rosbag1.WriterError">
+<em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rosbags.rosbag1.</span></span><span class="sig-name descname"><span class="pre">WriterError</span></span><a class="headerlink" href="#rosbags.rosbag1.WriterError" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Exception</span></code></p>
+<p>Writer Error.</p>
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="rosbags.highlevel.html" class="btn btn-neutral float-left" title="rosbags.highlevel" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="rosbags.rosbag2.html" class="btn btn-neutral float-right" title="rosbags.rosbag2" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020-2024, Ternaris.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

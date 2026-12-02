@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "complete_source_members_crc_sha_reverified": [
+    "raw/carbonZ_2018-07-18-15-53-31.bag",
+    "processed/carbonZ_2018-07-18-15-53-31_1_engine_failure/carbonZ_2018-07-18-15-53-31_1_engine_failure.bag",
+    "processed/carbonZ_2018-07-18-15-53-31_2_engine_failure/carbonZ_2018-07-18-15-53-31_2_engine_failure.bag"
+  ],
+  "all_saved_fingerprint_rows_reaggregated": true,
+  "integer_time_endpoints_checked": true,
+  "both_containment_endpoints_reproduced": true,
+  "witness_counts_checked": true,
+  "sibling_intersection_reproduced": 0,
+  "script_hash_bound_to_config": true,
+  "limits": "Independent saved-data aggregation and source-byte integrity checks; message decoding still relies on the same pinned rosbags reader. No independent second ROS parser or physical-state validation."
+}

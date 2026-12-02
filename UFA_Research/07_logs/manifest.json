@@ -1,7 +1,12 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-02T09:42:53.946594+00:00",
+  "manifest_generated_utc": "2026-12-02T09:56:52.343795+00:00",
   "files": [
+    {
+      "path": "00_admin\\acquire_alfa_content_case_v0_1.py",
+      "bytes": 3882,
+      "sha256": "3d1dc65459f04fba4f0bdb63a1cf7d16e58a37ed2a84b1b50265ed31cef90635"
+    },
     {
       "path": "00_admin\\acquire_clock_study_member_v0_1.py",
       "bytes": 1946,
@@ -13,9 +18,19 @@
       "sha256": "971b1c1d1cf3d8e7c934b6f2f871fd1b1a99c017ba589bcc52d6c4e1708ff0a1"
     },
     {
+      "path": "00_admin\\alfa_content_correspondence_protocol_v0_1.md",
+      "bytes": 3526,
+      "sha256": "1361e8091b490528b58755ac593846c347ee3199054d47c4de51940dd8669003"
+    },
+    {
       "path": "00_admin\\alfa_directory_audit_protocol_v0_1.md",
       "bytes": 992,
       "sha256": "cea3c72481044644748fa6d4b480ba028d4fb2b1cb1f88313aaae6f042c145eb"
+    },
+    {
+      "path": "00_admin\\alfa_payload_followup_protocol_v0_1.md",
+      "bytes": 1007,
+      "sha256": "193a772e08c56c2e2be395454351b464442b301e284a4c1a668a91dffda1b43f"
     },
     {
       "path": "00_admin\\alfa_raw_link_protocol_v0_1.md",
@@ -126,6 +141,16 @@
       "path": "00_admin\\build_validator_probes.py",
       "bytes": 8540,
       "sha256": "f3a15b3be1635b4ebef4217b2e8ed77f2622a6590872cce7e6dc1113c1c9a4a7"
+    },
+    {
+      "path": "00_admin\\check_alfa_content_fingerprints_v0_1.py",
+      "bytes": 4721,
+      "sha256": "85476b5ef55b00da3bcc507a585ae7ab5a63e86ec9668c0cb8ca16691db1d716"
+    },
+    {
+      "path": "00_admin\\check_alfa_payload_followup_v0_1.py",
+      "bytes": 3277,
+      "sha256": "521969db86bfff9acde570ce388594667402fe6b6674ce017190721d3bbeb40f"
     },
     {
       "path": "00_admin\\check_alfa_raw_links_v0_1.py",
@@ -361,6 +386,11 @@
       "path": "00_admin\\part_20_research_decision_protocol.md",
       "bytes": 7268,
       "sha256": "c98193740247505d9ed8ed6be25cadd6e33ab43ce64b30e283e15ca64c4afbf3"
+    },
+    {
+      "path": "00_admin\\plot_alfa_content_case_v0_1.py",
+      "bytes": 3812,
+      "sha256": "cd76d4948e7b17edba1c17569e3101e6242a3d6be02221f412b0b7361f681455"
     },
     {
       "path": "00_admin\\plot_cmapss_source_audit.py",
@@ -718,6 +748,11 @@
       "sha256": "137769bfb0fcca9adcda4bb39c32d9e50fefdc6723f3c765f2f7a9def2d5225e"
     },
     {
+      "path": "01_sources\\artifact_metadata\\S32_rosbags_pypi.json",
+      "bytes": 81209,
+      "sha256": "8716bf4e5d6834096f049df0a33e3b806703b5a84bb0ce6388e5facf5fcbda01"
+    },
+    {
       "path": "01_sources\\artifact_metadata\\ServiceNow__picard.json",
       "bytes": 719,
       "sha256": "985d2404492cf6776c14640b6efe39d772a65f0e96a05e4cb0ddf4bb5f0c4570"
@@ -1061,6 +1096,11 @@
       "path": "01_sources\\web_archive\\S26_alfa_creator.html",
       "bytes": 35317,
       "sha256": "2be8b163b00b10e768879306dacf97aa3584545776dcc7f38c4c42307ee01fdc"
+    },
+    {
+      "path": "01_sources\\web_archive\\S33_rosbags_reader_api.html",
+      "bytes": 40370,
+      "sha256": "27c04c59b0c0d4085bacab9a930fd976681189c12b588d9fed4aa1920f282e7a"
     },
     {
       "path": "02_extractions\\methods_review_pages\\P18_page_03.png",
@@ -2278,6 +2318,16 @@
       "sha256": "d03d7ba2f156cff965d7698e1e4bf871bcfef9a1d8ed5a110da5068088eebb1b"
     },
     {
+      "path": "03_notes\\part_44_verified_content_correspondence_case.md",
+      "bytes": 4998,
+      "sha256": "5b028cb960db5eece189bfcb9797ad6ffbf53b7991a39dca069baa1024fac6eb"
+    },
+    {
+      "path": "03_notes\\part_45_payload_diagnostic_and_research_decision.md",
+      "bytes": 5053,
+      "sha256": "f62319a96215742ad5c61883e104cc989a9d0eb8f39d3453ee210fb2628c8652"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -2301,6 +2351,11 @@
       "path": "04_data\\aircraft_source_timeline_v0_1.csv",
       "bytes": 1393,
       "sha256": "5c3374c4e30966ab27441cf1a88fe23567f24365a26a4a94141c88752ee7358b"
+    },
+    {
+      "path": "04_data\\alfa_content_case_v0_1\\acquisition.json",
+      "bytes": 48716,
+      "sha256": "85a4e08ac385636600553c3f28ddc3bb01b7009637a72bf07c8ed4a52560b019"
     },
     {
       "path": "04_data\\alfa_directory_audit_v0_1\\folder_inventory.csv",
@@ -2658,6 +2713,11 @@
       "sha256": "25a454e5e956b7d65a97efa885f61dcc0bf9d9f5406a7b383a65b6047a8ff33a"
     },
     {
+      "path": "04_data\\parts_44_45_outcome_ledger.csv",
+      "bytes": 1332,
+      "sha256": "d44d43064b8b92da59f743375c778d1be6850626078c987958f8c25dbf1e7f86"
+    },
+    {
       "path": "04_data\\reference_review_v0_1\\packet_provenance.json",
       "bytes": 381,
       "sha256": "f6a5bb5f2d9a91781d49f64fb2f25970031d7fd00e93537677113d8552cfd032"
@@ -2699,8 +2759,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 25265,
-      "sha256": "88ddea47437c39a70086576a6f0a4dde1040cace1e730e2a75ce498ba895b994"
+      "bytes": 26405,
+      "sha256": "e8c20385c833d59b3d1a7b48d20e8137db85ac35a133a9d2aa10bf8b4b134b37"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -2761,6 +2821,56 @@
       "path": "05_figures\\.gitkeep",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_1\\provenance.json",
+      "bytes": 1084,
+      "sha256": "9f33edc7f099dc73d38cf7899b1c47b74b03d65eaf89c7f8d9371e54867f7500"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_1\\recording_correspondence.png",
+      "bytes": 85516,
+      "sha256": "58f39bbbb79ff2856f8cb913e5de630174c16e16e48ff4dd1a8f7e576f214d85"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_1\\recording_correspondence.svg",
+      "bytes": 71328,
+      "sha256": "366e0f4d6c26e8f125f3aca13fda1fdf848780b635f1da4ed80833e20c2278a6"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_1\\time_extents.csv",
+      "bytes": 300,
+      "sha256": "903678d58df253bdef286a58ec0682709cba2aceb31f1c8d6a7895736c175cef"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_1\\visual_review.json",
+      "bytes": 222,
+      "sha256": "6b21b8aa4127ee18e8a167f7384492b65b76b10657dbd71de8866b261e491562"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_2\\provenance.json",
+      "bytes": 1084,
+      "sha256": "9f33edc7f099dc73d38cf7899b1c47b74b03d65eaf89c7f8d9371e54867f7500"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_2\\recording_correspondence.png",
+      "bytes": 93767,
+      "sha256": "1825ce68d7d46685002a3a2afba692ab53096c1c83ac84f6726e23ef09d68057"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_2\\recording_correspondence.svg",
+      "bytes": 74942,
+      "sha256": "c3b57d10ad97e6fc930a202766a46797f943f0c2c657316ba6f360dfb0007f3d"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_2\\time_extents.csv",
+      "bytes": 300,
+      "sha256": "903678d58df253bdef286a58ec0682709cba2aceb31f1c8d6a7895736c175cef"
+    },
+    {
+      "path": "05_figures\\alfa_content_case_v0_2\\visual_review.json",
+      "bytes": 245,
+      "sha256": "f633457c2bbe247b2d8f4df258e06690a0c6d1be9d848cb3384dedddef9940c7"
     },
     {
       "path": "05_figures\\cmapss_source_audit\\provenance.json",
@@ -3228,6 +3338,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "06_experiments\\alfa_content_fingerprints_v0_1.py",
+      "bytes": 6172,
+      "sha256": "365d0d3063c07d959f364c0c189e770306aa635e253c8e4d075d907c19a7620c"
+    },
+    {
+      "path": "06_experiments\\alfa_payload_difference_followup_v0_1.py",
+      "bytes": 4364,
+      "sha256": "3869245864bea97e3d681226f21881928a04b7ccc8bd0d8640d95466454f0b29"
+    },
+    {
       "path": "06_experiments\\analyse_idfds_content_audit_v0_1.py",
       "bytes": 4434,
       "sha256": "33ea4d90661025e13ebef76a0d8909a2ea5b8365c097cd7b20f7f1deffbeeab5"
@@ -3486,6 +3606,61 @@
       "path": "06_experiments\\report_validator_probes.py",
       "bytes": 9438,
       "sha256": "869146589992dcd3a915e216877e62d21c89ed78f5c295e6ccec236a106445e6"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\config_before_scan.json",
+      "bytes": 704,
+      "sha256": "5803d2041696db774e34e6f2cad0bd173ec4b6bf304c8a7fb24c15696786990f"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\connection_diagnostics.csv",
+      "bytes": 6980,
+      "sha256": "43e7b7ede321d31b458868c339c13527a1cda9468fd60e176c4254e4f9651051"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\cut_1_fingerprints.csv.gz",
+      "bytes": 3433588,
+      "sha256": "be5bef7437e9c3436dd154764e60dd13f3f95ae82b256652eea76534aa8da06a"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\cut_1_witnesses.json",
+      "bytes": 1814,
+      "sha256": "51ce2bafd3967b6fe0ca06da9b4b0c20c0b7fe972252ec0b24a7c84424f3e296"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\cut_2_fingerprints.csv.gz",
+      "bytes": 2309470,
+      "sha256": "1c364d237011775e157b2f120eae2c02ccf3250c07cefa64f6af0dc2a7661044"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\cut_2_witnesses.json",
+      "bytes": 1828,
+      "sha256": "7e83daba3d5eb7250e7a1fd2c5188f6d93cadbe541fca52bbbb936a88bca03ff"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\raw_fingerprints.csv.gz",
+      "bytes": 24241361,
+      "sha256": "d4bcca2d3046a59b33939503afe083f07da01e765f959ea5edd5a2f6f3ac8c03"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\result.json",
+      "bytes": 30826,
+      "sha256": "89b376f4336950de91a0b6df76ca90cae4a27669b10be5005ddf41be9ea381f9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_payload_followup_v0_1\\config_before_followup.json",
+      "bytes": 378,
+      "sha256": "62cc5d5a9f7f1fa6a8db43ec145ad52b953530398c4e7c6fe43995ddab0dc864"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_payload_followup_v0_1\\opaque_payload_differences.csv",
+      "bytes": 41711,
+      "sha256": "9cd7d2cb09d11e72014a8307f18bfd05066451d25716cc2b188daba5730d0f23"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_payload_followup_v0_1\\result.json",
+      "bytes": 823,
+      "sha256": "840e7a3561206ad1c22da3e3b66d669273431465bb3f8d4d867086a9f030efba"
     },
     {
       "path": "06_experiments\\results\\context_v3\\candidate_decisions.jsonl",
@@ -5493,6 +5668,31 @@
       "sha256": "3e789e5179ca6555562daab0ba4469f771f17d21b11187fa51656b70453ba560"
     },
     {
+      "path": "07_logs\\part_44_content_checks.json",
+      "bytes": 828,
+      "sha256": "1ba6fccf9f958e95e517312eb0e40d0d6af2aac6e9a2d37289c12469ee44563d"
+    },
+    {
+      "path": "07_logs\\part_44_reader_documentation.json",
+      "bytes": 438,
+      "sha256": "aa9e8120dd93c312c463b0ed1855e49b545ed1d5c953e1b037e0b65c18f36b66"
+    },
+    {
+      "path": "07_logs\\part_44_rosbags_install.json",
+      "bytes": 43365,
+      "sha256": "45c4a0f71f59659854db90d8a3d0cfa658b3ace040d424e336a80607c1a5cf4c"
+    },
+    {
+      "path": "07_logs\\part_44_runtime_environment.json",
+      "bytes": 392,
+      "sha256": "a6b209eca58d1afb0edeed49993f6d2328728df822b9ce1f7aa7fa9e8d50fb50"
+    },
+    {
+      "path": "07_logs\\part_45_payload_checks.json",
+      "bytes": 476,
+      "sha256": "762c6f6fa0a93993ed13987931d64ee33170c2c907f51f4c8285b711780e62fa"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -5501,6 +5701,16 @@
       "path": "07_logs\\parts_40_41_worklog.json",
       "bytes": 1409,
       "sha256": "558bd0dc61a8bd5b5133e22a2efc10f964dc8897e635eeeaca49ed11464279d0"
+    },
+    {
+      "path": "07_logs\\parts_44_45_archive_checks.json",
+      "bytes": 864,
+      "sha256": "ee85639bc417983ac264455d64cf43ca2fb83ff8a65830fe84a37226e920767e"
+    },
+    {
+      "path": "07_logs\\parts_44_45_worklog.json",
+      "bytes": 1555,
+      "sha256": "dcdec78c67679a886f7d314eea0c5d559945e27c16daa47dd8881151abe97d00"
     },
     {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
@@ -5529,8 +5739,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12466,
-      "sha256": "f1dfe50b5e57042d4fe19cbc66fec13b9036c369736538c3533012dc5bdd6353"
+      "bytes": 13245,
+      "sha256": "fe7954515d35744780a55e6561a1d9125b8d217a14d450b6dad67d7b47c7c321"
     }
   ]
 }

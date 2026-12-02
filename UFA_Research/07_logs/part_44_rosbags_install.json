@@ -1,0 +1,392 @@
+{
+  "version": "1",
+  "pip_version": "26.1.1",
+  "install": [
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/ed/b0/c1a0dde30ec73f3db4fc9cafc0dc6f4c383e282c5123b70d79350950f9fb/rosbags-0.11.11-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "16963a7ebac412e6484a28a3aff166522eae3e6d1b79c32dd7319a43a35b637c"
+          },
+          "hash": "sha256=16963a7ebac412e6484a28a3aff166522eae3e6d1b79c32dd7319a43a35b637c"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "rosbags",
+        "version": "0.11.11",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Pure Python library to read, modify, convert, and write rosbag files.",
+        "description": ".. image:: https://gitlab.com/ternaris/rosbags/badges/master/pipeline.svg\n   :target: https://gitlab.com/ternaris/rosbags/-/commits/master\n   :alt: pipeline status\n\n.. image:: https://gitlab.com/ternaris/rosbags/badges/master/coverage.svg\n   :target: https://gitlab.com/ternaris/rosbags/-/commits/master\n   :alt: coverage report\n\n.. image:: https://img.shields.io/pypi/pyversions/rosbags\n   :alt: python versions\n\n.. image:: https://img.shields.io/pypi/dm/rosbags\n   :alt: PyPI - Downloads\n\n=======\nRosbags\n=======\n\nRosbags is the **pure python** library for everything rosbag. It contains:\n\n- **highlevel** easy-to-use interfaces,\n- **rosbag2** reader and writer,\n- **rosbag1** reader and writer,\n- **extensible** type system with serializers and deserializers,\n- **efficient converter** between rosbag1 and rosbag2,\n- and more.\n\nRosbags does not have any dependencies on the ROS software stacks and can be used on its own or alongside ROS1 or ROS2.\n\nRosbags was developed for `MARV <https://gitlab.com/ternaris/marv-robotics>`_, which requires a fast, correct, and flexible library to read, manipulate, and write the various rosbag file formats.\n\n\nGetting started\n===============\n\nRosbags is published on PyPI and does not have any special dependencies. Simply install with pip::\n\n   pip install rosbags\n\n\nRead and deserialize messages from rosbag1 or rosbag2 files:\n\n.. code-block:: python\n\n   from pathlib import Path\n\n   from rosbags.highlevel import AnyReader\n   from rosbags.typesys import Stores, get_typestore\n\n   bagpath = Path('/home/ros/rosbag_2020_03_24')\n\n   # Create a type store to use if the bag has no message definitions.\n   typestore = get_typestore(Stores.ROS2_FOXY)\n\n   # Create reader instance and open for reading.\n   with AnyReader([bagpath], default_typestore=typestore) as reader:\n       connections = [x for x in reader.connections if x.topic == '/imu_raw/Imu']\n       for connection, timestamp, rawdata in reader.messages(connections=connections):\n            msg = reader.deserialize(rawdata, connection.msgtype)\n            print(msg.header.frame_id)\n\n\nConvert between rosbag versions::\n\n   # Convert \"foo.bag\", result will be \"foo/\"\n   rosbags-convert foo.bag\n\n   # Convert \"bar\", result will be \"bar.bag\"\n   rosbags-convert bar\n\n   # Convert \"foo.bag\", save the result as \"bar\"\n   rosbags-convert foo.bag --dst /path/to/bar\n\n   # Convert \"bar\", save the result as \"foo.bag\"\n   rosbags-convert bar --dst /path/to/foo.bag\n\n\nDocumentation\n=============\n\nRead the `documentation <https://ternaris.gitlab.io/rosbags/>`_ for further information.\n\n.. end documentation\n\n\nContributing\n============\n\nThank you for considering to contribute to rosbags.\n\nTo submit issues or create merge requests please follow the instructions provided in the `contribution guide <https://gitlab.com/ternaris/rosbags/-/blob/master/CONTRIBUTING.rst>`_.\n\nBy contributing to rosbags you accept and agree to the terms and conditions laid out in there.\n\n\nDevelopment\n===========\n\nClone the repository and setup your local checkout::\n\n   git clone https://gitlab.com/ternaris/rosbags.git\n\n   cd rosbags\n   uv sync\n\nThis creates a new virtual environment with the necessary python dependencies and installs rosbags in editable mode. The rosbags code base uses pytest as its test runner, run the test suite by simply invoking::\n\n   uv run pytest\n\n\nTo build the documentation from its source run sphinx-build::\n\n   uv run sphinx-build -a docs public\n\n\nThe entry point to the local documentation build should be available under ``public/index.html``.\n\n\nSupport\n=======\n\nProfessional support is available from `Ternaris <https://ternaris.com>`_.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "cdr",
+          "conversion",
+          "deserialization",
+          "idl",
+          "mcap",
+          "message",
+          "msg",
+          "reader",
+          "ros",
+          "ros2",
+          "rosbag",
+          "rosbag2",
+          "serialization",
+          "writer"
+        ],
+        "author_email": "Ternaris <team@ternaris.com>",
+        "license_expression": "Apache-2.0",
+        "license_file": [
+          "LICENSE.txt"
+        ],
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Scientific/Engineering",
+          "Typing :: Typed"
+        ],
+        "requires_dist": [
+          "apsw",
+          "backports.zstd; python_version < \"3.14\"",
+          "lz4",
+          "numpy",
+          "ruamel.yaml",
+          "typing_extensions>=4.5; python_version < \"3.12\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Homepage, https://gitlab.com/ternaris/rosbags",
+          "Documentation, https://ternaris.gitlab.io/rosbags",
+          "Source, https://gitlab.com/ternaris/rosbags",
+          "Issues, https://gitlab.com/ternaris/rosbags/issues",
+          "Changelog, https://gitlab.com/ternaris/rosbags/-/blob/master/CHANGES.rst"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/94/f7/07bf037a71a369548e9c547c568a22cccba52f70f75e1b62a0bd4fab0ef8/apsw-3.54.1.0-cp314-cp314-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "cbdd0d90e4de6f63bbc0671f2335b22e716986d2f79d82fedf2f371174e5845f"
+          },
+          "hash": "sha256=cbdd0d90e4de6f63bbc0671f2335b22e716986d2f79d82fedf2f371174e5845f"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "apsw",
+        "version": "3.54.1.0",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "platform",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "platform": [
+          "any"
+        ],
+        "summary": "Another Python SQLite Wrapper",
+        "description": ".. image::  https://raw.githubusercontent.com/rogerbinns/apsw/master/doc/apswlogo.png\n  :width: 215 px\n  :align: left\n  :alt: APSW logo - links to documentation\n  :target: https://rogerbinns.github.io/apsw/\n\nAPSW stands for **A**\\ nother **P**\\ ython **S**\\ QLite **W**\\ rapper.   APSW\nsupports CPython 3.11 onwards.\n\nAbout\n=====\n\nAPSW lets you get the most out of the `SQLite <https://sqlite.org/>`__\nembedded relational database engine from Python, and the most out of\nPython from SQLite.  APSW glues together the complete `SQLite C API\n<https://sqlite.org/c3ref/intro.html>`__ and `Python's C API\n<https://docs.python.org/3/c-api/index.html>`__, staying up to date\nwith both SQLite and Python.  This includes `full text search\n<https://rogerbinns.github.io/apsw/textsearch.html>`__, `session\n<https://rogerbinns.github.io/apsw/session.html>`__, `virtual tables\n<https://rogerbinns.github.io/apsw/vtable.html>`__, `VFS (virtual file\nsystem) <https://rogerbinns.github.io/apsw/vfs.html>`__, `JSON\n<https://rogerbinns.github.io/apsw/jsonb.html>`__, and `CArray\n<https://rogerbinns.github.io/apsw/apsw.html#apsw.carray>`__.  All\nfunctionality is available in regular synchronous code, as well as\nfull support for all the `async frameworks\n<https://rogerbinns.github.io/apsw/async.html>`__.\n\nIt is recommended to use the builtin `sqlite3 module\n<https://docs.python.org/3/library/sqlite3.html>`__ if you want SQLite\nto appear interchangeable with the other database drivers.\n\nUse APSW when you want to use SQLite fully, and have an improved\ndeveloper experience.  The `documentation\n<https://rogerbinns.github.io/apsw/pysqlite.html>`__ has a section on\nthe differences between APSW and sqlite3.\n\nHelp/Documentation\n==================\n\nThere is a tour and example code using APSW at\nhttps://rogerbinns.github.io/apsw/example.html\n\nThe latest documentation is at https://rogerbinns.github.io/apsw/\n\nMailing lists/contacts\n======================\n\n* `Python SQLite discussion group\n  <https://groups.google.com/group/python-sqlite>`__  (preferred)\n* `Github discussions <https://github.com/rogerbinns/apsw/discussions>`__\n* You can also email the author at `rogerb@rogerbinns.com\n  <mailto:rogerb@rogerbinns.com>`__\n\nReleases and Changes\n====================\n\nReleases are made to `PyPI <https://pypi.org/project/apsw/>`__\n(install using pip) and `Github\n<https://github.com/rogerbinns/apsw/releases>`__\n\nNew release announcements are sent to the `Python SQLite discussion\ngroup <https://groups.google.com/group/python-sqlite>`__ and there is\nan `RSS feed from PyPI\n<https://pypi.org/rss/project/apsw/releases.xml>`__.\n\n`Full detailed list of changes\n<https://rogerbinns.github.io/apsw/changes.html>`__\n\nBugs\n====\n\nYou can find existing and fixed bugs by clicking on `Issues\n<https://github.com/rogerbinns/apsw/issues>`__ and using \"New Issue\"\nto report previously unknown issues.\n\nLicense\n=======\n\nSee `LICENSE\n<https://github.com/rogerbinns/apsw/blob/master/LICENSE>`__ - in\nessence any OSI approved open source license.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "database",
+          "sqlite"
+        ],
+        "home_page": "https://github.com/rogerbinns/apsw",
+        "author": "Roger Binns",
+        "author_email": "rogerb@rogerbinns.com",
+        "license": "any-OSI",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Programming Language :: C",
+          "Programming Language :: Python :: 3",
+          "Topic :: Database :: Front-Ends",
+          "Framework :: Trio",
+          "Framework :: AsyncIO",
+          "Framework :: AnyIO",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Typing :: Typed"
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Changelog, https://rogerbinns.github.io/apsw/changes.html",
+          "Documentation, https://rogerbinns.github.io/apsw/",
+          "Issue Tracker, https://github.com/rogerbinns/apsw/issues",
+          "Code, https://github.com/rogerbinns/apsw",
+          "Example, https://rogerbinns.github.io/apsw/example.html"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/18/2c/8332080fd293f8337779a440b3a143f85e374311705d243439a3349b81ad/lz4-4.4.5-cp314-cp314-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "92159782a4502858a21e0079d77cdcaade23e8a5d252ddf46b0652604300d7be"
+          },
+          "hash": "sha256=92159782a4502858a21e0079d77cdcaade23e8a5d252ddf46b0652604300d7be"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "lz4",
+        "version": "4.4.5",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "home-page",
+          "license-file",
+          "provides-extra",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "LZ4 Bindings for Python",
+        "description": "==========\npython-lz4\n==========\n\nStatus\n======\n\n.. image:: https://github.com/python-lz4/python-lz4/actions/workflows/build_dist.yml/badge.svg\n   :target: https://github.com/python-lz4/python-lz4/actions/workflows/build_dist.yml\n   :alt: Build Status\n\n.. image:: https://readthedocs.org/projects/python-lz4/badge/?version=stable\n   :target: https://readthedocs.org/projects/python-lz4/\n   :alt: Documentation\n\n.. image:: https://codecov.io/gh/python-lz4/python-lz4/branch/codecov/graph/badge.svg\n   :target: https://codecov.io/gh/python-lz4/python-lz4\n   :alt: CodeCov\n\n\nIntroduction\n============\nThis package provides python bindings for the `LZ4 compression library\n<https://lz4.github.io/lz4/>`_.\n\nThe production ready bindings provided in this package cover the `frame format\n<https://github.com/lz4/lz4/blob/master/doc/lz4_Frame_format.md>`_, and the\n`block format <https://github.com/lz4/lz4/blob/dev/doc/lz4_Block_format.md>`_\nspecifications. The frame format bindings are the recommended ones to use, as\nthis guarantees interoperability with other implementations and language\nbindings.\n\nExperimental bindings for the the `streaming format\n<https://github.com/lz4/lz4/blob/master/examples/streaming_api_basics.md>`_\nspecification are also included, but further work on those is required.\n\nThe API provided by the frame format bindings follows that of the LZMA, zlib,\ngzip and bzip2 compression libraries which are provided with the Python standard\nlibrary. As such, these LZ4 bindings should provide a drop-in alternative to the\ncompression libraries shipped with Python. The package provides context managers\nand file handler support.\n\nThe bindings drop the GIL when calling in to the underlying LZ4 library, and is\nthread safe. An extensive test suite is included.\n\nDocumentation\n=============\n\n.. image:: https://readthedocs.org/projects/python-lz4/badge/?version=stable\n   :target: https://readthedocs.org/projects/python-lz4/\n   :alt: Documentation\n\nFull documentation is included with the project. The documentation is\ngenerated using Sphinx. Documentation is also hosted on readthedocs.\n\n:master: http://python-lz4.readthedocs.io/en/stable/\n:development: http://python-lz4.readthedocs.io/en/latest/\n\nHomepage\n========\n\nThe `project homepage <https://www.github.com/python-lz4/python-lz4>`_ is hosted\non Github. Please report any issues you find using the `issue tracker\n<https://github.com/python-lz4/python-lz4/issues>`_.\n\nLicensing\n=========\nCode specific to this project is covered by the `BSD 3-Clause License\n<http://opensource.org/licenses/BSD-3-Clause>`_\n\n",
+        "home_page": "https://github.com/python-lz4/python-lz4",
+        "author": "Jonathan Underwood",
+        "author_email": "jonathan.underwood@gmail.com",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "License :: OSI Approved :: BSD License",
+          "Intended Audience :: Developers",
+          "Programming Language :: C",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13"
+        ],
+        "requires_dist": [
+          "pytest!=3.3.0; extra == \"tests\"",
+          "psutil; extra == \"tests\"",
+          "pytest-cov; extra == \"tests\"",
+          "sphinx>=1.6.0; extra == \"docs\"",
+          "sphinx_bootstrap_theme; extra == \"docs\"",
+          "flake8; extra == \"flake8\""
+        ],
+        "requires_python": ">=3.9",
+        "provides_extra": [
+          "tests",
+          "docs",
+          "flake8"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/74/e2/494516771374b43060c1b778b371cba53d576abd3aee1275eecd73896e3b/numpy-2.5.5-cp314-cp314-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710"
+          },
+          "hash": "sha256=20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "numpy",
+        "version": "2.5.5",
+        "summary": "Fundamental package for array computing in Python",
+        "description": "<h1 align=\"center\">\n<img src=\"https://raw.githubusercontent.com/numpy/numpy/main/branding/logo/primary/numpylogo.svg\" width=\"300\">\n</h1><br>\n\n\n[![Powered by NumFOCUS](https://img.shields.io/badge/powered%20by-NumFOCUS-orange.svg?style=flat&colorA=E1523D&colorB=007D8A)](\nhttps://numfocus.org)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/numpy.svg?label=PyPI%20downloads)](\nhttps://pypi.org/project/numpy/)\n[![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/numpy.svg?label=Conda%20downloads)](\nhttps://anaconda.org/conda-forge/numpy)\n[![Stack Overflow](https://img.shields.io/badge/stackoverflow-Ask%20questions-blue.svg)](\nhttps://stackoverflow.com/questions/tagged/numpy)\n[![Nature Paper](https://img.shields.io/badge/DOI-10.1038%2Fs41586--020--2649--2-blue)](\nhttps://doi.org/10.1038/s41586-020-2649-2)\n[![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=numpy)](https://insights.linuxfoundation.org/project/numpy)\n[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/numpy/numpy/badge)](https://securityscorecards.dev/viewer/?uri=github.com/numpy/numpy)\n[![Typing](https://img.shields.io/pypi/types/numpy)](https://pypi.org/project/numpy/)\n\n\nNumPy is the fundamental package for scientific computing with Python.\n\n- **Website:** https://numpy.org\n- **Documentation:** https://numpy.org/doc\n- **Mailing list:** https://mail.python.org/mailman/listinfo/numpy-discussion\n- **Source code:** https://github.com/numpy/numpy\n- **Contributing:** https://numpy.org/devdocs/dev/index.html\n- **Bug reports:** https://github.com/numpy/numpy/issues\n- **Report a security vulnerability:** https://github.com/numpy/numpy/security/policy (via Tidelift)\n\nIt provides:\n\n- a powerful N-dimensional array object\n- sophisticated (broadcasting) functions\n- tools for integrating C/C++ and Fortran code\n- useful linear algebra, Fourier transform, and random number capabilities\n\nTesting:\n\nNumPy requires `pytest` and `hypothesis`.  Tests can then be run after installation with:\n\n    python -c \"import numpy, sys; sys.exit(numpy.test() is False)\"\n\nCode of Conduct\n----------------------\n\nNumPy is a community-driven open source project developed by a diverse group of\n[contributors](https://numpy.org/teams/). The NumPy leadership has made a strong\ncommitment to creating an open, inclusive, and positive community. Please read the\n[NumPy Code of Conduct](https://numpy.org/code-of-conduct/) for guidance on how to interact\nwith others in a way that makes our community thrive.\n\nCall for Contributions\n----------------------\n\nThe NumPy project welcomes your expertise and enthusiasm!\n\nSmall improvements or fixes are always appreciated. If you are considering larger contributions\nto the source code, please contact us through the [mailing\nlist](https://mail.python.org/mailman/listinfo/numpy-discussion) first.\n\nWriting code isn’t the only way to contribute to NumPy. You can also:\n- review pull requests\n- help us stay on top of new and old issues\n- develop tutorials, presentations, and other educational materials\n- maintain and improve [our website](https://github.com/numpy/numpy.org)\n- develop graphic design for our brand assets and promotional materials\n- translate website content\n- help with outreach and onboard new contributors\n- write grant proposals and help with other fundraising efforts\n\nFor more information about the ways you can contribute to NumPy, visit [our website](https://numpy.org/contribute/). \nIf you’re unsure where to start or how your skills fit in, reach out! You can\nask on the mailing list or here, on GitHub, by opening a new issue or leaving a\ncomment on a relevant issue that is already open.\n\nOur preferred channels of communication are all public, but if you’d like to\nspeak to us in private first, contact our community coordinators at\nnumpy-team@googlegroups.com or on Slack (write numpy-team@googlegroups.com for\nan invitation).\n\nWe also have a biweekly community call, details of which are announced on the\nmailing list. You are very welcome to join.\n\nIf you are new to contributing to open source, [this\nguide](https://opensource.guide/how-to-contribute/) helps explain why, what,\nand how to successfully get involved.\n",
+        "description_content_type": "text/markdown",
+        "author": "Travis E. Oliphant et al.",
+        "maintainer_email": "NumPy Developers <numpy-discussion@python.org>",
+        "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license_file": [
+          "LICENSE.txt",
+          "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy/_core/src/highway/LICENSE",
+          "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy/_core/src/umath/svml/LICENSE",
+          "numpy/fft/pocketfft/LICENSE.md",
+          "numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md",
+          "numpy/random/src/distributions/LICENSE.md",
+          "numpy/random/src/mt19937/LICENSE.md",
+          "numpy/random/src/pcg64/LICENSE.md",
+          "numpy/random/src/philox/LICENSE.md",
+          "numpy/random/src/sfc64/LICENSE.md",
+          "numpy/random/src/splitmix64/LICENSE.md"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Science/Research",
+          "Intended Audience :: Developers",
+          "Programming Language :: C",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Topic :: Software Development",
+          "Topic :: Scientific/Engineering",
+          "Typing :: Typed",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: POSIX",
+          "Operating System :: Unix",
+          "Operating System :: MacOS"
+        ],
+        "requires_python": ">=3.12",
+        "project_url": [
+          "homepage, https://numpy.org",
+          "documentation, https://numpy.org/doc/",
+          "source, https://github.com/numpy/numpy",
+          "download, https://pypi.org/project/numpy/#files",
+          "tracker, https://github.com/numpy/numpy/issues",
+          "release notes, https://numpy.org/doc/stable/release"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/b8/0c/51f6841f1d84f404f92463fc2b1ba0da357ca1e3db6b7fbda26956c3b82a/ruamel_yaml-0.19.1-py3-none-any.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "27592957fedf6e0b62f281e96effd28043345e0e66001f97683aa9a40c667c93"
+          },
+          "hash": "sha256=27592957fedf6e0b62f281e96effd28043345e0e66001f97683aa9a40c667c93"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "ruamel.yaml",
+        "version": "0.19.1",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "keywords",
+          "license",
+          "license-file",
+          "project-url",
+          "provides-extra",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "ruamel.yaml is a YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order",
+        "description": "# ruamel.yaml\n\n`ruamel.yaml` is a YAML 1.2 loader/dumper package for Python.\n\n| | |\n| - | - |\n| version |0.19.0 |\n| updated |2025-01-02 |\n| documentation |https://yaml.dev/doc/ruamel.yaml |\n| repository |https://sourceforge.net/projects/ruamel-yaml |\n| pypi |https://pypi.org/project/ruamel.yaml |\n\n\n## breaking changes, that may make future uploads to PyPI impossible\n\n*If you are interested in future upgrades of `ruamel.yaml`\nplease check the [documentation on installing](https://yaml.dev/doc/ruamel.yaml/install/),\nsince at some point I might not be able to upload a new version to PyPI with updated information.*\n\n`ruamel.yaml` was intentionally named as `yaml` in a namespace `ruamel`. The namespace allows the installation\nname to correspond unchanged to how the package is imported, reduces the number of links I have to create\nin site-packages of a Python install during development, as well as providing a recognisable set of packages\nmy company releases to the public. \n\nHowever, after uploading version 0.18.7, I got an email from PyPI, about having to change the project name\nto `ruamel_yaml` to comply with PEP 625, sometime in the future. The email doesn't say if namespace packages are\nno longer allowed, or how to deal with the very real clash with the pre-existing package `ruamel_yaml`.\n\nI might not be able to adapt `ruamel.yaml`, in\na way that does not negatively affect the 0.5 million daily downloads (and my own usage of the package) in time. \nMy experience with other such service downgrades (Bitbucket, Readthedocs), has not been entirely positive. \n\n-----\n\n\n\nStarting with 0.19.1 `ruamel.yaml` no longer has a dependency on `ruamel.yaml.clibz`\nnor on the old `ruamel.yaml.clib`.\n\nSome deployment issues were reported on 0.19.0, due to the lack of proper pinning of the\n`ruamel.yaml` version used. Most of these issues had to do with\nthe environment not having updated `setuptools` installed and the build\ndependency `setuptools-zig` for `ruamel.yaml.clibz` not being invoked, with\nPython falling back to invoking gcc (which was even less likely to be installed).\n\nThe already indicated simple solution of using:\n\n```\n    python -m pip install --no-deps ruamel.yaml ruamel.yaml.clib\n\n```\nturned out not to work for at least one setup.\n\nAs I am not aware that you can create an install requirement that removes\na dependency, the default (Cython) dependency is removed and you should\nuse `ruamel.yaml[libyaml]` resp. `ruamel.yaml[oldlibyaml]` as your requirements.\n(this is the preferred way over using `ruamel.yaml.clibz` and `ruamel.yaml.clib`\ndirectly).\nIf you are using `ruamel.yaml` in its default (round-trip, `YAML(typ='rt')`) mode,\nthere is currently no advantage of installing either optional extension.\n\n\nThe C sources are functionally unchanged,\nbut they are now always compiled (using `setuptools-zig` and `ziglang`) on your system,\ninstead of being downloaded as pre-compiled wheels (if available).\nFor this to function properly your Python (virtual) environment needs to have\nan up-to-date version of `setuptools` and `wheels` pre-installed.\n\nThe code to load `ruamel.yaml.clib` has priority over `ruamel.yaml.clibz`\nif both are installed.\nThis compatibility will at least be available during the 0.19 `ruamel.yaml` series\n(so pin your usage of `ruamel.yaml` if necessary and report any problems).\n\nThe motivitation for this change is the availability,\nand easy of use, of Zig as the toolchain\n(in the form of `ziglang` on PyPi), so lenghty, non-optimized,\npre-compilation and uploading to PyPI,\nis no longer necessary.\nThe time spent on creating ~60 wheels\nand even more time wasted on dealing with CI providers (Appveyor\nnot being updated to support 3.14, Github CI being slow,\nand charging for the use of your own computer,\netc).\n\nThe split out of `ruamel.yaml.clib` after the 0.15.100 release,\nwas also motivated by the time spent\non generating .whl files even if only Python code was changed.\nThe use of `ziglang` and `setuptools-zig` does make re-integration of the C sources\ninto `ruamel.yaml` feasable, but there are no plans yet to make this happen.\n\nThe test matrix for `ruamel.yaml.clibz`, of course still has many dimensions:\n```\n    Python versions: 3.9 - 3.14\n    OS-es:           Linux, Alpine (musl), macOS, Windows\n    Architectures:   Intel/AMD, Arm (and others), in 64 and some also in 32 bit versions\n    Zig version:     ziglang < 0.16 is taken from PyPI\n```\n\nI try to test as much of the combinations as possible,\ntrying at least all supported Python versions,\nincluding freethreading,\non macOS-arm64,\nLinux arm64 (via docker containers),\nUbuntu Linux-Intel,\nLinux musl intel (docker).\nAnd at least one Python version along each of the indicated positions of the\ndimensions above (e.g. Windows10 64bit was tested with Python 3.14, but I\ncould not test the RISC-V architecture).\nAs with generating .whl files previously\n(which I could not all test myself)\nI partly have to rely on the process of compilation/generation being likely correct,\nand feedback from actual users,\nof exotic (for me) platforms, is of course welcome.\n\nThere is new section,\nin the documentation,\non the security of processing unchecked input.\n\n-------\n\nThe potentially breaking change announced for the 0.18 series, in that `YAML(typ='unsafe')`\nwas going to be deprecated (now pending), has not yet  been implemented, but is still considered.\nIf you only use `unsafe` to dump, please use the new `YAML(typ='full')`, the result of that can be *safely*\nloaded with a default  instance `YAML()`, as that will get you inspectable, tagged, scalars, instead of\nexecuted Python functions/classes. (You should probably add constructors for what you actually need, \nbut I do consider adding a `ruamel.yaml.unsafe` package that will re-add the `typ='unsafe'` option.\n*Please adjust/pin your dependencies accordingly if necessary.*\n\n-------\n\nVersion 0.18.16 was the last one tested to be working with Python 3.8.\nVersion 0.18.9 was the last one tested to be working with Python 3.7.\nVersion 0.17.21 was the last one tested to be working on Python 3.5 and 3.6.\nThe 0.16.13 release was the last that was tested to be working on Python 2.7.\n\n\nThere are two extra plug-in packages\n(`ruamel.yaml.bytes` and `ruamel.yaml.string`)\nfor those not wanting to do the streaming to a\n`io.BytesIO/StringIO` buffer themselves.\n\nIf your package uses `ruamel.yaml` and is not listed on PyPI, drop me an\nemail, preferably with some information on how you use the package (or a\nlink to the repository) and I'll keep you informed when the status of\nthe API is stable enough to make the transition.\n\nFor packaging purposes you can use a download of the [tar balls of tagged source](https://yaml.dev/ruamel-dl-tagged-releases)\n\n\n<a href=\"https://bestpractices.coreinfrastructure.org/projects/1128\"><img src=\"https://bestpractices.coreinfrastructure.org/projects/1128/badge\"></a>\n<a href=\"https://opensource.org/licenses/MIT\"><img src=\"https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/_doc/_static/license.svg?format=raw\"></a>\n<a href=\"https://pypi.org/project/ruamel.yaml/\"><img src=\"https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/_doc/_static/pypi.svg?format=raw\"></a>\n<a href=\"https://pypi.org/project/oitnb/\"><img src=\"https://sourceforge.net/p/oitnb/code/ci/default/tree/_doc/_static/oitnb.svg?format=raw\"></a>\n<a href=\"http://mypy-lang.org/\"><img src=\"http://www.mypy-lang.org/static/mypy_badge.svg\"></a>\n<a href=\"https://www.pepy.tech/projects/ruamel.yaml\"><img src=\"https://img.shields.io/pepy/dt/ruamel.yaml.svg\"></a>\n\n0.19.0 (2025-01-02):\n\n- removed dependency on `ruamel.yaml.clibz`\n\n0.19.0 (2025-12-31):\n\n- changed dependency on `ruamel.yaml.clib` to `ruamel.yaml.clibz` which includes support for free-threading (revisited after a bug report by [Ahmed Moustafa](https://sourceforge.net/u/aemous/profile/) and some insistance by [Nathan Goldbaum](https://sourceforge.net/u/ngoldbaum/profile/)\n- added `.max_depth` to `YAML()` instance. If set to a (positive) number this limits the recursion, so loading does throw a `MaxDepthExceededError`. Based on comments by Benjamin Oberdorfer via email. This also triggered the new documenation section on processing unchecked input.\n\n0.18.17 (2025-12-17):\n\n- try to load C functions from `_ruamel_yaml_clibz` first.\n\n0.18.16 (2025-10-22):\n\n- root level block style scalars that started with a directives-end marker or a document-end marker, are now indented 2 spaces.\n- merged fix for accessing end_marks on Tokens provided by [Toknak](https://sourceforge.net/u/taknok/)\n\n0.18.15 (2025-08-19):\n\n- duplicate merge keys are never allowed (not even with .allow_duplicate_keys = True\n- merge keys now keep there position if a key before the merge key gets deleted (previously a key after the merge key would move before it)\n\n0.18.14 (2025-06-09):\n\n- Fix issue with constructing dataclasses that have a default factoryi attribute, but were missing a mapping value for that attribute. Reported by [Victor Prieto](https://sourceforge.net/u/vsprieto/profile/)\n- the tagged release tar files can now also be downloaded from https://yaml.dev/ruamel-dl-tagged-releases/ please adjust if you use https://sourceforge.net/projects/ruamel-dl-tagged-releases/files/ as that repository in sourceforge will no longer be updated from some later date.\n\n0.18.13 (2025-06-06):\n\n- Fix line wrapping on plain scalars not observing width correctly. Issue 529, reported by [Sebastien Vermeille](https://sourceforge.net/u/svermeille/profile/)\n- Fix sha256 and length in RECORD files. Reported by [Evan](https://sourceforge.net/u/bempelise/profile/)\n\n0.18.12 (2025-05-30):\n\n- fix additional issue with extra space in double quoted string. Reported by [Saugat Pachhai](https://sourceforge.net/u/skshetry/profile/)\n- fix duplicate key url, now pointing to yaml.dev. Reported by [Hugo](https://sourceforge.net/u/hugovk/profile/)\n- fix broken RECORD file, which was a problem for uv, not pip. Reported by [konstin](https://sourceforge.net/u/konstin/profile/)\n\n0.18.11 (2025-05-19):\n\n- function `load_yaml_guess_indent` now takes an option `yaml` argument so you can provide an already created/configured `YAML` instance\n- Sequence item indicator with both comment/empty line before indicator **and** comment before sequence item, could not move comment and raise `NotImplementedError`. Reported by [Karsten Tessarzik](https://sourceforge.net/u/kars10/profile/).\n- missing f for f-string (reported by π, via email)\n- fixed issue with extra space in double quoted dump (reported by [Jan Möller](https://sourceforge.net/u/redfiredragon/profile/))\n\n0.18.10 (2025-01-06):\n\n- implemented changes to the setup.py for Python 3.14 as suggested by [Miro Hrončok](https://sourceforge.net/u/hroncok/profile/) in merge requests (MR not merged as those files are copied in from `develop` config)\n\n0.18.9 (2025-01-05):\n\n- fix issue with roundtripping 0 in YAML 1.1 reported by [Peter Law](https://sourceforge.net/u/peterjclaw/profile/)\n\n0.18.8 (2025-01-02):\n\n- added warning to README.md that PyPI might block updates due to breaking changes\n\n0.18.7 (2024-12-30):\n\n- fixes for README (reported by [Kees Bakker](https://sourceforge.net/u/keesb/profile/))\n- fixes preserving anchor on scalar integer `0` (issue reported by (Mor Peled)[https://sourceforge.net/u/morp/profile/] and also in a question by [Ravi](https://stackoverflow.com/users/6550398/ravi) on [Stackoverflow](https://stackoverflow.com/a/79306830/1307905))\n- fix for formatting of README suggested by [Michael R. Crusoe](https://sourceforge.net/u/crusoe/profile/)\n\n0.18.6 (2024-02-07):\n\n- fixed an issue with dataclass loading when the fields were collections (bug found as a result of a question by [FibroMyAlgebra](https://stackoverflow.com/users/6855070/fibromyalgebra) on [StackOverflow](https://stackoverflow.com/a/77485786/1307905))\n- fixed an issue loading dataclasses with `InitVar` fields when `from __future__ import annotations` was used to delay evaluation of typing.\n\n0.18.5 (2023-11-03):\n\n- there is some indication that dependent packages have been pinned to use specific (tested) and just install the latest even in Python versions that have end-of-life\n\n0.18.4 (2023-11-01):\n\n- YAML() instance has a `doc_infos` attribute which is a cumulative list of DocInfo instances (one for `load()`, one per document for `load_all()`). DocInfo instances contain version information (requested, directive) and tag directive information\n- fix issue that the YAML instance tags attribute was not reset between documents, resulting in mixing of tag directives of multiple documents. Now only provides tag directive information on latest document after loading. This means tags for dumping must be set **again** after a document is loaded with the same instance. (because of this tags will be removed in a favour of a different mechanism in the future)\n- fix issue with multiple document intermixing YAML 1.2 and YAML 1.1, the VersionedResolver now resets\n- fix issue with disappearing comment when next token was Tag (still can't have both a comment before a tag and after a tag, before node)\n\n0.18.3 (2023-10-29):\n\n- fix issue with spurious newline on first item after comment + nested block sequence\n- additional links in the metadata on PyPI (Reported, with pointers how to fix, by [Sorin](https://sourceforge.net/u/ssbarnea/profile/)).\n\n0.18.2 (2023-10-24):\n\n- calling the deprecated functions now raises an `AttributeError` with the, somewhat more informative, orginal warning message. Instead of calling `sys.exit(1)`\n\n0.18.1 (2023-10-24):\n\n- calling the deprecated functions now always displays the warning message. (reported by [Trend Lloyd](https://sourceforge.net/u/lathiat2/profile/))\n\n0.18.0 (2023-10-23):\n\n- the **functions** `scan`, `parse`, `compose`, `load`, `emit`, `serialize`, `dump` and their variants (`_all`, `safe_`, `round_trip_`, etc) have been deprecated (the same named **methods** on `YAML()` instances are, of course, still there.\n- `YAML(typ='unsafe')` now issues a `PendingDeprecationWarning`. This will become deprecated in the 0.18 series\n(probably before the end of 2023).\nYou can use `YAML(typ='full')` to dump unregistered Python classes/functions. \nFor loading you'll have to register your classes/functions\nif you want the old, unsafe, functionality. You can still load any tag, like `!!python/name:posix.system', **safely** \nwith the (default) round-trip parser.\n- fix for `bytes-like object is required not 'str' while dumping binary streams`. This was reported, analysed and a fix provided by [Vit Zikmund](https://sourceforge.net/u/tlwhitec/profile/)\n\n\n------------------------------------------------------------------------\n\nFor older changes see the file\n[CHANGES](https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/CHANGES)\n",
+        "description_content_type": "text/markdown; charset=UTF-8; variant=CommonMark",
+        "keywords": [
+          "yaml",
+          "1.2",
+          "parser",
+          "round-trip",
+          "preserve",
+          "quotes",
+          "order",
+          "config"
+        ],
+        "author": "Anthon van der Neut",
+        "author_email": "a.van.der.neut@ruamel.eu",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: Text Processing :: Markup",
+          "Typing :: Typed"
+        ],
+        "requires_dist": [
+          "ruamel.yaml.clib; platform_python_implementation == \"CPython\" and extra == \"oldlibyaml\"",
+          "ruamel.yaml.clibz>=0.3.7; platform_python_implementation == \"CPython\" and extra == \"libyaml\"",
+          "ruamel.yaml.jinja2>=0.2; extra == \"jinja2\"",
+          "ryd; extra == \"docs\"",
+          "mercurial>5.7; extra == \"docs\""
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Home, https://sourceforge.net/p/ruamel-yaml/",
+          "Source, https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/",
+          "Tracker, https://sourceforge.net/p/ruamel-yaml/tickets/",
+          "Documentation, https://yaml.dev/doc/ruamel.yaml"
+        ],
+        "provides_extra": [
+          "oldlibyaml",
+          "libyaml",
+          "jinja2",
+          "docs"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.14.4",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26300",
+    "python_full_version": "3.14.4",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.14",
+    "sys_platform": "win32"
+  }
+}

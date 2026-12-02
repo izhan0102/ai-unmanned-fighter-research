@@ -1,0 +1,9 @@
+claim,status,measurement,limit
+Cut 1 exact message containment,measured_primary,78832 of 78965 comparable messages,One selected source case; includes annotations; not detector accuracy
+Cut 2 exact message containment,measured_primary,52990 of 53079 comparable messages,One selected source case; includes annotations; not detector accuracy
+Sibling exact message overlap,measured_secondary,0 shared exact fingerprints,Does not establish statistical independence
+Sibling receive-time extents,measured_secondary,Disjoint with 88.101032245 seconds between endpoints,Receive timestamps are not independently measured flight durations
+Nonmatch payload localisation,measured_exploratory,222 unique exact-envelope counterparts differ only at zero-based bytes 17 and 18,Field meaning and exporter intent not inferred; primary fractions unchanged
+Failure annotation topic in raw,observed_connection_metadata,Raw and both cuts expose failure_status/engines,Label values and semantics not validated; not used as predictors
+Common released recording,strong_content_evidence,131822 exact message matches plus 222 localised payload differences,Not physical-flight independence or aircraft authenticity
+Novel method or benchmark performance,not_established,No fitted detector or inspected published split assignments,Supporting provenance case only

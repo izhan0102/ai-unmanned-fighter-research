@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "visual_inspection_completed": true,
+  "data_source_unchanged": true,
+  "layout_note": "Initial figure retained",
+  "script_for_final_layout": "00_admin/plot_alfa_content_case_v0_1.py"
+}
