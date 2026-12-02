@@ -1,0 +1,66 @@
+{
+  "posthoc": true,
+  "scope": "Every single-session deletion; descriptive stress check, not independent validation.",
+  "records": [
+    {
+      "removed_session": "2018-07-18-15",
+      "macro_lower": 0.01625116295153537,
+      "macro_upper": 0.01717776418449148
+    },
+    {
+      "removed_session": "2018-07-18-16",
+      "macro_lower": 0.016856689779926323,
+      "macro_upper": 0.017786817881661077
+    },
+    {
+      "removed_session": "2018-07-30-16",
+      "macro_lower": -0.00677337139369287,
+      "macro_upper": -0.00628141621701612
+    },
+    {
+      "removed_session": "2018-07-30-17",
+      "macro_lower": 0.01626606876587922,
+      "macro_upper": 0.017197910704925344
+    },
+    {
+      "removed_session": "2018-09-11-11",
+      "macro_lower": 0.01624394774077671,
+      "macro_upper": 0.017188569338030292
+    },
+    {
+      "removed_session": "2018-09-11-14",
+      "macro_lower": 0.01616494921660752,
+      "macro_upper": 0.017093203872215936
+    },
+    {
+      "removed_session": "2018-09-11-15",
+      "macro_lower": 0.02254461881692572,
+      "macro_upper": 0.023336069683970964
+    },
+    {
+      "removed_session": "2018-09-11-17",
+      "macro_lower": 0.015330598587635885,
+      "macro_upper": 0.016226455771060612
+    },
+    {
+      "removed_session": "2018-10-05-14",
+      "macro_lower": 0.017058644239000425,
+      "macro_upper": 0.017986814273929997
+    },
+    {
+      "removed_session": "2018-10-05-15",
+      "macro_lower": 0.01621689014956454,
+      "macro_upper": 0.017038088913464363
+    },
+    {
+      "removed_session": "2018-10-05-16",
+      "macro_lower": 0.01624160036701847,
+      "macro_upper": 0.017188569338030292
+    },
+    {
+      "removed_session": "2018-10-18-11",
+      "macro_lower": 0.01625580481602586,
+      "macro_upper": 0.017135414973568987
+    }
+  ]
+}

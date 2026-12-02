@@ -1,5 +1,7 @@
 # UFA research workspace
 
+Latest verified extension: [paired AP onset bounds](03_notes/part_78_paired_ap_results.md) use the same frozen scores and no new model fits. Across the declared label contract, macro AP difference is +1.489 to +1.576 percentage points. Removing the dominant session makes the entire range negative (-0.677 to -0.628 points), so boundary timing within this contract does not explain away the reversal. Full real enumeration and exact endpoint checks pass. [Part 79](03_notes/part_79_ap_prior_art_and_decision.md) retains this as a bounded sensitivity result; methodological novelty and external validation remain unestablished.
+
 ## Current research status — 2 December 2026
 
 Latest novelty stress test: [Part 74 ablation](03_notes/part_74_temporal_structure_ablation.md), [75 accessible primary review](03_notes/part_75_accessible_primary_uncertain_label_review.md), [76 contribution decision](03_notes/part_76_temporal_capability_and_contribution_decision.md). Against an exact unordered paired baseline, temporal ordering reduces macro interval width by only 0.6484% and adds no actual-session sign decisions. Three constructed development examples show mathematical capability, not aircraft benefit. The solver stays valid, but I defer it as the main novel contribution on current evidence. The 32.6-fold previous comparison must not be attributed entirely to temporal structure. All prior code/results remain unchanged.

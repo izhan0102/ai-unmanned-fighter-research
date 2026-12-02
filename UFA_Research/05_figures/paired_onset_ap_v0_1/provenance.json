@@ -1,0 +1,8 @@
+{
+  "source_hashes": {
+    "06_experiments\\results\\paired_onset_ap_v0_1\\sessions.csv": "8c536d88f2cbe78d81ac459c78a2727f2270fab248bd7d699d268bf1d4d48a24",
+    "06_experiments\\results\\paired_onset_ap_v0_1\\result.json": "12495f273deeaac7b322e45ab6d87918d5f4b0088ad4fe8dcb9e474ba1f761ba"
+  },
+  "script_sha256": "78442ef42cb95bf28676e7aa614d234d926c2ab3be47e72a02e187024f5f81dc",
+  "units": "100 times raw AP difference; percentage points"
+}

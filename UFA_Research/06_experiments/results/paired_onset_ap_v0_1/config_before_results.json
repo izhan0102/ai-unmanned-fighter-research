@@ -1,0 +1,11 @@
+{
+  "input_hashes": {
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\score_inputs.csv.gz": "8b5ef7426ee7d9759eecd2b94709784a9f3194ff076f8033423557398cf7cd0d",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\allowed_bands.json": "a7ff5e2a94420787cb16f70b4d17b8adc920f25ff4872fcc37901ad7d32c29c2",
+    "00_admin\\paired_onset_ap_protocol_v0_1.md": "1bb9bda92889fd21516ed64013c7ad9e6867232c85df0d3da0a5e31497b45caf",
+    "06_experiments\\paired_onset_ap_bounds_v0_1.py": "b09f354d9dff1bc5b0a3603e93459b05f5ab137189e53bdc6c6d251ef7a9449e",
+    "07_logs\\part_77_ap_fixture_checks.json": "0ac7d2e33b7b91c0f5a8631606839bd977d169a0f5f1b22352d69defe937fc89"
+  },
+  "model_fits": 0,
+  "cap_per_session": 1000000
+}

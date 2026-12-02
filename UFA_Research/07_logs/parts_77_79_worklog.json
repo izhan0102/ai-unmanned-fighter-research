@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    77,
+    78,
+    79
+  ],
+  "previous_commit": "baacee7a9261638c57d66824b5a09afe70415590",
+  "scope": "Offline public unarmed UAV fixed-score evaluation; no aircraft development or combat capability.",
+  "new_model_fits": 0,
+  "automated_assistance": true,
+  "independent_human_replication": false,
+  "prior_artifacts_verified_unchanged_excluding_readme_and_source_register": 1631,
+  "source_register_prefix": {
+    "bytes": 34567,
+    "sha256": "f53d805793a1a058a90195ebbe336603e086765e0c8cac2191d278a29f11f11b",
+    "preserved": true
+  },
+  "checks": {
+    "fixtures": "07_logs/part_77_ap_fixture_checks.json",
+    "real": "07_logs/part_78_ap_real_checks.json"
+  },
+  "visual_review": {
+    "image": "05_figures/paired_onset_ap_v0_1/paired_ap_bounds.png",
+    "opened_and_inspected": true,
+    "all_sessions_and_macro_visible": true,
+    "units_and_scope_legible": true
+  },
+  "execution_notes": [
+    "Two initial inspection commands referenced nonexistent source/plot paths; corrected after rg discovery. No source files changed.",
+    "Plot command initially used Python 3.13 with Python 3.14 binary plot dependencies and failed before output creation. Re-ran successfully with default Python 3.14. Numeric solver/checks use Python 3.13.",
+    "No external model weights downloaded or trained. No original source PDFs redistributed in this batch."
+  ],
+  "source_review_scope": {
+    "P51": "NIST HTML page read through web tool",
+    "P52": "ACM publisher record and metadata only",
+    "moffat_2007": "Search/primary PDF text discovery; full technical comparison deferred"
+  },
+  "decision": "Verified AP extension and robust within-contract negative finding; novelty not established."
+}

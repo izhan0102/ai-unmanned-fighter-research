@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "seed": 20261203,
+  "cases": 100,
+  "direct_assignments": 931,
+  "endpoint_checks": 600,
+  "invalid_contract_rejections": 3,
+  "scope": "Independent implementation of definition; same automated research process, not independent personnel."
+}
