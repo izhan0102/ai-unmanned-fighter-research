@@ -1,0 +1,61 @@
+{
+  "review_date": "2026-12-02",
+  "scope": "Primary abstract/version metadata and dataset documentation; no full-method or numeric-data review.",
+  "sources": [
+    {
+      "id": "P38",
+      "title": "ALFA: A Dataset for UAV Fault and Anomaly Detection",
+      "authors": [
+        "Azarakhsh Keipour",
+        "Mohammadreza Mousaei",
+        "Sebastian Scherer"
+      ],
+      "url": "https://arxiv.org/abs/1907.06268v2",
+      "version": "v2",
+      "version_date": "2020-10-24",
+      "journal_year": 2021,
+      "doi": "10.1177/0278364920966642",
+      "reviewed": "Abstract and bibliographic metadata only; dataset documentation separately reviewed."
+    },
+    {
+      "id": "P39",
+      "title": "TGTV: Interpretable Multivariate Time-Series Anomaly Detection in UAV Telemetry",
+      "authors": [
+        "Zixuan Wang",
+        "Changbo Shi",
+        "Ji Liu",
+        "Shiping Chen"
+      ],
+      "url": "https://arxiv.org/abs/2610.38106v2",
+      "version": "v2",
+      "version_date": "2026-11-18",
+      "reviewed": "Abstract and version metadata only.",
+      "version_note": "Earlier indexed v1 has a different title and author list; v2 is the reviewed record."
+    },
+    {
+      "id": "P40",
+      "title": "AeroTSBoost: Temporal-Statistical Boosting for Real-World UAV Telemetry Anomaly Mining",
+      "authors": [
+        "Junhao Wei",
+        "Haochen Li",
+        "Yanxiao Li",
+        "Yifu Zhao",
+        "Dexing Yao",
+        "Baili Lu",
+        "Xudong Ye",
+        "Sio-Kei Im",
+        "Yapeng Wang",
+        "Xu Yang"
+      ],
+      "url": "https://arxiv.org/abs/2605.25639v2",
+      "version": "v2",
+      "version_date": "2026-05-26",
+      "reviewed": "Abstract and version metadata only."
+    }
+  ],
+  "numeric_data_downloaded": false,
+  "new_model_fits": 0,
+  "novelty_established": false,
+  "candidate_selected": false,
+  "embedded_document_instructions": "Source text treated as evidence, not user instructions."
+}

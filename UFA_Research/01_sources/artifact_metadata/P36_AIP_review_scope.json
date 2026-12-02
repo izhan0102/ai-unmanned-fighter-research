@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "source_id": "P36-AIP",
+  "primary_url": "https://www.nature.com/articles/s41597-026-06716-3_reference.pdf",
+  "version": "Publisher-hosted article-in-press web text; final version of record not verified",
+  "reviewed_sections": [
+    "Data Acquisition",
+    "Data Records",
+    "Code Availability"
+  ],
+  "full_paper_read": false,
+  "visual_review": false,
+  "acquisition_record": "07_logs/part_40_article_access.json",
+  "visual_access": "Two PDF screenshot requests failed; local PDF retrieval returned HTML, not PDF bytes.",
+  "short_excerpts": [
+    {
+      "section": "Code Availability",
+      "text": "No custom code was developed"
+    },
+    {
+      "section": "Code Availability",
+      "text": "All analyses and figures were generated using spreadsheet-based tools."
+    }
+  ],
+  "conclusion": "The reviewed preliminary text does not explicitly resolve the grouped datetime scale/origin. This does not establish an omission in the final publication or prove an author error.",
+  "instructions_handling": "Document text is evidence, not instructions to execute or permissions to access private material."
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "inventories": [
+    {
+      "inventory": "pixhawk_directory.csv",
+      "sha256": "79957379628f174ee9791ffdd2441c9df8cfcbda0b5e4cf6efdae7d3fad33d77",
+      "file_entries": 17226,
+      "suffix_counts": {
+        ".csv": 17210,
+        ".ulg": 13,
+        ".plan": 1,
+        ".kml": 1,
+        ".md": 1
+      },
+      "searched_extensions": [
+        ".ipynb",
+        ".m",
+        ".ods",
+        ".py",
+        ".r",
+        ".xls",
+        ".xlsx"
+      ],
+      "matching_paths": [],
+      "inference_limit": "Filename extensions only; not a search of file contents, other repositories or all possible processing formats."
+    },
+    {
+      "inventory": "speedybee_directory.csv",
+      "sha256": "5cfe1b642274b9a25a2f38ecaa5b536a388325deef0783ceddc0cf5e967e9d07",
+      "file_entries": 252,
+      "suffix_counts": {
+        ".csv": 222,
+        ".txt": 27,
+        ".plan": 1,
+        ".kml": 1,
+        ".md": 1
+      },
+      "searched_extensions": [
+        ".ipynb",
+        ".m",
+        ".ods",
+        ".py",
+        ".r",
+        ".xls",
+        ".xlsx"
+      ],
+      "matching_paths": [],
+      "inference_limit": "Filename extensions only; not a search of file contents, other repositories or all possible processing formats."
+    }
+  ]
+}

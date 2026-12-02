@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "id": "S26",
+      "url": "https://theairlab.org/alfa-dataset/",
+      "path": "01_sources/web_archive/S26_alfa_creator.html",
+      "bytes": 35317,
+      "sha256": "2be8b163b00b10e768879306dacf97aa3584545776dcc7f38c4c42307ee01fdc",
+      "acquired": true
+    },
+    {
+      "id": "S27",
+      "url": "https://api.figshare.com/v2/articles/12707963",
+      "path": "01_sources/artifact_metadata/S27_alfa_record.json",
+      "bytes": 9788,
+      "sha256": "5e72de1a734f4c578ae85e4153ae956f025bc39182841bf1064bfa2aff735a89",
+      "acquired": true
+    },
+    {
+      "id": "S28",
+      "url": "https://raw.githubusercontent.com/castacks/alfa-dataset-tools/master/README.md",
+      "path": "01_sources/artifact_metadata/S28_alfa_tools_README.md",
+      "bytes": 5402,
+      "sha256": "56356fa603a34e302b970db3731b20908fe427f08d304e820830d5c1b3f5d1e9",
+      "acquired": true
+    }
+  ],
+  "scope": "Documentation and registry metadata only; no numeric ALFA data or model fits."
+}

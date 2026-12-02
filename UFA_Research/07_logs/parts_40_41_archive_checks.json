@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "prior_manifest_artifacts": 1052,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "changes_limited_to_index_and_append_only_register": true,
+  "old_register_prefix_verified": true,
+  "new_source_acquisition_hashes_verified": 3,
+  "unique_source_ids": true,
+  "gate_csv_rows": [
+    9,
+    6
+  ],
+  "scope": "Documentation and integrity checks; no new predictive experiments or unit-test claim."
+}

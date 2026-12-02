@@ -14,3 +14,7 @@ UFA_Research/06_experiments/results/rul_official_checkpoint_v0_1/source_snapshot
 
 # Preserve the additional source README bytes in versioned acquisition probes.
 UFA_Research/04_data/idfds_provenance_probe_v0_*/speedybee_additional_readme_original.txt -whitespace
+
+# Preserve the two original ALFA documentation snapshots without reformatting.
+UFA_Research/01_sources/artifact_metadata/S27_alfa_README.txt -whitespace
+UFA_Research/01_sources/artifact_metadata/S28_alfa_tools_README.md -whitespace

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    40,
+    41
+  ],
+  "automated_assistance": "Codex assisted source retrieval, scoped review, documentation and archive integrity checks.",
+  "completed": [
+    "Part 40 targeted preliminary publisher-text review and bounded processing-file inventory",
+    "Part 41 labelled civil-UAV dataset documentation and close-prior-art abstract screen",
+    "Explicit pending gates before numeric acquisition or fitting"
+  ],
+  "not_completed": [
+    "Final published P36 review",
+    "Full methods review of P38-P40",
+    "ALFA numeric data audit",
+    "Novel contribution selection",
+    "Aircraft simulator"
+  ],
+  "new_model_fits": 0,
+  "qwen_weights_changed": false,
+  "retained_prior_artifacts_checked": 1052,
+  "prior_evidence_changes_before_registration": [],
+  "source_register_original_sha256": "009ebb73f0773b71a5b8cf8bf9c69753727349fc62b4d44707baf8db069e43c8",
+  "source_register_original_bytes": 22298,
+  "source_register_prefix_preserved": true,
+  "alfa_readme": {
+    "path": "01_sources\\artifact_metadata\\S27_alfa_README.txt",
+    "bytes": 2850,
+    "sha256": "25184131ee97c9cf2446c9e97cd356019c40a6d5bff3ff5ab07fae26962055f4",
+    "registry_md5_verified": true
+  },
+  "limits": "Clock result remains supporting; exporter intent unresolved. ALFA and proposed question are candidates, not a discovery or fighter capability."
+}

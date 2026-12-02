@@ -2,6 +2,10 @@
 
 ## Current research status — 2 December 2026
 
+Newest: [Part 41 offline fault-study feasibility](03_notes/part_41_offline_fault_study_feasibility.md) screens ALFA documentation and three primary abstracts. Existing work already overlaps LLM diagnosis and sequence holdouts. A bounded offline research question is proposed, with source-identity, full-method review and evaluation gates pending. No numerical ALFA data or model fits; no novelty established.
+
+[Part 40 export explanation review](03_notes/part_40_export_review_and_scope_decision.md) reviews selected preliminary publisher-text sections and archive filenames. Export intent remains unresolved, and author error is not established. The clock audit stays supporting evidence; further clock-specific expansion is paused.
+
 Newest: [Part 39 clock-contract study](03_notes/part_39_clock_contract_validation_and_sensitivity.md) completes an explicit-unit source-bound helper, nine unit tests, a 555-point raw-backed case, eight negative controls and exact timing/rate sensitivity calculations. The raw-backed segment is 280.324 seconds; grouped literal spacing is 0.280324 seconds. Same-case reuse and unresolved exporter intent are explicit; no model training or novel-method claim.
 
 [Part 38 raw trace](03_notes/part_38_raw_record_clock_trace.md) verifies the complete selected member CRC/SHA and all 555 topic timestamps as a contiguous raw sequence. The initial inconclusive prefix probe is retained. Source timestamps follow documented microseconds; actual UTC dates and full-channel lineage remain unverified.

@@ -1,0 +1,7 @@
+question,status,assessment,evidence_path
+raw_clock_values,verified for one source case,555 topic timestamps match a contiguous raw sequence; source/member CRC and SHA verified.,07_logs/part_38_raw_clock_checks.json
+literal_spacing_effect,verified for one complete segment,280.324 seconds under original units versus 0.280324 literal datetime seconds.,07_logs/part_39_clock_study_checks.json
+preliminary_author_explanation,targeted review completed; intent unresolved,"Reviewed source is preliminary, not a verified final-version interpretation.",01_sources/artifact_metadata/P36_AIP_review_scope.json
+processing_artifact_names,bounded archive directory audit completed,No matching conventional script/workbook extensions in these member lists; no global absence claim.,04_data/export_explanation_review_v0_1/processing_file_inventory.json
+publisher_error,not established,Observed encoding/spacing difference does not establish author intent or source workflow.,03_notes/part_40_export_review_and_scope_decision.md
+paper_main_contribution,not selected,Retain the clock result as supporting reproducibility evidence; stop adding clock-specific features without a defined research task.,03_notes/part_40_export_review_and_scope_decision.md

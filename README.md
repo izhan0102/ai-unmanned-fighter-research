@@ -2,9 +2,13 @@
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
-I am developing the project in stages. My current work audits sample identity and timestamp semantics in public civil fixed-wing telemetry; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
+I am developing the project in stages. My current work screens a public, labelled civil-UAV dataset and closest prior work for a possible offline fault-review study. Sample-identity and timestamp audits remain supporting work; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not selected a novel contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
 
 ## Start here
+
+- [Offline fault-study feasibility, prior-art overlap and gates before fitting](UFA_Research/03_notes/part_41_offline_fault_study_feasibility.md)
+
+- [Export explanation review and decision to retain clocks as supporting work](UFA_Research/03_notes/part_40_export_review_and_scope_decision.md)
 
 - [Clock contract, complete-series effects and five-step evidence review](UFA_Research/03_notes/part_39_clock_contract_validation_and_sensitivity.md)
 

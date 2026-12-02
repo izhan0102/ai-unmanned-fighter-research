@@ -1,0 +1,10 @@
+gate,status,evidence_or_required_action,claim_limit
+Labelled dataset documented,passed_documentation_only,ALFA v2 abstract and S26/S27 documentation,Labels and numeric files not inspected
+Independent physical recordings,pending,Resolve extract-to-source recording mapping,47 sequences do not establish 47 independent flights
+Label and feature semantics,pending,Read definitions and inspect bounded sample,No predictor set or label parser selected
+Closest prior art,initial_overlap_found,TGTV v2 and AeroTSBoost v2 abstract screens,LLM diagnosis and sequence holdout are not new alone
+Full-method gap review,pending,Review full evaluation sections and available implementation,No novelty established
+Dataset licensing,conflicting_source_statements,S27 registry CC BY 4.0 versus bundled README CC0,Preserve attribution; numerical dataset not redistributed
+Laptop feasibility,unmeasured,Measure a bounded sample after schema review,Archive size is not peak memory
+Protocol and untouched evaluation,pending,Freeze only after source and prior-art gates,No ALFA fit or numeric evaluation in this batch
+Candidate rejection,predefined_condition,Reject novelty claim if closest work already resolves question,Reproduction or negative result remains possible

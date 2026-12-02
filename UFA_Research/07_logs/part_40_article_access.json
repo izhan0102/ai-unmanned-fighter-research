@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "url": "https://www.nature.com/articles/s41597-026-06716-3_reference.pdf",
+  "web_primary_view": "Article-in-press full text accessible through the web tool in this batch; this is not yet the final version of record.",
+  "content_type": "text/html; charset=utf-8",
+  "resolved_url": "https://www.nature.com/articles/s41597-026-06716-3_reference.pdf",
+  "acquired_local_pdf": false,
+  "error": "AssertionError: Response is not an acquired PDF within the size cap"
+}
