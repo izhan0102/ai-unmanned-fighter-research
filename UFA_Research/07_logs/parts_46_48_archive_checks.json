@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "prior_manifest_artifacts_checked": 1148,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "register_prefix_preserved_and_ids_unique": true,
+  "selection_input_hashes_and_ranking_verified": true,
+  "second_acquisition_range_cache_hashes_verified": 120,
+  "requested_range_body_bytes": 19354480,
+  "new_primary_document_hashes_verified": 6,
+  "public_code_complete_zip_md5_sha_and_member_crcs_verified": true,
+  "manifest_rows_verified": 47,
+  "content_supported_folders": 4,
+  "name_only_folders": 43,
+  "raw_candidate_date_hour_invariant_verified": true,
+  "unknown_category_preserved": true,
+  "pooled_counts_verified": {
+    "messages": 236555,
+    "exact_matches": 236155,
+    "nonmatches": 400
+  },
+  "figure_visually_reviewed": true,
+  "new_model_fits": 0,
+  "author_code_executed": false,
+  "limits": "Metadata and content evidence only; no executed author preprocessing, performance reproduction, physical independence or novelty established."
+}

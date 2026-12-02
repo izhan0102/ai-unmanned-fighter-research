@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "visual_inspection_completed": true,
+  "figure": "two_source_cases.png",
+  "nonmatch_counts_explicit": true,
+  "not_detector_accuracy": true,
+  "source_cases_not_independent_physical_flights": true
+}

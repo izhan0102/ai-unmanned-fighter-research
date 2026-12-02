@@ -1,0 +1,11 @@
+claim,status,evidence,limit
+Second-source content correspondence,measured_replication,67465 of 67580 and 36868 of 36931 exact matches,One cost-selected additional recording
+Second-source byte-difference pattern,replicated_prespecified_hypothesis,All 178 diagnostic pairs differ only at zero-based bytes 17 and 18,No state semantics or exporter cause inferred
+Both-case processed-message aggregate,descriptive_only,236155 of 236555 exact matches and 400 localised nonmatches,Messages are not independent experiments
+Full evidence manifest,completed,47 exact folders with 4 content-supported and 43 name-only,Physical independence and label validity unverified
+Date-hour group compatibility,verified_metadata_invariant,All 31 candidate raw paths fit within one of 13 date-hour keys,Not an actual published fold replay
+Existing grouped evaluation,prior_art_overlap,Additional primary work already addresses group/session held-out evaluation,Not a novel contribution here
+Empty annotation handling,static_conditional_code_path,Usable sequence with empty onset dictionary receives zero labels,No executed author manifest or metric reproduction
+Unknown annotation category,verified_filename_and_path_observation,One no_ground_truth folder has no failure-status CSV path,Absence does not establish healthy operation
+Predictive performance or published score error,not_measured,No model fitting or saved author predictions acquired,No impact or accuracy claim
+Novel main paper contribution,not_established,Repeated evidence and a narrower question are retained,Needs demonstrated gap and quantified scientific relevance

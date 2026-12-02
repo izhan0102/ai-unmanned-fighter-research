@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "revision": "9fc677d224812007338a02e9e086b061e16cb9f5",
+  "url": "https://raw.githubusercontent.com/R-Koda/splittrace/9fc677d224812007338a02e9e086b061e16cb9f5/README.md",
+  "path": "01_sources\\artifact_metadata\\S34_splittrace_README.md",
+  "bytes": 11494,
+  "sha256": "a46664167e23f285eddb6379a2ea5f4c16b61b0375906b116b4eb6ef5d9dcdd5",
+  "review_scope": "README overview, data contract, policies/coverage and limitations; no tool installed or executed; not a peer-reviewed paper.",
+  "initial_attempt": "UnicodeDecodeError reading commit JSON with default Windows encoding; corrected to explicit UTF-8 before README acquisition."
+}

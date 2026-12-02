@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "record_url": "https://zenodo.org/api/records/22995000",
+  "record_sha256": "e953a2c03b2c07ff52cbcb9eca64605f38187b5dcaeb538d32a5b141f07a003f",
+  "archive_path": "01_sources\\artifact_metadata\\S35_federated_code.zip",
+  "archive_bytes": 15802,
+  "archive_sha256": "f5d51e3d7d86b7a54fcb0c1ae9435d9c6693c14f83dfd162b2661a451fb7c577",
+  "registry_md5_verified": true,
+  "members": [
+    {
+      "path": "requirements.txt",
+      "bytes": 76,
+      "crc32": "16dc3920"
+    },
+    {
+      "path": "src/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "path": "src/bootstrap_metrics.py",
+      "bytes": 2793,
+      "crc32": "a6cb5b6c"
+    },
+    {
+      "path": "src/federated.py",
+      "bytes": 26031,
+      "crc32": "0b7afdc0"
+    },
+    {
+      "path": "src/operating_point_sweep.py",
+      "bytes": 4726,
+      "crc32": "ef66a73b"
+    },
+    {
+      "path": "src/prepare_data.py",
+      "bytes": 6853,
+      "crc32": "65dec06c"
+    },
+    {
+      "path": "src/run_experiments.py",
+      "bytes": 3514,
+      "crc32": "c3b9b794"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 429,
+      "crc32": "80dda064"
+    }
+  ],
+  "scope": "Static artifact/data-partition review only. No imported/executed author code or model training."
+}

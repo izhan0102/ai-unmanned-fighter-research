@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "source_members_crc_sha_reverified": 3,
+  "saved_fingerprint_rows_reaggregated": 506786,
+  "exact_match_denominators_and_time_endpoints_verified": true,
+  "sibling_intersection_verified": true,
+  "direct_source_payload_pairs_rechecked": {
+    "cut_1": 115,
+    "cut_2": 63
+  },
+  "prespecified_offset_pattern_reproduced": [
+    17,
+    18
+  ],
+  "unchanged_scan_helper_hash_verified": true,
+  "limits": "Independent aggregation and byte checks, same pinned ROS reader. Two selected source cases are not population or physical-flight independence evidence."
+}

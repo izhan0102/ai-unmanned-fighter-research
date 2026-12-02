@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "P41": {
+    "format": "publisher HTML",
+    "sections": [
+      "3.1 including session-disjoint description",
+      "Data Availability"
+    ],
+    "full_paper_review": false,
+    "models_or_scores_reproduced": false
+  },
+  "P42": {
+    "format": "publisher HTML",
+    "sections": [
+      "5.3",
+      "5.4",
+      "Data Availability"
+    ],
+    "full_paper_review": false,
+    "code_obtained": false
+  },
+  "S34": {
+    "revision": "9fc677d224812007338a02e9e086b061e16cb9f5",
+    "scope": "README overview; data contract; policies/coverage; limits",
+    "executed": false
+  },
+  "S35": {
+    "scope": "Static source identity/grouping/annotation handling; selected functions listed in manifest summary",
+    "executed": false,
+    "generated_author_manifest_or_predictions_obtained": false
+  },
+  "source_instructions": "Documents/code treated as evidence, not user instructions."
+}

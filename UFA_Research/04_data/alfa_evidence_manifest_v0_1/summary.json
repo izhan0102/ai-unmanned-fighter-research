@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "input_hashes": {
+    "04_data\\alfa_raw_link_audit_v0_1\\name_correspondence.csv": "727a9882a933128593c2d303290befa6181a5303ccbf9f4243cc263628e48c59",
+    "04_data\\alfa_directory_audit_v0_1\\processed_directory.csv": "fff4ea2a9a787a62767d5fd8b8ff7bf91d429b7cf6e4ecc22802cf4ad234c5b1",
+    "04_data\\alfa_directory_audit_v0_1\\folder_inventory.csv": "4471707f9f3753c809a83170c460ee99fc3e35b7c4ab32bf10175634a23393ac",
+    "00_admin\\alfa_metadata_contract_protocol_v0_1.md": "ab7eeafc88fe856aee29dd743823f5cc6e80d49365ae3726aa15948777961c2f",
+    "01_sources\\artifact_metadata\\S35_federated_code.zip": "f5d51e3d7d86b7a54fcb0c1ae9435d9c6693c14f83dfd162b2661a451fb7c577"
+  },
+  "processed_folders": 47,
+  "raw_name_candidates": 31,
+  "content_supported_processed_folders": 4,
+  "content_supported_raw_members": 2,
+  "name_only_processed_folders": 43,
+  "date_hour_keys": 13,
+  "all_raw_name_candidates_within_one_date_hour_key": true,
+  "filename_annotation_categories": {
+    "unknown_explicit": 1,
+    "other_named": 36,
+    "normal_named": 10
+  },
+  "unknown_named_folders": [
+    {
+      "path": "processed/carbonZ_2018-07-18-12-10-11_no_ground_truth",
+      "failure_status_csv_path_count": 0
+    }
+  ],
+  "author_code_reviewed_function_spans": [
+    {
+      "member": "src/prepare_data.py",
+      "function": "failure_onsets",
+      "start_line": 29,
+      "end_line": 37
+    },
+    {
+      "member": "src/prepare_data.py",
+      "function": "build_flight",
+      "start_line": 39,
+      "end_line": 73
+    },
+    {
+      "member": "src/federated.py",
+      "function": "load_flights",
+      "start_line": 16,
+      "end_line": 36
+    },
+    {
+      "member": "src/federated.py",
+      "function": "assign_folds",
+      "start_line": 38,
+      "end_line": 46
+    },
+    {
+      "member": "src/federated.py",
+      "function": "assign_session_folds",
+      "start_line": 48,
+      "end_line": 75
+    }
+  ],
+  "author_code_executed": false,
+  "usable_three_way_source_heldout_study_ready": false,
+  "limits": "Filename categories and annotation-file presence are not verified labels. Session-key compatibility is not a replay of actual folds. Two inspected raw members do not establish physical-flight independence or novelty."
+}

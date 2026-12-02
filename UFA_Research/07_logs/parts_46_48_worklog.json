@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    46,
+    47,
+    48
+  ],
+  "automated_assistance": "Codex assisted frozen-case selection, source acquisition, passive replication, targeted primary literature/static code review, plotting and integrity checks.",
+  "source_register_original_bytes": 26405,
+  "source_register_original_sha256": "e8c20385c833d59b3d1a7b48d20e8137db85ac35a133a9d2aa10bf8b4b134b37",
+  "completed_steps": [
+    "Freeze cost-based second-case selection before message acquisition",
+    "Acquire/verify three source members and replicate the unchanged fingerprint method",
+    "Verify saved data and the prespecified byte pattern; inspect scientific figure",
+    "Review closer primary work and acquire a public artifact without executing author code",
+    "Build an evidence-aware manifest and define an annotation-policy question with explicit limits"
+  ],
+  "new_model_fits": 0,
+  "new_model_downloads": 0,
+  "new_package_installs": 0,
+  "author_code_executed": false,
+  "external_messages_sent": false,
+  "novel_main_contribution_established": false,
+  "source_cases_content_inspected_total": 2,
+  "physical_flight_independence_verified": false,
+  "next_required_evidence": [
+    "Validated usable-sequence and annotation semantics",
+    "Quantified eligible population/exposure under explicit unknown handling",
+    "Inspectable predictions or a separately frozen reproduction for metric-impact claims"
+  ],
+  "limits": "No published score error, detector improvement or unmanned-aircraft capability claimed."
+}

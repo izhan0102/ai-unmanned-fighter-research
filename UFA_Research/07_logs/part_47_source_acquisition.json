@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "id": "P41",
+      "url": "https://www.mdpi.com/1424-8220/26/20/6376",
+      "path": "01_sources/web_archive/P41_federated_flight_disjoint.html",
+      "acquired": true,
+      "bytes": 777768,
+      "sha256": "db0bda5823449504292e882aa0152b578bbbfeb52f34795873b517d9f4f45e75"
+    },
+    {
+      "id": "P42",
+      "url": "https://www.mdpi.com/1424-8220/26/10/3189",
+      "path": "01_sources/web_archive/P42_FG_DeformT.html",
+      "acquired": true,
+      "bytes": 522299,
+      "sha256": "d8fdff6470e59edee7770161ff8298e3699c655fb3cdd536e7cf425bff925276"
+    },
+    {
+      "id": "P41meta",
+      "url": "https://api.crossref.org/works/10.3390/s26206376",
+      "path": "01_sources/artifact_metadata/P41_crossref.json",
+      "acquired": true,
+      "bytes": 19605,
+      "sha256": "c919ca4028e3210500c5a1653d5813fee906dc8afeb1131ef4c4aa70180b5440"
+    },
+    {
+      "id": "P42meta",
+      "url": "https://api.crossref.org/works/10.3390/s26103189",
+      "path": "01_sources/artifact_metadata/P42_crossref.json",
+      "acquired": true,
+      "bytes": 11810,
+      "sha256": "662a510af076c346421138bad9c4d83b7e55e5787a48b3b3455e1fb806207e15"
+    },
+    {
+      "id": "S34commit",
+      "url": "https://api.github.com/repos/R-Koda/splittrace/commits/main",
+      "path": "01_sources/artifact_metadata/S34_splittrace_commit.json",
+      "acquired": true,
+      "bytes": 5409,
+      "sha256": "99dd1c423391778633bef707e8fa142211f7e23ae323060402fd06f1cd8a0bbc"
+    }
+  ]
+}

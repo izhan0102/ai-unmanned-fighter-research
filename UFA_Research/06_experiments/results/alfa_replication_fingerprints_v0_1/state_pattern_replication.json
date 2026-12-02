@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "prespecified_replication_of_first_case": true,
+  "cuts": [
+    {
+      "cut": "cut_1",
+      "messages": 115,
+      "unique_exact_envelope_counterparts": 115,
+      "same_length": 115,
+      "first_12_bytes_equal": 115,
+      "equal_payloads": 0,
+      "difference_offset_patterns": {
+        "[17, 18]": 115
+      }
+    },
+    {
+      "cut": "cut_2",
+      "messages": 63,
+      "unique_exact_envelope_counterparts": 63,
+      "same_length": 63,
+      "first_12_bytes_equal": 63,
+      "equal_payloads": 0,
+      "difference_offset_patterns": {
+        "[17, 18]": 63
+      }
+    }
+  ],
+  "scope": "Exact receive envelopes and opaque byte differences; field semantics and exporter intent unexamined.",
+  "completed": true
+}

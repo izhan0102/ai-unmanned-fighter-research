@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\result.json",
+      "sha256": "89b376f4336950de91a0b6df76ca90cae4a27669b10be5005ddf41be9ea381f9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_replication_fingerprints_v0_1\\result.json",
+      "sha256": "bb7f6d497c6183bac3fe8ecc5ab21f8c94895b2293e1f97939bc360b16eefa4e"
+    }
+  ],
+  "arithmetic": "Integer differences and exact Fraction seconds; float conversion only for drawing",
+  "scope": "Two convenience cases; not a fault-detector benchmark or independent-flight sample."
+}

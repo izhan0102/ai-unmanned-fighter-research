@@ -6,6 +6,12 @@ I am developing the project in stages. My current work screens a public, labelle
 
 ## Start here
 
+- [Evidence manifest and the annotation-policy question](UFA_Research/03_notes/part_48_evidence_manifest_and_annotation_question.md)
+
+- [Closer prior art and a public code artifact](UFA_Research/03_notes/part_47_closer_prior_art_and_public_artifact.md)
+
+- [Second-recording content replication](UFA_Research/03_notes/part_46_second_recording_replication.md)
+
 - [Payload mismatch follow-up and research decision](UFA_Research/03_notes/part_45_payload_diagnostic_and_research_decision.md)
 
 - [Verified message-content correspondence case](UFA_Research/03_notes/part_44_verified_content_correspondence_case.md)

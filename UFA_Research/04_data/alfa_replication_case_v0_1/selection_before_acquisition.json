@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-02",
+  "selection_rule": "Minimum summed compressed size among frozen eligible shared-name groups",
+  "ranking": [
+    {
+      "raw_path": "raw/carbonZ_2018-09-11-14-22-07.bag",
+      "compressed_member_bytes": 18982673,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-09-11-14-22-07.bag",
+          "is_directory": "False",
+          "bytes": "111410590",
+          "compressed_bytes": "15266988",
+          "crc32": "00bcfde0"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-22-07_1_engine_failure/carbonZ_2018-09-11-14-22-07_1_engine_failure.bag",
+          "is_directory": "False",
+          "bytes": "8836427",
+          "compressed_bytes": "2392170",
+          "crc32": "6f612c7e"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-14-22-07_2_engine_failure/carbonZ_2018-09-11-14-22-07_2_engine_failure.bag",
+          "is_directory": "False",
+          "bytes": "4881723",
+          "compressed_bytes": "1323515",
+          "crc32": "495ec8e4"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-07-18-16-37-39.bag",
+      "compressed_member_bytes": 19716165,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-07-18-16-37-39.bag",
+          "is_directory": "False",
+          "bytes": "114732096",
+          "compressed_bytes": "16330733",
+          "crc32": "7bb1991f"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_1_no_failure/carbonZ_2018-07-18-16-37-39_1_no_failure.bag",
+          "is_directory": "False",
+          "bytes": "1971257",
+          "compressed_bytes": "571227",
+          "crc32": "98c6b61a"
+        },
+        {
+          "path": "processed/carbonZ_2018-07-18-16-37-39_2_engine_failure_with_emr_traj/carbonZ_2018-07-18-16-37-39_2_engine_failure_with_emr_traj.bag",
+          "is_directory": "False",
+          "bytes": "10147263",
+          "compressed_bytes": "2814205",
+          "crc32": "0cf165f7"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-09-11-17-55-30.bag",
+      "compressed_member_bytes": 22733152,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-09-11-17-55-30.bag",
+          "is_directory": "False",
+          "bytes": "128692454",
+          "compressed_bytes": "18104319",
+          "crc32": "96b3b9f6"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-17-55-30_1_right_aileron_failure/carbonZ_2018-09-11-17-55-30_1_right_aileron_failure.bag",
+          "is_directory": "False",
+          "bytes": "10530377",
+          "compressed_bytes": "2872344",
+          "crc32": "816ad394"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-17-55-30_2_left_aileron_failure/carbonZ_2018-09-11-17-55-30_2_left_aileron_failure.bag",
+          "is_directory": "False",
+          "bytes": "6461419",
+          "compressed_bytes": "1756489",
+          "crc32": "0d3db8e2"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-09-11-15-05-11.bag",
+      "compressed_member_bytes": 22781693,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-09-11-15-05-11.bag",
+          "is_directory": "False",
+          "bytes": "125515971",
+          "compressed_bytes": "19808724",
+          "crc32": "815c401c"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_1_elevator_failure/carbonZ_2018-09-11-15-05-11_1_elevator_failure.bag",
+          "is_directory": "False",
+          "bytes": "6017819",
+          "compressed_bytes": "1575582",
+          "crc32": "4c5c3eb2"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-05-11_2_no_failure/carbonZ_2018-09-11-15-05-11_2_no_failure.bag",
+          "is_directory": "False",
+          "bytes": "5350215",
+          "compressed_bytes": "1397387",
+          "crc32": "c55f1de6"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-09-11-17-27-13.bag",
+      "compressed_member_bytes": 23895061,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-09-11-17-27-13.bag",
+          "is_directory": "False",
+          "bytes": "133109555",
+          "compressed_bytes": "18630269",
+          "crc32": "3cb9bca8"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure.bag",
+          "is_directory": "False",
+          "bytes": "11317770",
+          "compressed_bytes": "3079572",
+          "crc32": "ff0b9f6a"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-17-27-13_2_both_ailerons_failure/carbonZ_2018-09-11-17-27-13_2_both_ailerons_failure.bag",
+          "is_directory": "False",
+          "bytes": "8051834",
+          "compressed_bytes": "2185220",
+          "crc32": "c262ed45"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-10-05-15-52-12.bag",
+      "compressed_member_bytes": 26537308,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-10-05-15-52-12.bag",
+          "is_directory": "False",
+          "bytes": "172307752",
+          "compressed_bytes": "22309583",
+          "crc32": "975f7bc7"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_1_no_failure/carbonZ_2018-10-05-15-52-12_1_no_failure.bag",
+          "is_directory": "False",
+          "bytes": "7029685",
+          "compressed_bytes": "1825374",
+          "crc32": "47e9381d"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_2_no_failure/carbonZ_2018-10-05-15-52-12_2_no_failure.bag",
+          "is_directory": "False",
+          "bytes": "3836889",
+          "compressed_bytes": "995410",
+          "crc32": "b0501f97"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-15-52-12_3_engine_failure_with_emr_traj/carbonZ_2018-10-05-15-52-12_3_engine_failure_with_emr_traj.bag",
+          "is_directory": "False",
+          "bytes": "5252942",
+          "compressed_bytes": "1406941",
+          "crc32": "85d579d3"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-09-11-15-06-34.bag",
+      "compressed_member_bytes": 27852408,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-09-11-15-06-34.bag",
+          "is_directory": "False",
+          "bytes": "155756289",
+          "compressed_bytes": "23767088",
+          "crc32": "00226ca4"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-06-34_1_rudder_right_failure/carbonZ_2018-09-11-15-06-34_1_rudder_right_failure.bag",
+          "is_directory": "False",
+          "bytes": "5566371",
+          "compressed_bytes": "1455780",
+          "crc32": "ec930a71"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-06-34_2_rudder_right_failure/carbonZ_2018-09-11-15-06-34_2_rudder_right_failure.bag",
+          "is_directory": "False",
+          "bytes": "5314782",
+          "compressed_bytes": "1397780",
+          "crc32": "96bef645"
+        },
+        {
+          "path": "processed/carbonZ_2018-09-11-15-06-34_3_rudder_left_failure/carbonZ_2018-09-11-15-06-34_3_rudder_left_failure.bag",
+          "is_directory": "False",
+          "bytes": "4405996",
+          "compressed_bytes": "1231760",
+          "crc32": "50b032b0"
+        }
+      ]
+    },
+    {
+      "raw_path": "raw/carbonZ_2018-10-05-14-37-22.bag",
+      "compressed_member_bytes": 28717369,
+      "members": [
+        {
+          "path": "raw/carbonZ_2018-10-05-14-37-22.bag",
+          "is_directory": "False",
+          "bytes": "143337368",
+          "compressed_bytes": "22422145",
+          "crc32": "18555ee4"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_1_no_failure/carbonZ_2018-10-05-14-37-22_1_no_failure.bag",
+          "is_directory": "False",
+          "bytes": "4600690",
+          "compressed_bytes": "1297795",
+          "crc32": "bc276aee"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_2_right_aileron_failure/carbonZ_2018-10-05-14-37-22_2_right_aileron_failure.bag",
+          "is_directory": "False",
+          "bytes": "11392008",
+          "compressed_bytes": "3001556",
+          "crc32": "5321e6b0"
+        },
+        {
+          "path": "processed/carbonZ_2018-10-05-14-37-22_3_left_aileron_failure/carbonZ_2018-10-05-14-37-22_3_left_aileron_failure.bag",
+          "is_directory": "False",
+          "bytes": "7593111",
+          "compressed_bytes": "1995873",
+          "crc32": "bca0a8b9"
+        }
+      ]
+    }
+  ],
+  "selected_rank": 0,
+  "selected": {
+    "raw_path": "raw/carbonZ_2018-09-11-14-22-07.bag",
+    "compressed_member_bytes": 18982673,
+    "members": [
+      {
+        "path": "raw/carbonZ_2018-09-11-14-22-07.bag",
+        "is_directory": "False",
+        "bytes": "111410590",
+        "compressed_bytes": "15266988",
+        "crc32": "00bcfde0"
+      },
+      {
+        "path": "processed/carbonZ_2018-09-11-14-22-07_1_engine_failure/carbonZ_2018-09-11-14-22-07_1_engine_failure.bag",
+        "is_directory": "False",
+        "bytes": "8836427",
+        "compressed_bytes": "2392170",
+        "crc32": "6f612c7e"
+      },
+      {
+        "path": "processed/carbonZ_2018-09-11-14-22-07_2_engine_failure/carbonZ_2018-09-11-14-22-07_2_engine_failure.bag",
+        "is_directory": "False",
+        "bytes": "4881723",
+        "compressed_bytes": "1323515",
+        "crc32": "495ec8e4"
+      }
+    ]
+  },
+  "cap_bytes": 32000000,
+  "input_hashes": {
+    "04_data\\alfa_raw_link_audit_v0_1\\raw_directory.csv": "f1f210dd4254c66609ef1592e4ac76b9dedba1753b5a80c3b6140227186e85a6",
+    "04_data\\alfa_directory_audit_v0_1\\processed_directory.csv": "fff4ea2a9a787a62767d5fd8b8ff7bf91d429b7cf6e4ecc22802cf4ad234c5b1",
+    "04_data\\alfa_raw_link_audit_v0_1\\name_correspondence.csv": "727a9882a933128593c2d303290befa6181a5303ccbf9f4243cc263628e48c59",
+    "00_admin\\alfa_replication_protocol_v0_1.md": "6ea65afdf8b407648d3585cb5395653f756ee2b359e92ab83d41c35bb0b42e1d"
+  },
+  "new_model_fits": 0
+}

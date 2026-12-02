@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "6ea65afdf8b407648d3585cb5395653f756ee2b359e92ab83d41c35bb0b42e1d",
+  "acquisition_sha256": "aad23916632144cafd00d2b65113a83fd3453b1559467c5c012fda8994a538bb",
+  "driver_sha256": "7c2ad88927169c0c6b84123b855b343fc54f3a27b75d95364df0d3d711e4eaba",
+  "unchanged_scan_helper_sha256": "365d0d3063c07d959f364c0c189e770306aa635e253c8e4d075d907c19a7620c",
+  "unchanged_followup_reader_helper_sha256": "3869245864bea97e3d681226f21881928a04b7ccc8bd0d8640d95466454f0b29",
+  "comparison": "Unchanged exact envelope/payload multiset containment; no time shifts or topic exclusions",
+  "state_byte_pattern_hypothesis_prespecified": [
+    17,
+    18
+  ],
+  "new_model_fits": 0
+}
