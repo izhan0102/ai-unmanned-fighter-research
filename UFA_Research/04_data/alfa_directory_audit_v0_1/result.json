@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-02",
+  "source": {
+    "id": 24095870,
+    "name": "processed.zip",
+    "size": 271996798,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/24095870",
+    "supplied_md5": "792c36aef2fd1fd19a91a53e3b3dcfdf",
+    "computed_md5": "792c36aef2fd1fd19a91a53e3b3dcfdf",
+    "mimetype": "application/zip"
+  },
+  "cap_bytes": 2000000,
+  "protocol_sha256": "cea3c72481044644748fa6d4b480ba028d4fb2b1cb1f88313aaae6f042c145eb",
+  "registry_sha256": "5e72de1a734f4c578ae85e4153ae956f025bc39182841bf1064bfa2aff735a89",
+  "range_helper_sha256": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+  "numeric_members_read": 0,
+  "archive_md5_verified": false,
+  "success": true,
+  "directory_entries": 1732,
+  "csv_file_entries": 1590,
+  "duplicate_exact_paths": 0,
+  "requests": [
+    {
+      "start": 271996776,
+      "end": 271996797,
+      "bytes": 22,
+      "cache_hit": false,
+      "sha256": "365e8ffd2b364fcde971cb4f4c65dc53f0d04bafe5a1317e8a978285ea912059",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 271996756,
+      "end": 271996775,
+      "bytes": 20,
+      "cache_hit": false,
+      "sha256": "d13905aa481ee3b4f625e2af84b548ef5dcd5ec3e2c7961f8f2e5bcaa28be0c8",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 271629885,
+      "end": 271996775,
+      "bytes": 366891,
+      "cache_hit": false,
+      "sha256": "72a487eebe41ec6a2ca7e24f22afa6f8b1645d7c1b70b311ef27bc26242e5421",
+      "errors": [],
+      "success": true
+    }
+  ],
+  "requested_bytes": 366933,
+  "scope": "ZIP directory only; CRCs are declarations, not verified member checksums; no inferred flight count."
+}

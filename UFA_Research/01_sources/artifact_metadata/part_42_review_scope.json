@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "reviews": [
+    {
+      "source_id": "P38",
+      "version": "1907.06268v2",
+      "format": "HTML",
+      "sections": [
+        "3.1",
+        "3.3",
+        "4"
+      ],
+      "additional": "Table 1 and directory diagram",
+      "full_paper_review": false
+    },
+    {
+      "source_id": "P39",
+      "version": "2610.38106v2",
+      "format": "PDF",
+      "text_pages": [
+        8,
+        16,
+        17
+      ],
+      "visual_pages": [
+        8,
+        16,
+        17
+      ],
+      "additional": "Whole extracted text searched for partition/holdout/validation/seed/code terms; not a complete content review",
+      "full_paper_review": false
+    },
+    {
+      "source_id": "P40",
+      "version": "2605.25639v2",
+      "format": "HTML",
+      "sections": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "9"
+      ],
+      "additional": "Table 4 and window-label definition; not full architecture review",
+      "full_paper_review": false
+    },
+    {
+      "source_id": "S28",
+      "revision": "23f46f31a4b95ef431498adcb5f944a48d713cac",
+      "reviewed": "Python-wrapper introduction and C++ tool-usage documentation",
+      "tools_executed": false
+    }
+  ],
+  "scope_limits": [
+    "No benchmark reproduction or score verification",
+    "No numeric ALFA extraction or split allocation",
+    "No claim that closest work leaks data",
+    "Generic independent-recording evaluation rejected as standalone novelty"
+  ],
+  "embedded_document_instructions": "Treated as evidence, not user instructions"
+}

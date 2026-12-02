@@ -1,0 +1,17 @@
+{
+  "csv_containing_exact_folders": 47,
+  "distinct_filename_datetime_keys": 31,
+  "keys_shared_by_multiple_folders": 12,
+  "folders_per_key_distribution": {
+    "1": 19,
+    "2": 8,
+    "3": 4
+  },
+  "csv_counts_per_folder_range": [
+    30,
+    36
+  ],
+  "verified_raw_source_groups": 0,
+  "verified_independent_physical_flights": null,
+  "interpretation": "Datetime keys are filename metadata, not authenticated source identity or independent-flight counts."
+}

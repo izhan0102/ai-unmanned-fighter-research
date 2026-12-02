@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted targeted reading, bounded archive inspection, scripts and documentation.",
+  "source_register_original_sha256": "fefee2923b0739a1287a197a39f886dc91368675b49450a96be9353a7dc4dfbb",
+  "source_register_original_bytes": 24170,
+  "completed": [
+    "Targeted evaluation review of P38/P39/P40",
+    "Bounded processed archive directory acquisition",
+    "Full-path folder and filename-only inventory",
+    "Reject generic independent-recording question as standalone novelty"
+  ],
+  "remaining": [
+    "Raw archive directory comparison and evidence of shared-recording identity",
+    "Inspectable benchmark split assignments and implementation",
+    "Decision whether any narrower research contribution is supported"
+  ],
+  "new_model_fits": 0,
+  "numeric_alfa_members_read": 0,
+  "qwen_weights_changed": false,
+  "novelty_established": false
+}

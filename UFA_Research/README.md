@@ -2,6 +2,8 @@
 
 ## Current research status — 2 December 2026
 
+Newest: [Part 42 evaluation review and ALFA directory audit](03_notes/part_42_evaluation_review_and_alfa_directory_audit.md) rejects generic separate-recording evaluation as standalone novelty. Targeted primary methods were reviewed; a 366,933-byte directory inspection found 1,590 CSV entries in 47 exact folders and twelve shared filename datetime keys. Filename keys are not verified recording identities. No numeric telemetry was extracted, benchmark leakage established or model fitted.
+
 Newest: [Part 41 offline fault-study feasibility](03_notes/part_41_offline_fault_study_feasibility.md) screens ALFA documentation and three primary abstracts. Existing work already overlaps LLM diagnosis and sequence holdouts. A bounded offline research question is proposed, with source-identity, full-method review and evaluation gates pending. No numerical ALFA data or model fits; no novelty established.
 
 [Part 40 export explanation review](03_notes/part_40_export_review_and_scope_decision.md) reviews selected preliminary publisher-text sections and archive filenames. Export intent remains unresolved, and author error is not established. The clock audit stays supporting evidence; further clock-specific expansion is paused.

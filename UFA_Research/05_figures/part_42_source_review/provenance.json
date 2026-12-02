@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "source": "01_sources/papers/P39_TGTV_2610.38106v2.pdf",
+  "source_sha256": "542b7184532eeeb8d55e1f1af6c08fdb2b55cfba75e2c7628bd3e1018cba9196",
+  "pages": [
+    8,
+    16,
+    17
+  ],
+  "render": "pdftoppm -singlefile -scale-to 1500 -png; one page per invocation",
+  "visual_inspection_completed": true,
+  "purpose": "Source reading aids, not experimental figures",
+  "images": [
+    {
+      "path": "05_figures\\part_42_source_review\\P39_page_08.png",
+      "sha256": "052ac478d260b913f39c09b59dedbe8075350d57c0acc5396cb164f75a31228e"
+    },
+    {
+      "path": "05_figures\\part_42_source_review\\P39_page_16.png",
+      "sha256": "57664742e2bcd1b94116435958c074f1706fe95017a38100583df7a4fe223b88"
+    },
+    {
+      "path": "05_figures\\part_42_source_review\\P39_page_17.png",
+      "sha256": "88957d4e4805cf331c1d27bb6d5fe8d143d1e3d511749834ca75eae5c47f4d80"
+    }
+  ]
+}

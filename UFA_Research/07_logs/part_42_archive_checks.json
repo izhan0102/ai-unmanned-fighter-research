@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "prior_artifacts_checked": 1069,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "source_register_prefix_preserved": true,
+  "unique_source_ids": true,
+  "new_document_acquisition_hashes_verified": 6,
+  "directory_range_cache_witnesses_verified": 3,
+  "directory_counts_and_fullpath_inventory_verified": true,
+  "filename_group_summary_reproduced": true,
+  "pdf_pages_visually_checked": [
+    8,
+    16,
+    17
+  ],
+  "numeric_members_read": 0,
+  "new_model_fits": 0,
+  "limits": "Checks concern provenance and metadata counts; no benchmark reproduction, novelty or physical-flight independence established."
+}

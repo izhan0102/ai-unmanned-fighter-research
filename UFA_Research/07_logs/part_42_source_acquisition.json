@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "id": "P39",
+      "url": "https://arxiv.org/pdf/2610.38106v2",
+      "path": "01_sources/papers/P39_TGTV_2610.38106v2.pdf",
+      "acquired": true,
+      "bytes": 1443777,
+      "sha256": "542b7184532eeeb8d55e1f1af6c08fdb2b55cfba75e2c7628bd3e1018cba9196"
+    },
+    {
+      "id": "P40",
+      "url": "https://arxiv.org/html/2605.25639v2",
+      "path": "01_sources/web_archive/P40_AeroTSBoost_2605.25639v2.html",
+      "acquired": true,
+      "bytes": 212319,
+      "sha256": "1dacd3321ac73d6a677e12f3fbc628544b6067512d6b044805a0bc92631eaa3e"
+    },
+    {
+      "id": "P38",
+      "url": "https://arxiv.org/html/1907.06268v2",
+      "path": "01_sources/web_archive/P38_ALFA_1907.06268v2.html",
+      "acquired": true,
+      "bytes": 123615,
+      "sha256": "d30d67aa256ee7cfa2882f9c4eb2b7e080087f8339eb36506bb658f4cf32e55e"
+    },
+    {
+      "id": "S28tree",
+      "url": "https://api.github.com/repos/castacks/alfa-dataset-tools/git/trees/master?recursive=1",
+      "path": "01_sources/artifact_metadata/S28_tools_tree_part42.json",
+      "acquired": true,
+      "bytes": 12001,
+      "sha256": "137769bfb0fcca9adcda4bb39c32d9e50fefdc6723f3c765f2f7a9def2d5225e"
+    }
+  ]
+}

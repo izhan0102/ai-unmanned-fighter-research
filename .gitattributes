@@ -18,3 +18,5 @@ UFA_Research/04_data/idfds_provenance_probe_v0_*/speedybee_additional_readme_ori
 # Preserve the two original ALFA documentation snapshots without reformatting.
 UFA_Research/01_sources/artifact_metadata/S27_alfa_README.txt -whitespace
 UFA_Research/01_sources/artifact_metadata/S28_alfa_tools_README.md -whitespace
+UFA_Research/01_sources/artifact_metadata/S28_alfa-python_README_part42.md -whitespace
+UFA_Research/01_sources/artifact_metadata/S28_alfa-cpp_README_part42.md -whitespace

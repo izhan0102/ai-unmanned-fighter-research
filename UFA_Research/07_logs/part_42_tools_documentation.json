@@ -1,0 +1,17 @@
+{
+  "revision": "23f46f31a4b95ef431498adcb5f944a48d713cac",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/castacks/alfa-dataset-tools/23f46f31a4b95ef431498adcb5f944a48d713cac/alfa-python/README.md",
+      "path": "01_sources/artifact_metadata/S28_alfa-python_README_part42.md",
+      "bytes": 3654,
+      "sha256": "3b72bc632e44df672aa73314af0b5a123c7449832e1f5dc3080eafa411a058f7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/castacks/alfa-dataset-tools/23f46f31a4b95ef431498adcb5f944a48d713cac/alfa-cpp/README.md",
+      "path": "01_sources/artifact_metadata/S28_alfa-cpp_README_part42.md",
+      "bytes": 7539,
+      "sha256": "e229762c34d668e2bd0ef0ec6d24df560244058e4f5d9d05883025bd858e17c9"
+    }
+  ]
+}
