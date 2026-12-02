@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "prior_manifest_artifacts_checked": 1093,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "source_register_prefix_preserved": true,
+  "source_ids_unique": true,
+  "raw_range_cache_witnesses_verified": 3,
+  "correspondence_rows_checked": 47,
+  "unique_name_candidates": 31,
+  "unmatched_raw_bag_paths": 8,
+  "shared_content_flags_remain_false": true,
+  "original_repository_query_responses_verified": 2,
+  "numeric_members_read": 0,
+  "new_model_fits": 0,
+  "scope": "Integrity and name-correspondence checks only; no authenticated shared content, physical-flight count or leakage conclusion."
+}

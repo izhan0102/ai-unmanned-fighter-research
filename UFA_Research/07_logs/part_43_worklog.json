@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted bounded public-source inspection, source-name reconciliation, documentation and integrity checks.",
+  "source_register_original_bytes": 24716,
+  "source_register_original_sha256": "658668b92fcb71caee94d5a705a0f6c53d909ae9156c256f47be5ce29c06a21f",
+  "completed": [
+    "Protocol written before raw directory access",
+    "Strict bounded raw ZIP directory inspection",
+    "All exact processed folders reconciled to unique raw name candidates",
+    "Bounded public artifact searches recorded without global absence claim",
+    "Contribution/reproduction gate documented"
+  ],
+  "new_model_fits": 0,
+  "numeric_members_read": 0,
+  "qwen_weights_changed": false,
+  "new_discovery_established": false,
+  "published_split_assignments_acquired": false,
+  "next_required_evidence": [
+    "Authenticated bounded content correspondence",
+    "Inspectable benchmark implementation and partitions or explicitly new reproduction protocol"
+  ],
+  "web_discovery": {
+    "queries": [
+      "\"AeroTSBoost\" github",
+      "\"TGTV\" \"2610.38106\" code",
+      "ALFA dataset carbonZ datetime sequence raw naming"
+    ],
+    "primary_records_checked": [
+      "https://arxiv.org/abs/2605.25639v2",
+      "https://arxiv.org/abs/2610.38106v2",
+      "https://arxiv.org/html/1907.06268v2"
+    ],
+    "outcome": "No author-linked split artifact located in these bounded routes; unrelated projects and third-party mirrors not used as evidence."
+  }
+}

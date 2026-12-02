@@ -2,6 +2,8 @@
 
 ## Current research status — 2 December 2026
 
+Newest: [Part 43 raw-name correspondence](03_notes/part_43_raw_name_correspondence_and_reproduction_gate.md) finds unique name-level raw candidates for all 47 processed folders, covering 31 paths in a 39-bag raw directory. Twelve candidates are shared. Content identity and physical-flight independence remain unverified. Bounded searches did not locate exact published split assignments; no paper-specific leakage or performance claim is supported. No model fitting or numeric extraction.
+
 Newest: [Part 42 evaluation review and ALFA directory audit](03_notes/part_42_evaluation_review_and_alfa_directory_audit.md) rejects generic separate-recording evaluation as standalone novelty. Targeted primary methods were reviewed; a 366,933-byte directory inspection found 1,590 CSV entries in 47 exact folders and twelve shared filename datetime keys. Filename keys are not verified recording identities. No numeric telemetry was extracted, benchmark leakage established or model fitted.
 
 Newest: [Part 41 offline fault-study feasibility](03_notes/part_41_offline_fault_study_feasibility.md) screens ALFA documentation and three primary abstracts. Existing work already overlaps LLM diagnosis and sequence holdouts. A bounded offline research question is proposed, with source-identity, full-method review and evaluation gates pending. No numerical ALFA data or model fits; no novelty established.

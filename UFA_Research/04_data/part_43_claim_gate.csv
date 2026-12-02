@@ -1,0 +1,10 @@
+claim,status,required_evidence_or_limit
+Processed-to-raw exact name correspondence,verified_directory_metadata,47 exact processed folders match 31 unique raw candidate paths
+Shared candidate raw paths,verified_directory_metadata,12 paths each match multiple processed folders
+Same recording content,unverified,Verify member bytes and compare identifiers and time ranges
+Overlapping processed samples,unverified,Shared candidate names do not establish shared numeric samples
+Independent physical flight count,unverified,One raw member need not equal one physical sortie
+Published partition assignments,not_located_bounded_search,Public searches and paper-link inspection do not prove global unavailability
+Leakage in a named paper,not_established,Requires inspected partitions and justified dependence evidence
+Performance change under another split,not_measured,No numeric extraction or model experiment
+Novel research contribution,not_established,Directory/name audit is supporting feasibility evidence

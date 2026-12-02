@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "source": {
+    "id": 24095969,
+    "name": "raw.zip",
+    "size": 721413020,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/24095969",
+    "supplied_md5": "fbf9f19fdb79a9cec000461103febd06",
+    "computed_md5": "fbf9f19fdb79a9cec000461103febd06",
+    "mimetype": "application/zip"
+  },
+  "cap_bytes": 2000000,
+  "input_hashes": {
+    "01_sources\\artifact_metadata\\S27_alfa_record.json": "5e72de1a734f4c578ae85e4153ae956f025bc39182841bf1064bfa2aff735a89",
+    "04_data\\alfa_directory_audit_v0_1\\folder_inventory.csv": "4471707f9f3753c809a83170c460ee99fc3e35b7c4ab32bf10175634a23393ac",
+    "00_admin\\alfa_raw_link_protocol_v0_1.md": "456995a8c99d1d70134acec8fe5a674595682319fb8227a84cd84167e269a7f8",
+    "00_admin\\probe_idfds_provenance_v0_2.py": "d778dcfe323aed5b698057a722df308303fc4cc11cbd7895d5694b9631c68c28",
+    "00_admin\\audit_alfa_directory_v0_1.py": "03e798b84d3d1fab9ee936475840c5f59eec3e2fd67f910f808874a5b5d4d4ee"
+  },
+  "numeric_members_read": 0,
+  "archive_md5_verified": false,
+  "success": true,
+  "directory_entries": 40,
+  "bag_entries": 39,
+  "duplicate_exact_paths": 0,
+  "processed_folders": 47,
+  "correspondence_status_counts": {
+    "unique_name_match": 47
+  },
+  "distinct_unique_candidate_paths": 31,
+  "candidates_shared_by_multiple_folders": 12,
+  "folders_per_candidate_distribution": {
+    "1": 19,
+    "2": 8,
+    "3": 4
+  },
+  "requests": [
+    {
+      "start": 721412998,
+      "end": 721413019,
+      "bytes": 22,
+      "cache_hit": false,
+      "sha256": "ec7b4f9499fdf46c66bfdc890ca4f50c10c67dc888de3e8e8bd076b5e3b89cbd",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 721412978,
+      "end": 721412997,
+      "bytes": 20,
+      "cache_hit": false,
+      "sha256": "a1dc0fddaa189d2135d01a08a7f54a65aac1209d30db73ad76cf8e04b709d9af",
+      "errors": [],
+      "success": true
+    },
+    {
+      "start": 721408497,
+      "end": 721412997,
+      "bytes": 4501,
+      "cache_hit": false,
+      "sha256": "79e29eadeb88ca4b58f56b31ac4c4e11e5d343de087c2a8b279b6d6915d226d6",
+      "errors": [],
+      "success": true
+    }
+  ],
+  "requested_bytes": 4543,
+  "scope": "Directory and names only; no verified shared content, physical-flight count, split assignment or leakage conclusion."
+}

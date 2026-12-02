@@ -6,6 +6,8 @@ I am developing the project in stages. My current work screens a public, labelle
 
 ## Start here
 
+- [Raw-name correspondence and the reproduction gate](UFA_Research/03_notes/part_43_raw_name_correspondence_and_reproduction_gate.md)
+
 - [Evaluation-method review and bounded ALFA directory audit](UFA_Research/03_notes/part_42_evaluation_review_and_alfa_directory_audit.md)
 
 - [Offline fault-study feasibility, prior-art overlap and gates before fitting](UFA_Research/03_notes/part_41_offline_fault_study_feasibility.md)
