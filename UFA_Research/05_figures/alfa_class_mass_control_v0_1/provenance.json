@@ -1,0 +1,10 @@
+{
+  "source_hashes": {
+    "06_experiments\\results\\alfa_class_mass_control_v0_1\\paired_effects.csv": "8f8335bd187016e8f0ba6f1e8fc6f65508ccd636d41743fbd73fa8d29afa52c6",
+    "06_experiments\\results\\alfa_class_mass_control_v0_1\\result.json": "089cd5768a4eb40e94554c08f0aa0aba25493950c2c0820ba5a42721fcc2e1e2"
+  },
+  "plot_script_sha256": "7e18778c6e5b2f046adeb2e90fc7dfa4fcd03f30dfbde6a82aefbd98ad89e21f",
+  "all_sessions_included": 12,
+  "effect_units": "100 times raw AP difference; percentage points",
+  "note": "Group-deletion mean is descriptive influence, not a confidence interval."
+}

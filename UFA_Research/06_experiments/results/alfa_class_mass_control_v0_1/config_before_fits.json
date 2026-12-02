@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "planned_fits": 36,
+  "fixture_fits_separate": 5,
+  "protocol_sha256": "9030f742d68482a35c0a3ed869a94ec459d48baaf858baf3b9f3ae022adfe784",
+  "driver_sha256": "0377ae61dc25b452dd5d0c3afd671f0a753d9e2211d1abec660611f7b75679b7",
+  "methods_sha256": "d3e45739e152f6b40381c11f8adc87d09f845a3f7851cc0fef25a0a1d674f407",
+  "fixture_sha256": "df0b0f8f6686ed4efd7ca885278de0e23de844bb507a17d7f93e530e89978f6a",
+  "feature_cache_sha256": "f271ef64c773f1a3b28b9d1ec112d04f35a12c1205853e2f27a5804ba273b596",
+  "metadata_sha256": "9391a85e5a3ce0a036d135b601f6982842369ed0678900386a2bc175ae0a734e",
+  "preprocessing": "Quarantine training only, identical across all three arms",
+  "primary": "Per-original-session AP(U)-AP(W)",
+  "same_corpus_previously_inspected": true,
+  "external_validation": false
+}

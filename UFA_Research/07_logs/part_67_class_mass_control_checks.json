@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "models_reconstructed_without_refitting": 36,
+  "prediction_rows": 46967,
+  "membership_rows_checked": 1692,
+  "session_metric_rows_checked": 36,
+  "pooled_metric_sets_checked": 3,
+  "max_prediction_difference": 0.0,
+  "max_objective_gradient_infinity_norm": 7.928324179168317e-16,
+  "common_preprocessing_identical_across_arms": true,
+  "max_Q_prediction_difference_from_previous_solver": 2.861599845971341e-14,
+  "rank_metrics_separately_implemented": true,
+  "scope": "Independent calculations in one workspace; no external personnel, untouched data or physical label verification."
+}

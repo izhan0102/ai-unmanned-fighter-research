@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "fixture_fits": 5,
+  "weighted_fixture_fits": 4,
+  "legacy_reference_fixture_fits": 1,
+  "study_fits_before_fixtures": 0,
+  "checks": [
+    "Intercept-only weighted mean equals 2/3",
+    "Unit weights match previous fixed ridge predictions",
+    "Multiplying every weight by seven leaves predictions unchanged"
+  ],
+  "method_sha256": "d3e45739e152f6b40381c11f8adc87d09f845a3f7851cc0fef25a0a1d674f407"
+}

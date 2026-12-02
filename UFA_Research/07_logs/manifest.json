@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-02T15:02:07.744931+00:00",
+  "manifest_generated_utc": "2026-12-02T15:10:49.081569+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -238,6 +238,11 @@
       "sha256": "9fe78dd1aa4bcf989315412e32a9f18860cb629166a4363bcb5e507a5dd352ae"
     },
     {
+      "path": "00_admin\\check_alfa_class_mass_control_v0_1.py",
+      "bytes": 8277,
+      "sha256": "082d88ad739959349e892ec5bcc06ce9d3dead06ed2437bf8d0b1cff6b26c8cd"
+    },
+    {
       "path": "00_admin\\check_alfa_content_fingerprints_v0_1.py",
       "bytes": 4721,
       "sha256": "85476b5ef55b00da3bcc507a585ae7ab5a63e86ec9668c0cb8ca16691db1d716"
@@ -383,6 +388,11 @@
       "sha256": "c9dd9c7e42cb581c32a3edad3243e186056ff21a8f6bd93fbbae5ea301e0abcb"
     },
     {
+      "path": "00_admin\\check_weighted_ridge_fixtures_v0_1.py",
+      "bytes": 1514,
+      "sha256": "07685730d475cac8dde58d172a86e83f9e19c739a5f4098eb091ec407db00c17"
+    },
+    {
       "path": "00_admin\\clock_contract_study_protocol_v0_1.md",
       "bytes": 3547,
       "sha256": "01131aeac1b65e3a648a7244f861cc46b47213e768181f4045980ab02dc4c848"
@@ -456,6 +466,11 @@
       "path": "00_admin\\finalize_parts_61_65_v0_1.py",
       "bytes": 3943,
       "sha256": "5205228299ced23c56a2ff57f967c788a9863478734456d3fdb235aa3cd26c33"
+    },
+    {
+      "path": "00_admin\\finalize_parts_66_67_v0_1.py",
+      "bytes": 2613,
+      "sha256": "a3c25fe5d8442ca571ffd72143468b69971b48b895a76ff4d31f239f6b419a87"
     },
     {
       "path": "00_admin\\frozen_candidate_v2_4.json",
@@ -551,6 +566,11 @@
       "path": "00_admin\\plot_alfa_annotation_population_v0_1.py",
       "bytes": 4255,
       "sha256": "72537de5ca56fae8ac04a609b4833813d34d825f04bb7301df39a114a834096b"
+    },
+    {
+      "path": "00_admin\\plot_alfa_class_mass_control_v0_1.py",
+      "bytes": 2963,
+      "sha256": "7e18778c6e5b2f046adeb2e90fc7dfa4fcd03f30dfbde6a82aefbd98ad89e21f"
     },
     {
       "path": "00_admin\\plot_alfa_content_case_v0_1.py",
@@ -2553,6 +2573,11 @@
       "sha256": "686a5f10eab96dfc7945bc6fe7b95e7c1024be5c81575651d986bebae0f6c884"
     },
     {
+      "path": "03_notes\\controlled_research_result_brief_v0_1.md",
+      "bytes": 3487,
+      "sha256": "20e60ba829ce3b8b3b89381f43c394bdbf70fadc254ca272b656407ab151083d"
+    },
+    {
       "path": "03_notes\\larger_model_candidate_v0_1.md",
       "bytes": 2618,
       "sha256": "af9de87ec611bf547662f6e806d59f70d36ead1045bf599812560c7008e4feb9"
@@ -2886,6 +2911,16 @@
       "path": "03_notes\\part_65_novelty_go_no_go.md",
       "bytes": 2470,
       "sha256": "5519fa88ef34d7053c240618255e4f2d742240adc118b5f2c72bc9e68f464fac"
+    },
+    {
+      "path": "03_notes\\part_66_fixed_control_execution.md",
+      "bytes": 2321,
+      "sha256": "d222b3c57b3a0e4b45ec836a47de29ced9e1f09da2a8d6d00261d135c11eb41a"
+    },
+    {
+      "path": "03_notes\\part_67_controlled_result_and_decision.md",
+      "bytes": 3871,
+      "sha256": "76c6e24db16ee6a86a18cd229f2c9c2a15de6d2e12cdaff34f66afc56be0e620"
     },
     {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
@@ -3541,6 +3576,31 @@
       "path": "05_figures\\alfa_annotation_population_v0_2\\visual_review.json",
       "bytes": 265,
       "sha256": "13b6cb780b9584b9af7159cc1f32d0994b3f3c1b7d1180920627c3db4427de27"
+    },
+    {
+      "path": "05_figures\\alfa_class_mass_control_v0_1\\class_mass_control.png",
+      "bytes": 141900,
+      "sha256": "a9af9673eefa32afa2ef7215937ebb0b6c57122c3da51d5c93411e0ed084b135"
+    },
+    {
+      "path": "05_figures\\alfa_class_mass_control_v0_1\\class_mass_control.svg",
+      "bytes": 95969,
+      "sha256": "c6beb857e44cb2dacb51c40571b87c53b7b6aaa69d80e8a1bf6a0fa2c74fc89b"
+    },
+    {
+      "path": "05_figures\\alfa_class_mass_control_v0_1\\numeric_plot_data.csv",
+      "bytes": 1505,
+      "sha256": "8f8335bd187016e8f0ba6f1e8fc6f65508ccd636d41743fbd73fa8d29afa52c6"
+    },
+    {
+      "path": "05_figures\\alfa_class_mass_control_v0_1\\provenance.json",
+      "bytes": 606,
+      "sha256": "6333f5112b1b5c3f726f561c99b13cc0224ab7acb15ec439ac626c0ac097603b"
+    },
+    {
+      "path": "05_figures\\alfa_class_mass_control_v0_1\\visual_review.json",
+      "bytes": 351,
+      "sha256": "dddb10885a4e0dd281506af2fe3608e25b89b822ca3ed3316ef0c6aa2db7fdb4"
     },
     {
       "path": "05_figures\\alfa_content_case_v0_1\\provenance.json",
@@ -4363,6 +4423,11 @@
       "sha256": "2b16fee1c2e7569ca5544d4b214baa0839fdf1130856882d8fc852446ff3b908"
     },
     {
+      "path": "06_experiments\\offline_weighted_ridge_v0_1.py",
+      "bytes": 1493,
+      "sha256": "d3e45739e152f6b40381c11f8adc87d09f845a3f7851cc0fef25a0a1d674f407"
+    },
+    {
       "path": "06_experiments\\pilot_scoring.py",
       "bytes": 4965,
       "sha256": "4658c8326c89a5d356ceeecc385dc6e340c25149be7cc15bcd8eb1f3da239c0e"
@@ -4496,6 +4561,221 @@
       "path": "06_experiments\\results\\alfa_class_mass_confound_v0_1\\result.json",
       "bytes": 1016,
       "sha256": "dda253e3f991ecfc96ad6bc00de40661d34b15c7bfb3c3be3d4a9689ed948a54"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\config_before_fits.json",
+      "bytes": 834,
+      "sha256": "607560dee9d26ce0973fc0e0394d5489fb099f97e28af4c8705d1a68665cec7e"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\fit_log.json",
+      "bytes": 45134,
+      "sha256": "f0ac48585151463c451df8ad9cdb4cd221a517990ac885a1f825d7bc0d6f8a0c"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\fit_membership.csv",
+      "bytes": 127690,
+      "sha256": "5ef7a7dc0233e8929c6a06db22bb76868b210d170ecbdb1de872317954f152cd"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_01_Q.npz",
+      "bytes": 3725,
+      "sha256": "99d8fc668c1c193fd9b4d16b3fca4caab8022a739fd8ef9064af9362adf6d4c5"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_01_U.npz",
+      "bytes": 3728,
+      "sha256": "874a9961c2dc690cd68ba7fcf215a9e62eef0d05e0a148fc4ad3716d7657dc0d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_01_W.npz",
+      "bytes": 3730,
+      "sha256": "2390a3abb7dd4ed3f75e607d6d57d1c38ceb5a4e9ebd79b77fcfdbee5621b51a"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_02_Q.npz",
+      "bytes": 3737,
+      "sha256": "bdea3205657d47c9227c1d1f04d7955c9f0e6c1121578a5296090d52b5ebba39"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_02_U.npz",
+      "bytes": 3736,
+      "sha256": "d51e38f5a2a3c1c055d4e699265e3d6d5790756585a00dd4b0860fa462f56fb4"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_02_W.npz",
+      "bytes": 3734,
+      "sha256": "6a11d3045044b942f4ae61aef976b36847e6e87f227a51eee431290be91282ea"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_03_Q.npz",
+      "bytes": 3736,
+      "sha256": "1ca376c8e3db4f4f0a0c3d49595f44ae6a2dd392c1f05d1d7e73e362c37d0b33"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_03_U.npz",
+      "bytes": 3736,
+      "sha256": "5c4979f1f477c2e81653e86e8525cd3eefd8b0233551570f5084c8fd1aa02a7e"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_03_W.npz",
+      "bytes": 3736,
+      "sha256": "734340e079c6602378c2e426bb58f142bc95a6987c208ac63fba464f3387cc45"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_04_Q.npz",
+      "bytes": 3737,
+      "sha256": "e34e9120b88ec8178a5944dd505baefb1795349db23f27c205f8c1e452a55728"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_04_U.npz",
+      "bytes": 3735,
+      "sha256": "702620c85355b25252b6f2898093ad38cfb204fa21d0ada98174d8cee71c9df9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_04_W.npz",
+      "bytes": 3734,
+      "sha256": "206918d05becb9b0721257bb3cfa9fee16febd116e1dd2e3cfddfdfe15625670"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_05_Q.npz",
+      "bytes": 3735,
+      "sha256": "beb25687ddb834369161541481163e069f5b2dce37894df97a7069e5580dc196"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_05_U.npz",
+      "bytes": 3734,
+      "sha256": "bea6cb4de414c03be79cc3487414dd8e0ce76ef026ce905fb08c1b825a54e65d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_05_W.npz",
+      "bytes": 3737,
+      "sha256": "06a4b34dfec7538c9bfa52572383e2c610cfbef05be0009715dd9a2912c38970"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_06_Q.npz",
+      "bytes": 3736,
+      "sha256": "dedadee7f636b5ee2b7c89c837e4bdf272ad8bdbba3266b56680c3a91b515329"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_06_U.npz",
+      "bytes": 3732,
+      "sha256": "32a123391e0f1c7aa13ee123ff7b9298818389380794016968cecaa7f7c4e612"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_06_W.npz",
+      "bytes": 3738,
+      "sha256": "468fc6fb6ee59575d456ef6240e8577631cbc68bcfb246dd09c2587cd7d148f9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_07_Q.npz",
+      "bytes": 3737,
+      "sha256": "034755059678df3e007e5e45d8ac2b78e392ad113fc96928d3d90c80867491dd"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_07_U.npz",
+      "bytes": 3735,
+      "sha256": "3e39dadedb9a2722e9cbbb3f95eb74adccabf58d4beb5a79739732f8285bdcf0"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_07_W.npz",
+      "bytes": 3736,
+      "sha256": "ba4adbef725147089cfc808f80d2657372eea97d96dc2976bcc05613aeec3bbd"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_08_Q.npz",
+      "bytes": 3739,
+      "sha256": "f3d6b78028d63c2dce0454a4d5619a24c802545ca81badf3ac677e9dd115b6f2"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_08_U.npz",
+      "bytes": 3740,
+      "sha256": "587a0674e68a5edbac96017995f0a9ebfe499e913866f5b452e22b2cd89d1806"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_08_W.npz",
+      "bytes": 3740,
+      "sha256": "136e085982bb42e4f9282a041e8c146d72bb03f504d12764d0fa391a86022df2"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_09_Q.npz",
+      "bytes": 3753,
+      "sha256": "1fe08bd7d9d66aafc6379261e8d13f9e13dd2c8587e3cf9b847f86486b48ffed"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_09_U.npz",
+      "bytes": 3751,
+      "sha256": "d6fe6617a64af3c029a050c01d854dfc791a31d9d4ebd80087ae23c86702b40e"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_09_W.npz",
+      "bytes": 3754,
+      "sha256": "fe81f415d56872d1a4767d92dea993ac742fa2f981f6a7d296faefcf2d37b522"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_10_Q.npz",
+      "bytes": 3741,
+      "sha256": "4403cb2747c525e20bcbeaa23e25f5e1b7894b3460d49b43f9e2f4e6ac6ab857"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_10_U.npz",
+      "bytes": 3740,
+      "sha256": "a6b440f1b690a464a735891bf6d6fb31c64e428f3414f05a8d99367381dac2eb"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_10_W.npz",
+      "bytes": 3743,
+      "sha256": "7269be93cb330a0d878fe953f0d1c3553cbe37495b902e703977e74befe5fca1"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_11_Q.npz",
+      "bytes": 3736,
+      "sha256": "6c829ee79df72a9f17f9f8d7bb1940a1966e7cbb72eb1f22140d52fc68740504"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_11_U.npz",
+      "bytes": 3737,
+      "sha256": "1cd611f9e9c7bb91eb46b3cff33be0a23fca1972ca1984a189bb5d37dfc6a09c"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_11_W.npz",
+      "bytes": 3739,
+      "sha256": "46e0cb11334a92eae8a85f47ac7366b6f0c3c378c8e98d761b1ccfcc3cdf8d3e"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_12_Q.npz",
+      "bytes": 3742,
+      "sha256": "e1d8941cd53f77b18782b56919b0b590c14a1912d25665c0a8566c6b7edf7f4d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_12_U.npz",
+      "bytes": 3741,
+      "sha256": "1e52c1b7a10a5da4331778298d1da8a8dc86b22808c562d261bb7c9fed40ad7c"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\models\\session_12_W.npz",
+      "bytes": 3741,
+      "sha256": "e0bd139430d9ea9de6a7dc3d94d9e455408ac5bcacbcae3365e8f42c041762fb"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\paired_effects.csv",
+      "bytes": 1505,
+      "sha256": "8f8335bd187016e8f0ba6f1e8fc6f65508ccd636d41743fbd73fa8d29afa52c6"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\predictions.csv.gz",
+      "bytes": 1523752,
+      "sha256": "520509adc9845238e690bf14cc9fc2822c81788da62116187e7f8b4e65e79544"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\result.json",
+      "bytes": 2576,
+      "sha256": "089cd5768a4eb40e94554c08f0aa0aba25493950c2c0820ba5a42721fcc2e1e2"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_class_mass_control_v0_1\\session_metrics.csv",
+      "bytes": 3074,
+      "sha256": "f6b1b195deda6f2048b5bd9b6f2375309459e9971c7f584551049d9cdf92bbff"
     },
     {
       "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\config_before_scan.json",
@@ -6408,6 +6688,11 @@
       "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
     },
     {
+      "path": "06_experiments\\run_alfa_class_mass_control_v0_1.py",
+      "bytes": 6827,
+      "sha256": "0377ae61dc25b452dd5d0c3afd671f0a753d9e2211d1abec660611f7b75679b7"
+    },
+    {
       "path": "06_experiments\\run_alfa_family_date_robustness_v0_1.py",
       "bytes": 11388,
       "sha256": "e59a46b3c960341599d685b6fb606596a7256521c28ae474680c7d3c2f65a23f"
@@ -7283,6 +7568,16 @@
       "sha256": "09d294cafced1284f1ca4190ac71071892faee7319a45aff8ed9a514310b80be"
     },
     {
+      "path": "07_logs\\part_66_weighted_solver_fixtures.json",
+      "bytes": 439,
+      "sha256": "df0b0f8f6686ed4efd7ca885278de0e23de844bb507a17d7f93e530e89978f6a"
+    },
+    {
+      "path": "07_logs\\part_67_class_mass_control_checks.json",
+      "bytes": 624,
+      "sha256": "784abf7d1bd98c2f05ebf479ed0b42788b7be8ef00445894fbd37ad424032de4"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -7353,6 +7648,11 @@
       "sha256": "c5dac4de04232c2e79fdc30c3c8dc28c15b443fc9a28a07c3f261a3dc9fa8619"
     },
     {
+      "path": "07_logs\\parts_66_67_worklog.json",
+      "bytes": 1199,
+      "sha256": "f55179f12fc11eae2a66bc684b2c3bb5fec66d4d0474dd1cdcf6b26f6aff8882"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -7384,8 +7684,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17938,
-      "sha256": "76b4a2bea77b4f69ef4ecd14221c4949abedd86b9ac685c749329d04e5412ad0"
+      "bytes": 18754,
+      "sha256": "eef657efc37c347b19079633348ff320415928f64e7d17d6febe12f9d9257c79"
     }
   ]
 }

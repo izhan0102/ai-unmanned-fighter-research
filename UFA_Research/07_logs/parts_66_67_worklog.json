@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted frozen diagnostic implementation, fixture checks, fixed statistical fits, independent score/gradient/metric reconstruction, figure inspection and evidence brief.",
+  "new_study_fits": 36,
+  "synthetic_fixture_fits_separate": 5,
+  "new_llm_training_or_downloads": 0,
+  "new_source_acquisition": false,
+  "source_register_unchanged": true,
+  "prior_artifacts_preserved_except_documented_index": 1476,
+  "controlled_primary_mean_ap_difference": 0.01541362140721221,
+  "controlled_primary_median_ap_difference": 1.4747522301739036e-05,
+  "mean_after_largest_positive_group_removed": -0.006661528104713094,
+  "class_mass_only_control_reproduced_inclusion_effect": false,
+  "robust_favourable_recording_specific_effect_supported": false,
+  "novel_method_or_priority_established": false,
+  "external_validation": false,
+  "fixed_model_branch_status": "Closed under the previously written stopping rule; no further family or parameter sweeps",
+  "deliverable": "03_notes/controlled_research_result_brief_v0_1.md",
+  "scope": "Offline public unarmed UAV dataset study; no operational flight or combat implementation."
+}

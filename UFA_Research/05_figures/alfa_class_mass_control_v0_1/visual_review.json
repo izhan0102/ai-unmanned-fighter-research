@@ -1,0 +1,6 @@
+{
+  "reviewed": true,
+  "method": "Rendered PNG inspected through view_image",
+  "findings": "All 12 groups and three arms visible; primary positive/negative effects, mean, near-zero median and sign-reversing influence warning legible; no clipping observed.",
+  "png_sha256": "a9af9673eefa32afa2ef7215937ebb0b6c57122c3da51d5c93411e0ed084b135"
+}
