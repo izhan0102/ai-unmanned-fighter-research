@@ -1,0 +1,298 @@
+[
+  {
+    "session": "2018-07-18-15",
+    "unordered": {
+      "lower_exact": "-7/296088",
+      "upper_exact": "1/49348",
+      "lower": -2.3641620058901406e-05,
+      "upper": 2.0264245764772636e-05,
+      "lower_positive_uncertain_indices": [
+        2055,
+        2056,
+        2057
+      ],
+      "upper_positive_uncertain_indices": [
+        1162,
+        1161,
+        1163
+      ],
+      "uncertain_rows": 8
+    }
+  },
+  {
+    "session": "2018-07-18-16",
+    "unordered": {
+      "lower_exact": "-501/167168",
+      "upper_exact": "-1173/424778",
+      "lower": -0.0029969850689127104,
+      "upper": -0.002761442447584385,
+      "lower_positive_uncertain_indices": [
+        1167
+      ],
+      "upper_positive_uncertain_indices": [
+        1164,
+        2768,
+        1165,
+        1166,
+        2769,
+        2767,
+        2766
+      ],
+      "uncertain_rows": 8
+    }
+  },
+  {
+    "session": "2018-07-30-16",
+    "unordered": {
+      "lower_exact": "30472/1983681",
+      "upper_exact": "31164/1998161",
+      "lower": 0.015361340860753317,
+      "upper": 0.015596340835398148,
+      "lower_positive_uncertain_indices": [
+        3654,
+        3655,
+        3653,
+        3652
+      ],
+      "upper_positive_uncertain_indices": [
+        1231,
+        1230,
+        1232,
+        2589,
+        2590,
+        2591,
+        2588,
+        1229
+      ],
+      "uncertain_rows": 12
+    }
+  },
+  {
+    "session": "2018-07-30-17",
+    "unordered": {
+      "lower_exact": "-681/3467374",
+      "upper_exact": "-1/19734",
+      "lower": -0.00019640223408262276,
+      "upper": -5.067396371744198e-05,
+      "lower_positive_uncertain_indices": [
+        1170,
+        2209,
+        2208,
+        2207,
+        3731,
+        2206,
+        3734,
+        1173,
+        1171,
+        1172
+      ],
+      "upper_positive_uncertain_indices": [
+        3732,
+        3733,
+        4872,
+        4871,
+        4873,
+        4870
+      ],
+      "uncertain_rows": 16
+    }
+  },
+  {
+    "session": "2018-09-11-11",
+    "unordered": {
+      "lower_exact": "-1/213828",
+      "upper_exact": "0",
+      "lower": -4.676656003890978e-06,
+      "upper": 0.0,
+      "lower_positive_uncertain_indices": [],
+      "upper_positive_uncertain_indices": [
+        1037
+      ],
+      "uncertain_rows": 4
+    }
+  },
+  {
+    "session": "2018-09-11-14",
+    "unordered": {
+      "lower_exact": "-5850/7282949",
+      "upper_exact": "-5625/7306469",
+      "lower": -0.0008032460477205044,
+      "upper": -0.0007698657176263939,
+      "lower_positive_uncertain_indices": [
+        4867,
+        4868,
+        4866,
+        4869
+      ],
+      "upper_positive_uncertain_indices": [
+        1977,
+        1384,
+        1385,
+        1976,
+        3708,
+        1975,
+        3709,
+        1974,
+        3710,
+        3711,
+        1383,
+        1382
+      ],
+      "uncertain_rows": 16
+    }
+  },
+  {
+    "session": "2018-09-11-15",
+    "unordered": {
+      "lower_exact": "-49663/1592276",
+      "upper_exact": "-12343/407849",
+      "lower": -0.03118994445686552,
+      "upper": -0.03026365149847125,
+      "lower_positive_uncertain_indices": [],
+      "upper_positive_uncertain_indices": [
+        1990,
+        1989,
+        2656,
+        2657,
+        2658,
+        2659,
+        634,
+        1991,
+        1992,
+        633,
+        636,
+        635,
+        3431,
+        3433,
+        3430,
+        3432
+      ],
+      "uncertain_rows": 16
+    }
+  },
+  {
+    "session": "2018-09-11-17",
+    "unordered": {
+      "lower_exact": "13807/1998006",
+      "upper_exact": "7092/989863",
+      "lower": 0.006910389658489514,
+      "upper": 0.007164627832336394,
+      "lower_positive_uncertain_indices": [
+        3571,
+        3572,
+        3569,
+        3570,
+        4283,
+        4284,
+        4282,
+        1161,
+        2091,
+        1162,
+        1163,
+        2092,
+        4281,
+        2090,
+        1164,
+        2093
+      ],
+      "upper_positive_uncertain_indices": [],
+      "uncertain_rows": 16
+    }
+  },
+  {
+    "session": "2018-10-05-14",
+    "unordered": {
+      "lower_exact": "-904/109525",
+      "upper_exact": "-4111/515542",
+      "lower": -0.008253823328007304,
+      "upper": -0.007974132078472753,
+      "lower_positive_uncertain_indices": [],
+      "upper_positive_uncertain_indices": [
+        3751,
+        3752,
+        5192,
+        3749,
+        5191,
+        3750,
+        5190,
+        5189,
+        2191,
+        2189,
+        2190,
+        2188
+      ],
+      "uncertain_rows": 12
+    }
+  },
+  {
+    "session": "2018-10-05-15",
+    "unordered": {
+      "lower_exact": "41/289618",
+      "upper_exact": "33/46810",
+      "lower": 0.00014156578665690668,
+      "upper": 0.0007049775688955351,
+      "lower_positive_uncertain_indices": [],
+      "upper_positive_uncertain_indices": [
+        1871,
+        1870,
+        1873,
+        1872,
+        3046,
+        3047,
+        3049,
+        3048
+      ],
+      "uncertain_rows": 8
+    }
+  },
+  {
+    "session": "2018-10-05-16",
+    "unordered": {
+      "lower_exact": "0",
+      "upper_exact": "0",
+      "lower": 0.0,
+      "upper": 0.0,
+      "lower_positive_uncertain_indices": [],
+      "upper_positive_uncertain_indices": [],
+      "uncertain_rows": 4
+    }
+  },
+  {
+    "session": "2018-10-18-11",
+    "unordered": {
+      "lower_exact": "-178/1012807",
+      "upper_exact": "562/5154435",
+      "lower": -0.00017574918024855672,
+      "upper": 0.00010903231877014649,
+      "lower_positive_uncertain_indices": [
+        3390,
+        3391,
+        3393,
+        3392
+      ],
+      "upper_positive_uncertain_indices": [
+        6830,
+        1044,
+        1042,
+        1043,
+        6832,
+        4518,
+        6831,
+        6833,
+        1041,
+        2276,
+        2274,
+        2275,
+        2277,
+        4519,
+        5726,
+        5727,
+        5728,
+        4517,
+        4516,
+        5725
+      ],
+      "uncertain_rows": 24
+    }
+  }
+]

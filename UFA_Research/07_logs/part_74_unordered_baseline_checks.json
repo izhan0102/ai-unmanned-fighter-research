@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "synthetic_cases": 80,
+  "binary_label_assignments_enumerated": 2808,
+  "endpoint_witness_checks": 160,
+  "method_sha256": "3d034f95183f3f928c5f76c4f8e1c8611ab0624ac74151be071bef7c94c22d50",
+  "shared_rank_helper": "Existing doubled-rank helper reused; direct pair-counting checks do not use it.",
+  "new_model_fits": 0
+}

@@ -1,0 +1,31 @@
+{
+  "accessed_utc": "2026-12-02T15:44:45.514514+00:00",
+  "url": "https://lirias.kuleuven.be/retrieve/60677580-6862-41d5-b78e-7b43b6f88ac1",
+  "local_pdf_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\imprecise_auc_primary_v0_1\\Vandervorst_2024_thesis.pdf",
+  "bytes": 1610449,
+  "sha256": "cf168f1f39771ebe5874855e11c813f918a524c6a6eb4a8773776eb1db3b0314",
+  "pdf_pages": 139,
+  "selected_text_pages_1_based": [
+    1,
+    54,
+    55,
+    56,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "acquisition_mechanism": "Bounded .NET HttpClient stream using default Windows TLS certificate validation",
+  "initial_access_failures": [
+    "Python urllib local issuer certificate verification error",
+    "HEAD response omitted a confirmed length; unbounded transfer was refused",
+    "Web PDF screenshots returned access errors"
+  ],
+  "tls_certificate_validation_disabled": false,
+  "review_status": "Selected text extracted; relevant-page rendering and reading recorded separately",
+  "redistribution": "Full thesis, extraction and renders stay in ignored local runtime. Only bibliographic metadata, access hash and short analysis notes enter Git.",
+  "source_type": "Primary university dissertation, not a claim of independently reproduced methods"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Insurance Fraud Prediction with Machine Learning",
+  "author": "Felix Vandervorst",
+  "year": 2024,
+  "source_pdf_sha256": "cf168f1f39771ebe5874855e11c813f918a524c6a6eb4a8773776eb1db3b0314",
+  "pdf_pages_visually_reviewed_1_based": [
+    64,
+    65
+  ],
+  "printed_pages": [
+    44,
+    45
+  ],
+  "section": "2.3.5 and Table 2.2",
+  "render_hashes": {
+    "review-064.png": "3859163aa71b9c0ee8db2172c3265f7bda5889ef0327589e8c60c03682b371e7",
+    "review-065.png": "47b25efef4cd4003fefe23c33fe798e30f7d6796feb4058f55778c5ae36d14e6"
+  },
+  "full_thesis_reviewed": false,
+  "method_reproduced": false,
+  "complete_source_redistributed": false
+}

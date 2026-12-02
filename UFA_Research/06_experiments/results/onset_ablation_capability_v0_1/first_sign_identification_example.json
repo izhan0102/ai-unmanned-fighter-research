@@ -1,0 +1,95 @@
+{
+  "case": 40,
+  "scores_a": [
+    5,
+    5,
+    0,
+    6,
+    4
+  ],
+  "scores_b": [
+    5,
+    3,
+    2,
+    4,
+    4
+  ],
+  "fixed_labels": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bands": [
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "ordered": {
+    "lower": -0.5,
+    "upper": -0.25,
+    "lower_exact": "-1/2",
+    "upper_exact": "-1/4",
+    "lower_suffix_counts": [
+      1
+    ],
+    "upper_suffix_counts": [
+      2
+    ],
+    "positive_count_range": [
+      1,
+      4
+    ],
+    "uncertain_rows": 3,
+    "groups": 1,
+    "reachable_count_states": 4,
+    "dp_transitions": 4,
+    "states": [
+      {
+        "uncertain_positives": 0,
+        "minimum_linear_contribution": 0,
+        "maximum_linear_contribution": 0,
+        "lower_exact": "-3/8",
+        "upper_exact": "-3/8"
+      },
+      {
+        "uncertain_positives": 1,
+        "minimum_linear_contribution": -3,
+        "maximum_linear_contribution": -3,
+        "lower_exact": "-1/2",
+        "upper_exact": "-1/2"
+      },
+      {
+        "uncertain_positives": 2,
+        "minimum_linear_contribution": 0,
+        "maximum_linear_contribution": 0,
+        "lower_exact": "-1/4",
+        "upper_exact": "-1/4"
+      },
+      {
+        "uncertain_positives": 3,
+        "minimum_linear_contribution": 0,
+        "maximum_linear_contribution": 0,
+        "lower_exact": "-3/8",
+        "upper_exact": "-3/8"
+      }
+    ]
+  },
+  "unordered": {
+    "lower_exact": "-1/2",
+    "upper_exact": "0",
+    "lower": -0.5,
+    "upper": 0.0,
+    "lower_positive_uncertain_indices": [
+      4
+    ],
+    "upper_positive_uncertain_indices": [
+      3
+    ],
+    "uncertain_rows": 3
+  },
+  "selection": "First qualifying example in the previously fixed 120-case development schedule; not a new test or aircraft observation."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "sessions": 12,
+  "new_model_fits": 0,
+  "same_prediction_rows": 47111,
+  "same_ambiguous_rows": 144,
+  "unordered_paired_macro_interval": [
+    -0.0017692643571666892,
+    -0.0015187102420589353
+  ],
+  "unordered_paired_macro_exact": [
+    "-894843159128610546192652867663779391636563778215121631/505771314221023366556935529428986339407661302458355635200",
+    "-17326165873153789464320332044833834565640041817/11408473712315575644157768254709015122698354745168"
+  ],
+  "ordered_paired_macro_interval": [
+    -0.0017692263579658868,
+    -0.0015202969061695883
+  ],
+  "unordered_macro_width": 0.0002505541151077539,
+  "ordered_macro_width": 0.0002489294517962984,
+  "unordered_to_ordered_width_ratio": 1.0065266014114913,
+  "relative_width_reduction_from_temporal_constraint": 0.006484281093355007,
+  "macro_sign_identified_without_temporal_order": true,
+  "sessions_where_temporal_order_resolves_otherwise_unidentified_sign": 0,
+  "previous_marginal_to_ordered_ratio": 32.60313497741014,
+  "warning": "The previous 32.6-fold comparison does not isolate temporal order; this ablation isolates its incremental effect over common-label pairing.",
+  "scope": "Adaptive fixed-score mathematical-contract ablation; no independent ground truth, new detector or established novelty."
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "sessions": 12,
+  "positive_count_states_checked": 156,
+  "endpoint_witnesses_independently_checked": 24,
+  "ordered_interval_inside_unordered_interval_all_sessions": true,
+  "source_hashes_checked": true,
+  "new_model_fits": 0,
+  "scope": "Arithmetic and finite-set comparison only; not independent scholarly novelty review."
+}

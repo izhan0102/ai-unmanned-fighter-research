@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "status": "DEFER_AS_MAIN_NOVEL_CONTRIBUTION_ON_CURRENT_EVIDENCE",
+  "solver_correctness_retracted": false,
+  "previous_32_6_ratio_numerically_retracted": false,
+  "attribution_correction": "The earlier marginal bounds already enforce onset order. Their 32.6-fold difference from the ordered paired bound measures shared-label coupling, not an incremental temporal-order benefit.",
+  "temporal_relative_width_reduction_on_ALFA": 0.006484281093355007,
+  "additional_real_session_sign_decisions": 0,
+  "unordered_pairing_already_resolves_macro_sign": true,
+  "constructed_cases_with_additional_sign_decision": 3,
+  "constructed_results_are_development_not_aircraft_evidence": true,
+  "novelty_established": false,
+  "exact_method_priority": "Unresolved; primary aggregate-label lead still unreviewed",
+  "required_before_promotion": [
+    "Verified distinction from closest primary methods",
+    "Compatible independently justified ambiguity setting demonstrating practical value"
+  ],
+  "not_justified": [
+    "Calling the 32.6-fold change a temporal-order benefit",
+    "Using the largest constructed effect as an aircraft result",
+    "Choosing wider bands or new models to force a favourable comparison"
+  ]
+}

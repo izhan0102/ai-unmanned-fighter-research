@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "1b97d478996a12cfffbe1d8a35685e18a76b7afd60285283d72765380fa0279a",
+  "method_sha256": "3d034f95183f3f928c5f76c4f8e1c8611ab0624ac74151be071bef7c94c22d50",
+  "fixture_sha256": "a81401681b7fc270804d9155db507fe194d62f360daff0f07c4d371bc067ca51",
+  "input_hashes": {
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\score_inputs.csv.gz": "8b5ef7426ee7d9759eecd2b94709784a9f3194ff076f8033423557398cf7cd0d",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\session_bound_details.json": "91ebc54baf36d5b55df98e6aa1be8c5968b0e9f0e398bb99e4f7c7d25750cce4",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\allowed_bands.json": "a7ff5e2a94420787cb16f70b4d17b8adc920f25ff4872fcc37901ad7d32c29c2",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\result.json": "f98da5d172515c765273b65eafdc6e7d0d0c30f378f3f284c850f33bc6326b67"
+  },
+  "new_model_fits": 0
+}

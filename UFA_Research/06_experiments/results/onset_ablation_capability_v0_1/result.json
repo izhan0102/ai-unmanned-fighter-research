@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "cases": 120,
+  "same_existing_seed_schedule": true,
+  "new_test_set": false,
+  "model_fits": 0,
+  "cases_with_strictly_narrower_ordered_interval": 71,
+  "cases_with_additional_sign_identification": 3,
+  "median_relative_width_reduction": 0.0660436137071651,
+  "maximum_relative_width_reduction": 0.7333333333333333,
+  "scope_sha256": "75fa8327bdc24ff36f4283d7eb490b269b78329e834229a484b945613d0ceb53",
+  "interpretation": "Constructed mathematical capability only. It does not replace the small incremental gain observed on ALFA, establish physical validity, or prove novelty."
+}

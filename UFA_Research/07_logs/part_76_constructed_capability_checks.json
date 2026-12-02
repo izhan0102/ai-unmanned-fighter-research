@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "selected_development_sign_gain_cases_checked": 3,
+  "all_unordered_binary_assignments_for_these_cases": 32,
+  "method": "Direct positive-negative pair counting and explicit monotone-label filtering; no rank helper or DP imported",
+  "scope": "Validates the selected mathematical examples, not their prevalence in new data or any aircraft result."
+}

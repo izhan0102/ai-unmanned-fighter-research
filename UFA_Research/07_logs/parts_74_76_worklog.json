@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted novelty stress testing, exact sorting baseline, exhaustive synthetic checks, real-data ablation, selected primary PDF review, figures and attribution correction.",
+  "new_model_fits": 0,
+  "new_weight_downloads": 0,
+  "real_sessions": 12,
+  "ambiguous_labels_unchanged": 144,
+  "temporal_incremental_relative_width_reduction": 0.006484281093355007,
+  "extra_real_sign_decisions": 0,
+  "toy_capability_cases": 120,
+  "extra_toy_sign_decisions": 3,
+  "prior_artifacts_preserved_except_documented_index_and_register": 1596,
+  "source_register_original_bytes": 34184,
+  "source_register_original_sha256": "d10433d1971c4952eef9e237542b2f973b6479ba360cbf5f279ee07343bcfe6e",
+  "source_register_prefix_preserved": true,
+  "novelty_established": false,
+  "main_contribution_decision": "DEFER_AS_MAIN_NOVEL_CONTRIBUTION_ON_CURRENT_EVIDENCE",
+  "scope": "Offline unarmed-UAV evaluation methodology; no operational flight/control or combat implementation."
+}

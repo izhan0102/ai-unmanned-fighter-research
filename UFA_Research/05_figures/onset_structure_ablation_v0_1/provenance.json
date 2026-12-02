@@ -1,0 +1,8 @@
+{
+  "source_hashes": {
+    "06_experiments\\results\\onset_structure_ablation_v0_1\\result.json": "8a876b057a8e6471473d25d79971bfb3f785c24460f089ceb60c98a1af2d0034",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\result.json": "f98da5d172515c765273b65eafdc6e7d0d0c30f378f3f284c850f33bc6326b67"
+  },
+  "plot_script_sha256": "4e38f6e2d0ce07aadb3097701b86c6124199a42d85753f8c5138c8a2238b99e3",
+  "units": "100 times raw AUC difference; percentage points"
+}

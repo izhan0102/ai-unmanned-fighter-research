@@ -1,0 +1,6 @@
+{
+  "reviewed": true,
+  "method": "Rendered PNG inspected through view_image",
+  "findings": "Three comparators, common units and explicit paired-bound zoom readable; small incremental effect is stated numerically; no clipping observed.",
+  "png_sha256": "3a7f487353ae35fff8c76d1929b59adec4b3cb7770a2683dad1660e32935d62f"
+}

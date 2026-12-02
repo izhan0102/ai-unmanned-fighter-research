@@ -1,0 +1,4 @@
+method,lower_raw_auc_difference,upper_raw_auc_difference
+Separate marginal subtraction,-0.005697658220749484,0.002418222296017943
+"Paired, no temporal order",-0.0017692643571666892,-0.0015187102420589353
+"Paired, ordered onset bands",-0.0017692263579658868,-0.0015202969061695883
