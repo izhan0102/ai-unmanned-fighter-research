@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "source": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\fit_log.json",
+  "source_sha256": "8b545182a1d7dedceb9fa95df97dde4b603d4a59c4440e31d884d1fb99fbeb1d",
+  "calculation_script_sha256": "b265a1dc95034eae364d6453a1fc14bb35033c2a3e972d74558d491ca1fcb44f",
+  "session_comparisons": 12,
+  "new_model_fits": 0,
+  "quarantine_positive_fraction_range": [
+    0.1489726446746504,
+    0.17353791975852095
+  ],
+  "include_positive_fraction_range": [
+    0.14183785296243617,
+    0.1650123179219785
+  ],
+  "positive_fraction_change_percentage_point_range": [
+    -0.852560183654244,
+    -0.6974954876507372
+  ],
+  "exact_class_mass_matching_identities_passed": true,
+  "interpretation": "The existing comparison changes class mass as well as the source feature distribution and fitted preprocessing. It does not isolate a semantic or physically verified label benefit. The weighted control is a proposed diagnostic, not an executed fit or new learning method."
+}

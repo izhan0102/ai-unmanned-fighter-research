@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted bounded literature search, source screening, evidence matrix, exact class-mass calculations, independent arithmetic checks and contribution decision.",
+  "completed_steps": [
+    "Define precise candidate contribution",
+    "Compare nine closest primary/software sources",
+    "Map eight claims to evidence and calculate unresolved class-mass confound",
+    "Design one falsifiable fixed-control study without fitting it",
+    "Record explicit no-go for a novel method and conditional empirical continuation"
+  ],
+  "new_model_fits": 0,
+  "new_llm_training_or_downloads": 0,
+  "telemetry_acquired": false,
+  "external_predictive_validation": false,
+  "novelty_established": false,
+  "method_claim": "NO_GO",
+  "continuation": "One bounded class-mass control; 36 planned fits are not executed results",
+  "prior_artifacts_preserved_except_documented_index_and_register": 1443,
+  "source_register_original_bytes": 31553,
+  "source_register_original_sha256": "1938d9dbcd4a600f7d9840f0d80e5d349d60cbb38c7f7007f386614c2ca96153",
+  "source_register_prefix_preserved": true,
+  "decision": "04_data/novelty_decision_v0_1/decision.json",
+  "check_report": "07_logs/part_65_decision_evidence_checks.json",
+  "scope": "Offline public unarmed UAV dataset evaluation; no autonomous combat or flight-control implementation."
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "method_novelty_decision": "NO_GO",
+  "empirical_case_study_decision": "CONDITIONAL_GO_FOR_ONE_DEFINED_CONTROL",
+  "novelty_established": false,
+  "closest_work_rows": 9,
+  "candidate_claims": 8,
+  "new_fits_this_batch": 0,
+  "next_control_planned_fits_not_executed": 36,
+  "followup_protocol": "00_admin/alfa_class_mass_control_protocol_v0_1.md",
+  "scope": "One same-corpus empirical diagnostic, not a new detector, external validation or fighter solution.",
+  "stop_rule": "Do not add more general audits or model sweeps to imply novelty. If the defined control and closest-work comparison leave no identifiable empirical contribution, retain as a reproduction exercise and reconsider the research question.",
+  "evidence_hashes": {
+    "04_data\\novelty_decision_v0_1\\closest_work_matrix.csv": "bce98379f09c3ccacacd87abe4d08f4d6bf825856780f1c0360b54414f4c7cf2",
+    "04_data\\novelty_decision_v0_1\\contribution_claim_ledger.csv": "f82f8597314e157bbdd5fb55c51daf4d42aa3c148ead0a311fee66394c48e2d5",
+    "06_experiments\\results\\alfa_class_mass_confound_v0_1\\result.json": "dda253e3f991ecfc96ad6bc00de40661d34b15c7bfb3c3be3d4a9689ed948a54",
+    "00_admin\\alfa_class_mass_control_protocol_v0_1.md": "9030f742d68482a35c0a3ed869a94ec459d48baaf858baf3b9f3ae022adfe784"
+  }
+}

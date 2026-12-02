@@ -1,0 +1,9 @@
+claim_id,candidate,status,evidence,reason,allowed_interpretation
+C01,New rule: quarantine explicitly unlabelled UAV data,REJECTED_AS_NEW_RULE,P40; P46,Existing exclusion and contaminated-unlabelled research already cover the principle,No priority or new rule claim
+C02,New method: group telemetry before splitting,REJECTED_AS_NEW_METHOD,P41; P42; S34,Grouping and provenance policies already exist,Retain as correct evaluation practice
+C03,New general evidence-preserving dataset audit,REJECTED_AS_NEW_GENERAL_METHOD,P44; P45; P47; S34,Quality audits and evidence/provenance structures are prior art,Do not rename a known workflow and claim invention
+C04,Quarantine or inclusion is universally superior,UNSUPPORTED,03_notes/part_54_robustness_results.md,"Observed group harms, metric disagreement and influence sensitivity",No universal performance recommendation or physical label inference
+C05,A published aircraft benchmark score is wrong,UNSUPPORTED,03_notes/part_48_evidence_manifest_and_annotation_question.md,Author-model predictions and exact published pipeline not reproduced,Describe only inspectable artifact behaviour
+C06,Documented label assumptions alter this fixed ALFA evaluation,SUPPORTED_DESCRIPTIVE_FINDING_NOVELTY_UNESTABLISHED,06_experiments/results/alfa_family_date_robustness_v0_1/result.json,Same-corpus results verified; class-mass and preprocessing effects remain coupled,Conditional empirical case study; one defined control required
+C07,Independent second-corpus audit validates model generalisation,REJECTED_INFERENCE,03_notes/part_60_external_experiment_decision.md,UAV-SEAD metadata audit has no model predictions or shared precise label unit,Second case study is supporting readiness evidence only
+C08,The repository is a novel unmanned fighter development solution,UNSUPPORTED,03_notes/part_60_external_experiment_decision.md,"No aircraft design, real-flight validation or integrated system evidence",Do not compile under this claim

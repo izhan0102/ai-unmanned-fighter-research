@@ -1,0 +1,753 @@
+
+
+
+  [2009.13807v5] Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+  
+  
+  
+  
+
+
+
+
+    Skip to main content
+
+
+
+
+
+  
+  
+    
+  
+  
+    
+      
+      
+    
+    Search
+  
+  
+    
+      
+    
+  
+  
+    Submit
+    Donate
+    
+Log in  
+
+
+
+  
+
+    
+      Search arXiv
+      
+      
+      
+    
+    
+
+      Press Enter to search · Advanced search
+    
+  
+
+
+    
+      
+
+
+
+
+  
+
+    
+
+      
+Computer Science > Machine Learning
+    
+
+    
+
+      arXiv:2009.13807v5 (cs)
+    
+
+
+
+  
+
+    
+
+  [Submitted on 29 Sep 2020 (v1), last revised 3 Sep 2022 (this version, v5)]
+    
+Title:Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress
+    
+Authors:Renjie Wu, Eamonn J. Keogh            
+View a PDF of the paper titled Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress, by Renjie Wu and 1 other authors
+    View PDF
+
+
+
+    
+            Abstract:Time series anomaly detection has been a perennially important topic in data science, with papers dating back to the 1950s. However, in recent years there has been an explosion of interest in this topic, much of it driven by the success of deep learning in other domains and for other time series tasks. Most of these papers test on one or more of a handful of popular benchmark datasets, created by Yahoo, Numenta, NASA, etc. In this work we make a surprising claim. The majority of the individual exemplars in these datasets suffer from one or more of four flaws. Because of these four flaws, we believe that many published comparisons of anomaly detection algorithms may be unreliable, and more importantly, much of the apparent progress in recent years may be illusionary. In addition to demonstrating these claims, with this paper we introduce the UCR Time Series Anomaly Archive. We believe that this resource will perform a similar role as the UCR Time Series Classification Archive, by providing the community with a benchmark that allows meaningful comparisons between approaches and a meaningful gauge of overall progress.
+    
+
+    
+    
+
+              
+
+          Comments:
+          Full paper accepted by IEEE TKDE, extended abstract accepted by IEEE ICDE 2022
+        
+
+
+          Subjects:
+          
+            Machine Learning (cs.LG); Machine Learning (stat.ML)
+        
+
+          Cite as:
+          arXiv:2009.13807 [cs.LG]
+        
+        
+
+           
+          (or 
+              arXiv:2009.13807v5 [cs.LG] for this version)
+          
+        
+        
+
+           
+                        https://doi.org/10.48550/arXiv.2009.13807
+
+              
+                
+                Focus to learn more
+              
+              
+              
+
+                                  arXiv-issued DOI via DataCite
+            
+          
+                
+
+          Journal reference:
+          38th IEEE International Conference on Data Engineering (ICDE), 2022, pp. 1479-1480
+        
+        
+
+          
+            Related DOI:
+          
+          https://doi.org/10.1109/TKDE.2021.3112126 https://doi.org/10.1109/ICDE53745.2022.00116
+
+            
+            
+
+              
+                
+                Focus to learn more
+              
+              
+              
+
+                
+                DOI(s) linking to related resources
+              
+            
+          
+        
+
+    
+  
+
+    
+
+      
+Submission history From: Renjie Wu [view email]                  [v1]
+        Tue, 29 Sep 2020 06:29:04 UTC (1,517 KB)
+            [v2]
+        Wed, 30 Sep 2020 18:49:13 UTC (1,518 KB)
+            [v3]
+        Thu, 8 Oct 2020 20:40:27 UTC (1,517 KB)
+            [v4]
+        Thu, 26 Aug 2021 20:55:28 UTC (2,020 KB)
+    [v5]
+        Sat, 3 Sep 2022 04:46:38 UTC (2,020 KB)
+
+  
+  
+
+    
+
+      
+      Full-text links:
+      
+Access Paper:
+      
+  
+
+View a PDF of the paper titled Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress, by Renjie Wu and 1 other authors
+View PDF
+      
+view license
+    
+        
+
+      
+Additional Features
+      
+        
+Audio Summary
+      
+    
+    
+
+    
+Current browse context:
+  
+cs.LG
+
+  
+
+
+      < prev
+    
+      |      
+      next >
+    
+  
+
+    new
+     | 
+    recent
+     | 2020-09
+  
+
+    Change to browse by:
+    
+
+        cs
+        stat
+        stat.ML
+    
+  
+
+    
+      
+
+        
+References & Citations
+        
+          
+SciX
+Google Scholar
+          
+Semantic Scholar
+        
+        
+
+      
+
+
+
+    
+DBLP - CS Bibliography
+    
+
+      listing | bibtex    
+    
+
+Eamonn J. Keogh    
+  
+
+    export BibTeX citation
+    Loading...
+
+
+
+
+    
+
+        
+
+            
+BibTeX formatted citation
+            ×
+        
+        
+
+            loading...
+        
+        
+
+            Data provided by: 
+            
+        
+    
+
+
+  
+
+Bookmark
+    
+  
+  
+    
+  
+  
+  
+
+
+
+  
+
+    Bibliographic Tools
+    
+
+      
+Bibliographic and Citation Tools
+      
+
+        
+
+          
+
+            
+              
+              
+              Bibliographic Explorer Toggle
+            
+          
+          
+
+            Bibliographic Explorer (What is the Explorer?)
+          
+        
+        
+
+          
+
+            
+              
+              
+              Connected Papers Toggle
+            
+          
+          
+
+            Connected Papers (What is Connected Papers?)
+          
+        
+
+          
+
+            
+              
+              
+              Litmaps Toggle
+            
+          
+          
+
+            Litmaps (What is Litmaps?)
+          
+        
+        
+
+          
+
+            
+              
+              
+              scite.ai Toggle
+            
+          
+          
+
+            scite Smart Citations (What are Smart Citations?)
+          
+        
+      
+        
+
+        
+
+        
+
+        
+
+    
+
+
+    
+    Code, Data, Media
+    
+
+      
+Code, Data and Media Associated with this Article
+      
+
+        
+
+          
+
+            
+              
+              
+              alphaXiv Toggle
+            
+          
+          
+
+            alphaXiv (What is alphaXiv?)
+          
+        
+
+        
+
+          
+
+            
+              
+              
+              Links to Code Toggle
+            
+          
+          
+
+            CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+          
+        
+
+        
+
+          
+
+            
+              
+              
+              DagsHub Toggle
+            
+          
+          
+
+            DagsHub (What is DagsHub?)
+          
+        
+  
+        
+
+          
+
+            
+              
+              
+              GotitPub Toggle
+            
+          
+          
+
+            Gotit.pub (What is GotitPub?)
+          
+        
+
+        
+
+          
+
+            
+              
+              
+              Huggingface Toggle
+            
+          
+          
+
+            Hugging Face (What is Huggingface?)
+          
+        
+
+        
+
+          
+
+            
+              
+              
+              ScienceCast Toggle
+            
+          
+          
+
+            ScienceCast (What is ScienceCast?)
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+    
+
+
+      
+      Demos
+      
+
+        
+Demos
+        
+
+          
+
+            
+
+              
+                
+                
+                Replicate Toggle
+              
+            
+            
+
+              Replicate (What is Replicate?)
+            
+          
+          
+
+            
+
+              
+                
+                
+                Spaces Toggle
+              
+            
+            
+
+              Hugging Face Spaces (What is Spaces?)
+            
+          
+          
+
+            
+
+              
+                
+                
+                Spaces Toggle
+              
+            
+            
+
+              TXYZ.AI (What is TXYZ.AI?)
+            
+          
+        
+        
+
+        
+
+        
+
+      
+      
+      Related Papers
+      
+
+        
+Recommenders and Search Tools
+        
+
+          
+
+            
+
+              
+                
+                
+                Link to Influence Flower
+              
+            
+            
+
+              Influence Flower (What are Influence Flowers?)
+            
+          
+          
+
+            
+
+              
+                
+                
+                Core recommender toggle
+              
+            
+            
+
+              CORE Recommender (What is CORE?)
+            
+                    
+
+            
+
+              
+                
+                
+                IArxiv recommender toggle
+              
+            
+            
+
+              IArxiv Recommender
+              (What is IArxiv?)
+            
+          
+
+        
+
+        
+
+          
+            
+Author
+            
+Venue
+            
+Institution
+            
+Topic
+          
+          
+
+            
+
+            
+
+            
+
+            
+
+          
+        
+        
+
+        
+
+      
+
+      
+      
+        About arXivLabs
+      
+      
+
+        
+
+          
+
+            
+arXivLabs: experimental projects with community collaborators
+            
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+            
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+            
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+          
+          
+
+            
+
+          
+        
+      
+
+    
+
+
+  
+
+    Which authors of this paper are endorsers? |
+    Disable MathJax (What is MathJax?)
+    
+  
+  
+
+      
+    
+
+
+  
+
+    
+
+      
+
+        We gratefully acknowledge support from our major funders,
+        member institutions, ,
+        and all contributors.
+      
+      
+        About ·
+        Help ·
+        Contact ·
+        Subscribe ·
+        Copyright ·
+        Privacy ·
+        Accessibility ·
+        Operational Status (opens in new tab)
+      
+    
+  
+  
+
+
+

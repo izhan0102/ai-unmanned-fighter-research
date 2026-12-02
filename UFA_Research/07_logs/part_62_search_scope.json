@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "queries_executed": [
+    "UAV anomaly dataset annotation uncertainty unlabelled provenance evaluation ALFA data leakage",
+    "time series anomaly detection benchmark label quality missing annotations evaluation auditing",
+    "\"ALFA\" \"unknown\" \"ground truth\" anomaly detection exclude",
+    "\"UAV-SEAD\" \"annotation\" audit",
+    "\"missing labels\" \"anomaly detection\" evaluation uncertainty",
+    "\"positive unlabeled\" \"anomaly detection\" evaluation labels",
+    "\"The Elephant in the Room\" \"arxiv\" Paparrizos",
+    "\"Current Time Series Anomaly Detection Benchmarks\" \"arxiv\"",
+    "\"UAV-SEAD\" \"audit\" \"labels\"",
+    "\"ALFA\" \"unlabeled\" \"AeroTSBoost\""
+  ],
+  "selected_primary_sources": [
+    "P40",
+    "P41",
+    "P42",
+    "P43",
+    "P44",
+    "P45",
+    "P46",
+    "P47",
+    "S34"
+  ],
+  "selection": "Close concept overlap and directly relevant UAV datasets; existing archived sources reused; selected new primary pages acquired.",
+  "scope_limits": [
+    "Targeted narrative search, not systematic or exhaustive",
+    "Search ranking, indexing and terminology can miss relevant work",
+    "Complete outbound result pages not mirrored",
+    "No exact matching study located is not proof of absence or priority",
+    "Post-2026 issue date of PU journal is not treated as prior publication date; accessible arXiv versions 2024-2026 establish availability"
+  ],
+  "new_source_manifest": "07_logs/part_62_primary_source_acquisition.json"
+}

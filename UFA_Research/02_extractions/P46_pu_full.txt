@@ -1,0 +1,3924 @@
+
+
+
+Deep Positive-Unlabeled Anomaly Detection for Contaminated Unlabeled Data
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+  
+    
+      Report GitHub Issue
+      ×
+    
+
+    
+
+      Title:
+      
+
+      
+Content selection saved. Describe the issue below:
+
+      Description:
+      
+    
+
+    
+      Submit without GitHub
+      Submit in GitHub
+    
+  
+
+
+
+
+
+
+
+  
+  
+    
+  
+  
+    
+      
+    
+  
+
+    Why HTML?
+    
+      Report Issue
+        
+      Back to Abstract
+    
+    
+      Download PDF
+        
+      Contents
+    
+    
+      Reading mode
+    
+    
+      Colour theme
+    
+
+
+
+
+
+Abstract
+
+1 Introduction
+
+2 Related Work
+
+
+2.1 Unsupervised Anomaly Detection
+
+2.2 Semi-supervised Anomaly Detection
+
+2.3 Positive-Unlabeled Learning
+
+
+3 Preliminaries
+
+
+3.1 Problem Setup
+
+3.2 Autoencoder
+
+3.3 Autoencoding Binary Classifier
+
+
+4 Proposed Method
+
+
+4.1 Positive-Unlabeled Autoencoder
+
+4.2 Positive-Unlabeled Support Vector Data Description
+
+
+5 Theoretical Analysis
+
+6 Experiments
+
+
+6.1 Data
+
+6.2 Methods
+
+6.3 Setup
+
+6.4 Results
+
+6.5 Hyperparameter Sensitivity
+
+
+7 Conclusion and Limitations
+
+References
+
+A Pseudo Code
+
+B Dataset Example
+
+C Anomaly Detection Performance with Various Numbers of Unlabeled Anomalies
+
+D Anomaly Detection Performance for Seen and Unseen Anomalies
+
+E Anomaly Detection Performance on MVTec AD
+
+F End-to-End Anomaly Detection with Class Prior Estimation
+
+G Anomaly Detection Performance for Each Normal Class
+
+H Analysis of Unseen Anomaly Contamination
+
+
+
+
+
+
+  
+    License: CC BY-NC-ND 4.0
+  
+  
+
+arXiv:2405.18929v3 [stat.ML] 24 Sep 2026
+
+
+
+
+Deep Positive-Unlabeled Anomaly Detection for Contaminated Unlabeled Data
+
+
+
+Hiroshi Takahashi
+
+  
+Tomoharu Iwata
+
+  
+Atsutoshi Kumagai
+
+  
+Yuuki Yamanaka
+
+
+
+Abstract
+    
+
+Semi-supervised anomaly detection, which aims to improve the anomaly detection performance by using a small amount of labeled anomaly data in addition to unlabeled data, has attracted attention.
+Existing semi-supervised approaches assume that most unlabeled data are normal,
+and train anomaly detectors by minimizing the anomaly scores for the unlabeled data
+while maximizing those for the labeled anomaly data.
+However, in practice, the unlabeled data are often contaminated with anomalies.
+This weakens the effect of maximizing the anomaly scores for anomalies,
+and prevents us from improving the detection performance.
+To solve this,
+we propose the deep positive-unlabeled anomaly detection framework,
+which integrates positive-unlabeled learning with deep anomaly detection models such as autoencoders and deep support vector data descriptions.
+Our approach enables the approximation of anomaly scores for normal data using the unlabeled data and the labeled anomaly data.
+Therefore,
+without labeled normal data,
+our approach can train anomaly detectors by minimizing the anomaly scores for normal data while maximizing those for the labeled anomaly data.
+We also provide a theoretical analysis establishing a generalization error bound for the proposed objective, guaranteeing that the empirical minimizer converges asymptotically to the ideal minimizer.
+Our approach achieves better detection performance than existing approaches on various datasets.
+  
+
+
+
+
+1 Introduction
+
+
+
+
+Anomaly detection,
+which aims to identify unusual data points,
+is an important task in machine learning (Ruff et al., 2021).
+It has been performed in various fields such as cyber-security (Kwon et al., 2019),
+infrastructure monitoring (Borghesi et al., 2019),
+novelty detection (Marchi et al., 2015),
+medical diagnosis (Litjens et al., 2017),
+and natural sciences (Min et al., 2017; Cerri et al., 2019; Pracht et al., 2020).
+
+
+
+
+In general, anomaly detection is performed by unsupervised learning because it does not require expensive and time-consuming labeling.
+Unsupervised approaches assume that most unlabeled data are normal,
+and try to detect anomalies by using an anomaly score, which represents the difference from normal data (Hinton and Salakhutdinov, 2006; Ruff et al., 2018).
+Although these approaches are easy to handle,
+their detection performance is limited because they cannot use information about anomalies.
+To improve the detection performance,
+semi-supervised anomaly detection uses a small amount of labeled anomaly data in addition to unlabeled data.
+Existing semi-supervised approaches train anomaly detectors to minimize the anomaly scores for the unlabeled data,
+and to maximize those for the labeled anomaly data (Hendrycks et al., 2018; Ruff et al., 2019; Yamanaka et al., 2019).
+However, in practice, the unlabeled data are often contaminated with anomalies.
+This weakens the effect of maximizing the anomaly scores for anomalies,
+and prevents us from improving the anomaly detection performance.
+This frequently occurs because it is difficult to label all anomalies.
+
+
+
+
+To handle contaminated unlabeled data,
+we propose the deep positive-unlabeled anomaly detection framework,
+which integrates positive-unlabeled (PU) learning (Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017) with deep anomaly detectors such as the autoencoder (AE) (Hinton and Salakhutdinov, 2006) and the deep support vector data description (DeepSVDD) (Ruff et al., 2018).
+PU learning assumes that an unlabeled data distribution is a mixture of normal and anomaly data distributions11
+            1
+            
+            
+            
+          Note that the anomaly data in the training dataset follow the anomaly data distribution,
+but new types of anomalies, unseen during training, may not follow this distribution.
+In general, no distribution can fully represent all possible anomalies.
+.
+Accordingly, the normal data distribution is approximated by using the unlabeled and anomaly data distributions.
+With this assumption,
+we approximate the anomaly scores for normal data using the unlabeled data and the labeled anomaly data.
+Therefore,
+without labeled normal data,
+we can train anomaly detectors to minimize the anomaly scores for normal data,
+and to maximize those for the labeled anomaly data.
+Compared to existing semi-supervised approaches designed to handle contaminated unlabeled data (Zhang et al., 2018; Ju et al., 2020; Zhang et al., 2021; Li et al., 2023; Perini et al., 2023; Shou et al., 2025; Durani et al., 2025),
+our approach is theoretically justified from the perspective of unbiased PU learning (Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017).
+
+
+
+
+
+
+
+(a) PU learning
+
+
+
+(b) Unsupervised
+
+
+
+(c) Semi-supervised
+
+
+
+(d) Proposed
+
+Figure 1: 
+The comparison of the PU learning,
+the unsupervised anomaly detector (DAE),
+the semi-supervised anomaly detector (ABC),
+and the proposed method on the toy dataset.
+The unlabeled data in this dataset include both normal and anomaly data points.
+The yellow and blue in the contour maps represent abnormality and normality, respectively.
+The purple stars represent the examples of unseen anomalies, which are new types of anomalies unseen during training.
+
+
+
+
+
+Figure 1 compares the PU learning (Kiryo et al., 2017),
+the unsupervised detector,
+the semi-supervised detector,
+and our approach on the toy dataset.
+We used the denoising AE (DAE) (Vincent et al., 2008) for the unsupervised detector,
+and the autoencoding binary classifier (ABC) (Yamanaka et al., 2019) for the semi-supervised detector.
+Our approach is based on the DAE.
+The toy dataset consists of unlabeled data and labeled anomaly data,
+where the unlabeled data include both normal and anomaly data points.
+
+
+
+
+We first focus on the PU learning,
+which aims to train the binary classifier from the unlabeled data and the labeled anomaly data.
+This can detect seen anomalies, which are similar to anomalies included in the training dataset.
+However, since its decision boundary is between normal data points and seen anomalies,
+it cannot detect unseen anomalies, which are new types of anomalies unseen during training,
+such as novel anomalies and zero-day attacks (Wang et al., 2013; Pang et al., 2021; Ding et al., 2022).
+We next focus on unsupervised and semi-supervised detectors.
+They can detect unseen anomalies to some extent since they try to detect anomalies by using the difference from normal data.
+The unsupervised detector cannot detect seen anomalies since it cannot use information about anomalies.
+The semi-supervised detector can detect seen anomalies to some extent since it can use the labeled anomaly data.
+However,
+the contaminated dataset weakens the effect of maximizing the anomaly scores for anomalies in the semi-supervised detector.
+Finally, we focus on our approach.
+Our approach can detect seen anomalies according to the effectiveness of PU learning,
+and can detect unseen anomalies to some extent according to the effectiveness of the deep anomaly detector.
+
+
+
+
+Our framework is applicable to various anomaly detectors.
+When selecting a detector,
+we require that its loss function be non-negative and differentiable.
+In this paper,
+we apply our framework to the AE and the DeepSVDD.
+We refer to the former as the positive-unlabeled autoencoder (PUAE),
+and the latter as the positive-unlabeled support vector data description (PUSVDD).
+We also provide a theoretical analysis of the proposed objective in Section 5,
+establishing a generalization error bound that guarantees the empirical minimizer converges asymptotically to the ideal minimizer of the Positive-Negative (PN) risk, which can be computed if we have access to the normal data distribution, as the sample sizes grow.
+
+
+
+
+Our contributions can be summarized as follows:
+
+
+• 
+
+
+
+To handle contaminated unlabeled data,
+we propose the deep positive-unlabeled anomaly detection framework,
+which integrates unbiased PU learning with deep anomaly detectors such as the AE and the DeepSVDD.
+
+
+• 
+
+
+
+We theoretically justify the proposed objective via a Rademacher complexity-based generalization error bound (Section 5).
+
+
+• 
+
+
+
+We demonstrate that our approach outperforms existing approaches including state-of-the-art approaches (Li et al., 2023; Durani et al., 2025) on various datasets.
+
+
+
+
+
+
+
+2 Related Work
+
+
+
+
+2.1 Unsupervised Anomaly Detection
+
+
+
+
+Numerous unsupervised approaches have been presented,
+ranging from shallow approaches such as the one-class support vector machine (OCSVM) (Tax and Duin, 2004) and the isolation forest (IF) (Liu et al., 2008)
+to deep approaches such as the AE (Hinton and Salakhutdinov, 2006) and the DeepSVDD (Ruff et al., 2018).
+In addition, generative models such as the variational autoencoder (Kingma and Welling, 2014; Kingma et al., 2015) and the generative adversarial nets (Goodfellow et al., 2014)
+are also used for anomaly detection (Choi et al., 2018; Serrà et al., 2019; Ren et al., 2019; Perera et al., 2019; Xiao et al., 2020; Havtorn et al., 2021; Yoon et al., 2021).
+Although they are often used in anomaly detection,
+their detection performance is limited because they cannot use information about anomalies.
+For example, generative models may fail to detect anomalies that are obvious to the human eye (Nalisnick et al., 2018).
+Furthermore, these approaches assume that unlabeled data are mostly normal.
+However, they are contaminated with anomalies in practice,
+degrading the detection performance.
+Several unsupervised approaches have been presented to handle such contaminated unlabeled data (Zhou and Paffenroth, 2017; Qiu et al., 2022; Shang et al., 2023).
+Among them, the latent outlier exposure (LOE) (Qiu et al., 2022) is a representative approach.
+The LOE introduces the label for each data point as the latent variable,
+and alternates between inferring the latent label and optimizing the parameter of the base anomaly detector.
+Compared to these approaches,
+our approach can achieve better detection performance by using the unlabeled data and the labeled anomaly data,
+even if the unlabeled data are contaminated with anomalies.
+We use the AE and the DeepSVDD as the base detectors for our approach.
+In addition,
+our approach can also be applied to the LOE by substituting its objective function into our proposed objective (Section 4.1).
+
+
+
+
+
+2.2 Semi-supervised Anomaly Detection
+
+
+
+
+Several semi-supervised approaches have been presented,
+aiming to improve the anomaly detection performance using labeled anomaly data in addition to unlabeled data (Hendrycks et al., 2018; Yamanaka et al., 2019; Ruff et al., 2019; Pang et al., 2023; Zhou et al., 2021).
+Compared to these approaches,
+our approach can effectively handle the unlabeled data that are contaminated with anomalies,
+as described in Section 4.1.
+
+
+
+
+To handle contaminated unlabeled data,
+several semi-supervised approaches have been presented,
+including PU learning approaches (Zhang et al., 2018; Ju et al., 2020; Zhang et al., 2021; Li et al., 2023; Perini et al., 2023).
+Among them,
+the semi-supervised outlier exposure with a limited labeling budget (SOEL) (Li et al., 2023) is a state-of-the-art approach.
+The SOEL is a semi-supervised extension of the LOE (Qiu et al., 2022),
+and presents the query strategy for the LOE, deciding which data should be labeled.
+Our approach achieves equal to or better performance than SOEL on various datasets (Section 6).
+We also conduct additional comparisons with the more recent WSAD-DT (Durani et al., 2025) in Appendix E, where our method outperforms it on MVTec AD.
+The relationships with other recently proposed methods are as follows.
+PReNet (Pang et al., 2023) is a weakly supervised approach targeting both seen and unseen anomalies; however, as explicitly stated in Pang et al. (2023), it focuses on multidimensional (tabular) data and is evaluated exclusively on tabular datasets. Durani et al. (2025) demonstrate that WSAD-DT outperforms PReNet, providing an indirect comparison with our method.
+FEAWAD (Zhou et al., 2021) encodes features via autoencoders for weakly supervised detection, but is designed for tabular data and evaluated exclusively on tabular datasets; direct adaptation to image-based anomaly detection requires a non-trivial feature extraction protocol.
+READ (Shou et al., 2025) explicitly addresses contamination under limited supervision via robust statistics, yet is evaluated on tabular datasets and differs fundamentally from our PU learning-based approach.
+WSAD-DT (Durani et al., 2025) is a recent semi-supervised approach that, however, assumes unlabeled data are almost entirely normal.
+Compared to SOEL, WSAD-DT, PReNet, FEAWAD, and READ,
+our approach is theoretically justified from the perspective of unbiased PU learning (Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017) and is designed for image-based anomaly detection with contaminated unlabeled data.
+
+
+
+
+
+2.3 Positive-Unlabeled Learning
+
+
+
+
+A lot of PU learning approaches have been presented for binary classification (Elkan and Noto, 2008; Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017; Bekker and Davis, 2020; Nakajima and Sugiyama, 2023).
+Among them, our approach is based on the unbiased PU learning (Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017).
+The empirical risk estimators of unbiased PU learning are consistent with respect to all popular loss functions, converging to the true PU risk as the dataset sizes grow (see Section 4.1).
+It is known that if the model is linear,
+a particular loss function will result in convex optimization,
+and the globally optimal solution can be obtained (Natarajan et al., 2013; Patrini et al., 2016; Niu et al., 2016).
+Despite this ideal property, when the model is complex such as neural networks,
+the empirical risk estimator can become negative, potentially leading to the meaningless solution.
+To address this issue,
+following (Hammoudeh and Lowd, 2020),
+we take its absolute value, as described in Section 4.1.
+Non-negative risk estimators such as Kiryo et al. (2017) and Hammoudeh and Lowd (2020) remain the standard foundation for PU binary classification;
+recent advances primarily address applications to specific settings such as class-prior shift (Nakajima and Sugiyama, 2023) and distribution shift (Kumagai et al., 2025), rather than replacing this core framework.
+Compared to conventional PU learning that is based on the binary classifier,
+our approach is based on deep anomaly detection models such as the AE and the DeepSVDD.
+Although conventional PU learning cannot detect unseen anomalies since its decision boundary is between normal data points and seen anomalies,
+our approach can detect both seen and unseen anomalies.
+
+
+
+
+
+
+3 Preliminaries
+
+
+
+
+In this section, we first explain our problem setup.
+Next, we review the AE (Hinton and Salakhutdinov, 2006) and the ABC (Yamanaka et al., 2019).
+They are typical unsupervised and semi-supervised anomaly detection approaches,
+and our framework can be applied to them.
+
+
+
+
+3.1 Problem Setup
+
+
+
+
+We can use unlabeled dataset 𝒰={𝐱1,…,𝐱N}\mathcal{U}=\{\mathbf{x}_{1},\ldots,\mathbf{x}_{N}\} and anomaly dataset 𝒜={𝐱~1,…,𝐱~M}\mathcal{A}=\{\tilde{\mathbf{x}}_{1},\ldots,\tilde{\mathbf{x}}_{M}\} for training.
+𝒰\mathcal{U} contains both normal data points and seen anomalies that are similar to those in 𝒜\mathcal{A}.
+The test dataset contains normal data points, seen anomalies, and unseen anomalies that are new types of anomalies unseen during training.
+Our goal is to obtain a high-performance detector with 𝒰\mathcal{U} and 𝒜\mathcal{A}.
+Table 1 summarizes these concepts and their correspondence to the training and test sets; Figure 3 in Appendix B illustrates a concrete example using MNIST.
+
+
+Table 1: Key terminology and dataset correspondence.
+
+
+
+
+Term
+Definition
+Split
+
+
+
+
+Unlabeled dataset (𝒰\mathcal{U})
+Contains normal data and seen anomalies without labels
+Training
+
+
+Anomaly dataset (𝒜\mathcal{A})
+Labeled seen anomaly samples
+Training
+
+
+Normal data
+Non-anomalous samples
+Training (𝒰\mathcal{U}) + Test
+
+
+Seen anomalies
+Anomalies of the same types as those in 𝒜\mathcal{A}
+Training (𝒜\mathcal{A}, 𝒰\mathcal{U}) + Test
+
+
+Unseen anomalies
+Anomalies of types not represented in 𝒜\mathcal{A}
+Test only
+
+
+
+
+
+
+
+3.2 Autoencoder
+
+
+
+
+For unsupervised anomaly detectors,
+we train them only using the unlabeled dataset 𝒰\mathcal{U}.
+As an example, we focus on the AE,
+which has been successfully applied to anomaly detection (Sakurada and Yairi, 2014).
+The AE was originally presented for representation learning, which learns the representation of data points through data reconstruction.
+Let 𝐱\mathbf{x} be a data point and 𝐳\mathbf{z} be its low-dimensional latent representation.
+The AE consists of two neural networks:
+encoder Eθ​(𝐱)E_{\theta}(\mathbf{x}) and decoder Dθ​(𝐳)D_{\theta}(\mathbf{z}),
+where θ\theta is the parameter of these neural networks.
+Eθ​(𝐱)E_{\theta}(\mathbf{x}) maps a data point 𝐱\mathbf{x} into a low-dimensional latent representation 𝐳\mathbf{z},
+and Dθ​(𝐳)D_{\theta}(\mathbf{z}) reconstructs the original data point 𝐱\mathbf{x} from the latent representation 𝐳\mathbf{z}.
+The reconstruction error for each data point 𝐱\mathbf{x} in the AE is defined as follows:
+
+
+
+
+
+ℓ⁡(𝐱,θ)=‖Dθ​(Eθ​(𝐱))−𝐱‖,\displaystyle\ell(\mathbf{x};\theta)=\left\|D_{\theta}(E_{\theta}(\mathbf{x}))-\mathbf{x}\right\|,
+
+(1)
+
+
+where ‖⋅‖\left\|\cdot\right\| represents ℓ2\ell_{2} norm.
+When the AE is used for anomaly detection,
+all unlabeled data points are assumed to be normal.
+We train the AE by minimizing the following objective function:
+
+
+
+
+
+ℒAE​(θ)=1N​∑n=1Nℓ⁡(𝐱n,θ).\displaystyle\mathcal{L}_{\mathrm{AE}}(\theta)=\frac{1}{N}\sum_{n=1}^{N}\ell(\mathbf{x}_{n};\theta).
+
+(2)
+
+
+After training,
+the AE is expected to successfully reconstruct normal data and fail to reconstruct anomaly data
+because the training dataset is assumed to contain only normal data and no anomaly data.
+Hence, the reconstruction error can be used for the anomaly score.
+
+
+
+
+Although unsupervised approaches are widely used,
+their detection performance is limited because they cannot use information about anomalies.
+
+
+
+
+
+3.3 Autoencoding Binary Classifier
+
+
+
+
+Semi-supervised anomaly detection aims to improve the anomaly detection performance using the unlabeled dataset 𝒰\mathcal{U} and the anomaly dataset 𝒜\mathcal{A}.
+A number of studies have been presented such as the ABC (Yamanaka et al., 2019),
+the deep semi-supervised anomaly detection (DeepSAD) (Ruff et al., 2019),
+and the outlier exposure (Hendrycks et al., 2018).
+Here, we focus on the ABC, which is based on the AE.
+
+
+
+
+Let y=0y=0 be normal and y=1y=1 be anomaly.
+The ABC models the conditional probability of yy given 𝐱\mathbf{x} by using the reconstruction error ℓ⁡(𝐱,θ)\ell(\mathbf{x};\theta) as follows:
+
+
+
+
+
+pθ​(y|𝐱)\displaystyle p_{\theta}(y|\mathbf{x})
+={exp⁡(−ℓ⁡(𝐱,θ))(y=0)1−exp⁡(−ℓ⁡(𝐱,θ))(y=1).\displaystyle=\begin{cases}\exp(-\ell(\mathbf{x};\theta))&(y=0)\\
+1-\exp(-\ell(\mathbf{x};\theta))&(y=1)\end{cases}.
+
+(3)
+
+
+A small reconstruction error results in a higher probability of normality pθ​(y=0|𝐱)p_{\theta}(y=0|\mathbf{x}),
+while a large reconstruction error results in a higher probability of abnormality pθ​(y=1|𝐱)p_{\theta}(y=1|\mathbf{x}).
+With this conditional probability,
+the ABC introduces the binary cross entropy as the loss function for each data point as follows:
+
+
+
+
+
+ℓBCE​(𝐱,y,θ)=−log⁡pθ​(y|𝐱)=(1−y)​ℓ​(𝐱,θ)−y​log⁡(1−exp⁡(−ℓ⁡(𝐱,θ))).\displaystyle\ell_{\mathrm{BCE}}(\mathbf{x},y;\theta)=-\log p_{\theta}(y|\mathbf{x})=(1-y)\ell(\mathbf{x};\theta)-y\log(1-\exp(-\ell(\mathbf{x};\theta))).
+
+(4)
+
+
+Like the AE, the ABC assumes all unlabeled data points to be normal.
+The ABC is trained by minimizing the following objective function:
+
+
+
+
+
+ℒABC​(θ)=1N​∑n=1NℓBCE​(𝐱n,0,θ)+1M​∑m=1MℓBCE​(𝐱~m,1,θ).\displaystyle\mathcal{L}_{\mathrm{ABC}}(\theta)=\frac{1}{N}\sum_{n=1}^{N}\ell_{\mathrm{BCE}}(\mathbf{x}_{n},0;\theta)+\frac{1}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},1;\theta).
+
+(5)
+
+
+This minimizes the reconstruction errors for the unlabeled data and maximizes those for the anomaly data.
+Hence, after training,
+the AE is expected to reconstruct the unlabeled data assumed to be normal,
+and to fail to reconstruct anomalies.
+Other semi-supervised anomaly detection approaches such as the DeepSAD (Ruff et al., 2019) and the outlier exposure (Hendrycks et al., 2018)
+also minimize the anomaly scores for the unlabeled data and maximize those for the anomaly data.
+
+
+
+
+However, the unlabeled dataset 𝒰\mathcal{U} is often contaminated with anomalies in practice.
+This weakens the effect of maximizing the anomaly scores for anomalies,
+and prevents us from improving the detection performance.
+This frequently occurs because it is difficult to label all anomalies in the unlabeled dataset.
+
+
+
+
+
+
+4 Proposed Method
+
+
+
+
+We aim to improve the detection performance even if the unlabeled dataset 𝒰\mathcal{U} contains anomalies.
+To handle contaminated unlabeled data,
+we propose the deep positive-unlabeled anomaly detection framework,
+which integrates PU learning (Du Plessis et al., 2014; Du Plessis et al., 2015; Kiryo et al., 2017) with deep anomaly detection models such as the AE and the DeepSVDD.
+We refer to the former as the positive-unlabeled autoencoder (PUAE),
+and the latter as the positive-unlabeled support vector data description (PUSVDD).
+We also refer to anomalies as positive (+) samples, and normal data points as negative (-) samples.
+
+
+
+
+4.1 Positive-Unlabeled Autoencoder
+
+
+
+
+First, we explain the PUAE.
+Let p𝒩p_{\mathcal{N}} be the normal data distribution,
+p𝒜p_{\mathcal{A}} be the seen anomaly distribution,
+and p𝒰p_{\mathcal{U}} be the unlabeled data distribution.
+We assume that the datasets 𝒰\mathcal{U} and 𝒜\mathcal{A} are drawn from p𝒰p_{\mathcal{U}} and p𝒜p_{\mathcal{A}}, respectively.
+We also assume that p𝒰p_{\mathcal{U}} can be rewritten as follows:
+
+
+
+
+
+p𝒰​(𝐱)=α​p𝒜​(𝐱)+(1−α)​p𝒩​(𝐱),\displaystyle p_{\mathcal{U}}(\mathbf{x})=\alpha p_{\mathcal{A}}(\mathbf{x})+(1-\alpha)p_{\mathcal{N}}(\mathbf{x}),
+
+(6)
+
+
+where α∈[0,1]\alpha\in[0,1] is the probability of anomaly occurrence in the unlabeled data.
+Hence, p𝒩p_{\mathcal{N}} can be rewritten as follows:
+
+
+
+
+
+(1−α)​p𝒩​(𝐱)=p𝒰​(𝐱)−α​p𝒜​(𝐱).\displaystyle(1-\alpha)p_{\mathcal{N}}(\mathbf{x})=p_{\mathcal{U}}(\mathbf{x})-\alpha p_{\mathcal{A}}(\mathbf{x}).
+
+(7)
+
+
+Although α\alpha is a hyperparameter and is assumed to be known throughout this paper,
+it can be estimated from the datasets 𝒰\mathcal{U} and 𝒜\mathcal{A} in conventional PU learning approaches (Menon et al., 2015; Ramaswamy et al., 2016; Jain et al., 2016; Christoffel et al., 2016).
+
+
+
+
+If we have access to the normal data distribution p𝒩p_{\mathcal{N}},
+we can train the AE by minimizing the ideal objective function as follows:
+
+
+
+
+
+ℒPN​(θ)=α​𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]+(1−α)​𝔼p𝒩​[ℓBCE​(𝐱,0,θ)],\displaystyle\mathcal{L}_{\mathrm{PN}}(\theta)=\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]+(1-\alpha)\mathbb{E}_{p_{\mathcal{N}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)],
+
+(8)
+
+
+where 𝔼⁡[⋅]\mathbb{E}[\cdot] is the expectation.
+Since we cannot access p𝒩p_{\mathcal{N}} in practice,
+we have to approximate the second term in Eq. (8).
+According to Eq. (7),
+this can be rewritten as follows:
+
+
+
+
+
+(1−α)​𝔼p𝒩​[ℓBCE​(𝐱,0,θ)]=𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−α​𝔼p𝒜​[ℓBCE​(𝐱,0,θ)].\displaystyle(1-\alpha)\mathbb{E}_{p_{\mathcal{N}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]=\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)].
+
+(9)
+
+
+Hence, by using the seen anomaly distribution p𝒜p_{\mathcal{A}} and the unlabeled data distribution p𝒰p_{\mathcal{U}},
+ℒPN​(θ)\mathcal{L}_{\mathrm{PN}}(\theta) can be rewritten as follows:
+
+
+
+
+
+ℒPN​(θ)=α​𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]+𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−α​𝔼p𝒜​[ℓBCE​(𝐱,0,θ)].\displaystyle\mathcal{L}_{\mathrm{PN}}(\theta)=\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]+\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)].
+
+(10)
+
+
+
+
+
+With the datasets 𝒰\mathcal{U} and 𝒜\mathcal{A},
+we can approximate ℒPN​(θ)\mathcal{L}_{\mathrm{PN}}(\theta) by the empirical distribution as follows:
+
+
+
+
+
+ℒPN​(θ)≃α​1M​∑m=1MℓBCE​(𝐱~m,1,θ)⏟ℒ𝒜+​(θ)+1N​∑n=1NℓBCE​(𝐱n,0,θ)⏟ℒ𝒰−​(θ)−α​1M​∑m=1MℓBCE​(𝐱~m,0,θ)⏟ℒ𝒜−​(θ).\displaystyle\mathcal{L}_{\mathrm{PN}}(\theta)\simeq\alpha\underbrace{\frac{1}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},1;\theta)}_{\mathcal{L}_{\mathcal{A}}^{+}(\theta)}+\underbrace{\frac{1}{N}\sum_{n=1}^{N}\ell_{\mathrm{BCE}}(\mathbf{x}_{n},0;\theta)}_{\mathcal{L}_{\mathcal{U}}^{-}(\theta)}-\alpha\underbrace{\frac{1}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},0;\theta)}_{\mathcal{L}_{\mathcal{A}}^{-}(\theta)}.
+
+(11)
+
+
+In this equation, the sum of the second and third terms is the approximation of the anomaly scores for normal data:
+
+
+
+
+
+(1−α)​𝔼p𝒩​[ℓBCE​(𝐱,0,θ)]≃ℒ𝒰−​(θ)−α​ℒ𝒜−​(θ).\displaystyle(1-\alpha)\mathbb{E}_{p_{\mathcal{N}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]\simeq\mathcal{L}_{\mathcal{U}}^{-}(\theta)-\alpha\mathcal{L}_{\mathcal{A}}^{-}(\theta).
+
+(12)
+
+
+The left-hand side in Eq. (12) is always greater than or equal to zero,
+but the right-hand side can be negative.
+In experiments, it often converges towards negative infinity, resulting in the meaningless solution.
+To avoid this,
+based on (Hammoudeh and Lowd, 2020),
+our training objective function to be minimized ensures that ℒ𝒰−​(θ)−α​ℒ𝒜−​(θ)\mathcal{L}_{\mathcal{U}}^{-}(\theta)-\alpha\mathcal{L}_{\mathcal{A}}^{-}(\theta) is not negative as follows:
+
+
+
+
+
+ℒProposed​(θ)=α​ℒ𝒜+​(θ)+|ℒ𝒰−​(θ)−α​ℒ𝒜−​(θ)|.\displaystyle\mathcal{L}_{\mathrm{Proposed}}(\theta)=\alpha\mathcal{L}_{\mathcal{A}}^{+}(\theta)+\left|\mathcal{L}_{\mathcal{U}}^{-}(\theta)-\alpha\mathcal{L}_{\mathcal{A}}^{-}(\theta)\right|.
+
+(13)
+
+
+The alternative approach of Kiryo et al. (2017) uses max⁡(0,⋅)\max(0,\cdot) truncation;
+in practice, when ℒ𝒰−​(θ)−α​ℒ𝒜−​(θ)\mathcal{L}_{\mathcal{U}}^{-}(\theta)-\alpha\mathcal{L}_{\mathcal{A}}^{-}(\theta) is negative,
+Kiryo et al. (2017) flips its sign, and minimizing it drives it back toward zero.
+In our preliminary experiments, this caused the loss to spike at sign transitions, leading to unstable training.
+The absolute value correction can avoid this,
+and Hammoudeh and Lowd (2020) prove that it yields a statistically consistent estimator of the true risk for any bounded loss function.
+Our generalization error analysis in Section 5 specifically covers Eq. (13),
+establishing that the empirical minimizer of Eq. (13) converges asymptotically to the ideal minimizer of the true PN risk.
+We can optimize this training objective function by using the stochastic gradient descent (SGD) such as Adam (Kingma and Ba, 2015).
+We refer to this approach as the PUAE.
+Algorithm 1 in Appendix A shows the pseudo code of the PUAE.
+
+
+
+
+
+4.2 Positive-Unlabeled Support Vector Data Description
+
+
+
+
+We next apply our framework to the DeepSVDD.
+The DeepSVDD aims to pull the representation of the normal data towards the pre-defined center,
+and push those of the anomaly data away from the center.
+Let fθ​(𝐱)f_{\theta}(\mathbf{x}) be the feature extractor, like the encoder in the AE.
+The loss function for each data point of the DeepSVDD is defined as follows:
+
+
+
+
+
+ℓ~​(𝐱,θ)=‖fθ​(𝐱)−𝐜‖2,\displaystyle\tilde{\ell}(\mathbf{x};\theta)=\left\|f_{\theta}(\mathbf{x})-\mathbf{c}\right\|^{2},
+
+(14)
+
+
+where 𝐜≠𝟎\mathbf{c}\neq\mathbf{0} is the pre-defined center vector, initialized as the mean of the encoder outputs over the training data after an initial pre-training phase of the AE.
+
+
+
+
+The DeepSAD (Ruff et al., 2019) is a semi-supervised extension of the DeepSVDD.
+The DeepSAD trains the DeepSVDD model to minimize Eq. (14) for the unlabeled data,
+and to maximize it for the anomaly data.
+The loss function for each data point of the DeepSAD is defined as follows:
+
+
+
+
+
+ℓ~SAD​(𝐱,y,θ)=(1−y)​ℓ~​(𝐱,θ)+yℓ~​(𝐱,θ).\displaystyle\tilde{\ell}_{\mathrm{SAD}}(\mathbf{x},y;\theta)=(1-y)\tilde{\ell}(\mathbf{x};\theta)+\frac{y}{\tilde{\ell}(\mathbf{x};\theta)}.
+
+(15)
+
+
+
+
+
+We can apply our framework to the DeepSVDD by replacing Eq. (4) in the PUAE with Eq. (15),
+while keeping all other components identical to the PUAE.
+We refer to this approach as the PUSVDD.
+In this way,
+our framework is applicable to various anomaly detectors by substituting the loss function of the desired model into Eq. (1) in the PUAE or Eq. (14) in the PUSVDD.
+When selecting a detector,
+we require that its loss function be non-negative and differentiable.
+
+
+
+
+
+
+5 Theoretical Analysis
+
+
+
+
+The proposed objective ℒProposed​(θ)\mathcal{L}_{\mathrm{Proposed}}(\theta) (Eq. (13)) is an empirical approximation of the ideal PN risk ℒPN​(θ)\mathcal{L}_{\mathrm{PN}}(\theta) (Eq. (8)).
+Minimizing ℒPN​(θ)\mathcal{L}_{\mathrm{PN}}(\theta) would yield the ideal minimizer θ∗=arg​minθ∈Θ⁡ℒPN​(θ)\theta^{*}=\argmin_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta), where Θ\Theta denotes the parameter space; in practice, however, we minimize ℒProposed​(θ)\mathcal{L}_{\mathrm{Proposed}}(\theta) over finite data, obtaining θ^=arg​minθ∈Θ⁡ℒProposed​(θ)\hat{\theta}=\argmin_{\theta\in\Theta}\mathcal{L}_{\mathrm{Proposed}}(\theta), which may deviate from θ∗\theta^{*}.
+This section analyzes the generalization error of θ^\hat{\theta} and establishes that it converges asymptotically to θ∗\theta^{*} as the sample sizes grow.
+Theorem 1 below adapts classical PU learning generalization bounds (Kiryo et al., 2017) to the representation-based anomaly detection losses used in the PUAE and PUSVDD.
+
+
+
+
+Let ℋ={fθ:θ∈Θ}\mathcal{H}=\{f_{\theta}:\theta\in\Theta\} be the hypothesis class corresponding to Θ\Theta.
+For this ℋ\mathcal{H},
+we define the empirical Rademacher complexity ℛ^Kq​(ℋ)\hat{\mathcal{R}}_{K}^{q}(\mathcal{H}) and the Rademacher complexity ℛKq​(ℋ)\mathcal{R}_{K}^{q}(\mathcal{H}) as follows:
+
+
+
+
+
+ℛ^Kq​(ℋ)=𝔼𝝈​[supθ∈Θ|1K​∑k=1Kσk​fθ​(𝐱k)|],ℛKq​(ℋ)=𝔼𝒟​[ℛ^Kq​(ℋ)],\displaystyle\hat{\mathcal{R}}_{K}^{q}(\mathcal{H})=\mathbb{E}_{\bm{\sigma}}\!\left[\sup_{\theta\in\Theta}\left|\frac{1}{K}\sum_{k=1}^{K}\sigma_{k}f_{\theta}(\mathbf{x}_{k})\right|\right],\quad\mathcal{R}_{K}^{q}(\mathcal{H})=\mathbb{E}_{\mathcal{D}}\!\left[\hat{\mathcal{R}}_{K}^{q}(\mathcal{H})\right],
+
+(16)
+
+
+where 𝒟={𝐱k}k=1K\mathcal{D}=\{\mathbf{x}_{k}\}_{k=1}^{K} is a sample set drawn i.i.d. from qq, and 𝝈=(σk)k=1K∈{−1,+1}K\bm{\sigma}=(\sigma_{k})_{k=1}^{K}\in\{-1,+1\}^{K} are independent Rademacher random variables.
+The Rademacher complexity measures the expressiveness of ℋ\mathcal{H} and is a standard tool in generalization analysis (Mohri et al., 2018).
+We assume that ℓBCE\ell_{\mathrm{BCE}} is bounded in [0,B][0,B], that 𝒰\mathcal{U} and 𝒜\mathcal{A} are drawn i.i.d. and independently from p𝒰p_{\mathcal{U}} and p𝒜p_{\mathcal{A}}, and that p𝒰=α​p𝒜+(1−α)​p𝒩p_{\mathcal{U}}=\alpha p_{\mathcal{A}}+(1-\alpha)p_{\mathcal{N}}.
+Let C1C_{1} and C0C_{0} denote the Lipschitz constants of ℓBCE​(𝐱,1,θ)\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta) and ℓBCE​(𝐱,0,θ)\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta) with respect to fθ​(𝐱)f_{\theta}(\mathbf{x}), respectively.
+
+
+
+Theorem 1.
+
+
+
+Let θ^=arg​minθ∈Θ⁡ℒProposed​(θ)\hat{\theta}=\argmin_{\theta\in\Theta}\mathcal{L}_{\mathrm{Proposed}}(\theta) be the minimizer obtained from the training dataset 𝒟t​r={𝒰,𝒜}\mathcal{D}_{tr}=\{\mathcal{U},\mathcal{A}\}, and suppose ℋ\mathcal{H} contains the true model fθ∗f_{\theta^{*}}.
+Then
+
+
+
+
+
+𝔼𝒟t​r​[ℒPN​(θ^)]≤infθ∈ΘℒPN​(θ)+8​{α​C1​ℛMp𝒜​(ℋ)+C0​ℛNp𝒰​(ℋ)+α​C0​ℛMp𝒜​(ℋ)}.\displaystyle\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\mathcal{L}_{\mathrm{PN}}(\hat{\theta})\right]\leq\inf_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta)+8\left\{\alpha C_{1}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})+C_{0}\mathcal{R}_{N}^{p_{\mathcal{U}}}(\mathcal{H})+\alpha C_{0}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})\right\}.
+
+(17)
+
+
+
+
+
+
+The proof of Theorem 1 uses the following two lemmas.
+
+
+
+Lemma 1.
+
+
+
+Let θ^=arg​minθ∈Θ⁡ℒProposed​(θ)\hat{\theta}=\argmin_{\theta\in\Theta}\mathcal{L}_{\mathrm{Proposed}}(\theta).
+Then
+
+
+
+
+
+ℒPN​(θ^)≤infθ∈ΘℒPN​(θ)+2​supθ∈Θ|ℒPN​(θ)−ℒProposed​(θ)|.\displaystyle\mathcal{L}_{\mathrm{PN}}(\hat{\theta})\leq\inf_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta)+2\sup_{\theta\in\Theta}\bigl|\mathcal{L}_{\mathrm{PN}}(\theta)-\mathcal{L}_{\mathrm{Proposed}}(\theta)\bigr|.
+
+(18)
+
+
+
+
+
+Proof.
+
+
+
+Since θ^\hat{\theta} minimizes ℒProposed\mathcal{L}_{\mathrm{Proposed}}, for any θ∈Θ\theta\in\Theta:
+
+
+
+
+
+ℒPN​(θ^)\displaystyle\mathcal{L}_{\mathrm{PN}}(\hat{\theta})
+=ℒProposed​(θ^)+(ℒPN​(θ^)−ℒProposed​(θ^))\displaystyle=\mathcal{L}_{\mathrm{Proposed}}(\hat{\theta})+\bigl(\mathcal{L}_{\mathrm{PN}}(\hat{\theta})-\mathcal{L}_{\mathrm{Proposed}}(\hat{\theta})\bigr)
+
+
+
+
+
+≤ℒProposed​(θ^)+supθ′∈Θ|ℒPN​(θ′)−ℒProposed​(θ′)|,\displaystyle\leq\mathcal{L}_{\mathrm{Proposed}}(\hat{\theta})+\sup_{\theta^{\prime}\in\Theta}\bigl|\mathcal{L}_{\mathrm{PN}}(\theta^{\prime})-\mathcal{L}_{\mathrm{Proposed}}(\theta^{\prime})\bigr|,
+
+(19)
+
+
+and
+
+
+
+
+
+ℒProposed​(θ^)\displaystyle\mathcal{L}_{\mathrm{Proposed}}(\hat{\theta})
+≤ℒProposed​(θ)\displaystyle\leq\mathcal{L}_{\mathrm{Proposed}}(\theta)
+
+
+
+
+
+=ℒPN​(θ)+(ℒProposed​(θ)−ℒPN​(θ))\displaystyle=\mathcal{L}_{\mathrm{PN}}(\theta)+\bigl(\mathcal{L}_{\mathrm{Proposed}}(\theta)-\mathcal{L}_{\mathrm{PN}}(\theta)\bigr)
+
+
+
+
+
+≤ℒPN​(θ)+supθ′∈Θ|ℒProposed​(θ′)−ℒPN​(θ′)|.\displaystyle\leq\mathcal{L}_{\mathrm{PN}}(\theta)+\sup_{\theta^{\prime}\in\Theta}\bigl|\mathcal{L}_{\mathrm{Proposed}}(\theta^{\prime})-\mathcal{L}_{\mathrm{PN}}(\theta^{\prime})\bigr|.
+
+(20)
+
+
+Combining these two inequalities and taking the infimum over θ\theta gives Eq. (18).
+∎
+
+
+
+
+Lemma 2.
+
+
+
+
+
+
+
+𝔼𝒟t​r​[supθ∈Θ|ℒPN​(θ)−ℒProposed​(θ)|]≤4​{α​C1​ℛMp𝒜​(ℋ)+C0​ℛNp𝒰​(ℋ)+α​C0​ℛMp𝒜​(ℋ)}.\displaystyle\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\sup_{\theta\in\Theta}\bigl|\mathcal{L}_{\mathrm{PN}}(\theta)-\mathcal{L}_{\mathrm{Proposed}}(\theta)\bigr|\right]\leq 4\left\{\alpha C_{1}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})+C_{0}\mathcal{R}_{N}^{p_{\mathcal{U}}}(\mathcal{H})+\alpha C_{0}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})\right\}.
+
+(21)
+
+
+
+
+
+Proof.
+
+
+
+We first rewrite ℒPN​(θ)\mathcal{L}_{\mathrm{PN}}(\theta) using (1−α)​p𝒩=p𝒰−α​p𝒜(1-\alpha)p_{\mathcal{N}}=p_{\mathcal{U}}-\alpha p_{\mathcal{A}}:
+
+
+
+
+
+ℒPN​(θ)\displaystyle\mathcal{L}_{\mathrm{PN}}(\theta)
+=α​𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]+(1−α)​𝔼p𝒩​[ℓBCE​(𝐱,0,θ)]\displaystyle=\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]+(1-\alpha)\mathbb{E}_{p_{\mathcal{N}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]
+
+
+
+
+
+=α​𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]+𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−α​𝔼p𝒜​[ℓBCE​(𝐱,0,θ)]\displaystyle=\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]+\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]
+
+
+
+
+
+=α​𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]+|𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−α​𝔼p𝒜​[ℓBCE​(𝐱,0,θ)]|,\displaystyle=\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]+\left|\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]\right|,
+
+(22)
+
+
+where the last equality holds because 𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−α​𝔼p𝒜​[ℓBCE​(𝐱,0,θ)]=(1−α)​𝔼p𝒩​[ℓBCE​(𝐱,0,θ)]≥0\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\alpha\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]=(1-\alpha)\mathbb{E}_{p_{\mathcal{N}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]\geq 0, since ℓBCE∈[0,B]\ell_{\mathrm{BCE}}\in[0,B] and α∈[0,1]\alpha\in[0,1].
+The proposed objective takes the corresponding empirical form:
+
+
+
+
+
+ℒProposed​(θ)=αM​∑m=1MℓBCE​(𝐱~m,1,θ)+|1N​∑n=1NℓBCE​(𝐱n,0,θ)−αM​∑m=1MℓBCE​(𝐱~m,0,θ)|.\displaystyle\mathcal{L}_{\mathrm{Proposed}}(\theta)=\frac{\alpha}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},1;\theta)+\left|\frac{1}{N}\sum_{n=1}^{N}\ell_{\mathrm{BCE}}(\mathbf{x}_{n},0;\theta)-\frac{\alpha}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},0;\theta)\right|.
+
+(23)
+
+
+Applying the triangle inequality and ||a|−|b||≤|a−b|\bigl||a|-|b|\bigr|\leq|a-b| yields
+
+
+
+
+
+supθ∈Θ|ℒPN​(θ)−ℒProposed​(θ)|≤α​Δ𝒜(1)+Δ𝒰(0)+α​Δ𝒜(0),\displaystyle\sup_{\theta\in\Theta}\bigl|\mathcal{L}_{\mathrm{PN}}(\theta)-\mathcal{L}_{\mathrm{Proposed}}(\theta)\bigr|\leq\alpha\Delta_{\mathcal{A}}^{(1)}+\Delta_{\mathcal{U}}^{(0)}+\alpha\Delta_{\mathcal{A}}^{(0)},
+
+(24)
+
+
+where
+
+
+
+
+
+Δ𝒜(1)\displaystyle\Delta_{\mathcal{A}}^{(1)}
+=supθ∈Θ|𝔼p𝒜​[ℓBCE​(𝐱,1,θ)]−1M​∑m=1MℓBCE​(𝐱~m,1,θ)|,\displaystyle=\sup_{\theta\in\Theta}\left|\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},1;\theta)]-\frac{1}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},1;\theta)\right|,
+
+(25)
+
+
+
+Δ𝒰(0)\displaystyle\Delta_{\mathcal{U}}^{(0)}
+=supθ∈Θ|𝔼p𝒰​[ℓBCE​(𝐱,0,θ)]−1N​∑n=1NℓBCE​(𝐱n,0,θ)|,\displaystyle=\sup_{\theta\in\Theta}\left|\mathbb{E}_{p_{\mathcal{U}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\frac{1}{N}\sum_{n=1}^{N}\ell_{\mathrm{BCE}}(\mathbf{x}_{n},0;\theta)\right|,
+
+(26)
+
+
+
+Δ𝒜(0)\displaystyle\Delta_{\mathcal{A}}^{(0)}
+=supθ∈Θ|𝔼p𝒜​[ℓBCE​(𝐱,0,θ)]−1M​∑m=1MℓBCE​(𝐱~m,0,θ)|.\displaystyle=\sup_{\theta\in\Theta}\left|\mathbb{E}_{p_{\mathcal{A}}}[\ell_{\mathrm{BCE}}(\mathbf{x},0;\theta)]-\frac{1}{M}\sum_{m=1}^{M}\ell_{\mathrm{BCE}}(\tilde{\mathbf{x}}_{m},0;\theta)\right|.
+
+(27)
+
+
+By the symmetrization argument and Talagrand’s contraction lemma (Mohri et al., 2018), we obtain the following bounds:
+
+
+
+
+
+𝔼𝒟t​r​[Δ𝒜(1)]≤4​C1​ℛMp𝒜​(ℋ),𝔼𝒟t​r​[Δ𝒰(0)]≤4​C0​ℛNp𝒰​(ℋ),𝔼𝒟t​r​[Δ𝒜(0)]≤4​C0​ℛMp𝒜​(ℋ).\displaystyle\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\Delta_{\mathcal{A}}^{(1)}\right]\leq 4C_{1}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H}),\quad\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\Delta_{\mathcal{U}}^{(0)}\right]\leq 4C_{0}\mathcal{R}_{N}^{p_{\mathcal{U}}}(\mathcal{H}),\quad\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\Delta_{\mathcal{A}}^{(0)}\right]\leq 4C_{0}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H}).
+
+(28)
+
+
+Taking the expectation and combining gives Eq. (21).
+∎
+
+
+
+
+Proof of Theorem 1.
+
+
+
+Taking the expectation of Lemma 1 and applying Lemma 2:
+
+
+
+
+
+𝔼𝒟t​r​[ℒPN​(θ^)]\displaystyle\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\mathcal{L}_{\mathrm{PN}}(\hat{\theta})\right]
+≤infθ∈ΘℒPN​(θ)+2​𝔼𝒟t​r​[supθ∈Θ|ℒPN​(θ)−ℒProposed​(θ)|]\displaystyle\leq\inf_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta)+2\mathbb{E}_{\mathcal{D}_{tr}}\!\left[\sup_{\theta\in\Theta}\bigl|\mathcal{L}_{\mathrm{PN}}(\theta)-\mathcal{L}_{\mathrm{Proposed}}(\theta)\bigr|\right]
+
+
+
+
+
+≤infθ∈ΘℒPN​(θ)+8​{α​C1​ℛMp𝒜​(ℋ)+C0​ℛNp𝒰​(ℋ)+α​C0​ℛMp𝒜​(ℋ)}.∎\displaystyle\leq\inf_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta)+8\left\{\alpha C_{1}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})+C_{0}\mathcal{R}_{N}^{p_{\mathcal{U}}}(\mathcal{H})+\alpha C_{0}\mathcal{R}_{M}^{p_{\mathcal{A}}}(\mathcal{H})\right\}.\qed
+
+(29)
+
+
+
+
+
+
+Since ℛKq​(ℋ)=𝒪⁡(1/K)\mathcal{R}_{K}^{q}(\mathcal{H})=\mathcal{O}(1/\sqrt{K}) holds in general (Mohri et al., 2018),
+the second term on the right-hand side of Eq. (17) is 𝒪⁡(α​C1/M+C0/N+α​C0/M)\mathcal{O}(\alpha C_{1}/\sqrt{M}+C_{0}/\sqrt{N}+\alpha C_{0}/\sqrt{M}).
+Hence, as N,M→∞N,M\to\infty, this term vanishes and 𝔼​[ℒPN​(θ^)]\mathbb{E}[\mathcal{L}_{\mathrm{PN}}(\hat{\theta})] asymptotically approaches infθ∈ΘℒPN​(θ)\inf_{\theta\in\Theta}\mathcal{L}_{\mathrm{PN}}(\theta).
+This confirms the asymptotic convergence of θ^\hat{\theta} to θ∗\theta^{*} stated at the outset of this section.
+
+
+
+
+
+6 Experiments
+
+
+
+
+6.1 Data
+
+
+
+
+To evaluate our approach,
+we used the following eight image datasets:
+MNIST (Salakhutdinov and Murray, 2008),
+FashionMNIST (Xiao et al., 2017),
+SVHN (Netzer et al., 2011),
+CIFAR10 (Krizhevsky et al., 2009),
+CIFAR100 (Krizhevsky et al., 2009),
+Path, OCT, and Tissue (Yang et al., 2021; Yang et al., 2023).
+
+
+
+
+First, we explain the first four datasets.
+MNIST is the handwritten digits,
+FashionMNIST is the fashion product images,
+SVHN is the house number digits,
+and CIFAR10 is the animal and vehicle images.
+We resized all datasets to 32×3232\times 32 resolution.
+These datasets consist of 10 class images.
+For MNIST and SVHN, we used the digits as class indices.
+For FashionMNIST, we indexed labels as:
+{T-shirt/top: 0, Trouser: 1, Pullover: 2, Dress: 3, Coat: 4, Sandal: 5, Shirt: 6, Sneaker: 7, Bag: 8, and Ankle boot: 9}.
+For CIFAR10, we indexed labels as:
+{airplane: 0, automobile: 1, bird: 2, cat: 3, deer: 4, dog: 5, frog: 6, horse: 7, ship: 8, and truck: 9}.
+We extend the experiments in (Ruff et al., 2018) to semi-supervised anomaly detection with contaminated unlabeled data.
+Of the 10 classes,
+we used one class as normal,
+another class as unseen anomaly,
+and the remaining classes as seen anomaly.
+For example, with MNIST,
+if we use the digit 1 as normal and the digit 0 as unseen anomaly,
+seen anomaly corresponds to the digits 2, 3, 4, 5, 6, 7, 8, and 9.
+For all datasets, we used class 0 as unseen anomaly,
+and selected one normal class from the remaining 9 classes.
+The training dataset consists of 5,000 samples,
+of which 4,500 samples are unlabeled normal data points,
+250 samples are labeled seen anomalies,
+and 250 samples are unlabeled seen anomalies.
+That is,
+the unlabeled data points in this dataset are contaminated with seen anomalies.
+We used 10% of the training dataset as the validation dataset for early stopping to prevent over-fitting (Goodfellow et al., 2016).
+The test dataset consists of 2,000 samples,
+about half of which are normal and the rest are anomalies, including both seen and unseen anomalies.
+More specifically,
+normal data points are sampled from the normal class in the test dataset,
+with a maximum of 1,000 samples,
+while both seen and unseen anomalies are sampled from their respective classes,
+with a maximum of 500 samples each.
+The example of the MNIST dataset is provided in Appendix B.
+
+
+
+
+Next, we explain the last four datasets.
+CIFAR100 is just like CIFAR10 but consists of 100 classes.
+These classes are grouped into 20 superclasses,
+from which we used nature-related classes as normal and human-related classes as anomalies.
+We used the people class as unseen anomaly.
+Path, OCT, and Tissue are real medical image datasets,
+which are also used in (Li et al., 2023).
+Path is a colorectal cancer histology dataset with 9 tissue types.
+OCT is a retinal optical coherence tomography dataset with 4 diagnostic categories.
+Tissue is a kidney cortex cell dataset with 8 categories.
+For Path and Tissue,
+we used the first class as unseen anomaly,
+selected one class from the remaining ones as normal,
+and treated the rest as seen anomaly.
+For OCT,
+since a pre-defined normal class exists,
+we used it as normal, used the first class as unseen anomaly,
+and treated the remaining classes as seen anomaly.
+
+
+
+
+
+6.2 Methods
+
+
+
+
+For comparison with our PUAE and PUSVDD,
+we used the following unsupervised and semi-supervised approaches.
+
+
+
+
+Unsupervised approaches:
+We used the IF (Liu et al., 2008) as the shallow approach,
+and used the AE (Hinton and Salakhutdinov, 2006) and the DeepSVDD (Ruff et al., 2018) as the deep approaches.
+We also used the LOE (Qiu et al., 2022),
+which is robust to the anomalies in the unlabeled data.
+We chose the DeepSVDD as the base detector for the LOE.
+
+
+
+
+Semi-supervised approaches:
+We used the ABC (Yamanaka et al., 2019), the DeepSAD (Ruff et al., 2019),
+and the SOEL (Li et al., 2023) that is a semi-supervised extension of the LOE.
+We chose the DeepSVDD as the base detector for the SOEL.
+We also used the PU learning binary classifier (PU) (Kiryo et al., 2017) for reference.
+
+
+
+
+
+6.3 Setup
+
+
+
+
+First, we outline the setups for all approaches except the IF.
+We used convolutional neural networks for the AE, the DeepSVDD, and the PU.
+The network architecture follows (Ruff et al., 2018).
+For the AE-based and DeepSVDD-based approaches,
+we set the dimension of the latent variable to 128.
+For the DeepSVDD-based approaches,
+we used no bias terms in each layer,
+pre-trained these feature extractors as the AE,
+and set the center 𝐜\mathbf{c} in Eq. (14) to the mean of the outputs of the encoder.
+We trained all methods by using Adam (Kingma and Ba, 2015) with a mini-batch size of 128.
+We set the learning rate to 10−410^{-4} and the maximum number of epochs to 200.
+We also used the weight decay (Goodfellow et al., 2016) with 10−310^{-3} and used early-stopping (Goodfellow et al., 2016) based on the validation dataset.
+We set α=0.1\alpha=0.1, the probability of anomaly occurrence in the unlabeled data, for the PUAE, the PUSVDD, the PU, the LOE, and the SOEL.
+Next, we outline the setup for the IF.
+We used the scikit-learn implementation (Pedregosa et al., 2011) and kept all hyperparameters at their default values in our experiments.
+
+
+
+
+We trained unsupervised approaches using the unlabeled data22
+              2
+              
+              
+              
+            Note that we did not use the labeled anomaly data, since unsupervised approaches cannot effectively use them.
+,
+while we trained semi-supervised approaches using both the unlabeled data and the labeled anomaly data.
+To measure the detection performance,
+we calculated the AUROC scores for all datasets.
+We ran all experiments five times while changing the random seeds.
+The machine specifications used in the experiments are as follows:
+the CPU is AMD EPYC 9124 16-Core Processor,
+the memory size is 512GB,
+and the GPU is NVIDIA RTX 6000 Ada.
+
+
+
+
+
+6.4 Results
+
+
+Table 2: 
+Comparison of anomaly detection performance on MNIST, FashionMNIST, SVHN, and CIFAR10.
+
+
+
+
+
+
+MNIST
+FashionMNIST
+SVHN
+CIFAR10
+
+
+IF
+0.885 ±\pm 0.062
+0.916 ±\pm 0.077
+0.501 ±\pm 0.014
+0.610 ±\pm 0.095
+
+
+AE
+0.912 ±\pm 0.042
+0.841 ±\pm 0.102
+0.562 ±\pm 0.040
+0.535 ±\pm 0.120
+
+
+DeepSVDD
+0.937 ±\pm 0.045
+0.921 ±\pm 0.088
+0.582 ±\pm 0.035
+0.709 ±\pm 0.054
+
+
+LOE
+0.945 ±\pm 0.033
+0.916 ±\pm 0.094
+0.624 ±\pm 0.054
+0.718 ±\pm 0.062
+
+
+ABC
+0.916 ±\pm 0.042
+0.841 ±\pm 0.104
+0.562 ±\pm 0.041
+0.535 ±\pm 0.119
+
+
+DeepSAD
+0.942 ±\pm 0.041
+0.928 ±\pm 0.089
+0.652 ±\pm 0.034
+0.726 ±\pm 0.051
+
+
+SOEL
+0.965 ±\pm 0.026
+0.936 ±\pm 0.079
+0.727 ±\pm 0.043
+0.775 ±\pm 0.057
+
+
+PU
+0.962 ±\pm 0.034
+0.922 ±\pm 0.092
+0.681 ±\pm 0.096
+0.693 ±\pm 0.120
+
+
+PUAE
+0.983 ±\pm 0.015
+0.918 ±\pm 0.085
+0.689 ±\pm 0.060
+0.667 ±\pm 0.066
+
+
+PUSVDD
+0.989 ±\pm 0.012
+0.948 ±\pm 0.079
+0.747 ±\pm 0.080
+0.803 ±\pm 0.046
+
+
+
+
+Table 3: 
+Comparison of anomaly detection performance on CIFAR100, Path, OCT and Tissue.
+
+
+
+
+
+
+CIFAR100
+Path
+OCT
+Tissue
+
+
+IF
+0.604 ±\pm 0.004
+0.809 ±\pm 0.118
+0.714 ±\pm 0.004
+0.472 ±\pm 0.187
+
+
+AE
+0.589 ±\pm 0.010
+0.605 ±\pm 0.240
+0.860 ±\pm 0.005
+0.468 ±\pm 0.178
+
+
+DeepSVDD
+0.587 ±\pm 0.026
+0.759 ±\pm 0.148
+0.726 ±\pm 0.052
+0.661 ±\pm 0.055
+
+
+LOE
+0.576 ±\pm 0.035
+0.721 ±\pm 0.160
+0.783 ±\pm 0.030
+0.635 ±\pm 0.086
+
+
+ABC
+0.590 ±\pm 0.010
+0.604 ±\pm 0.241
+0.857 ±\pm 0.001
+0.472 ±\pm 0.177
+
+
+DeepSAD
+0.594 ±\pm 0.012
+0.763 ±\pm 0.187
+0.823 ±\pm 0.038
+0.683 ±\pm 0.053
+
+
+SOEL
+0.633 ±\pm 0.013
+0.791 ±\pm 0.145
+0.856 ±\pm 0.016
+0.703 ±\pm 0.062
+
+
+PU
+0.541 ±\pm 0.025
+0.807 ±\pm 0.132
+0.614 ±\pm 0.109
+0.633 ±\pm 0.082
+
+
+PUAE
+0.623 ±\pm 0.014
+0.776 ±\pm 0.168
+0.847 ±\pm 0.011
+0.594 ±\pm 0.104
+
+
+PUSVDD
+0.637 ±\pm 0.017
+0.831 ±\pm 0.152
+0.857 ±\pm 0.017
+0.731 ±\pm 0.077
+
+
+
+
+
+
+Tables 2 and 3 compare the detection performance on each dataset.
+We show the average of the AUROC scores for all normal classes.
+We used bold to highlight the best results and statistically non-different results according to a pair-wise tt-test.
+We used 5% as the p-value.
+
+
+
+
+First, we focus on unsupervised approaches.
+The IF and the AE show significant performance variations across different datasets.
+Although the IF performed well on Path and the AE performed well on OCT,
+their performance became poor on other datasets.
+The DeepSVDD outperformed the IF and the AE,
+and the LOE, which is based on the DeepSVDD, often performed better than the DeepSVDD.
+However, since the LOE estimates anomalies within the contaminated unlabeled data in an unsupervised manner,
+incorrect estimations can lead to degraded performance.
+
+
+
+
+Next, we focus on semi-supervised approaches.
+The ABC and the DeepSAD performed equal to or slightly better than the AE and the DeepSVDD, respectively.
+The reason for this is that ABC and DeepSAD assume that the unlabeled data are not contaminated with anomalies,
+which weakens the effect of maximizing anomaly scores for the labeled anomaly data.
+On the other hand, the SOEL outperformed DeepSAD in all cases.
+This is because the SOEL is capable of handling anomalies present in the unlabeled data.
+
+
+
+
+Finally, we focus on the proposed methods.
+In most cases,
+the PUAE and the PUSVDD performed better than the AE and the ABC, the DeepSVDD and the DeepSAD, respectively.
+Especially, the PUSVDD achieved the best performance across all datasets.
+These results strongly indicate the effectiveness of our framework,
+which integrates PU learning with deep anomaly detection models.
+The detection performance under varying numbers of unlabeled anomalies are shown in Appendix C,
+where our PUSVDD achieves performance equal to or better than that of SOEL.
+Per-class AUROC results for PUSVDD and SOEL on MNIST, FashionMNIST, SVHN, CIFAR10, Path, and Tissue are provided in Appendix G.
+
+
+
+
+We also focus on the difference between the proposed methods and PU.
+The proposed methods performed equal to or better than the PU in all datasets.
+The reason is as follows.
+Since the PU is for binary classification,
+it sets the decision boundary between normal data points and seen anomalies.
+This prevents us from detecting unseen anomalies.
+On the other hand,
+our approach can detect unseen anomalies since it can model normal data points by the anomaly detector.
+The detection performance for seen and unseen anomalies are shown in Appendix D.
+We also show the additional experiments using the MVTec Anomaly Detection dataset (MVTec AD) (Bergmann et al., 2021; Bergmann et al., 2019) in Appendix E.
+
+
+
+
+
+6.5 Hyperparameter Sensitivity
+
+
+
+
+
+
+
+(a) MNIST
+
+
+
+(b) FashionMNIST
+
+
+
+(c) SVHN
+
+
+
+(d) CIFAR10
+
+Figure 2: 
+Relationship between the anomaly detection performance and the hyperparameter α\alpha of the PUSVDD and the SOEL on each dataset.
+We used class 0 as unseen anomaly, class 1 as normal, and the remaining classes as seen anomalies.
+The semi-transparent area represents standard deviations.
+
+
+
+
+
+Our approach and the SOEL have the hyperparameter α\alpha, which represents the probability of anomaly occurrence.
+In the above experiments, we set it to α=0.1\alpha=0.1 since the 10% of the training dataset is anomalies.
+Finally, we evaluate the sensitivity of α\alpha.
+Figure 2 shows the relationship between the detection performance and the hyperparameter α\alpha of the PUSVDD and the SOEL on each dataset.
+
+
+
+
+In most datasets, the PUSVDD and the SOEL achieve the best performance around α=0.1\alpha=0.1.
+This indicates that, as with conventional PU learning,
+it is important to set α\alpha accurately.
+Note that α\alpha can be estimated from the unlabeled and anomaly training data using conventional PU learning approaches (Menon et al., 2015; Ramaswamy et al., 2016; Jain et al., 2016; Christoffel et al., 2016).
+
+
+
+
+Compared to the SOEL, the PUSVDD is more robust to variations in α\alpha.
+In other words, even if α\alpha deviates from the true value,
+the PUSVDD maintains relatively stable performance.
+This is because α\alpha in the SOEL is closely related to the number of anomalies within the unlabeled data.
+If α\alpha deviates from the true value,
+normal data may be incorrectly treated as anomalies, or vice versa.
+On the other hand,
+since α\alpha in the PUSVDD only adjusts the weight of the loss function,
+it is expected to be relatively robust to deviations in α\alpha.
+
+
+
+
+Appendix F presents end-to-end experiments across four datasets (MNIST, FashionMNIST, SVHN, and CIFAR-10) in which α\alpha is automatically estimated using Class Prior Estimation (Christoffel et al., 2016).
+Although CPE estimates deviate substantially from the true α\alpha on complex datasets such as SVHN and CIFAR-10, PUSVDD continues to outperform SOEL in all cases, owing to its robustness to deviations in α\alpha.
+
+
+
+
+
+
+7 Conclusion and Limitations
+
+
+
+
+Although most unlabeled data are assumed to be normal in semi-supervised anomaly detection,
+they are often contaminated with anomalies in practice,
+which degrades the detection performance.
+To solve this,
+we propose the deep positive-unlabeled anomaly detection framework,
+which integrates PU learning with deep anomaly detection models such as the AE and the DeepSVDD.
+Our approach enables us to approximate the anomaly scores for normal data with the unlabeled data and labeled anomaly data.
+Therefore, without the labeled normal data,
+we can train the anomaly detector to minimize the anomaly scores for normal data,
+and to maximize those for the anomaly data.
+Our approach achieves better detection performance than existing approaches on various image datasets.
+
+
+
+
+A limitation of our approach lies in the assumption that the unlabeled data do not contain unseen anomalies.
+This assumption follows the same setting as SOEL (Li et al., 2023), ensuring a fair comparison.
+We empirically evaluate the effect of unseen anomaly contamination in the unlabeled data on the toy dataset in Appendix H, while its theoretical analysis is an important direction for future work.
+Intuitively, when unseen anomalies constitute a small fraction of the unlabeled data, they are unlikely to substantially affect training, as the base anomaly detector is designed to model the normal class and will naturally assign higher anomaly scores to them.
+Conversely, when unseen anomalies are prevalent, they become difficult to distinguish from normal data, potentially degrading detection performance, which is a limitation shared by any method that relies on unlabeled data.
+To mitigate this, robust anomaly detectors such as the LOE can be employed as the base detector for our framework.
+
+
+
+
+Another practical consideration concerns the contamination ratio α\alpha, which is treated as a known hyperparameter in this paper but is typically unavailable in practice.
+It can be estimated from data using class prior estimation methods (Menon et al., 2015; Ramaswamy et al., 2016; Jain et al., 2016; Christoffel et al., 2016), and Appendix F confirms competitive performance even with an estimated α^\hat{\alpha}.
+As shown in Figure 2, the proposed method is also more robust to deviations in α\alpha than SOEL, since α\alpha here only adjusts loss weights rather than directly controlling the anomaly sample count.
+
+
+
+
+In addition, extending the framework to non-image domains such as tabular and time-series data is also an important direction for future work.
+
+
+
+
+
+Publication status
+
+
+
+
+Accepted for publication in Neurocomputing:
+https://doi.org/10.1016/j.neucom.2026.135134.
+
+
+
+
+
+References
+
+
+      
+
+Bekker and Davis [2020]
+
+Jessa Bekker and Jesse Davis.
+
+
+Learning from positive and unlabeled data: A survey.
+
+
+Machine Learning, 109:719–760, 2020.
+
+
+      
+
+Bergmann et al. [2019]
+
+Paul Bergmann, Michael Fauser, David Sattlegger, and Carsten Steger.
+
+
+Mvtec ad–a comprehensive real-world dataset for unsupervised anomaly
+detection.
+
+
+In Proceedings of the IEEE/CVF Conference on Computer Vision
+and Pattern Recognition, pages 9592–9600, 2019.
+
+
+      
+
+Bergmann et al. [2021]
+
+Paul Bergmann, Kilian Batzner, Michael Fauser, David Sattlegger, and Carsten
+Steger.
+
+
+The mvtec anomaly detection dataset: a comprehensive real-world
+dataset for unsupervised anomaly detection.
+
+
+International Journal of Computer Vision, 129(4):1038–1059, 2021.
+
+
+      
+
+Borghesi et al. [2019]
+
+Andrea Borghesi, Andrea Bartolini, Michele Lombardi, Michela Milano, and Luca
+Benini.
+
+
+Anomaly detection using autoencoders in high performance computing
+systems.
+
+
+In Proceedings of the AAAI Conference on Artificial
+Intelligence, volume 33, pages 9428–9433, 2019.
+
+
+      
+
+Cerri et al. [2019]
+
+Olmo Cerri, Thong Q Nguyen, Maurizio Pierini, Maria Spiropulu, and Jean-Roch
+Vlimant.
+
+
+Variational autoencoders for new physics mining at the large hadron
+collider.
+
+
+Journal of High Energy Physics, 2019(5):1–29, 2019.
+
+
+      
+
+Choi et al. [2018]
+
+Hyunsun Choi, Eric Jang, and Alexander A Alemi.
+
+
+Waic, but why? generative ensembles for robust anomaly detection.
+
+
+arXiv preprint arXiv:1810.01392, 2018.
+
+
+      
+
+Christoffel et al. [2016]
+
+Marthinus Christoffel, Gang Niu, and Masashi Sugiyama.
+
+
+Class-prior estimation for learning from positive and unlabeled data.
+
+
+In Asian Conference on Machine Learning, pages 221–236. PMLR,
+2016.
+
+
+      
+
+Ding et al. [2022]
+
+Choubo Ding, Guansong Pang, and Chunhua Shen.
+
+
+Catching both gray and black swans: Open-set supervised anomaly
+detection.
+
+
+In Proceedings of the IEEE/CVF Conference on Computer Vision
+and Pattern Recognition, pages 7388–7398, 2022.
+
+
+      
+
+Du Plessis et al. [2015]
+
+Marthinus Du Plessis, Gang Niu, and Masashi Sugiyama.
+
+
+Convex formulation for learning from positive and unlabeled data.
+
+
+In International Conference on Machine Learning, pages
+1386–1394. PMLR, 2015.
+
+
+      
+
+Du Plessis et al. [2014]
+
+Marthinus C Du Plessis, Gang Niu, and Masashi Sugiyama.
+
+
+Analysis of learning from positive and unlabeled data.
+
+
+Advances in Neural Information Processing Systems, 27, 2014.
+
+
+      
+
+Durani et al. [2025]
+
+Walid Durani, Tobias Nitzl, Claudia Plant, and Christian Böhm.
+
+
+Weakly supervised anomaly detection via dual-tailed kernel.
+
+
+In International Conference on Machine Learning, 2025.
+
+
+      
+
+Elkan and Noto [2008]
+
+Charles Elkan and Keith Noto.
+
+
+Learning classifiers from only positive and unlabeled data.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 213–220, 2008.
+
+
+      
+
+Goodfellow et al. [2014]
+
+Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley,
+Sherjil Ozair, Aaron Courville, and Yoshua Bengio.
+
+
+Generative adversarial nets.
+
+
+Advances in Neural Information Processing Systems, 27, 2014.
+
+
+      
+
+Goodfellow et al. [2016]
+
+Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
+
+
+Deep learning.
+
+
+MIT press, 2016.
+
+
+      
+
+Hammoudeh and Lowd [2020]
+
+Zayd Hammoudeh and Daniel Lowd.
+
+
+Learning from positive and unlabeled data with arbitrary positive
+shift.
+
+
+Advances in Neural Information Processing Systems,
+33:13088–13099, 2020.
+
+
+      
+
+Havtorn et al. [2021]
+
+Jakob D Havtorn, Jes Frellsen, Søren Hauberg, and Lars Maaløe.
+
+
+Hierarchical vaes know what they don’t know.
+
+
+In International Conference on Machine Learning, pages
+4117–4128. PMLR, 2021.
+
+
+      
+
+He et al. [2016]
+
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+
+
+Deep residual learning for image recognition.
+
+
+In Proceedings of the IEEE/CVF Conference on Computer Vision
+and Pattern Recognition, pages 770–778, 2016.
+
+
+      
+
+Hendrycks et al. [2018]
+
+Dan Hendrycks, Mantas Mazeika, and Thomas Dietterich.
+
+
+Deep anomaly detection with outlier exposure.
+
+
+In International Conference on Learning Representations, 2018.
+
+
+      
+
+Hinton and Salakhutdinov [2006]
+
+Geoffrey E Hinton and Ruslan R Salakhutdinov.
+
+
+Reducing the dimensionality of data with neural networks.
+
+
+science, 313(5786):504–507, 2006.
+
+
+      
+
+Jain et al. [2016]
+
+Shantanu Jain, Martha White, and Predrag Radivojac.
+
+
+Estimating the class prior and posterior from noisy positives and
+unlabeled data.
+
+
+Advances in Neural Information Processing Systems, 29, 2016.
+
+
+      
+
+Ju et al. [2020]
+
+Hyunjun Ju, Dongha Lee, Junyoung Hwang, Junghyun Namkung, and Hwanjo Yu.
+
+
+Pumad: Pu metric learning for anomaly detection.
+
+
+Information Sciences, 523:167–183, 2020.
+
+
+      
+
+Kingma and Ba [2015]
+
+Diederik P. Kingma and Jimmy Ba.
+
+
+Adam: A method for stochastic optimization.
+
+
+In International Conference on Learning Representations, 2015.
+
+
+      
+
+Kingma and Welling [2014]
+
+Diederik P Kingma and Max Welling.
+
+
+Auto-encoding variational Bayes.
+
+
+In International Conference on Learning Representations, 2014.
+
+
+      
+
+Kingma et al. [2015]
+
+Durk P Kingma, Tim Salimans, and Max Welling.
+
+
+Variational dropout and the local reparameterization trick.
+
+
+Advances in Neural Information Processing Systems, 28, 2015.
+
+
+      
+
+Kiryo et al. [2017]
+
+Ryuichi Kiryo, Gang Niu, Marthinus C Du Plessis, and Masashi Sugiyama.
+
+
+Positive-unlabeled learning with non-negative risk estimator.
+
+
+Advances in Neural Information Processing Systems, 30, 2017.
+
+
+      
+
+Krizhevsky et al. [2009]
+
+Alex Krizhevsky, Geoffrey Hinton, et al.
+
+
+Learning multiple layers of features from tiny images.
+
+
+2009.
+
+
+      
+
+Kumagai et al. [2025]
+
+Atsutoshi Kumagai, Tomoharu Iwata, Hiroshi Takahashi, Taishi Nishiyama, and
+Yasuhiro Fujiwara.
+
+
+Importance-weighted positive-unlabeled learning for distribution
+shift adaptation.
+
+
+In International Conference on Artificial Intelligence and
+Statistics, pages 1576–1584. PMLR, 2025.
+
+
+      
+
+Kwon et al. [2019]
+
+Donghwoon Kwon, Hyunjoo Kim, Jinoh Kim, Sang C Suh, Ikkyun Kim, and Kuinam J
+Kim.
+
+
+A survey of deep learning-based network anomaly detection.
+
+
+Cluster Computing, 22:949–961, 2019.
+
+
+      
+
+Li et al. [2023]
+
+Aodong Li, Chen Qiu, Marius Kloft, Padhraic Smyth, Stephan Mandt, and Maja
+Rudolph.
+
+
+Deep anomaly detection under labeling budget constraints.
+
+
+In International Conference on Machine Learning, pages
+19882–19910. PMLR, 2023.
+
+
+      
+
+Litjens et al. [2017]
+
+Geert Litjens, Thijs Kooi, Babak Ehteshami Bejnordi, Arnaud Arindra Adiyoso
+Setio, Francesco Ciompi, Mohsen Ghafoorian, Jeroen Awm Van Der Laak, Bram
+Van Ginneken, and Clara I Sánchez.
+
+
+A survey on deep learning in medical image analysis.
+
+
+Medical image analysis, 42:60–88, 2017.
+
+
+      
+
+Liu et al. [2008]
+
+Fei Tony Liu, Kai Ming Ting, and Zhi-Hua Zhou.
+
+
+Isolation forest.
+
+
+In 2008 eighth ieee international conference on data mining,
+pages 413–422. IEEE, 2008.
+
+
+      
+
+Marchi et al. [2015]
+
+Erik Marchi, Fabio Vesperini, Florian Eyben, Stefano Squartini, and Björn
+Schuller.
+
+
+A novel approach for automatic acoustic novelty detection using a
+denoising autoencoder with bidirectional lstm neural networks.
+
+
+In 2015 IEEE international conference on acoustics, speech and
+signal processing (ICASSP), pages 1996–2000. IEEE, 2015.
+
+
+      
+
+Menon et al. [2015]
+
+Aditya Menon, Brendan Van Rooyen, Cheng Soon Ong, and Bob Williamson.
+
+
+Learning from corrupted binary labels via class-probability
+estimation.
+
+
+In International Conference on Machine Learning, pages
+125–134. PMLR, 2015.
+
+
+      
+
+Min et al. [2017]
+
+Seonwoo Min, Byunghan Lee, and Sungroh Yoon.
+
+
+Deep learning in bioinformatics.
+
+
+Briefings in bioinformatics, 18(5):851–869, 2017.
+
+
+      
+
+Mohri et al. [2018]
+
+Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
+
+
+Foundations of machine learning.
+
+
+MIT press, 2018.
+
+
+      
+
+Nakajima and Sugiyama [2023]
+
+Shota Nakajima and Masashi Sugiyama.
+
+
+Positive-unlabeled classification under class-prior shift: a
+prior-invariant approach based on density ratio estimation.
+
+
+Machine Learning, 112(3):889–919, 2023.
+
+
+      
+
+Nalisnick et al. [2018]
+
+Eric Nalisnick, Akihiro Matsukawa, Yee Whye Teh, Dilan Gorur, and Balaji
+Lakshminarayanan.
+
+
+Do deep generative models know what they don’t know?
+
+
+arXiv preprint arXiv:1810.09136, 2018.
+
+
+      
+
+Natarajan et al. [2013]
+
+Nagarajan Natarajan, Inderjit S Dhillon, Pradeep K Ravikumar, and Ambuj Tewari.
+
+
+Learning with noisy labels.
+
+
+Advances in Neural Information Processing Systems, 26, 2013.
+
+
+      
+
+Netzer et al. [2011]
+
+Yuval Netzer, Tao Wang, Adam Coates, Alessandro Bissacco, Bo Wu, and Andrew Y
+Ng.
+
+
+Reading digits in natural images with unsupervised feature learning.
+
+
+In NIPS Workshop on Deep Learning and Unsupervised Feature
+Learning 2011, 2011.
+
+
+      
+
+Niu et al. [2016]
+
+Gang Niu, Marthinus Christoffel Du Plessis, Tomoya Sakai, Yao Ma, and Masashi
+Sugiyama.
+
+
+Theoretical comparisons of positive-unlabeled learning against
+positive-negative learning.
+
+
+Advances in Neural Information Processing Systems, 29, 2016.
+
+
+      
+
+Pang et al. [2021]
+
+Guansong Pang, Anton van den Hengel, Chunhua Shen, and Longbing Cao.
+
+
+Toward deep supervised anomaly detection: Reinforcement learning from
+partially labeled anomaly data.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 1298–1308, 2021.
+
+
+      
+
+Pang et al. [2023]
+
+Guansong Pang, Chunhua Shen, Huidong Jin, and Anton van den Hengel.
+
+
+Deep weakly-supervised anomaly detection.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 1795–1807, 2023.
+
+
+      
+
+Patrini et al. [2016]
+
+Giorgio Patrini, Frank Nielsen, Richard Nock, and Marcello Carioni.
+
+
+Loss factorization, weakly supervised learning and label noise
+robustness.
+
+
+In International Conference on Machine Learning, pages
+708–717. PMLR, 2016.
+
+
+      
+
+Pedregosa et al. [2011]
+
+Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort, Vincent Michel,
+Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron
+Weiss, Vincent Dubourg, et al.
+
+
+Scikit-learn: Machine learning in python.
+
+
+the Journal of machine Learning research, 12:2825–2830, 2011.
+
+
+      
+
+Perera et al. [2019]
+
+Pramuditha Perera, Ramesh Nallapati, and Bing Xiang.
+
+
+Ocgan: One-class novelty detection using gans with constrained latent
+representations.
+
+
+In Proceedings of the IEEE/CVF Conference on Computer Vision
+and Pattern Recognition, pages 2898–2906, 2019.
+
+
+      
+
+Perini et al. [2023]
+
+Lorenzo Perini, Vincent Vercruyssen, and Jesse Davis.
+
+
+Learning from positive and unlabeled multi-instance bags in anomaly
+detection.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 1897–1906, 2023.
+
+
+      
+
+Pracht et al. [2020]
+
+Philipp Pracht, Fabian Bohle, and Stefan Grimme.
+
+
+Automated exploration of the low-energy chemical space with fast
+quantum chemical methods.
+
+
+Physical Chemistry Chemical Physics, 22(14):7169–7192, 2020.
+
+
+      
+
+Qiu et al. [2022]
+
+Chen Qiu, Aodong Li, Marius Kloft, Maja Rudolph, and Stephan Mandt.
+
+
+Latent outlier exposure for anomaly detection with contaminated data.
+
+
+In International Conference on Machine Learning, pages
+18153–18167. PMLR, 2022.
+
+
+      
+
+Ramaswamy et al. [2016]
+
+Harish Ramaswamy, Clayton Scott, and Ambuj Tewari.
+
+
+Mixture proportion estimation via kernel embeddings of distributions.
+
+
+In International Conference on Machine Learning, pages
+2052–2060. PMLR, 2016.
+
+
+      
+
+Ren et al. [2019]
+
+Jie Ren, Peter J Liu, Emily Fertig, Jasper Snoek, Ryan Poplin, Mark Depristo,
+Joshua Dillon, and Balaji Lakshminarayanan.
+
+
+Likelihood ratios for out-of-distribution detection.
+
+
+Advances in Neural Information Processing Systems, 32, 2019.
+
+
+      
+
+Ruff et al. [2018]
+
+Lukas Ruff, Robert Vandermeulen, Nico Goernitz, Lucas Deecke, Shoaib Ahmed
+Siddiqui, Alexander Binder, Emmanuel Müller, and Marius Kloft.
+
+
+Deep one-class classification.
+
+
+In International Conference on Machine Learning, pages
+4393–4402. PMLR, 2018.
+
+
+      
+
+Ruff et al. [2019]
+
+Lukas Ruff, Robert A Vandermeulen, Nico Görnitz, Alexander Binder, Emmanuel
+Müller, Klaus-Robert Müller, and Marius Kloft.
+
+
+Deep semi-supervised anomaly detection.
+
+
+In International Conference on Learning Representations, 2019.
+
+
+      
+
+Ruff et al. [2021]
+
+Lukas Ruff, Jacob R Kauffmann, Robert A Vandermeulen, Grégoire Montavon,
+Wojciech Samek, Marius Kloft, Thomas G Dietterich, and Klaus-Robert
+Müller.
+
+
+A unifying review of deep and shallow anomaly detection.
+
+
+Proceedings of the IEEE, 109(5):756–795,
+2021.
+
+
+      
+
+Sakurada and Yairi [2014]
+
+Mayu Sakurada and Takehisa Yairi.
+
+
+Anomaly detection using autoencoders with nonlinear dimensionality
+reduction.
+
+
+In Proceedings of the MLSDA 2014 2nd workshop on machine
+learning for sensory data analysis, pages 4–11, 2014.
+
+
+      
+
+Salakhutdinov and Murray [2008]
+
+Ruslan Salakhutdinov and Iain Murray.
+
+
+On the quantitative analysis of deep belief networks.
+
+
+In Proceedings of the 25th international conference on Machine
+learning, pages 872–879. ACM, 2008.
+
+
+      
+
+Serrà et al. [2019]
+
+Joan Serrà, David Álvarez, Vicenç Gómez, Olga Slizovskaia,
+José F Núñez, and Jordi Luque.
+
+
+Input complexity and out-of-distribution detection with
+likelihood-based generative models.
+
+
+In International Conference on Learning Representations, 2019.
+
+
+      
+
+Shang et al. [2023]
+
+Zuogang Shang, Zhibin Zhao, Ruqiang Yan, and Xuefeng Chen.
+
+
+Core loss: Mining core samples efficiently for robust machine anomaly
+detection against data pollution.
+
+
+Mechanical Systems and Signal Processing, 189:110046, 2023.
+
+
+      
+
+Shou et al. [2025]
+
+Hongzhe Shou, Guanyu Lu, Martin Pavlovski, and Fang Zhou.
+
+
+Read: Robust and efficient anomaly detection under data contamination
+and limited supervision.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 2586–2596, 2025.
+
+
+      
+
+Tax and Duin [2004]
+
+David MJ Tax and Robert PW Duin.
+
+
+Support vector data description.
+
+
+Machine learning, 54:45–66, 2004.
+
+
+      
+
+Vincent et al. [2008]
+
+Pascal Vincent, Hugo Larochelle, Yoshua Bengio, and Pierre-Antoine Manzagol.
+
+
+Extracting and composing robust features with denoising autoencoders.
+
+
+In Proceedings of the 25th international conference on Machine
+learning, pages 1096–1103, 2008.
+
+
+      
+
+Wang et al. [2013]
+
+Lingyu Wang, Sushil Jajodia, Anoop Singhal, Pengsu Cheng, and Steven Noel.
+
+
+k-zero day safety: A network security metric for measuring the risk
+of unknown vulnerabilities.
+
+
+IEEE Transactions on Dependable and Secure Computing,
+11(1):30–44, 2013.
+
+
+      
+
+Xiao et al. [2017]
+
+Han Xiao, Kashif Rasul, and Roland Vollgraf.
+
+
+Fashion-MNIST: a novel image dataset for benchmarking machine
+learning algorithms.
+
+
+arXiv preprint arXiv:1708.07747, 2017.
+
+
+      
+
+Xiao et al. [2020]
+
+Zhisheng Xiao, Qing Yan, and Yali Amit.
+
+
+Likelihood regret: An out-of-distribution detection score for
+variational auto-encoder.
+
+
+Advances in Neural Information Processing Systems,
+33:20685–20696, 2020.
+
+
+      
+
+Yamanaka et al. [2019]
+
+Yuki Yamanaka, Tomoharu Iwata, Hiroshi Takahashi, Masanori Yamada, and
+Sekitoshi Kanai.
+
+
+Autoencoding binary classifiers for supervised anomaly detection.
+
+
+In PRICAI 2019: Trends in Artificial Intelligence: 16th Pacific
+Rim International Conference on Artificial Intelligence, Cuvu, Yanuca Island,
+Fiji, August 26–30, 2019, Proceedings, Part II 16, pages 647–659.
+Springer, 2019.
+
+
+      
+
+Yang et al. [2021]
+
+Jiancheng Yang, Rui Shi, and Bingbing Ni.
+
+
+Medmnist classification decathlon: A lightweight automl benchmark for
+medical image analysis.
+
+
+In 2021 IEEE 18th International Symposium on Biomedical Imaging
+(ISBI), pages 191–195. IEEE, 2021.
+
+
+      
+
+Yang et al. [2023]
+
+Jiancheng Yang, Rui Shi, Donglai Wei, Zequan Liu, Lin Zhao, Bilian Ke,
+Hanspeter Pfister, and Bingbing Ni.
+
+
+Medmnist v2-a large-scale lightweight benchmark for 2d and 3d
+biomedical image classification.
+
+
+Scientific Data, 10(1):41, 2023.
+
+
+      
+
+Yoon et al. [2021]
+
+Sangwoong Yoon, Yung-Kyun Noh, and Frank Park.
+
+
+Autoencoding under normalization constraints.
+
+
+In International Conference on Machine Learning, pages
+12087–12097. PMLR, 2021.
+
+
+      
+
+Zhang et al. [2021]
+
+Huayi Zhang, Lei Cao, Peter VanNostrand, Samuel Madden, and Elke A
+Rundensteiner.
+
+
+Elite: Robust deep anomaly detection with meta gradient.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 2174–2182, 2021.
+
+
+      
+
+Zhang et al. [2018]
+
+Jiaqi Zhang, Zhenzhen Wang, Jingjing Meng, Yap-Peng Tan, and Junsong Yuan.
+
+
+Boosting positive and unlabeled learning for anomaly detection with
+multi-features.
+
+
+IEEE Transactions on Multimedia, 21(5):1332–1344, 2018.
+
+
+      
+
+Zhou and Paffenroth [2017]
+
+Chong Zhou and Randy C Paffenroth.
+
+
+Anomaly detection with robust deep autoencoders.
+
+
+In Proceedings of the ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, pages 665–674, 2017.
+
+
+      
+
+Zhou et al. [2021]
+
+Yingjie Zhou, Xucheng Song, Yanru Zhang, Fanxing Liu, Ce Zhu, and Lingqiao Liu.
+
+
+Feature encoding with autoencoders for weakly supervised anomaly
+detection.
+
+
+IEEE Transactions on Neural Networks and Learning Systems,
+33(6):2454–2465, 2021.
+
+
+    
+
+
+
+
+
+
+
+Appendix A Pseudo Code
+
+
+Algorithm 1  Positive-Unlabeled Autoencoder
+
+
+
+
+            1:
+            
+            
+          Unlabeled and anomaly datasets (𝒰,𝒜)(\mathcal{U},\mathcal{A}), hyperparameter α∈[0,1]\alpha\in[0,1]
+
+
+
+
+            2:
+            
+            
+          Model parameter θ\theta
+
+
+
+
+            3:
+            
+            
+          while not converged do
+
+
+
+
+            4:
+            
+            
+            Sample mini-batch ℬ\mathcal{B} from datasets (𝒰,𝒜)(\mathcal{U},\mathcal{A})
+
+
+
+
+            5:
+            
+            
+            Compute ℒ𝒜+​(θ)\mathcal{L}_{\mathcal{A}}^{+}(\theta), ℒ𝒰−​(θ)\mathcal{L}_{\mathcal{U}}^{-}(\theta), and ℒ𝒜−​(θ)\mathcal{L}_{\mathcal{A}}^{-}(\theta) in Eq. (11) with ℬ\mathcal{B}
+
+
+
+
+            6:
+            
+            
+            Set the gradient ∇θ(α​ℒ𝒜+​(θ)+|ℒ𝒰−​(θ)−α​ℒ𝒜−​(θ)|)\nabla_{\theta}\left(\alpha\mathcal{L}_{\mathcal{A}}^{+}(\theta)+\left|\mathcal{L}_{\mathcal{U}}^{-}(\theta)-\alpha\mathcal{L}_{\mathcal{A}}^{-}(\theta)\right|\right)
+
+
+
+
+            7:
+            
+            
+            Update θ\theta with the gradient
+
+
+
+
+            8:
+            
+            
+          end while
+
+
+
+
+
+
+Algorithm 1 shows the pseudo code of the PUAE.
+
+
+
+
+
+Appendix B Dataset Example
+
+
+
+
+
+
+
+(a) Training (unlabeled)
+
+
+
+(b) Training (anomaly)
+
+
+
+(c) Test (normal)
+
+
+
+(d) Test (anomaly)
+
+Figure 3: 
+The example of the dataset in the case of MNIST.
+
+
+
+
+
+Figure 3 shows the example of the dataset in the case of MNIST.
+In this example,
+the digit 1 is normal,
+the digit 0 is unseen anomaly,
+and the digits 2, 3, 4, 5, 6, 7, 8, and 9 are seen anomalies.
+(a) The unlabeled data points in the training dataset are contaminated with seen anomalies.
+(b) The anomaly data points in the training dataset contain seen anomalies but not unseen anomalies.
+(c) The normal data points in the test dataset are not contaminated with anomalies.
+(d) The anomaly data points in the test dataset contain both seen and unseen anomalies.
+
+
+
+
+
+Appendix C Anomaly Detection Performance with Various Numbers of Unlabeled Anomalies
+
+
+
+
+
+
+
+(a) MNIST
+
+
+
+(b) FashionMNIST
+
+
+
+(c) SVHN
+
+
+
+(d) CIFAR10
+
+Figure 4: 
+Comparison of anomaly detection performance between the PUSVDD and the SOEL with various numbers of unlabeled anomalies on each dataset.
+We used class 0 as unseen anomaly, class 1 as normal, and the remaining classes as seen anomalies.
+The semi-transparent area represents standard deviations.
+
+
+
+
+
+Figure 4 shows the anomaly detection performance with various numbers of unlabeled anomalies.
+As the number of unlabeled anomalies changes, the true contamination rate α\alpha of the unlabeled data also changes accordingly;
+the hyperparameter α\alpha was set to its true value for each case.
+Even when the true contamination rate changes, our PUSVDD consistently achieves performance equal to or better than SOEL.
+
+
+
+
+
+Appendix D Anomaly Detection Performance for Seen and Unseen Anomalies
+
+
+
+
+As the additional experiments,
+we evaluate the anomaly detection performance for seen and unseen anomalies on each dataset.
+The setups are the same as those described in experimental section.
+
+
+Table 4: 
+Seen anomaly detection performance on MNIST, FashionMNIST, SVHN, and CIFAR10.
+
+
+
+
+
+
+MNIST
+FashionMNIST
+SVHN
+CIFAR10
+
+
+IF
+0.814 ±\pm 0.096
+0.915 ±\pm 0.053
+0.510 ±\pm 0.016
+0.585 ±\pm 0.106
+
+
+AE
+0.843 ±\pm 0.073
+0.840 ±\pm 0.092
+0.563 ±\pm 0.039
+0.573 ±\pm 0.131
+
+
+DeepSVDD
+0.925 ±\pm 0.056
+0.942 ±\pm 0.040
+0.600 ±\pm 0.033
+0.694 ±\pm 0.069
+
+
+LOE
+0.942 ±\pm 0.038
+0.940 ±\pm 0.042
+0.645 ±\pm 0.055
+0.713 ±\pm 0.077
+
+
+ABC
+0.852 ±\pm 0.072
+0.841 ±\pm 0.092
+0.564 ±\pm 0.039
+0.572 ±\pm 0.131
+
+
+DeepSAD
+0.930 ±\pm 0.052
+0.956 ±\pm 0.032
+0.674 ±\pm 0.031
+0.716 ±\pm 0.074
+
+
+SOEL
+0.967 ±\pm 0.024
+0.963 ±\pm 0.028
+0.751 ±\pm 0.035
+0.773 ±\pm 0.073
+
+
+PU
+0.959 ±\pm 0.036
+0.943 ±\pm 0.057
+0.678 ±\pm 0.099
+0.703 ±\pm 0.154
+
+
+PUAE
+0.980 ±\pm 0.017
+0.942 ±\pm 0.041
+0.716 ±\pm 0.053
+0.695 ±\pm 0.083
+
+
+PUSVDD
+0.994 ±\pm 0.004
+0.972 ±\pm 0.029
+0.787 ±\pm 0.069
+0.796 ±\pm 0.059
+
+
+
+
+Table 5: 
+Unseen anomaly detection performance on MNIST, FashionMNIST, SVHN, and CIFAR10.
+
+
+
+
+
+
+MNIST
+FashionMNIST
+SVHN
+CIFAR10
+
+
+IF
+0.955 ±\pm 0.031
+0.917 ±\pm 0.111
+0.492 ±\pm 0.018
+0.635 ±\pm 0.095
+
+
+AE
+0.981 ±\pm 0.013
+0.842 ±\pm 0.130
+0.560 ±\pm 0.045
+0.497 ±\pm 0.111
+
+
+DeepSVDD
+0.950 ±\pm 0.044
+0.900 ±\pm 0.143
+0.564 ±\pm 0.043
+0.724 ±\pm 0.087
+
+
+LOE
+0.949 ±\pm 0.034
+0.892 ±\pm 0.152
+0.602 ±\pm 0.058
+0.724 ±\pm 0.099
+
+
+ABC
+0.980 ±\pm 0.014
+0.840 ±\pm 0.133
+0.559 ±\pm 0.046
+0.497 ±\pm 0.109
+
+
+DeepSAD
+0.954 ±\pm 0.040
+0.900 ±\pm 0.153
+0.631 ±\pm 0.044
+0.735 ±\pm 0.078
+
+
+SOEL
+0.963 ±\pm 0.033
+0.908 ±\pm 0.135
+0.702 ±\pm 0.061
+0.778 ±\pm 0.087
+
+
+PU
+0.965 ±\pm 0.038
+0.901 ±\pm 0.134
+0.684 ±\pm 0.102
+0.683 ±\pm 0.133
+
+
+PUAE
+0.985 ±\pm 0.017
+0.894 ±\pm 0.140
+0.662 ±\pm 0.078
+0.639 ±\pm 0.090
+
+
+PUSVDD
+0.983 ±\pm 0.024
+0.924 ±\pm 0.134
+0.708 ±\pm 0.103
+0.811 ±\pm 0.101
+
+
+
+
+Table 6: 
+Seen anomaly detection performance on CIFAR100, Path, OCT and Tissue.
+
+
+
+
+
+
+CIFAR100
+Path
+OCT
+Tissue
+
+
+IF
+0.577 ±\pm 0.005
+0.657 ±\pm 0.211
+0.679 ±\pm 0.005
+0.443 ±\pm 0.189
+
+
+AE
+0.514 ±\pm 0.013
+0.562 ±\pm 0.253
+0.808 ±\pm 0.005
+0.443 ±\pm 0.188
+
+
+DeepSVDD
+0.623 ±\pm 0.036
+0.769 ±\pm 0.139
+0.702 ±\pm 0.043
+0.692 ±\pm 0.047
+
+
+LOE
+0.624 ±\pm 0.035
+0.746 ±\pm 0.167
+0.750 ±\pm 0.031
+0.657 ±\pm 0.084
+
+
+ABC
+0.516 ±\pm 0.014
+0.564 ±\pm 0.252
+0.805 ±\pm 0.002
+0.448 ±\pm 0.187
+
+
+DeepSAD
+0.628 ±\pm 0.042
+0.772 ±\pm 0.165
+0.798 ±\pm 0.032
+0.715 ±\pm 0.040
+
+
+SOEL
+0.696 ±\pm 0.020
+0.806 ±\pm 0.142
+0.825 ±\pm 0.017
+0.739 ±\pm 0.044
+
+
+PU
+0.630 ±\pm 0.023
+0.847 ±\pm 0.097
+0.565 ±\pm 0.089
+0.628 ±\pm 0.080
+
+
+PUAE
+0.576 ±\pm 0.025
+0.745 ±\pm 0.171
+0.800 ±\pm 0.011
+0.613 ±\pm 0.094
+
+
+PUSVDD
+0.700 ±\pm 0.021
+0.826 ±\pm 0.137
+0.822 ±\pm 0.016
+0.764 ±\pm 0.044
+
+
+
+
+Table 7: 
+Unseen anomaly detection performance on CIFAR100, Path, OCT and Tissue.
+
+
+
+
+
+
+CIFAR100
+Path
+OCT
+Tissue
+
+
+IF
+0.632 ±\pm 0.005
+0.961 ±\pm 0.055
+0.785 ±\pm 0.004
+0.500 ±\pm 0.187
+
+
+AE
+0.665 ±\pm 0.009
+0.647 ±\pm 0.239
+0.965 ±\pm 0.005
+0.493 ±\pm 0.170
+
+
+DeepSVDD
+0.552 ±\pm 0.033
+0.749 ±\pm 0.200
+0.774 ±\pm 0.072
+0.629 ±\pm 0.069
+
+
+LOE
+0.528 ±\pm 0.047
+0.696 ±\pm 0.205
+0.851 ±\pm 0.030
+0.613 ±\pm 0.093
+
+
+ABC
+0.665 ±\pm 0.009
+0.644 ±\pm 0.241
+0.961 ±\pm 0.002
+0.496 ±\pm 0.168
+
+
+DeepSAD
+0.561 ±\pm 0.024
+0.755 ±\pm 0.242
+0.874 ±\pm 0.049
+0.651 ±\pm 0.075
+
+
+SOEL
+0.570 ±\pm 0.034
+0.776 ±\pm 0.190
+0.918 ±\pm 0.021
+0.666 ±\pm 0.093
+
+
+PU
+0.452 ±\pm 0.039
+0.767 ±\pm 0.215
+0.712 ±\pm 0.154
+0.638 ±\pm 0.098
+
+
+PUAE
+0.671 ±\pm 0.011
+0.806 ±\pm 0.204
+0.941 ±\pm 0.011
+0.574 ±\pm 0.116
+
+
+PUSVDD
+0.573 ±\pm 0.027
+0.835 ±\pm 0.215
+0.925 ±\pm 0.022
+0.697 ±\pm 0.114
+
+
+
+
+
+
+Tables 4, 5, 6 and 7 show the detection performance for seen and unseen anomalies, respectively.
+We show the average of the AUROC scores for all normal classes.
+We used bold to highlight the best results and statistically non-different results according to a pair-wise tt-test.
+We used 5% as the p-value.
+
+
+
+
+For seen anomalies,
+the PUSVDD achieved the best performance among all approaches.
+These results show the effectiveness of our approach,
+which is robust to the contaminated unlabeled data according to PU learning.
+For unseen anomalies,
+although the detection performance is highly dataset-dependent,
+the PUSVDD generally performs well.
+These results indicate that we may be able to improve the detection performance for unseen anomalies by using seen anomalies.
+
+
+
+
+These results also show the difference between the conventional PU learning and our approach.
+The PU achieved the poor detection performance for unseen anomalies.
+This is because it sets the decision boundary between normal data points and seen anomalies.
+On the other hand, our approach can detect unseen anomalies since it is based on the anomaly detector.
+
+
+
+
+
+Appendix E Anomaly Detection Performance on MVTec AD
+
+
+Table 8: 
+Comparison of anomaly detection performance on MVTec AD.
+
+
+
+
+
+
+PUSVDD
+SOEL
+WSAD-DT
+
+
+
+
+all
+0.793 ±\pm 0.016
+0.669 ±\pm 0.021
+0.641 ±\pm 0.029
+
+
+seen
+0.799 ±\pm 0.013
+0.688 ±\pm 0.021
+0.642 ±\pm 0.030
+
+
+unseen
+0.787 ±\pm 0.020
+0.649 ±\pm 0.027
+0.640 ±\pm 0.028
+
+
+
+
+Figure 5: 
+Relationship between the anomaly detection performance and the hyperparameter α\alpha of the PUSVDD and the SOEL on MVTec AD.
+The semi-transparent area represents standard deviations.
+
+
+
+
+
+As the additional experiments,
+we evaluate the anomaly detection performance of the proposed method on the MVTec Anomaly Detection dataset (MVTec AD) [Bergmann et al., 2021, Bergmann et al., 2019].
+MVTec AD is an industrial inspection dataset consisting of 5,354 high-resolution images.
+The dataset contains 15 object categories, each associated with multiple types of anomalies.
+In our setup, we designated the following anomaly types as unseen anomalies:
+broken_large for bottle,
+bent_wire for cable,
+crack for capsule,
+color for carpet,
+bent for grid,
+crack for hazelnut,
+color for leather,
+bent for metal_nut,
+color for pill,
+manipulated_front for screw,
+crack for tile,
+bent_lead for transistor,
+color for wood,
+and broken_teeth for zipper.
+We did not set unseen anomalies for the toothbrush object because it only has one anomaly category and thus no unseen anomaly could be defined.
+
+
+
+
+The remaining anomaly types were treated as seen anomalies.
+Among them, 725 images were used for training and 281 images were used for test.
+Out of the 725 training anomalies,
+300 were used as labeled anomalies and 425 were used as unlabeled anomalies.
+These 425 unlabeled anomalies were combined with 3,629 normal training images to form the unlabeled training data.
+
+
+
+
+In short, the training data consisted of 4,054 unlabeled samples (3,629 normal and 425 anomaly) and 300 labeled anomaly samples.
+The test data consisted of 467 normal images, 281 seen anomalies, and 252 unseen anomalies.
+All images were resized to 224×224224\times 224.
+
+
+
+
+For the base detector,
+we used the DeepSVDD that uses the pre-trained ResNet34 [He et al., 2016] as the feature extractor.
+The final fully connected layer of ResNet34 was replaced with the linear layer outputting a 128-dimensional embedding.
+All affine transformations in the batch normalization layers were disabled.
+We set α=0.1\alpha=0.1 for the PUSVDD and the SOEL.
+The other setups are the same as those described in experimental section.
+
+
+
+
+Table 8 shows the comparison of AUROC among PUSVDD, SOEL, and WSAD-DT.
+We used bold to highlight the best results and statistically non-different results according to a pair-wise tt-test.
+We used 5% as the p-value.
+For WSAD-DT, we used a ResNet34 encoder with the same configuration as PUSVDD and SOEL.
+Figure 5 shows the relationship between the detection performance and the hyperparameter α\alpha of the PUSVDD and the SOEL.
+
+
+
+
+The PUSVDD outperforms both the SOEL and WSAD-DT,
+and the PUSVDD maintains superior performance across different values of α\alpha.
+Since WSAD-DT assumes that the unlabeled data are almost entirely normal,
+it cannot handle the highly contaminated unlabeled data in our experimental setting,
+resulting in lower performance.
+These results indicate that our approach is also effective for high-resolution images such as MVTec AD,
+and demonstrate its advantage over recent state-of-the-art semi-supervised methods under contaminated conditions.
+
+
+
+
+
+Appendix F End-to-End Anomaly Detection with Class Prior Estimation
+
+
+
+
+Although α\alpha is treated as a known hyperparameter throughout our experiments,
+it can be estimated from data by combining PUSVDD with class prior estimation (CPE) [Christoffel et al., 2016],
+which provides a closed-form estimate of α\alpha in a computationally efficient manner.
+The end-to-end procedure is as follows:
+
+
+1. 
+
+
+
+Pre-train the base DeepSVDD as described in Section 6.3.
+
+
+2. 
+
+
+
+Extract features from the unlabeled data 𝒰\mathcal{U} and the anomaly data 𝒜\mathcal{A} using the pre-trained DeepSVDD, and apply CPE to estimate α\alpha.
+
+
+3. 
+
+
+
+Train PUSVDD using the estimated α^\hat{\alpha}.
+
+
+
+
+
+
+We applied this procedure on four datasets using class 0 as the unseen anomaly and class 1 as the normal class.
+Table 9 summarizes the resulting estimates.
+On MNIST and FashionMNIST, CPE produces estimates close to the true α=0.1\alpha=0.1.
+On SVHN and CIFAR-10, however, the estimates deviate substantially from the true value, suggesting that CPE may be unreliable on complex datasets where the feature representations of normal data and anomalies overlap considerably.
+Despite this, as shown in Figure 2, PUSVDD with the estimated α^\hat{\alpha} outperforms SOEL using the true α=0.1\alpha=0.1 across all four datasets, demonstrating that the performance advantage of PUSVDD is maintained even when α\alpha is poorly estimated.
+
+
+Table 9: CPE estimates of α\alpha compared with the true value (α=0.1\alpha=0.1).
+
+
+
+
+Dataset
+α^\hat{\alpha}
+
+
+
+
+MNIST
+0.048
+
+
+FashionMNIST
+0.056
+
+
+SVHN
+0.350
+
+
+CIFAR-10
+0.325
+
+
+
+
+
+
+
+Appendix G Anomaly Detection Performance for Each Normal Class
+
+
+
+
+We provide per-class AUROC scores for PUSVDD and SOEL on MNIST, FashionMNIST, SVHN, CIFAR10, Path, and Tissue in Tables 10, 11, 12, 13, 14, and 15.
+For each dataset, class 0 is fixed as the unseen anomaly, and each remaining class is selected as the normal class in turn; all other classes serve as seen anomalies.
+We ran each experiment five times with different random seeds.
+Bold indicates the best results and statistically non-different results according to a pairwise tt-test with a significance level of 5%.
+The averages of these per-class results correspond to those reported in Tables 2 and 3.
+
+
+
+
+While SOEL suffers substantial performance degradation for several normal classes,
+PUSVDD consistently achieves detection performance that is comparable to or better than SOEL across all normal classes,
+demonstrating the strong practical utility of the proposed method.
+
+
+Table 10: Per-class AUROC on MNIST. Class 0 (digit 0) is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.995 ±\pm 0.001
+0.999 ±\pm 0.000
+
+
+2
+0.927 ±\pm 0.047
+0.988 ±\pm 0.003
+
+
+3
+0.986 ±\pm 0.009
+0.996 ±\pm 0.001
+
+
+4
+0.982 ±\pm 0.013
+0.997 ±\pm 0.001
+
+
+5
+0.935 ±\pm 0.024
+0.989 ±\pm 0.009
+
+
+6
+0.964 ±\pm 0.005
+0.967 ±\pm 0.013
+
+
+7
+0.974 ±\pm 0.006
+0.996 ±\pm 0.002
+
+
+8
+0.939 ±\pm 0.023
+0.987 ±\pm 0.004
+
+
+9
+0.960 ±\pm 0.010
+0.987 ±\pm 0.004
+
+
+
+
+Table 11: Per-class AUROC on FashionMNIST. Class 0 (T-shirt/top) is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.983 ±\pm 0.003
+0.993 ±\pm 0.002
+
+
+2
+0.930 ±\pm 0.019
+0.952 ±\pm 0.010
+
+
+3
+0.911 ±\pm 0.007
+0.930 ±\pm 0.015
+
+
+4
+0.920 ±\pm 0.008
+0.945 ±\pm 0.014
+
+
+5
+0.985 ±\pm 0.004
+0.993 ±\pm 0.002
+
+
+6
+0.750 ±\pm 0.026
+0.763 ±\pm 0.019
+
+
+7
+0.994 ±\pm 0.001
+0.996 ±\pm 0.001
+
+
+8
+0.960 ±\pm 0.002
+0.992 ±\pm 0.001
+
+
+9
+0.989 ±\pm 0.002
+0.996 ±\pm 0.001
+
+
+
+
+Table 12: Per-class AUROC on SVHN. Class 0 (digit 0) is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.783 ±\pm 0.040
+0.850 ±\pm 0.048
+
+
+2
+0.760 ±\pm 0.014
+0.801 ±\pm 0.027
+
+
+3
+0.698 ±\pm 0.032
+0.682 ±\pm 0.029
+
+
+4
+0.769 ±\pm 0.033
+0.788 ±\pm 0.025
+
+
+5
+0.765 ±\pm 0.012
+0.799 ±\pm 0.022
+
+
+6
+0.705 ±\pm 0.013
+0.690 ±\pm 0.018
+
+
+7
+0.755 ±\pm 0.042
+0.771 ±\pm 0.026
+
+
+8
+0.671 ±\pm 0.022
+0.658 ±\pm 0.034
+
+
+9
+0.694 ±\pm 0.031
+0.675 ±\pm 0.014
+
+
+
+
+Table 13: Per-class AUROC on CIFAR10. Class 0 (airplane) is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.793 ±\pm 0.066
+0.824 ±\pm 0.030
+
+
+2
+0.712 ±\pm 0.012
+0.724 ±\pm 0.010
+
+
+3
+0.724 ±\pm 0.054
+0.795 ±\pm 0.026
+
+
+4
+0.731 ±\pm 0.096
+0.792 ±\pm 0.015
+
+
+5
+0.790 ±\pm 0.029
+0.843 ±\pm 0.025
+
+
+6
+0.856 ±\pm 0.016
+0.852 ±\pm 0.023
+
+
+7
+0.780 ±\pm 0.032
+0.852 ±\pm 0.016
+
+
+8
+0.751 ±\pm 0.015
+0.766 ±\pm 0.018
+
+
+9
+0.782 ±\pm 0.031
+0.805 ±\pm 0.023
+
+
+
+
+Table 14: Per-class AUROC on Path. Class 0 is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.965 ±\pm 0.051
+0.996 ±\pm 0.005
+
+
+2
+0.526 ±\pm 0.126
+0.554 ±\pm 0.123
+
+
+3
+0.950 ±\pm 0.035
+0.957 ±\pm 0.007
+
+
+4
+0.737 ±\pm 0.031
+0.733 ±\pm 0.068
+
+
+5
+0.741 ±\pm 0.035
+0.751 ±\pm 0.096
+
+
+6
+0.812 ±\pm 0.082
+0.859 ±\pm 0.086
+
+
+7
+0.803 ±\pm 0.030
+0.874 ±\pm 0.023
+
+
+8
+0.797 ±\pm 0.086
+0.922 ±\pm 0.029
+
+
+
+
+Table 15: Per-class AUROC on Tissue. Class 0 is the unseen anomaly.
+
+
+
+
+Class
+SOEL
+PUSVDD
+
+
+
+
+1
+0.623 ±\pm 0.017
+0.622 ±\pm 0.010
+
+
+2
+0.788 ±\pm 0.052
+0.843 ±\pm 0.029
+
+
+3
+0.739 ±\pm 0.029
+0.806 ±\pm 0.030
+
+
+4
+0.693 ±\pm 0.016
+0.749 ±\pm 0.018
+
+
+5
+0.686 ±\pm 0.035
+0.722 ±\pm 0.040
+
+
+6
+0.739 ±\pm 0.026
+0.716 ±\pm 0.011
+
+
+7
+0.651 ±\pm 0.037
+0.655 ±\pm 0.037
+
+
+
+
+
+
+
+Appendix H Analysis of Unseen Anomaly Contamination
+
+
+
+
+The approximation in Eq. (11) assumes that the unlabeled anomalies follow the same distribution p𝒜p_{\mathcal{A}} as the labeled anomaly data.
+When the unlabeled data also contain unseen anomalies from a different distribution,
+this assumption does not hold, and the unbiased risk estimator becomes biased.
+As discussed in Section 7,
+we examine this case by using the toy dataset in Figure 1,
+adding unseen anomalies as a Gaussian mixture on the diagonal opposite to the seen anomalies.
+We fix the contamination ratio α=0.1\alpha=0.1 and vary β\beta,
+which is the fraction of the unlabeled anomalies drawn from the unseen distribution,
+so that β=0\beta=0 recovers the original setting and β=1\beta=1 maximally violates the assumption.
+The labeled anomaly data are drawn from the seen distribution only.
+We compare PUAE with SOEL using the same DAE as the base anomaly detector,
+so that only the training objective differs.
+
+
+
+
+Figure 6 shows the AUROC of PUAE and SOEL for increasing β\beta.
+The two methods are comparable at β=0\beta=0 within the standard deviations,
+but as β\beta increases, the AUROC of SOEL clearly decreases for all cases,
+while that of PUAE degrades much less,
+so PUAE becomes more robust than SOEL under unseen anomaly contamination.
+In particular, the AUROC of PUAE for the seen anomalies remains almost unchanged for all β\beta.
+This is because PUAE uses the labeled anomaly data through the unbiased PU risk,
+and is thus unaffected by the unseen anomalies in the unlabeled data,
+whereas SOEL relies on the pseudo-labels of the unlabeled data, which are disturbed by them.
+Consistent with the discussion in Section 7,
+the overall performance of PUAE remains high even at β=1\beta=1,
+which indicates that the proposed method is tolerant to the violation of the assumption.
+
+
+
+
+
+
+
+(a) Overall
+
+
+
+(b) Seen
+
+
+
+(c) Unseen
+
+Figure 6: 
+The anomaly detection performance of the PUAE and the SOEL as the fraction β\beta of unseen anomalies among the unlabeled anomalies increases, with the total contamination ratio fixed at α=0.1\alpha=0.1.
+Both methods use the same DAE as the base anomaly detector, so that only the training objective differs.
+The three panels show the AUROC on the whole test set, on the seen anomalies, and on the unseen anomalies, respectively.
+The semi-transparent area represents standard deviations.
+
+
+
+
+
+
+
+  
+
+    Experimental support, please
+    view the build logs
+    for errors. Generated by
+    
+      
+        L
+        A
+        T
+        E
+      
+      xml
+      
+    .
+  
+  
+
+    
+Instructions for reporting errors
+    
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+    
+      
+Click the "Report Issue" (
+            
+          ) button, located in the page header.
+    
+    
+Tip: You can select the relevant text first, to include it in your report.
+    
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+    
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+  
+
+  
+
+    
+
+      
+
+        We gratefully acknowledge support from our major funders,
+        member institutions, ,
+        and all contributors.
+      
+      
+        About ·
+        Help ·
+        Contact ·
+        Subscribe ·
+        Copyright ·
+        Privacy ·
+        Accessibility ·
+        Operational Status (opens in new tab)
+      
+    
+  
+
+
+  
+    
+      
+    
+  
+
+

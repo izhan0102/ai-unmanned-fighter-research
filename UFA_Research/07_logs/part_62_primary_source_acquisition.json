@@ -1,0 +1,46 @@
+{
+  "accessed_utc": "2026-12-02T14:56:28.644752+00:00",
+  "records": [
+    {
+      "url": "https://arxiv.org/abs/2009.13807v5",
+      "resolved_url": "https://arxiv.org/abs/2009.13807v5",
+      "path": "01_sources\\artifact_metadata\\S40_novelty_decision\\P44_wu_keogh_abstract.html",
+      "bytes": 44339,
+      "sha256": "520c4305c1bb69f775a5e3e217e34e921955af73d255fc17fd4a4da63aaf535e",
+      "extraction": "02_extractions\\P44_wu_keogh_abstract.txt"
+    },
+    {
+      "url": "https://papers.nips.cc/paper_files/paper/2024/hash/c3f3c690b7a99fba16d0efd35cb83b2c-Abstract-Datasets_and_Benchmarks_Track.html",
+      "resolved_url": "https://papers.nips.cc/paper_files/paper/2024/hash/c3f3c690b7a99fba16d0efd35cb83b2c-Abstract-Datasets_and_Benchmarks_Track.html",
+      "path": "01_sources\\artifact_metadata\\S40_novelty_decision\\P45_tsb_ad_abstract.html",
+      "bytes": 10007,
+      "sha256": "e0059e74f9a7e7c857b68852f89a605e1e1e03cec17a92c805ae91a80192ec8b",
+      "extraction": "02_extractions\\P45_tsb_ad_abstract.txt"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.18929v3",
+      "resolved_url": "https://arxiv.org/abs/2405.18929v3",
+      "path": "01_sources\\artifact_metadata\\S40_novelty_decision\\P46_pu_abstract.html",
+      "bytes": 43974,
+      "sha256": "ec4ddc5d8656fdec44b2e74a67be4e8da200cbb7102f4fcf4f607a7035bc6bfa",
+      "extraction": "02_extractions\\P46_pu_abstract.txt"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.18929v3",
+      "resolved_url": "https://arxiv.org/html/2405.18929v3",
+      "path": "01_sources\\artifact_metadata\\S40_novelty_decision\\P46_pu_full.html",
+      "bytes": 453534,
+      "sha256": "8450135eb09023d897bb824db584493192278112587dc390f896b06f179c6a73",
+      "extraction": "02_extractions\\P46_pu_full.txt"
+    },
+    {
+      "url": "https://www.mdpi.com/2306-5729/11/9/247",
+      "resolved_url": "https://www.mdpi.com/2306-5729/11/9/247",
+      "path": "01_sources\\artifact_metadata\\S40_novelty_decision\\P47_uavews_full.html",
+      "bytes": 588750,
+      "sha256": "47f3a0633145626756cf73bb60c8deacaa1f9a617b3d10afa6f9d13b8051881f",
+      "extraction": "02_extractions\\P47_uavews_full.txt"
+    }
+  ],
+  "scope": "Selected primary abstracts and targeted methods/provenance sections only. No model reproduction, full systematic review or proof of absence of prior work."
+}

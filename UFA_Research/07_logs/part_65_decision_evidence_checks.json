@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "primary_comparison_rows_hash_checked": 9,
+  "new_primary_source_bodies_checked": 5,
+  "claim_records": 8,
+  "session_class_mass_rows_reconstructed_from_frozen_cache": 12,
+  "model_fits": 0,
+  "scope": "Numerical/reference integrity only; this does not independently validate the literature interpretation or certify novelty."
+}
