@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "9c671d858a51d370811404273eb121c18ffb574502a8518b7cd1da1d98126309",
+  "input_hashes": {
+    "01_sources\\artifact_metadata\\S38_uav_sead_audit\\mapping_source.json": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a",
+    "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_combined.json": "58953af46ecc316a34c4f2c31863555a32640a79281683e6c9bea887361dc5ec",
+    "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_mapping.json": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a",
+    "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_api.json": "f7bd06afb43529fddca7814513382863b6cd70a9b2441749a3cec2e1a69b0749"
+  },
+  "adapter_decisions_after_schema_inspection": [
+    "Use exact full POSIX relative key: ulg_files/<mapping-key>.ulg; no basename matching",
+    "Count each file once per distinct annotation class; preserve repeated objects separately",
+    "Mechanical is mapped to paper Mechanical and Electrical for count comparison only",
+    "Keep explicit Normal, Uncategorized, anomaly classes and missing mapping distinct",
+    "Range groups are [topic, [[start,end],...]]; audit integer order only, without inferring precise physical timing",
+    "Remote LFS SHA256 or git blob identity is server metadata, not local telemetry verification"
+  ],
+  "unique_mapping_keys": 1396,
+  "annotation_objects": 1407,
+  "class_file_memberships": 1404,
+  "excess_memberships_over_unique_keys": 8,
+  "files_with_multiple_classes": 8,
+  "files_with_repeated_class_objects": 3,
+  "class_counts": [
+    {
+      "source_class": "Normal",
+      "paper_class": "Normal",
+      "unique_file_memberships": 900,
+      "annotation_objects": 901,
+      "annotations_with_empty_ranges": 901,
+      "interval_records": 0
+    },
+    {
+      "source_class": "Mechanical",
+      "paper_class": "Mechanical and Electrical",
+      "unique_file_memberships": 47,
+      "annotation_objects": 47,
+      "annotations_with_empty_ranges": 0,
+      "interval_records": 75
+    },
+    {
+      "source_class": "External Position",
+      "paper_class": "External Position",
+      "unique_file_memberships": 197,
+      "annotation_objects": 198,
+      "annotations_with_empty_ranges": 1,
+      "interval_records": 248
+    },
+    {
+      "source_class": "Global Position",
+      "paper_class": "Global Position",
+      "unique_file_memberships": 41,
+      "annotation_objects": 42,
+      "annotations_with_empty_ranges": 0,
+      "interval_records": 99
+    },
+    {
+      "source_class": "Altitude",
+      "paper_class": "Altitude",
+      "unique_file_memberships": 78,
+      "annotation_objects": 78,
+      "annotations_with_empty_ranges": 0,
+      "interval_records": 146
+    },
+    {
+      "source_class": "Uncategorized",
+      "paper_class": "Uncategorized",
+      "unique_file_memberships": 141,
+      "annotation_objects": 141,
+      "annotations_with_empty_ranges": 141,
+      "interval_records": 0
+    }
+  ],
+  "class_combinations": [
+    {
+      "classes": [
+        "Altitude"
+      ],
+      "files": 73
+    },
+    {
+      "classes": [
+        "Altitude",
+        "External Position"
+      ],
+      "files": 2
+    },
+    {
+      "classes": [
+        "Altitude",
+        "Mechanical"
+      ],
+      "files": 3
+    },
+    {
+      "classes": [
+        "External Position"
+      ],
+      "files": 193
+    },
+    {
+      "classes": [
+        "External Position",
+        "Mechanical"
+      ],
+      "files": 2
+    },
+    {
+      "classes": [
+        "Global Position"
+      ],
+      "files": 40
+    },
+    {
+      "classes": [
+        "Global Position",
+        "Mechanical"
+      ],
+      "files": 1
+    },
+    {
+      "classes": [
+        "Mechanical"
+      ],
+      "files": 41
+    },
+    {
+      "classes": [
+        "Normal"
+      ],
+      "files": 900
+    },
+    {
+      "classes": [
+        "Uncategorized"
+      ],
+      "files": 141
+    }
+  ],
+  "interval_records": 568,
+  "invalid_interval_records": 0,
+  "normal_only_files": 900,
+  "uncategorized_only_files": 141,
+  "anomaly_class_files": 355,
+  "raw_ulg_paths": 3968,
+  "raw_path_bytes": 29873313817,
+  "raw_path_size_gib": 27.821691536344588,
+  "unique_remote_content_identities": 3951,
+  "duplicate_remote_identity_groups": 15,
+  "extra_paths_sharing_remote_identity": 17,
+  "duplicate_groups_with_different_annotated_class_sets": 2,
+  "basename_collision_groups": 138,
+  "matched_mapping_keys": 1395,
+  "mapping_keys_without_raw_path": [
+    "2018-07-04/19_38_27"
+  ],
+  "raw_keys_without_mapping_count": 2573,
+  "paper_mapping_byte_identical_to_current": true,
+  "paper_revision_raw_ulg_paths": 3968,
+  "files_added_since_paper_revision": [
+    "README.md"
+  ],
+  "files_removed_since_paper_revision": [],
+  "issues": [
+    {
+      "key": "2018-07-25/sess006/log001",
+      "reason": "Anomaly-class file without any interval"
+    }
+  ],
+  "telemetry_downloaded": false,
+  "model_fits": 0,
+  "external_predictive_validation": false,
+  "scope": "Annotation and remote metadata consistency only; no aircraft fault diagnosis, physical truth certification or operational detector."
+}

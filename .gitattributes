@@ -25,3 +25,6 @@ UFA_Research/01_sources/artifact_metadata/S28_alfa-cpp_README_part42.md -whitesp
 # Preserve creator-source snapshots byte-for-byte, including source whitespace.
 UFA_Research/01_sources/artifact_metadata/S37_uav_sead/README_source.md -whitespace
 UFA_Research/01_sources/artifact_metadata/S37_uav_sead/P43_arxiv_abstract.html -whitespace
+
+# Preserve original paper/tool source bytes, including upstream whitespace.
+UFA_Research/01_sources/artifact_metadata/S38_uav_sead_audit/* -whitespace

@@ -1,0 +1,58 @@
+{
+  "accessed_utc": "2026-12-02T14:11:18.242589+00:00",
+  "dataset_revision": "774a336a1d1d06b248927a35c2ea1f6869e9e1a4",
+  "tool_commit": "3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6",
+  "protocol_sha256": "9c671d858a51d370811404273eb121c18ffb574502a8518b7cd1da1d98126309",
+  "records": [
+    {
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/mapping.json",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/mapping.json?%2Fdatasets%2Faykutkabaoglu%2Fuav-flight-anomaly-dataset%2Fresolve%2F774a336a1d1d06b248927a35c2ea1f6869e9e1a4%2Fmapping.json=&etag=%22014b93b15eff4273e106b2ec9e98bca75958ca17%22",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\mapping_source.json",
+      "bytes": 361288,
+      "sha256": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.13900v1",
+      "resolved_url": "https://arxiv.org/html/2602.13900v1",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\P43_full_paper.html",
+      "bytes": 235245,
+      "sha256": "4546bccf81920a1a5c480160683bf7bff8f5d980567636822d0d7af9bdac3667"
+    },
+    {
+      "url": "https://api.github.com/repos/aykutkabaoglu/ulog_annotation_tool/commits/master",
+      "resolved_url": "https://api.github.com/repos/aykutkabaoglu/ulog_annotation_tool/commits/master",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_commit.json",
+      "bytes": 4906,
+      "sha256": "7480f4226fc9a74869d60ee046d905bdae9dcc29c378b8bb676df85b09e8bea9"
+    },
+    {
+      "url": "https://api.github.com/repos/aykutkabaoglu/ulog_annotation_tool/git/trees/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6?recursive=1",
+      "resolved_url": "https://api.github.com/repos/aykutkabaoglu/ulog_annotation_tool/git/trees/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6?recursive=1",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_tree.json",
+      "bytes": 2828,
+      "sha256": "67566f9c85583f7251b032808284e109be7113abba4822a5c7744f52c9d631f8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/README.md",
+      "resolved_url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/README.md",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_README_source.md",
+      "bytes": 2404,
+      "sha256": "15aeef7ec2cf4a68ba929f72176f5b6fa65162a160b13403e65caa673d54e942"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/LICENSE",
+      "resolved_url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/LICENSE",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_LICENSE_source.txt",
+      "bytes": 34549,
+      "sha256": "6f1ce2cf2a033312b4345d20ef91744c84c11f2a5bc70cf451354b5b3ea257fa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/server/app.py",
+      "resolved_url": "https://raw.githubusercontent.com/aykutkabaoglu/ulog_annotation_tool/3e1492fcd388dbb00b96ae2aed6f3ee1c28a00d6/server/app.py",
+      "file": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_app_source.py.txt",
+      "bytes": 23074,
+      "sha256": "e342bf2cc5dcb1ee4cb862196ac1bbd0a16de97c9ab462401bf7ba14ed4d8e85"
+    }
+  ],
+  "scope": "Static documentation and annotation metadata only. Toolbox not installed or executed; no numeric flight telemetry acquired or predictive models fitted."
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "identity_kind": "git_blob_oid",
+    "remote_identity": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "path_keys": [
+      "2018-07-23/sess003/log001",
+      "2019-01-22/07_55_19",
+      "2019-03-04/08_04_13",
+      "2019-08-19/20_01_55"
+    ],
+    "annotated_keys": [
+      "2019-01-22/07_55_19",
+      "2019-03-04/08_04_13"
+    ],
+    "distinct_annotation_class_sets": 2
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "2941bcba0239e9d1570d84ee2b882f28637ca99a2a8402eb82bb7cb633c8bcb7",
+    "path_keys": [
+      "2023-08/2021-10-04/07_49_50",
+      "log_31_2021-10-4-10-51-44"
+    ],
+    "annotated_keys": [
+      "log_31_2021-10-4-10-51-44"
+    ],
+    "distinct_annotation_class_sets": 1
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "2ee6e18a40d72c1afe07ec7c3450bc3b54835d012c8aa54e1785e72c302ff708",
+    "path_keys": [
+      "2020-12--/log/2020-11-20/11_30_46",
+      "log_7_2020-11-20-14-31-06"
+    ],
+    "annotated_keys": [
+      "log_7_2020-11-20-14-31-06"
+    ],
+    "distinct_annotation_class_sets": 1
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "52050f678c5973b70ae33aefe926fb34c873e6bb6042414c5c1c016683e6e107",
+    "path_keys": [
+      "2020-08-07/07_32_40",
+      "2020-12--/log/2020-08-07/07_32_40"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "536c1e7a8889aa0d8a7c95d3d17270a040a16d34a267de925d16d7389919b04c",
+    "path_keys": [
+      "00_02_49",
+      "2020-08-07/00_02_49"
+    ],
+    "annotated_keys": [
+      "00_02_49"
+    ],
+    "distinct_annotation_class_sets": 1
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "5a5efc410805129a9cf29df64d314edd334c50780a5d0ae9c4349058b9d13751",
+    "path_keys": [
+      "2020-08-06/23_36_13",
+      "23_36_13"
+    ],
+    "annotated_keys": [
+      "23_36_13"
+    ],
+    "distinct_annotation_class_sets": 1
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+    "path_keys": [
+      "2023-08/2022-06-15/08_23_52",
+      "log_135_2022-6-15-11-24-32"
+    ],
+    "annotated_keys": [
+      "2023-08/2022-06-15/08_23_52",
+      "log_135_2022-6-15-11-24-32"
+    ],
+    "distinct_annotation_class_sets": 2
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "7b217ad7e3ef5870feb5b18d5ca6d4887a9f30cef45938f90920b4c4e2de76da",
+    "path_keys": [
+      "2018-08-31-09.01/part2/sess006/log001",
+      "2018-08-31-09.01/sess006/log001"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "7b6239013dc309d60929162bea3849814ce67259bf68010ee5b957debdcd9146",
+    "path_keys": [
+      "2022-11-27/10_58_52",
+      "2022-11-28/10_58_52"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "91a8e6ac4d8c08aa100b6be35b9ddd2f624022799557cea0651f8bd5dd002a5c",
+    "path_keys": [
+      "2020-08-06/22_00_49",
+      "22_00_49"
+    ],
+    "annotated_keys": [
+      "22_00_49"
+    ],
+    "distinct_annotation_class_sets": 1
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "c08165bee04bca9c004239d7f58126051612e61410cb6654c5ebf46bdaa11817",
+    "path_keys": [
+      "2020-08-07/07_14_26",
+      "2020-12--/log/2020-08-07/07_14_26"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "e0f26ee95087a7153aa61cf716bbcadfb41cc95d5671bb628d5ffc22d2662705",
+    "path_keys": [
+      "2020-08-07/08_07_08",
+      "2020-12--/log/2020-08-07/08_07_08"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "e1a7035eecd1015d9aabaa308af39d4761574223c9adb0a2f2e84890c7f65237",
+    "path_keys": [
+      "2020-08-07/07_55_26",
+      "2020-12--/log/2020-08-07/07_55_26"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "e4152757d75e10a1906f0a667cb17c7903c46a557fb7f0ada5a252b51e43f8a6",
+    "path_keys": [
+      "2020-08-07/07_12_47",
+      "2020-12--/log/2020-08-07/07_12_47"
+    ],
+    "annotated_keys": [],
+    "distinct_annotation_class_sets": 0
+  },
+  {
+    "identity_kind": "lfs_sha256",
+    "remote_identity": "f42eadf04f8ccd59ddd02a91c880ce315408a975710e9e969ed44be1597f6401",
+    "path_keys": [
+      "00_14_08",
+      "2020-08-07/00_14_08"
+    ],
+    "annotated_keys": [
+      "00_14_08"
+    ],
+    "distinct_annotation_class_sets": 1
+  }
+]

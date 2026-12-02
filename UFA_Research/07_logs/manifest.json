@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-02T13:17:22.291833+00:00",
+  "manifest_generated_utc": "2026-12-02T14:21:48.760801+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -26,6 +26,16 @@
       "path": "00_admin\\acquire_idfds_content_audit_v0_1.py",
       "bytes": 4741,
       "sha256": "971b1c1d1cf3d8e7c934b6f2f871fd1b1a99c017ba589bcc52d6c4e1708ff0a1"
+    },
+    {
+      "path": "00_admin\\acquire_uav_sead_audit_sources_v0_1.py",
+      "bytes": 2778,
+      "sha256": "c7621f9f0e56b9d61aaba6d4e7f75aa598814e793092df55612571d876fcd978"
+    },
+    {
+      "path": "00_admin\\acquire_uav_sead_inventory_v0_1.py",
+      "bytes": 3397,
+      "sha256": "c1a43801efe66354428a2cdf8c36139b4471dc834b48b577c1ea9af4d38b32b0"
     },
     {
       "path": "00_admin\\acquire_uav_sead_metadata_v0_1.py",
@@ -343,6 +353,11 @@
       "sha256": "09593f053d385f08cf401f32ea1f06fcc58b94c31e4c5450e9d0b05494c88225"
     },
     {
+      "path": "00_admin\\check_uav_sead_metadata_v0_1.py",
+      "bytes": 6662,
+      "sha256": "d2f651b3ce035ad01ad35f744f21a805465ad997ad36101fe7f60d4b6dddb383"
+    },
+    {
       "path": "00_admin\\check_ulog_full_member_v0_1.py",
       "bytes": 4881,
       "sha256": "c9dd9c7e42cb581c32a3edad3243e186056ff21a8f6bd93fbbae5ea301e0abcb"
@@ -411,6 +426,11 @@
       "path": "00_admin\\finalize_parts_53_55_v0_1.py",
       "bytes": 4455,
       "sha256": "cde6bb0f385cb4c1c96133165e4bc6b84a05c7cc1e27767dbb9c6fa078d96f01"
+    },
+    {
+      "path": "00_admin\\finalize_parts_56_60_v0_1.py",
+      "bytes": 4111,
+      "sha256": "a9810c1991d4e61c837899757d1cf1f700a1d0dea4d565dcdb0217c55f4b0d73"
     },
     {
       "path": "00_admin\\frozen_candidate_v2_4.json",
@@ -526,6 +546,11 @@
       "path": "00_admin\\plot_cmapss_source_audit.py",
       "bytes": 1628,
       "sha256": "acd18a1e1b4ca74854d8d875d96868495abfe82f038da350a5b2524f196bfba5"
+    },
+    {
+      "path": "00_admin\\plot_uav_sead_metadata_v0_1.py",
+      "bytes": 2840,
+      "sha256": "4b215b31edbfe048b08874da22f9677fe4b21fc6c1c9eadc5eab7de63f54c7ad"
     },
     {
       "path": "00_admin\\prepare_larger_local_model.py",
@@ -711,6 +736,11 @@
       "path": "00_admin\\test_reference_review.py",
       "bytes": 2142,
       "sha256": "58266a78cc38e4aff29c213a706643fb88b1fac71042dfdcfb38d97a2fc446b5"
+    },
+    {
+      "path": "00_admin\\uav_sead_metadata_audit_protocol_v0_1.md",
+      "bytes": 2419,
+      "sha256": "9c671d858a51d370811404273eb121c18ffb574502a8518b7cd1da1d98126309"
     },
     {
       "path": "00_admin\\ulog_clock_completeness_check_note.md",
@@ -951,6 +981,121 @@
       "path": "01_sources\\artifact_metadata\\S37_uav_sead\\root_tree.json",
       "bytes": 400,
       "sha256": "9feb98fe3f4893a4a69d57bbf15f6a58dbd23acae4aaa4f5434c90af445416c7"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\mapping_source.json",
+      "bytes": 361288,
+      "sha256": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\P43_full_paper.html",
+      "bytes": 235245,
+      "sha256": "4546bccf81920a1a5c480160683bf7bff8f5d980567636822d0d7af9bdac3667"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_app_source.py.txt",
+      "bytes": 23074,
+      "sha256": "e342bf2cc5dcb1ee4cb862196ac1bbd0a16de97c9ab462401bf7ba14ed4d8e85"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_commit.json",
+      "bytes": 4906,
+      "sha256": "7480f4226fc9a74869d60ee046d905bdae9dcc29c378b8bb676df85b09e8bea9"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_LICENSE_source.txt",
+      "bytes": 34549,
+      "sha256": "6f1ce2cf2a033312b4345d20ef91744c84c11f2a5bc70cf451354b5b3ea257fa"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_README_source.md",
+      "bytes": 2404,
+      "sha256": "15aeef7ec2cf4a68ba929f72176f5b6fa65162a160b13403e65caa673d54e942"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S38_uav_sead_audit\\tool_tree.json",
+      "bytes": 2828,
+      "sha256": "67566f9c85583f7251b032808284e109be7113abba4822a5c7744f52c9d631f8"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_combined.json",
+      "bytes": 1710601,
+      "sha256": "58953af46ecc316a34c4f2c31863555a32640a79281683e6c9bea887361dc5ec"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_page_00.json",
+      "bytes": 184530,
+      "sha256": "8032d42e2431b2da7f4e832931024d183000f5567234ada997be9e9ae2afb1d9"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_page_01.json",
+      "bytes": 297112,
+      "sha256": "2ea370ee21030d98dbd5eb384181916dbe579b8415a67b806089e0cce3c32065"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_page_02.json",
+      "bytes": 313533,
+      "sha256": "6e52f4d60c34cbc86d9707dc21d25b540a697c3174b28431afcfda550d88a36a"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_page_03.json",
+      "bytes": 311791,
+      "sha256": "eeea52862b229bb4a64aeeead076fa873837c1713910d24fefa2ec99645e4eab"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\current_tree_page_04.json",
+      "bytes": 244853,
+      "sha256": "66e89a8ba9455a91c6cae69b3473d848bdc8c064112349f333721c6b80c3087c"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\paper_revision_api.json",
+      "bytes": 222117,
+      "sha256": "f7bd06afb43529fddca7814513382863b6cd70a9b2441749a3cec2e1a69b0749"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory\\paper_revision_mapping.json",
+      "bytes": 361288,
+      "sha256": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_combined.json",
+      "bytes": 1710601,
+      "sha256": "58953af46ecc316a34c4f2c31863555a32640a79281683e6c9bea887361dc5ec"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_00.json",
+      "bytes": 184530,
+      "sha256": "8032d42e2431b2da7f4e832931024d183000f5567234ada997be9e9ae2afb1d9"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_01.json",
+      "bytes": 297112,
+      "sha256": "2ea370ee21030d98dbd5eb384181916dbe579b8415a67b806089e0cce3c32065"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_02.json",
+      "bytes": 313533,
+      "sha256": "6e52f4d60c34cbc86d9707dc21d25b540a697c3174b28431afcfda550d88a36a"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_03.json",
+      "bytes": 311791,
+      "sha256": "eeea52862b229bb4a64aeeead076fa873837c1713910d24fefa2ec99645e4eab"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_04.json",
+      "bytes": 244853,
+      "sha256": "66e89a8ba9455a91c6cae69b3473d848bdc8c064112349f333721c6b80c3087c"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_api.json",
+      "bytes": 222117,
+      "sha256": "f7bd06afb43529fddca7814513382863b6cd70a9b2441749a3cec2e1a69b0749"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_mapping.json",
+      "bytes": 361288,
+      "sha256": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a"
     },
     {
       "path": "01_sources\\artifact_metadata\\ServiceNow__picard.json",
@@ -2158,6 +2303,11 @@
       "sha256": "70edac0f751a667ea3f01fba7e8463ced6b4314c52a98332068cfc944b45fb11"
     },
     {
+      "path": "02_extractions\\P43_full_html_text.txt",
+      "bytes": 87148,
+      "sha256": "e89f7f0ed68d3ba536baf879e1eb972404bf162beb58e93e67a66b6251fca550"
+    },
+    {
       "path": "02_extractions\\page_1.png",
       "bytes": 231650,
       "sha256": "465a72b7d5784951311314ab4e600d8b211eb4e8381e4941490ce615279e8250"
@@ -2601,6 +2751,31 @@
       "path": "03_notes\\part_55_external_dataset_feasibility.md",
       "bytes": 3680,
       "sha256": "8d4be6be3cf77e840b47263d229a719640b3796f8e458b0f982ca17022c374b0"
+    },
+    {
+      "path": "03_notes\\part_56_uav_sead_methods_review.md",
+      "bytes": 2907,
+      "sha256": "d890337810b9c0e1c97c9ca3a5a91b49f83dc7a870976b8d7d9035f9ed761a41"
+    },
+    {
+      "path": "03_notes\\part_57_annotation_schema_audit.md",
+      "bytes": 2866,
+      "sha256": "a9e972342ad613c0dfa478598ed27466747c4e3f50c6a05df505d10ba17d4df0"
+    },
+    {
+      "path": "03_notes\\part_58_population_and_revision_reconciliation.md",
+      "bytes": 2783,
+      "sha256": "d16edaf31a452c4d44da2b8454f9220b7236a826ba70acaf2e89809029f51464"
+    },
+    {
+      "path": "03_notes\\part_59_identity_checks_and_limits.md",
+      "bytes": 2868,
+      "sha256": "a0d0268bc1a77eca0721ba4d08063551ab00a8fc956eddd474268f898df9b64c"
+    },
+    {
+      "path": "03_notes\\part_60_external_experiment_decision.md",
+      "bytes": 3529,
+      "sha256": "b4a7678f77f1a7ef39f26d0076eb5da6300754ce644c9755a711273ee7ce9e7c"
     },
     {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
@@ -3139,8 +3314,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 30525,
-      "sha256": "f41ba57ae2f710e4e8380715ad0b90d49c0ebeb7bc1d5562696cb71738b51f1a"
+      "bytes": 31553,
+      "sha256": "1938d9dbcd4a600f7d9840f0d80e5d349d60cbb38c7f7007f386614c2ca96153"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -3788,6 +3963,31 @@
       "sha256": "6041b1dc0e0005f5586cea175e3f585ba524cedac92da18b8d7f1e52970e33ac"
     },
     {
+      "path": "05_figures\\uav_sead_metadata_v0_1\\metadata_audit.png",
+      "bytes": 117538,
+      "sha256": "3cea83e018e700e873519638413143401a1d14fc3761fe09019b42e939b0372a"
+    },
+    {
+      "path": "05_figures\\uav_sead_metadata_v0_1\\metadata_audit.svg",
+      "bytes": 80291,
+      "sha256": "9a579e929c190160af3edd3ee10452d03d0f4f8fa420d24198d2dc701582437f"
+    },
+    {
+      "path": "05_figures\\uav_sead_metadata_v0_1\\numeric_plot_data.csv",
+      "bytes": 401,
+      "sha256": "714234af71e315239896202c78099aed4c39a0c9c29aa59ea5bfc241185e0fde"
+    },
+    {
+      "path": "05_figures\\uav_sead_metadata_v0_1\\provenance.json",
+      "bytes": 422,
+      "sha256": "cbcb5ad13d12669e0ece43a03a6aa1fc824a9d364068bd3490f2fe442815dff0"
+    },
+    {
+      "path": "05_figures\\uav_sead_metadata_v0_1\\visual_review.json",
+      "bytes": 354,
+      "sha256": "dfd777ab6b9808daa2fe19a5e948ae3b1904484a1980f9638971edbc4ab88129"
+    },
+    {
       "path": "05_figures\\ulog_clock_trace_v0_1\\plot_data.json",
       "bytes": 4613,
       "sha256": "205b603315dcb6f6597708a930262121c8bf0a2ce4e53c5dd5c623bc7bc58e06"
@@ -3886,6 +4086,11 @@
       "path": "06_experiments\\audit_recognizer_only.py",
       "bytes": 2923,
       "sha256": "cce71e36850bc803d35338075203b2f1ef3fcfc19a8a439a125b10015d41e4ae"
+    },
+    {
+      "path": "06_experiments\\audit_uav_sead_annotations_v0_1.py",
+      "bytes": 10837,
+      "sha256": "53b03bea857fa729e30a0de442fa980a33e402287bf7d7f6fbe2c4fcb087d633"
     },
     {
       "path": "06_experiments\\check_larger_model_feasibility.py",
@@ -5928,6 +6133,86 @@
       "sha256": "336eb633eaee3d16726a4c391170b3542adccc7795de9b4d0ecbeb54b4905db9"
     },
     {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\annotation_objects.csv",
+      "bytes": 100102,
+      "sha256": "7092494c4fa799e547d86aaf704ea8be222990a6389254f41bd071a8333bea39"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\class_counts.csv",
+      "bytes": 363,
+      "sha256": "b18f7bcf7bc1c81180339271df13d1e97338bf0d467a61a84a4b671aa2a09fdd"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\duplicate_remote_identity_groups.json",
+      "bytes": 4887,
+      "sha256": "2cb3200920b0b6f608a824a32969a00e9971c0b96ad90ffb5458c61d8e358927"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\file_annotations.csv",
+      "bytes": 84115,
+      "sha256": "60e4f8c94e850794593785e4ec0884eabc3e108d08000c3115ee8132f8fe9489"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\interval_records.csv",
+      "bytes": 44866,
+      "sha256": "712e01cc7f572a1370960684e623307d1f41fdb46d0b9ea8d1ad4fd88c4a56a4"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\issues_and_unmatched_keys.json",
+      "bytes": 78516,
+      "sha256": "d2ce0559787790a0ca1e588de24edf8af4e0b18b9e1adda40be40d0985d34dca"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\raw_file_inventory.csv",
+      "bytes": 588710,
+      "sha256": "821b845b9cc11d0005c8d0580ed4ff5faba155f23dff839140c195aae6fbf8e3"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_1\\result.json",
+      "bytes": 5343,
+      "sha256": "c87e1f3c9139a259942357e65fb8540e45d75f3d81f110edbec06d6a18cbbf42"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\annotation_objects.csv",
+      "bytes": 100102,
+      "sha256": "7092494c4fa799e547d86aaf704ea8be222990a6389254f41bd071a8333bea39"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\class_counts.csv",
+      "bytes": 363,
+      "sha256": "b18f7bcf7bc1c81180339271df13d1e97338bf0d467a61a84a4b671aa2a09fdd"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\duplicate_remote_identity_groups.json",
+      "bytes": 5860,
+      "sha256": "403dfe6930fc49c5d4335816b1a105b87b3abac28b5205fb8cd9e67cc3c68460"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\file_annotations.csv",
+      "bytes": 84115,
+      "sha256": "60e4f8c94e850794593785e4ec0884eabc3e108d08000c3115ee8132f8fe9489"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\interval_records.csv",
+      "bytes": 44866,
+      "sha256": "712e01cc7f572a1370960684e623307d1f41fdb46d0b9ea8d1ad4fd88c4a56a4"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\issues_and_unmatched_keys.json",
+      "bytes": 78516,
+      "sha256": "d2ce0559787790a0ca1e588de24edf8af4e0b18b9e1adda40be40d0985d34dca"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\raw_file_inventory.csv",
+      "bytes": 588710,
+      "sha256": "821b845b9cc11d0005c8d0580ed4ff5faba155f23dff839140c195aae6fbf8e3"
+    },
+    {
+      "path": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\result.json",
+      "bytes": 6064,
+      "sha256": "1b56f11ab97ab9459430beb2a070813a175741ff2dffe8d6d872e2eb71350e64"
+    },
+    {
       "path": "06_experiments\\results\\validator_probes_v0_1\\case_audit.csv",
       "bytes": 3456,
       "sha256": "dcfba0202c6a0a1ace428d172a1fbb859a249a0dfdba655260e3cdd1f1bbea30"
@@ -6808,6 +7093,41 @@
       "sha256": "e010b6fd8df794c57c43e4cbf9bf334e2827c2aec4c5dc8e52058f97f8e5798e"
     },
     {
+      "path": "07_logs\\part_56_source_acquisition.json",
+      "bytes": 3911,
+      "sha256": "6c304a043b76202ea08f3ac96b41c1fdd501d8a123ed9b02971e5be526eb8463"
+    },
+    {
+      "path": "07_logs\\part_57_initial_acquisition_failure.json",
+      "bytes": 486,
+      "sha256": "46c8abba81a9223e5b7cc11ba5f61b0d98490d2d12f6ea02fa09fec4e9b2d38b"
+    },
+    {
+      "path": "07_logs\\part_57_initial_acquisition_source.py.txt",
+      "bytes": 3127,
+      "sha256": "a07ac4d4d26a41b53fa65076937a5c7a5b109f453785bfcfd1259992a6d4d9cd"
+    },
+    {
+      "path": "07_logs\\part_57_inventory_acquisition.json",
+      "bytes": 8339,
+      "sha256": "a6b656d6cde791560f4ff28f0f72e7c13dc3b87034855c52315df559492ffcd1"
+    },
+    {
+      "path": "07_logs\\part_59_checker_correction.json",
+      "bytes": 519,
+      "sha256": "085b92118ed3ca35b6dc37b82f840cdc7d3ba8b97ea5bc5f1306d06a9d4152ea"
+    },
+    {
+      "path": "07_logs\\part_59_initial_checker_source.py.txt",
+      "bytes": 5638,
+      "sha256": "8e1bd9f0523ee26ed782a6cd4e54ea5f04798a71aea7591666ef4ce2ae116d85"
+    },
+    {
+      "path": "07_logs\\part_59_metadata_checks.json",
+      "bytes": 507,
+      "sha256": "3fad03223451cfeae13c2b1ed820199ab10e3b4575d3aaccb853b8819d0120b9"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -6868,6 +7188,11 @@
       "sha256": "d066d3a4aab2b362ec56b4e63ffbe1422080967355f93991eec97f65bb177992"
     },
     {
+      "path": "07_logs\\parts_56_60_worklog.json",
+      "bytes": 1575,
+      "sha256": "fc8878b834b8a286cae2dd76793965120abf70a00d1a154ecacef3b4b4679cf2"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -6899,8 +7224,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16410,
-      "sha256": "dc7cc17e9cd314dcee49ef33b43d12f8b869e01b1322ff94d920708d83d8eed7"
+      "bytes": 17203,
+      "sha256": "d8ada4cfa83c59fee2e8692a821cbcd36c5a59502f7483cab0641682a10314e5"
     }
   ]
 }

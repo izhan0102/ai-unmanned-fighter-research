@@ -1,5 +1,7 @@
 # AI-driven unmanned aircraft research
 
+Latest: [Parts 56–60 external dataset audit](UFA_Research/03_notes/part_60_external_experiment_decision.md) reproduces all six UAV-SEAD class counts and resolves the 1,404/1,396 difference through multiple class membership. Exact source-path joins, missing/empty objects, annotation semantics and remote duplicate identities are documented and independently checked. This is a second-corpus readiness audit, not external predictive validation; no new models were fitted.
+
 Latest completed batch: [Parts 53–55 robustness results](UFA_Research/03_notes/part_54_robustness_results.md) extends the offline uncertain-label study with 44 new fixed statistical fits, 24 reused reference fits and two passing negative controls. Independent calculations reproduce saved predictions exactly. Mean AP effects persist across families/grouping rules, but individual harms and lower pooled ROC-AUC prevent policy-superiority claims. [External dataset screening](UFA_Research/03_notes/part_55_external_dataset_feasibility.md) records unresolved compatibility gates; no external validation or novelty is established. Qwen weights remain unchanged.
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.

@@ -1,0 +1,6 @@
+{
+  "reviewed": true,
+  "method": "Rendered PNG inspected through view_image",
+  "findings": "Six classes and four join categories with counts, units and scope legible; no clipping observed. Final script derives unchanged join counts directly from result JSON.",
+  "png_sha256": "3cea83e018e700e873519638413143401a1d14fc3761fe09019b42e939b0372a"
+}

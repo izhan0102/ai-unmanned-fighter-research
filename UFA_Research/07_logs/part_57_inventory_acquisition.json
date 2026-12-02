@@ -1,0 +1,74 @@
+{
+  "accessed_utc": "2026-12-02T14:13:38.908066+00:00",
+  "current_revision": "774a336a1d1d06b248927a35c2ea1f6869e9e1a4",
+  "paper_cited_revision": "e14602dedcd6b68e0d32caa75f78a31df35a93ac",
+  "tree_pages": 5,
+  "tree_entries": 4762,
+  "pagination_terminated_without_next_link": true,
+  "unique_paths": true,
+  "records": [
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?recursive=true&expand=false&limit=1000",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?recursive=true&expand=false&limit=1000",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_00.json",
+      "bytes": 184530,
+      "sha256": "8032d42e2431b2da7f4e832931024d183000f5567234ada997be9e9ae2afb1d9",
+      "link_header": "<https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T0Mwd09TMHdOUzh4T0Y4d04xOHpOQzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MTAwMA%3D%3D>; rel=\"next\""
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T0Mwd09TMHdOUzh4T0Y4d04xOHpOQzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MTAwMA%3D%3D",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T0Mwd09TMHdOUzh4T0Y4d04xOHpOQzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MTAwMA%3D%3D",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_01.json",
+      "bytes": 297112,
+      "sha256": "2ea370ee21030d98dbd5eb384181916dbe579b8415a67b806089e0cce3c32065",
+      "link_header": "<https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1Mwd01pMHhNeTh3T0Y4MU4xOHdOeTUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MjAwMA%3D%3D>; rel=\"next\""
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1Mwd01pMHhNeTh3T0Y4MU4xOHdOeTUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MjAwMA%3D%3D",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1Mwd01pMHhNeTh3T0Y4MU4xOHdOeTUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MjAwMA%3D%3D",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_02.json",
+      "bytes": 313533,
+      "sha256": "6e52f4d60c34cbc86d9707dc21d25b540a697c3174b28431afcfda550d88a36a",
+      "link_header": "<https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1MweE1pMHdPUzh3T1Y4MU4xOHpNUzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MzAwMA%3D%3D>; rel=\"next\""
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1MweE1pMHdPUzh3T1Y4MU4xOHpNUzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MzAwMA%3D%3D",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF4T1MweE1pMHdPUzh3T1Y4MU4xOHpNUzUxYkdjaUxDSjBjbVZsWDI5cFpDSTZJamt6WW1ReU9UazJOVFk0TVdVeE5URTBNakZoTkdKaFl6STBPVFkwTW1KbE9UY3lOV1kxTkRjaWZRPT06MzAwMA%3D%3D",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_03.json",
+      "bytes": 311791,
+      "sha256": "eeea52862b229bb4a64aeeead076fa873837c1713910d24fefa2ec99645e4eab",
+      "link_header": "<https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF5TUMweE1DMHhPUzB0THpBMVh6RTJYekUyTG5Wc1p5SXNJblJ5WldWZmIybGtJam9pT1ROaVpESTVPVFkxTmpneFpURTFNVFF5TVdFMFltRmpNalE1TmpReVltVTVOekkxWmpVME55Sjk6NDAwMA%3D%3D>; rel=\"next\""
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF5TUMweE1DMHhPUzB0THpBMVh6RTJYekUyTG5Wc1p5SXNJblJ5WldWZmIybGtJam9pT1ROaVpESTVPVFkxTmpneFpURTFNVFF5TVdFMFltRmpNalE1TmpReVltVTVOekkxWmpVME55Sjk6NDAwMA%3D%3D",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/tree/774a336a1d1d06b248927a35c2ea1f6869e9e1a4?expand=false&recursive=true&limit=1000&cursor=ZXlKbWFXeGxYMjVoYldVaU9pSjFiR2RmWm1sc1pYTXZNakF5TUMweE1DMHhPUzB0THpBMVh6RTJYekUyTG5Wc1p5SXNJblJ5WldWZmIybGtJam9pT1ROaVpESTVPVFkxTmpneFpURTFNVFF5TVdFMFltRmpNalE1TmpReVltVTVOekkxWmpVME55Sjk6NDAwMA%3D%3D",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_page_04.json",
+      "bytes": 244853,
+      "sha256": "66e89a8ba9455a91c6cae69b3473d848bdc8c064112349f333721c6b80c3087c",
+      "link_header": ""
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/revision/e14602d",
+      "resolved_url": "https://huggingface.co/api/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/revision/e14602d",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_api.json",
+      "bytes": 222117,
+      "sha256": "f7bd06afb43529fddca7814513382863b6cd70a9b2441749a3cec2e1a69b0749",
+      "link_header": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/e14602dedcd6b68e0d32caa75f78a31df35a93ac/mapping.json",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/e14602dedcd6b68e0d32caa75f78a31df35a93ac/mapping.json?%2Fdatasets%2Faykutkabaoglu%2Fuav-flight-anomaly-dataset%2Fresolve%2Fe14602dedcd6b68e0d32caa75f78a31df35a93ac%2Fmapping.json=&etag=%22014b93b15eff4273e106b2ec9e98bca75958ca17%22",
+      "file": "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\paper_revision_mapping.json",
+      "bytes": 361288,
+      "sha256": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a",
+      "link_header": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/e14602dedcd6b68e0d32caa75f78a31df35a93ac/README.md",
+      "http_status": 404,
+      "interpretation": "Optional README absent at this revision; no substitute or content inferred."
+    }
+  ],
+  "telemetry_downloaded": false,
+  "scope": "Filenames, sizes and annotations only; remote object metadata is not a downloaded-content checksum verification."
+}

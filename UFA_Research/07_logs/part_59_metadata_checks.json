@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "unique_mapping_keys": 1396,
+  "class_memberships": 1404,
+  "annotation_objects": 1407,
+  "interval_records_checked": 568,
+  "raw_paths_joined": 3968,
+  "inventory_pages_checked": 5,
+  "mapping_equal_to_paper_revision": true,
+  "count_discrepancy_resolved_by_multilabel_membership": true,
+  "remote_metadata_only": true,
+  "telemetry_downloaded": false,
+  "model_fits": 0,
+  "checker_independence": "Separate implementation in same workspace, not external personnel."
+}

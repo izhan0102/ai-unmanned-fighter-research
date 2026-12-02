@@ -1,0 +1,6 @@
+{
+  "source": "06_experiments\\results\\uav_sead_metadata_audit_v0_2\\result.json",
+  "source_sha256": "1b56f11ab97ab9459430beb2a070813a175741ff2dffe8d6d872e2eb71350e64",
+  "plot_script_sha256": "4b215b31edbfe048b08874da22f9677fe4b21fc6c1c9eadc5eab7de63f54c7ad",
+  "scope": "Disjoint join categories span mapping and raw-path populations; raw paths total 3968, mapping keys total 1396. Class memberships overlap."
+}

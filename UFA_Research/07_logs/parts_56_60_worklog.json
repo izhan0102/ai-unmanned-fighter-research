@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "automated_assistance": "Codex assisted source retrieval, static review, metadata audit, independent checker, plots and documentation.",
+  "completed_steps": [
+    "Review methods and annotation meaning",
+    "Inspect pinned annotation schema and count records",
+    "Reconcile class totals, full path inventory and historical revision",
+    "Independently verify joins and distinguish empty from nonempty repeated remote identities",
+    "Document evidence gates and second-corpus readiness case study"
+  ],
+  "study_model_fits": 0,
+  "llm_training_or_downloads": 0,
+  "telemetry_downloaded": false,
+  "external_predictive_validation": false,
+  "novelty_established": false,
+  "source_register_original_bytes": 30525,
+  "source_register_original_sha256": "f41ba57ae2f710e4e8380715ad0b90d49c0ebeb7bc1d5562696cb71738b51f1a",
+  "source_register_prefix_preserved": true,
+  "prior_artifacts_preserved_except_documented_index_and_register": 1378,
+  "initial_failures_retained": [
+    "Optional historical README HTTP 404; separate acquisition recovery",
+    "Checker default decoding mishandled non-ASCII paths; explicit UTF-8 fix without weakening assertion"
+  ],
+  "audit_refinement": "Initial v0_1 outputs retained; v0_2 separates zero-size objects from nonempty duplicates",
+  "scope": "Offline public unarmed UAV dataset readiness and reproducibility; no flight control or combat capability.",
+  "decision_note": "03_notes/part_60_external_experiment_decision.md",
+  "checker": "07_logs/part_59_metadata_checks.json"
+}

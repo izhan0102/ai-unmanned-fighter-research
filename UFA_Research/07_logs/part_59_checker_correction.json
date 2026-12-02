@@ -1,0 +1,7 @@
+{
+  "initial_checker_sha256": "8e1bd9f0523ee26ed782a6cd4e54ea5f04798a71aea7591666ef4ce2ae116d85",
+  "observed_failure": "Historical/current path equality assertion",
+  "cause": "Checker used Windows default cp1252 text decoding for raw UTF-8 API JSON, whereas primary audit explicitly used UTF-8. Non-ASCII filenames were therefore decoded inconsistently.",
+  "correction": "Explicit UTF-8 on all JSON text reads; do not change source records or weaken equality assertion",
+  "initial_data_audit_changed": false
+}

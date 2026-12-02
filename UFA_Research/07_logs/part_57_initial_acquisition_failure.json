@@ -1,0 +1,7 @@
+{
+  "source_sha256": "a07ac4d4d26a41b53fa65076937a5c7a5b109f453785bfcfd1259992a6d4d9cd",
+  "failure": "HTTP 404 for optional README at paper-cited historical revision after tree, revision API and mapping were already saved",
+  "preserved_directory": "01_sources/artifact_metadata/S39_uav_sead_inventory",
+  "recovery": "Repeat metadata retrieval into a separate v0_2 directory; explicitly record absent historical README instead of requiring it",
+  "telemetry_downloaded": false
+}

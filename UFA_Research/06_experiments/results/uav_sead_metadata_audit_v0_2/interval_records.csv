@@ -1,0 +1,569 @@
+key,annotation_index,class,topic,group_index,window_index,start_source_tick,end_source_tick,valid_order_nonnegative_integer
+2018-05-24/19_57_23,0,External Position,Position.Y,0,0,1109627798,1114268039,True
+2018-05-24/19_57_23,0,External Position,Position.Y,0,1,1109753207,1110756504,True
+2018-05-26/16_19_20,0,External Position,Position.X,0,0,355712166,362742265,True
+2018-05-26/16_19_20,0,External Position,Position.Y,1,0,354394024,363840721,True
+2018-05-26/16_48_10,0,External Position,Velocity,0,0,778595432,869927364,True
+2018-05-26/16_48_10,0,External Position,Position.X,1,0,773752073,784822609,True
+2018-05-26/16_48_10,0,External Position,Position.Y,2,0,778318668,784407463,True
+2018-05-26/16_50_01,0,External Position,Velocity,0,0,876323982,906334859,True
+2018-05-30/18_19_18,0,External Position,Position.X,0,0,1722881903,1727144846,True
+2018-05-30/18_19_18,0,External Position,Position.X,0,1,1719471529,1740786293,True
+2018-05-30/18_19_18,0,External Position,Position.Y,1,0,1722881903,1739081106,True
+2018-05-30/18_19_18,0,External Position,Velocity,2,0,1729702603,1815814275,True
+22_00_49,0,Altitude,Roll Rate,0,0,142227900,144184539,True
+22_00_49,1,Mechanical,Battery,0,0,141276020,143814367,True
+log_13_2021-10-3-16-05-24,0,Altitude,Actuator Outputs,0,0,963319024,968415109,True
+log_13_2021-10-3-16-05-24,0,Altitude,Actuator Thrust,1,0,962948404,968507762,True
+log_54_2022-4-19-18-17-42,0,External Position,Position.Y,0,0,196775964,202899511,True
+2018-05-31/16_07_48,0,External Position,Position.Y,0,0,879810100,908625713,True
+2018-06-02/14_29_29,0,Altitude,Position.Z,0,0,869505903,876251653,True
+2018-06-02/14_42_50,0,External Position,Position.Y,0,0,1631819772,1634023206,True
+2018-06-02/14_56_43,0,External Position,Position.Y,0,0,2454027640,2455776687,True
+2018-06-02/14_56_43,0,External Position,Position.Y,0,1,2459274767,2460499102,True
+2018-06-02/14_56_43,0,External Position,Position.Y,0,2,2479563669,2482886839,True
+2018-06-04/18_01_59,0,External Position,Position.Y,0,0,426817499,428650957,True
+2018-06-04/18_01_59,0,External Position,Position.Y,0,1,418527090,421317130,True
+2018-06-04/18_01_59,0,External Position,Position.X,1,0,426976931,428890103,True
+2018-06-04/18_05_54,0,Mechanical,Battery,0,0,643814376,646710745,True
+2018-06-04/18_17_58,0,Mechanical,Battery,0,0,1363812332,1366189792,True
+2018-06-04/18_21_53,0,Altitude,Position.Z,0,0,1633510171,1636903056,True
+2018-06-04/19_00_07,0,External Position,Position.Y,0,0,148541166,153813436,True
+2018-06-04/19_00_07,0,External Position,Position.Y,0,1,159378609,160843128,True
+2018-06-12/19_38_14,0,External Position,Position.Y,0,0,1172454692,1177972404,True
+2018-06-12/19_55_27,0,External Position,Position.X,0,0,182615011,186145399,True
+2018-06-12/19_55_27,0,External Position,Position.X,0,1,187452954,189806546,True
+2018-07-03/18_57_00,0,Global Position,Position.X,0,0,66617756,68152780,True
+2018-07-03/18_57_00,0,Global Position,Position.X,0,1,69322321,70857346,True
+2018-07-03/18_57_00,0,Global Position,Position.X,0,2,72538564,82041093,True
+2018-07-04/19_39_24,0,External Position,Position.X,0,0,196348689,199877693,True
+2018-07-09/19_05_45,0,External Position,Position.Y,0,0,126802857,146798729,True
+2018-07-09/19_05_45,0,External Position,Position.Y,0,1,151062564,166500555,True
+2018-07-09/19_05_45,0,External Position,Position.X,1,0,165177298,173851975,True
+2018-07-09/19_09_44,0,External Position,Position.Y,0,0,39307927,93258331,True
+2018-07-09/19_13_16,0,External Position,Position.X,0,0,107167256,144021371,True
+2018-07-09/19_16_25,0,External Position,Position.X,0,0,105796874,134250245,True
+2018-07-09/19_20_08,0,External Position,Position.Y,0,0,206499905,216687283,True
+2018-07-09/19_20_08,0,External Position,Position.X,1,0,217230601,235703704,True
+2018-07-09/19_29_38,0,External Position,Position.X,0,0,470169034,477840250,True
+2018-07-09/19_29_38,0,External Position,Position.Y,1,0,468795085,478069243,True
+2018-07-09/19_41_46,0,External Position,Position.X,0,0,217063059,233311071,True
+2018-07-09/19_44_18,0,External Position,Position.X,0,0,168342825,191849410,True
+2018-07-09/19_52_37,0,External Position,Position.Y,0,0,103207810,125376400,True
+2018-07-23/sess009/log002,0,External Position,Position.X,0,0,634639301,691928687,True
+2018-07-23/sess010/log001,0,External Position,Position.X,0,0,53668940,107283943,True
+2018-07-23/sess011/log001,0,External Position,Position.X,0,0,32600581,143326347,True
+2018-07-23/sess012/log001,0,External Position,Position.X,0,0,35395280,206151586,True
+2018-07-25/sess007/log002,0,External Position,Position.X,0,0,227685173,319223913,True
+2018-07-25/sess008/log001,0,External Position,Position.X,0,0,62135477,82192615,True
+2018-07-25/sess008/log001,0,External Position,Position.Y,1,0,62787739,97520832,True
+2018-07-25/sess009/log001,0,External Position,Position.X,0,0,65252968,176924412,True
+2018-07-25/sess011/log001,0,External Position,Position.X,0,0,131403873,151072632,True
+2018-07-25/sess011/log001,0,External Position,Position.X,0,1,222805773,271013505,True
+2018-07-__/sess006/log001,0,External Position,Position.X,0,0,180393562,204748502,True
+2018-07-__/sess007/log001,0,External Position,Position.X,0,0,59181929,82321315,True
+2018-07-__/sess008/log001,0,External Position,Position.X,0,0,135590819,189642784,True
+2018-07-__/sess009/log001,0,External Position,Position.X,0,0,81235740,116782143,True
+2018-07-__/sess010/log001,0,External Position,Position.X,0,0,148325488,219300844,True
+2018-08-19/sess071/log001,0,External Position,Position.X,0,0,116206250,207415436,True
+2018-08-19/sess072/log001,0,External Position,Position.Y,0,0,162596739,183751801,True
+2018-08-19/sess076/log001,0,External Position,Position.X,0,0,90187302,117171802,True
+2018-08-19/sess078/log001,0,External Position,Position.X,0,0,145626900,187199948,True
+2018-08-31-09.01/2016-02-11/19_33_10,0,External Position,Position.Y,0,0,381839698,483773246,True
+2018-08-31-09.01/2016-02-11/19_37_50,0,External Position,Position.Y,0,0,870908486,926814958,True
+2018-08-31-09.01/2016-02-11/19_39_21,0,External Position,Position.Y,0,0,240531253,306154200,True
+2018-08-31-09.01/2016-02-11/19_42_51,0,External Position,Position.X,0,0,438230974,491784296,True
+2018-08-31-09.01/2016-02-11/19_43_10,0,External Position,Position.X,0,0,153409858,189382751,True
+2018-08-31-09.01/2016-02-11/19_46_53,0,External Position,Position.X,0,0,89605163,114054491,True
+2018-08-31-09.01/part2/2018-09-01/19_43_56,0,External Position,Position.X,0,0,53290842,63762135,True
+2018-08-31-09.01/part2/2018-09-01/19_43_56,0,External Position,Position.X,0,1,76024574,88838133,True
+2018-08-31-09.01/part2/2018-09-01/19_49_31,0,External Position,Position.X,0,0,54317619,96563844,True
+2018-08-31-09.01/part2/2018-09-01/19_51_23,0,External Position,Position.X,0,0,28412334,65990920,True
+2018-09-03/2016-02-11/19_35_56,0,External Position,Position.Y,0,0,586418197,608023651,True
+2018-09-03/2016-02-11/19_36_59,0,External Position,Position.X,0,0,656234705,704526070,True
+2018-09-03/2018-09-03/13_17_32,0,External Position,Position.X,0,0,174588810,196326186,True
+2018-09-03/2018-09-03/13_22_41,0,External Position,Position.Y,0,0,147710460,157274328,True
+2018-09-03/2018-09-03/14_09_02,0,External Position,Position.Y,0,0,403730000,414956000,True
+2018-09-03/2018-09-03/14_14_46,0,External Position,Position.Y,0,0,60467000,66842000,True
+2018-09-03/2018-09-03/14_21_00,0,External Position,Position.X,0,0,83598000,91754000,True
+2018-09-03/2018-09-03/14_26_07,0,External Position,Position.X,0,0,111305000,151753000,True
+2018-09-05/14_21_31,0,External Position,Position.X,0,0,3158745000,3251304000,True
+2018-09-05/2016-02-11/19_34_40,0,External Position,Position.X,0,0,83756000,111648000,True
+2018-09-05/2016-02-11/19_41_03,0,External Position,Position.X,0,0,99629000,217235000,True
+2018-09-06/13_26_57,0,External Position,Position.X,0,0,103400000,142942000,True
+2018-09-06/13_32_57,0,External Position,Position.X,0,0,294889000,387511000,True
+2018-09-06/13_41_28,0,External Position,Position.X,0,0,129819000,221886000,True
+2018-09-06/13_56_05,0,External Position,Position.X,0,0,120284000,210316000,True
+2018-09-06/14_03_07,0,Altitude,Position.Z,0,0,227719000,230247000,True
+2018-09-06/14_03_07,1,External Position,Position.X,0,0,222469000,270889000,True
+2018-09-06/14_08_52,0,External Position,Position.Y,0,0,144445000,159473000,True
+2018-09-06/14_18_57,0,External Position,Position.Y,0,0,78588000,86320000,True
+2018-09-06/14_21_27,0,External Position,Position.Y,0,0,94191000,102791000,True
+2018-09-06/14_23_19,0,External Position,Position.Y,0,0,59115000,88606000,True
+2018-09-06/14_27_29,0,External Position,Position.X,0,0,102121000,138130000,True
+2018-09-06/14_33_25,0,External Position,Position.Y,0,0,123878000,147190000,True
+2018-09-06/14_36_29,0,External Position,Position.Y,0,0,52285000,69819000,True
+2018-09-06/14_38_29,0,External Position,Position.X,0,0,73017000,75605000,True
+2018-09-06/14_47_07,0,External Position,Position.X,0,0,43940000,54383000,True
+2018-09-06/14_54_24,0,External Position,Position.X,0,0,68189000,75579000,True
+2018-09-06/15_00_19,0,External Position,Position.X,0,0,45940000,113282000,True
+2018-09-07/12_39_45,0,External Position,Position.X,0,0,198824000,216748000,True
+2018-09-07/12_48_42,0,External Position,Position.X,0,0,178175000,180856000,True
+2018-09-07/12_51_41,0,External Position,Position.X,0,0,142230000,150202000,True
+2018-09-07/12_57_30,0,External Position,Position.X,0,0,50302000,83495000,True
+2018-09-07/12_59_34,0,External Position,Position.X,0,0,60842000,99382000,True
+2018-09-07/13_02_17,0,External Position,Position.Y,0,0,47389000,112158000,True
+2018-09-07/13_10_36,0,External Position,Position.Y,0,0,122956000,135942000,True
+2018-09-07/13_20_12,0,External Position,Position.X,0,0,49645000,70023000,True
+2018-09-07/13_23_31,0,External Position,Position.X,0,0,56571000,64647000,True
+2018-09-07/13_26_48,0,External Position,Position.X,0,0,65231000,70919000,True
+2018-09-07/13_29_47,0,External Position,Position.X,0,0,65641000,70724000,True
+2018-09-07/13_39_11,0,External Position,Position.X,0,0,132811000,139734000,True
+2018-09-07/13_39_11,1,External Position,Position.X,0,0,87328000,94412000,True
+2018-09-07/13_52_43,0,External Position,Position.X,0,0,70614000,78768000,True
+2018-09-07/14_10_59,0,External Position,Position.X,0,0,92554000,160997000,True
+2018-09-08/17_48_46,0,External Position,Position.Z,0,0,111556000,119952000,True
+2018-09-08/17_20_54,0,External Position,Position.Z,0,0,467478000,485505000,True
+2018-09-08/17_26_26,0,External Position,Position.Z,0,0,56866000,90844000,True
+2018-09-08/17_36_24,0,External Position,Position.Z,0,0,94767000,131858000,True
+2018-09-08/17_58_39,0,External Position,Position.X,0,0,71137000,77927000,True
+2018-09-08/18_01_14,0,External Position,Position.Z,0,0,79519000,89883000,True
+2018-09-08/18_03_08,0,External Position,Position.Z,0,0,53028000,57604000,True
+2018-09-08/18_07_55,0,External Position,Position.Z,0,0,187152000,210131000,True
+2018-09-08/18_31_20,0,External Position,Position.X,0,0,62328000,69380000,True
+2018-09-08/18_37_09,0,External Position,Position.X,0,0,61501000,73212000,True
+2018-09-08/18_40_19,0,External Position,Position.X,0,0,91968000,99176000,True
+2018-09-08/18_51_39,0,External Position,Position.X,0,0,72056000,81661000,True
+2018-09-08/18_54_01,0,External Position,Position.X,0,0,50787000,57176000,True
+2018-09-10/07_33_01,0,External Position,Position.X,0,0,140183000,149058000,True
+2018-09-10/07_36_58,0,External Position,Position.X,0,0,85832000,90529000,True
+2018-09-10/08_02_49,0,External Position,Position.X,0,0,60550000,71485000,True
+2018-09-10/19_07_23,0,External Position,Position.Y,0,0,418645000,428269000,True
+2018-09-10/19_15_38,0,External Position,Position.Y,0,0,149683000,156843000,True
+2018-09-10/19_19_16,0,External Position,Position.Y,0,0,93793000,97130000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,0,63424000,65587000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,1,67692000,69973000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,2,72370000,73598000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,3,76522000,77750000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,4,80790000,81960000,True
+2018-09-11/07_29_26,0,Altitude,Position.Z,0,5,84649000,86111000,True
+2018-09-11/07_31_37,0,Altitude,Position.Z,0,0,55739000,56554000,True
+2018-09-11/07_36_30,0,Altitude,Position.Z,0,0,77035000,79209000,True
+2018-09-11/07_45_17,0,Altitude,Position.Z,0,0,51989000,53307000,True
+2018-09-11/08_30_17,0,Altitude,Position.Z,0,0,95589000,102338000,True
+2018-09-12/18_42_41,0,External Position,Position.X,0,0,67214000,72371000,True
+2018-09-12/19_20_24,0,External Position,Position.X,0,0,92253000,97728000,True
+2018-09-12/19_28_20,0,External Position,Position.Y,0,0,134867000,137399000,True
+2018-09-15/17_16_19,0,External Position,Position.X,0,0,170388000,180828000,True
+2018-09-15/17_16_19,0,External Position,Position.X,0,1,123062000,129465000,True
+2018-09-15/17_16_19,0,External Position,Position.X,0,2,213399000,222725000,True
+2018-09-15/17_16_19,0,External Position,Position.Y,1,0,101765000,109977000,True
+2018-09-15/17_28_56,0,External Position,Position.X,0,0,261770000,269290000,True
+2018-09-15/17_33_56,0,External Position,Position.Y,0,0,91013000,98627000,True
+2018-09-15/17_36_51,0,External Position,Position.X,0,0,315021000,322908000,True
+2018-09-15/17_48_11,0,External Position,Position.X,0,0,106163000,116246000,True
+2018-09-15/17_59_18,0,External Position,Position.Y,0,0,75813000,77840000,True
+2018-09-15/18_16_47,0,External Position,Position.X,0,0,249930000,253277000,True
+2018-09-15/18_21_12,0,External Position,Position.X,0,0,130514000,139399000,True
+2018-09-15/18_27_16,0,External Position,Position.X,0,0,103548000,106671000,True
+2018-09-15/18_36_56,0,External Position,Position.X,0,0,61172000,69598000,True
+2018-09-15/18_41_01,0,External Position,Position.X,0,0,65280000,70191000,True
+2018-09-15/18_45_33,0,External Position,Position.X,0,0,216344000,219939000,True
+2018-09-15/18_45_33,0,External Position,Position.X,0,1,228077000,229230000,True
+2018-09-15/18_45_33,0,External Position,Position.X,0,2,239743000,241913000,True
+2018-09-15/18_45_33,0,External Position,Position.X,0,3,244693000,245982000,True
+2018-09-17/07_46_13,0,External Position,Position.X,0,0,107221000,110432000,True
+2018-09-17/07_46_13,0,External Position,Position.X,0,1,111323000,115544000,True
+2018-09-17/07_50_34,0,External Position,Position.Y,0,0,75002000,76608000,True
+2018-09-17/07_58_08,0,External Position,Position.X,0,0,117508000,128468000,True
+2018-09-17/07_58_08,0,External Position,Position.X,0,1,180018000,184197000,True
+2018-09-17/08_17_29,0,Altitude,Position.Z,0,0,457412000,483362000,True
+2018-09-17/08_24_05,0,External Position,Position.X,0,0,147415000,153164000,True
+2018-09-17/08_24_05,0,External Position,Position.Y,1,0,149725000,153803000,True
+2018-09-17/18_40_08,0,External Position,Position.Y,0,0,80210000,82659000,True
+2018-09-17/18_40_08,0,External Position,Position.Y,0,1,92162000,93729000,True
+2018-09-17/18_40_08,0,External Position,Position.Y,0,2,96178000,97942000,True
+2018-09-17/18_40_08,0,External Position,Position.Y,0,3,114988000,115968000,True
+2018-09-18/08_48_35,0,Altitude,Position.Z,0,0,94759000,102962000,True
+2018-09-18/08_51_40,0,Altitude,Position.Z,0,0,288561000,351082000,True
+2018-09-18/08_51_40,0,Altitude,Position.Z,0,1,391720000,397021000,True
+2018-09-18/09_02_23,0,External Position,Position.X,0,0,310448000,313206000,True
+2018-09-18/09_02_23,0,External Position,Position.X,0,1,315374000,318921000,True
+2018-09-19/07_32_22,0,External Position,Position.Y,0,0,458232000,464248000,True
+2018-09-19/07_32_22,0,External Position,Position.Y,0,1,519622000,523497000,True
+2018-09-19/07_32_22,0,External Position,Position.X,1,0,513605000,516257000,True
+2018-09-19/07_32_22,0,External Position,Position.X,1,1,519010000,525129000,True
+2018-09-19/07_32_22,0,External Position,Position.X,1,2,509220000,512178000,True
+2018-09-19/07_38_07,0,External Position,Position.X,0,0,65223000,66566000,True
+2018-09-19/07_38_07,0,External Position,Position.X,0,1,94647000,96399000,True
+2018-09-19/07_38_07,0,External Position,Position.Y,1,0,83380000,85014000,True
+2018-09-19/07_41_00,0,External Position,Position.Z,0,0,235788000,239318000,True
+2018-09-19/07_49_34,0,External Position,Position.X,0,0,296694000,302419000,True
+2018-09-19/07_57_41,0,Altitude,Position.Z,0,0,240716000,249968000,True
+2018-09-19/08_02_15,0,External Position,Position.X,0,0,85869000,86775000,True
+2018-09-19/09_05_21,0,External Position,Position.X,0,0,309173000,311591000,True
+2018-09-19/15_58_27,0,Altitude,Position.Z,0,0,280157000,412368000,True
+2018-09-21/19_36_27,0,Altitude,Position.Z,0,0,243780000,455612000,True
+2018-09-21/20_06_05,0,External Position,Position.X,0,0,173654000,175689000,True
+2018-09-25/07_34_04,0,Altitude,Position.Z,0,0,154647000,177748000,True
+2018-09-25/07_44_21,0,External Position,Position.X,0,0,84145000,86452000,True
+2018-09-25/07_50_00,0,External Position,Position.X,0,0,207991000,211364000,True
+2018-09-25/07_52_26,0,Altitude,Position.Z,0,0,137642000,187124000,True
+2018-09-27/08_08_56,0,External Position,Position.X,0,0,153728000,161045000,True
+2018-09-27/08_12_10,0,Altitude,Position.Z,0,0,72210000,119732000,True
+2018-09-27/08_12_10,0,Altitude,Position.Z,0,1,189809000,212709000,True
+2018-09-27/08_20_24,0,Altitude,Position.Z,0,0,265240000,275761000,True
+2018-09-27/08_27_10,0,Altitude,Position.Z,0,0,322562000,328649000,True
+2018-09-27/08_27_10,0,Altitude,Position.Z,0,1,356287000,375371000,True
+2018-09-27/08_32_37,0,Altitude,Position.Z,0,0,133357000,145427000,True
+2018-09-27/08_37_20,0,Altitude,Position.Z,0,0,244120000,267207000,True
+2018-09-27/08_37_20,0,Altitude,Position.Z,0,1,301327000,314402000,True
+2018-10-01/07_55_01,0,Altitude,Position.Z,0,0,53103000,56960000,True
+2018-10-01/07_55_01,0,Altitude,Position.Z,0,1,101123000,103518000,True
+2018-10-01/08_05_14,0,Altitude,Position.Z,0,0,89211000,89901000,True
+2018-10-01/08_05_14,0,Altitude,Position.Z,0,1,97139000,105669000,True
+2018-10-01/08_05_14,0,Altitude,Position.Z,0,2,109892000,111701000,True
+2018-10-01/08_08_19,0,Altitude,Position.Z,0,0,51712000,56134000,True
+2018-10-01/08_08_19,0,Altitude,Position.Z,0,1,61096000,63505000,True
+2018-10-01/08_10_03,0,External Position,Position.Y,0,0,135940000,138819000,True
+2018-10-04/07_17_05,0,Global Position,Position.Y,0,0,101880000,103021000,True
+2018-10-04/07_22_10,0,Global Position,Position.X,0,0,120009000,121502000,True
+2018-10-04/07_22_10,1,Global Position,Position.Y,0,0,86554000,87233000,True
+2018-10-04/07_25_27,0,Global Position,Position.X,0,0,92044000,92989000,True
+2018-10-04/07_25_27,0,Global Position,Position.X,0,1,93986000,95110000,True
+2018-10-04/07_25_27,1,Mechanical,Magnetometer,0,0,70656000,72087000,True
+2018-10-04/07_29_45,0,External Position,Position.X,0,0,381867000,388209000,True
+2018-10-04/07_30_31,0,Global Position,Position.Y,0,0,110050000,155643000,True
+2018-10-04/07_30_31,0,Global Position,Position.Y,0,1,163019000,206153000,True
+2018-10-04/07_30_31,0,Global Position,Position.Y,0,2,212635000,241912000,True
+2018-10-04/07_30_31,0,Global Position,Position.Y,0,3,243253000,267614000,True
+2018-10-04/07_30_31,0,Global Position,Position.Y,0,4,269849000,312984000,True
+2018-10-04/07_14_51,0,Global Position,Position.X,0,0,211103000,217674000,True
+2018-10-04/07_01_22,0,Global Position,Position.Y,0,0,187730000,189277000,True
+2018-10-04/07_01_22,0,Global Position,Position.Y,0,1,198565000,236671000,True
+2018-10-04/07_01_22,0,Global Position,Position.Y,0,2,238072000,241536000,True
+2018-10-04/07_51_56,0,External Position,Position.X,0,0,85152000,86130000,True
+2018-11-20/15_16_18,0,Mechanical,Vibration,0,0,143301000,145253000,True
+2018-11-20/15_16_18,0,Mechanical,Vibration,0,1,125001000,129393000,True
+2018-11-20/15_20_01,0,Mechanical,Magnetometer,0,0,364802000,367131000,True
+2018-11-20/15_21_47,0,Mechanical,Magnetometer,0,0,458155000,461108000,True
+2018-11-20/15_25_52,0,Mechanical,Actuator Outputs,0,0,714382000,739025000,True
+2018-11-20/15_29_13,0,Mechanical,Magnetometer,0,0,903957000,905987000,True
+2018-11-23/08_13_32,0,External Position,Position.X,0,0,173091000,298647000,True
+2018-11-23/08_40_43,0,External Position,Position.X,0,0,309418000,324004000,True
+2018-11-23/08_55_29,0,External Position,Position.X,0,0,313375000,319002000,True
+2018-11-27/07_32_30,0,External Position,Position.X,0,0,186152000,188449000,True
+2018-11-28/07_56_05,0,External Position,Position.Y,0,0,205849000,208652000,True
+2018-11-28/08_03_10,0,External Position,Position.X,0,0,275384000,298785000,True
+2018-11-28/08_47_22,0,Altitude,Position.Z,0,0,79692000,103088000,True
+2018-11-28/08_47_22,0,Altitude,Position.Z,0,1,106059000,117237000,True
+2018-11-28/08_59_11,0,External Position,Position.X,0,0,232054000,251004000,True
+2018-12-03/07_31_50,0,Altitude,Position.Z,0,0,236862000,283141000,True
+2018-12-03/07_31_50,0,Altitude,Position.Z,0,1,285135000,333266000,True
+2018-12-03/07_31_50,0,Altitude,Position.Z,0,2,362885000,379403000,True
+2018-12-03/07_43_15,0,Altitude,Position.Z,0,0,387569000,398598000,True
+2018-12-04/07_49_33,0,Altitude,Position.Z,0,0,54334000,66774000,True
+2018-12-04/08_01_22,0,Mechanical,Actuator Outputs,0,0,265491000,277690000,True
+2018-12-04/08_06_40,0,Mechanical,Actuator Outputs,0,0,167882000,197824000,True
+2018-12-04/08_13_32,0,Mechanical,Actuator Outputs,0,0,270557000,301249000,True
+2018-12-04/08_53_58,0,Mechanical,Actuator Outputs,0,0,204054000,234821000,True
+2018-12-10/08_30_26,0,Altitude,Position.Z,0,0,315316000,321679000,True
+2018-12-10/08_38_24,0,Mechanical,Actuator Outputs,0,0,351368000,377269000,True
+2018-12-10/08_56_21,0,Mechanical,Actuator Outputs,0,0,406213000,444605000,True
+2018-12-10/09_08_26,0,Mechanical,Actuator Controls,0,0,275476000,282769000,True
+2018-12-10/09_08_26,0,Mechanical,Actuator Controls,0,1,289075000,293609000,True
+2018-12-10/09_20_57,0,Mechanical,Actuator Controls,0,0,220129000,223994000,True
+2018-12-10/09_20_57,0,Mechanical,Actuator Outputs,1,0,224823000,228687000,True
+2018-12-12/07_55_44,0,External Position,Position.X,0,0,749935000,761356000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Controls,0,0,591256000,600579000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Controls,0,1,616602000,620098000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Controls,0,2,621991000,627235000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Controls,0,3,629566000,634227000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Controls,0,4,602764000,604803000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Outputs,1,0,576398000,585575000,True
+2018-12-12/08_24_39,0,Mechanical,Actuator Outputs,1,1,613106000,617330000,True
+2018-12-12/08_33_25,0,Mechanical,Actuator Outputs,0,0,262047000,334427000,True
+2018-12-14/07_34_35,0,Mechanical,Actuator Outputs,0,0,169928000,172705000,True
+2018-12-14/07_46_36,0,Mechanical,Actuator Outputs,0,0,357160000,377902000,True
+2018-12-14/08_32_31,0,Mechanical,Actuator Controls,0,0,242498000,255450000,True
+2018-12-14/08_32_31,0,Mechanical,Actuator Controls,0,1,256074000,264032000,True
+2018-12-18/07_58_10,0,External Position,Position.X,0,0,106856000,115741000,True
+2018-12-18/08_03_22,0,External Position,Position.X,0,0,83983000,92352000,True
+2018-12-18/08_18_02,0,Mechanical,Actuator Controls,0,0,532672000,562040000,True
+2018-12-19/08_51_09,0,External Position,Actuator Controls,0,0,200846000,201739000,True
+2018-12-19/08_51_09,0,External Position,Position.X,1,0,200846000,204193000,True
+2018-12-19/09_33_46,0,External Position,Position.X,0,0,62917000,68409000,True
+2018-12-20/07_25_57,0,External Position,Position.X,0,0,124012000,126909000,True
+2018-12-20/07_44_23,0,External Position,Position.X,0,0,125292000,140935000,True
+2018-12-20/07_54_50,0,External Position,Position.Y,0,0,138316000,148964000,True
+2018-12-20/08_06_15,0,External Position,Position.Y,0,0,133246000,136047000,True
+2018-12-20/08_31_12,0,External Position,Position.Y,0,0,364265000,369731000,True
+2018-12-20/08_46_30,0,External Position,Position.Y,0,0,85182000,92586000,True
+2018-12-20/08_46_30,0,External Position,Position.Y,0,1,97560000,103836000,True
+2018-12-26/09_04_28,0,External Position,Position.Y,0,0,61548000,64531000,True
+2018-12-26/09_04_28,0,External Position,Position.X,1,0,66232000,69319000,True
+2018-12-26/09_24_37,0,Mechanical,Actuator Outputs,0,0,312283000,325218000,True
+2018-12-27/08_57_51,0,Altitude,Position.Z,0,0,1538581000,1540463000,True
+2018-12-27/08_57_51,0,Altitude,Position.Z,0,1,1541706000,1543552000,True
+2018-12-27/08_57_51,0,Altitude,Position.Z,0,2,1544937000,1547210000,True
+2018-12-28/08_13_51,0,Global Position,Position.X,0,0,79738000,92767000,True
+2018-12-28/08_13_51,0,Global Position,Position.X,0,1,156497000,167956000,True
+2018-12-28/08_13_51,0,Global Position,Position.X,0,2,186165000,193071000,True
+2018-12-28/08_13_51,0,Global Position,Position.X,0,3,196054000,199664000,True
+2018-12-28/08_13_51,0,Global Position,Position.X,0,4,206885000,212379000,True
+2018-12-31/11_05_14,0,Global Position,Position.X,0,0,141826000,144926000,True
+2018-12-31/11_05_14,0,Global Position,Position.X,0,1,317236000,321968000,True
+2018-12-31/11_05_14,0,Global Position,Position.Y,1,0,283296000,294718000,True
+2019-01-01/15_39_02,0,External Position,Position.Y,0,0,41013000,44357000,True
+2019-01-03/07_45_20,0,Mechanical,Actuator Outputs,0,0,101637000,155020000,True
+2019-01-04/08_01_09,0,Global Position,Position.X,0,0,51895000,56308000,True
+2019-01-04/08_35_09,0,Global Position,Position.X,0,0,279194000,282070000,True
+2019-01-04/08_41_03,0,Global Position,Position.X,0,0,233754000,236997000,True
+2019-01-04/08_48_19,0,Global Position,Position.X,0,0,81359000,82084000,True
+2019-01-04/08_48_19,0,Global Position,Position.X,0,1,98776000,101522000,True
+2019-01-04/08_52_38,0,Global Position,Position.X,0,0,289090000,292235000,True
+2019-01-04/08_52_38,0,Global Position,Position.X,0,1,288416000,292010000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,0,154988000,188457000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,1,210470000,239447000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,2,268649000,292459000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,3,308857000,340530000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,4,309980000,340305000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,5,265729000,292235000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,6,208673000,239672000,True
+2019-01-04/08_52_38,0,Global Position,Position.Y,1,7,167342000,188457000,True
+2019-01-04/09_01_28,0,Global Position,Position.X,0,0,156700000,158632000,True
+2019-01-04/09_01_28,0,Global Position,Position.X,0,1,161911000,162555000,True
+2019-01-04/09_01_28,0,Global Position,Position.Y,1,0,142560000,158662000,True
+2019-01-04/09_03_36,0,Global Position,Position.X,0,0,70322000,85813000,True
+2019-01-04/09_05_55,0,Global Position,Position.X,0,0,48766000,50365000,True
+2019-01-04/09_05_55,0,Global Position,Position.Y,1,0,53198000,65718000,True
+2019-01-04/09_10_41,0,Global Position,Position.X,0,0,284693000,286752000,True
+2019-01-04/09_10_41,0,Global Position,Position.X,0,1,312585000,316890000,True
+2019-01-04/09_22_14,0,Global Position,Position.X,0,0,51104000,52025000,True
+2019-01-04/09_22_14,0,Global Position,Position.Y,1,0,62591000,78870000,True
+2019-01-04/09_24_22,0,Global Position,Position.X,0,0,89600000,94070000,True
+2019-01-07/07_29_12,0,Global Position,Position.X,0,0,674682000,677696000,True
+2019-01-07/07_29_12,0,Global Position,Position.X,0,1,786201000,792660000,True
+2019-01-07/08_35_59,0,Mechanical,Raw Acceleration,0,0,194389000,195439000,True
+2019-01-07/08_35_59,0,Mechanical,Actuator Outputs,1,0,188380000,195725000,True
+2019-01-07/08_35_59,0,Mechanical,Actuator Outputs,1,1,196583000,202688000,True
+2019-01-07/08_35_59,0,Mechanical,Actuator Outputs,1,2,204786000,205836000,True
+2019-01-07/08_40_52,0,Mechanical,Actuator Outputs,0,0,131432000,139272000,True
+2019-01-08/08_30_41,0,Mechanical,Actuator Outputs,0,0,244708000,251968000,True
+2019-01-08/09_05_30,0,Mechanical,Actuator Outputs,0,0,317880000,327556000,True
+2019-01-08/09_05_30,1,External Position,Position.X,0,0,329341000,352639000,True
+2019-01-09/08_32_29,0,Mechanical,Actuator Outputs,0,0,323085000,335030000,True
+2019-01-09/08_32_29,0,Mechanical,Actuator Outputs,0,1,352302000,358113000,True
+2019-01-09/08_40_49,0,Mechanical,Actuator Outputs,0,0,164383000,171279000,True
+2019-01-09/08_40_49,0,Mechanical,Actuator Outputs,0,1,173221000,174775000,True
+2019-01-09/08_40_49,0,Mechanical,Actuator Outputs,0,2,175649000,180409000,True
+2019-01-09/08_40_49,0,Mechanical,Actuator Outputs,0,3,183128000,186042000,True
+2019-01-15/07_28_00,0,Mechanical,Actuator Outputs,0,0,427243000,437713000,True
+2019-01-15/07_28_00,0,Mechanical,Actuator Outputs,0,1,438042000,439027000,True
+2019-01-15/07_28_00,0,Mechanical,Actuator Outputs,0,2,439191000,440259000,True
+2019-01-15/07_40_31,0,Mechanical,Actuator Controls,0,0,286467000,295061000,True
+2019-01-15/07_40_31,0,Mechanical,Actuator Controls,0,1,318034000,323654000,True
+2019-01-15/07_40_31,0,Mechanical,Actuator Controls,0,2,302829000,314233000,True
+2019-01-15/07_49_03,0,Mechanical,Actuator Outputs,0,0,224884000,232574000,True
+2019-01-15/08_31_01,0,Altitude,Position.Z,0,0,251829000,254739000,True
+2019-01-15/08_46_05,0,Global Position,Position.Y,0,0,241085000,282169000,True
+2019-01-15/08_46_05,0,Global Position,Position.Y,0,1,288247000,290448000,True
+2019-01-16/07_21_48,0,Global Position,Position.X,0,0,456594000,535425000,True
+2019-01-16/07_21_48,0,Global Position,Position.X,0,1,571130000,633500000,True
+2019-01-16/07_21_48,0,Global Position,Position.Y,1,0,559306000,573913000,True
+2019-01-16/07_21_48,0,Global Position,Position.Y,1,1,410918000,426684000,True
+2019-01-16/07_42_54,0,Global Position,Position.X,0,0,225444000,226852000,True
+2019-01-16/07_42_54,0,Global Position,Position.Y,1,0,129684000,169349000,True
+2019-01-16/07_42_54,0,Global Position,Position.Y,1,1,177798000,226852000,True
+2019-01-16/07_42_54,0,Global Position,Position.Y,1,2,247741000,286467000,True
+2019-01-16/07_42_54,0,Global Position,Position.Y,1,3,298907000,351481000,True
+2019-01-16/07_49_46,0,Global Position,Position.Y,0,0,140996000,183807000,True
+2019-01-16/07_49_46,0,Global Position,Position.Y,0,1,203071000,236891000,True
+2019-01-16/07_49_46,0,Global Position,Position.Y,0,2,237961000,259366000,True
+2019-01-16/07_49_46,0,Global Position,Position.Y,0,3,270925000,289762000,True
+2019-01-16/08_21_02,0,Altitude,Position.Z,0,0,101101000,103406000,True
+2019-01-16/08_21_02,1,Mechanical,Actuator Outputs,0,0,157514000,163111000,True
+2019-01-16/08_28_05,0,Global Position,Position.Y,0,0,190554000,239124000,True
+2019-01-16/08_28_05,0,Global Position,Position.Y,0,1,257730000,321765000,True
+2019-01-18/08_16_34,0,External Position,Position.X,0,0,162235000,177276000,True
+2019-01-18/08_26_38,0,Global Position,Position.Y,0,0,213247000,236809000,True
+2019-01-18/08_44_30,0,Global Position,Position.Y,0,0,186012000,232804000,True
+2019-01-18/08_50_33,0,Global Position,Position.Y,0,0,108553000,160501000,True
+2019-01-18/08_58_39,0,Global Position,Position.Y,0,0,113074000,163526000,True
+2019-01-18/08_58_39,0,Global Position,Position.Y,0,1,291949000,338056000,True
+2019-01-18/09_04_40,0,Global Position,Position.Y,0,0,95906000,120503000,True
+2019-01-18/09_07_45,0,Global Position,Position.Y,0,0,105385000,112496000,True
+2019-01-21/07_57_00,0,Altitude,Position.Z,0,0,168525000,169981000,True
+2019-01-22/08_45_12,0,External Position,Position.Y,0,0,218471000,223440000,True
+2019-01-22/08_45_12,1,Altitude,Position.Z,0,0,152360000,155259000,True
+2019-01-25/16_25_23,0,External Position,Position.Y,0,0,90635000,97335000,True
+2019-01-25/16_25_23,0,External Position,Position.Y,0,1,103526000,120826000,True
+2019-01-25/16_25_23,0,External Position,Position.X,1,0,88515000,95469000,True
+2019-01-25/16_38_11,0,Global Position,Position.X,0,0,95634000,183513000,True
+2019-01-25/16_41_38,0,Global Position,Position.X,0,0,58548000,163469000,True
+2019-01-25/16_45_32,0,Global Position,Position.X,0,0,139771000,154793000,True
+2019-01-25/16_45_32,0,Global Position,Position.Y,1,0,73543000,91405000,True
+2019-01-25/16_45_32,0,Global Position,Position.Y,1,1,109176000,120076000,True
+2019-01-25/16_50_43,0,Global Position,Position.Y,0,0,157754000,190714000,True
+2019-01-25/17_03_27,0,Global Position,Position.X,0,0,170927000,192598000,True
+2019-01-25/17_03_27,0,Global Position,Position.Y,1,0,176499000,195694000,True
+2019-01-25/17_03_27,0,Global Position,Position.Y,1,1,203125000,223558000,True
+2019-01-25/17_03_27,0,Global Position,Position.Y,1,2,293527000,318914000,True
+2019-01-25/17_19_25,0,Global Position,Position.X,0,0,146704000,148382000,True
+2019-01-25/17_19_25,0,Global Position,Position.X,0,1,158585000,160780000,True
+2019-01-25/17_19_25,0,Global Position,Position.X,0,2,150965000,151869000,True
+2019-01-25/17_19_25,0,Global Position,Position.Y,1,0,201848000,208434000,True
+2019-01-25/17_19_25,0,Global Position,Position.Y,1,1,219283000,220703000,True
+2019-01-25/17_29_58,0,Global Position,Position.Y,0,0,261470000,273768000,True
+2019-01-25/17_29_58,0,Global Position,Position.Y,0,1,331418000,341104000,True
+2019-01-28/16_10_47,0,External Position,Position.Y,0,0,192755000,200750000,True
+2019-01-28/16_23_00,0,External Position,Position.Y,0,0,145951000,148228000,True
+2019-01-28/16_23_00,0,External Position,Position.X,1,0,141668000,149403000,True
+2019-01-28/16_26_32,0,External Position,Position.Y,0,0,103103000,108462000,True
+2019-01-28/16_26_32,0,External Position,Position.X,1,0,115552000,127052000,True
+2019-01-29/17_18_55,0,External Position,Position.X,0,0,183375000,192066000,True
+2019-01-29/17_37_45,0,Altitude,Position.Z,0,0,546491000,548555000,True
+2019-01-29/17_37_45,0,Altitude,Position.Z,0,1,695681000,697303000,True
+2019-01-30/18_07_38,0,External Position,Position.X,0,0,84545000,91443000,True
+2019-01-30/18_12_09,0,External Position,Position.X,0,0,85276000,92114000,True
+2019-01-30/18_21_23,0,External Position,Position.X,0,0,63452000,72311000,True
+2019-01-30/18_34_02,0,Global Position,Position.X,0,0,154883000,176542000,True
+2019-01-30/18_34_02,0,Global Position,Position.X,0,1,179788000,192617000,True
+2019-01-30/18_34_02,0,Global Position,Position.X,0,2,195032000,212466000,True
+2019-01-31/16_32_26,0,External Position,Position.X,0,0,366260000,372393000,True
+2019-01-31/16_41_44,0,External Position,Position.X,0,0,172308000,181036000,True
+2019-01-31/17_49_08,0,External Position,Position.X,0,0,184694000,203768000,True
+2019-02-01/17_42_55,0,Mechanical,Actuator Controls,0,0,237607000,243687000,True
+2019-02-01/17_42_55,0,Mechanical,Actuator Controls,0,1,245622000,251425000,True
+2019-02-01/17_42_55,0,Mechanical,Actuator Controls,0,2,258887000,263032000,True
+2019-02-01/18_35_27,0,Mechanical,Actuator Outputs,0,0,174311000,190380000,True
+2019-02-05/11_01_09,0,Altitude,Position.Z,0,0,185664000,188210000,True
+2019-02-05/11_35_05,0,Altitude,Position.Z,0,0,517872000,555782000,True
+2019-02-05/11_35_05,1,Mechanical,Actuator Outputs,0,0,467447000,482538000,True
+2019-02-05/11_35_05,1,Mechanical,Actuator Outputs,0,1,487323000,493212000,True
+2019-02-05/11_35_05,1,Mechanical,Actuator Outputs,0,2,362181000,371015000,True
+2019-02-06/07_57_05,0,Altitude,Position.Z,0,0,275075000,279830000,True
+2019-02-08/08_00_53,0,External Position,Position.Y,0,0,321790000,327946000,True
+2019-02-11/11_01_12,0,External Position,Position.X,0,0,258880000,269458000,True
+2019-02-11/11_01_12,0,External Position,Position.X,0,1,275446000,283429000,True
+2019-02-11/11_01_12,0,External Position,Position.X,0,2,287621000,306182000,True
+2019-02-12/08_24_14,0,External Position,Position.X,0,0,243005000,250976000,True
+2019-02-12/08_31_24,0,External Position,Position.Y,0,0,208591000,213482000,True
+2019-02-12/08_31_24,0,External Position,Position.X,1,0,208591000,213482000,True
+2019-02-13/07_45_23,0,External Position,Position.Y,0,0,141087000,149540000,True
+2019-02-13/08_10_10,0,External Position,Position.X,0,0,276828000,282416000,True
+2019-02-14/08_05_34,0,External Position,Position.X,0,0,90310000,91038000,True
+2019-02-14/08_11_59,0,External Position,Position.X,0,0,227447000,229968000,True
+2019-02-14/08_31_15,0,External Position,Position.X,0,0,174353000,180301000,True
+2019-02-14/08_56_46,0,External Position,Position.X,0,0,418838000,451731000,True
+2019-02-15/08_29_18,0,Mechanical,Actuator Thrust,0,0,272789000,278740000,True
+2019-02-15/09_15_54,0,Altitude,Position.Z,0,0,226171000,239186000,True
+2019-02-26/08_17_55,0,Mechanical,Actuator Controls,0,0,222385000,228578000,True
+2019-02-26/08_17_55,0,Mechanical,Actuator Controls,0,1,240275000,246811000,True
+2019-02-26/08_17_55,0,Mechanical,Actuator Controls,0,2,251112000,256960000,True
+2019-02-26/08_24_30,0,Mechanical,Actuator Controls,0,0,105833000,108917000,True
+2019-02-26/08_24_30,0,Mechanical,Actuator Controls,0,1,111915000,113243000,True
+2019-02-26/08_24_30,1,External Position,Position.X,0,0,106947000,108874000,True
+2019-02-26/08_24_30,1,External Position,Position.X,0,1,102149000,103862000,True
+2019-03-01/07_36_24,0,Mechanical,Actuator Controls,0,0,311183000,320631000,True
+2019-03-04/08_04_13,0,Altitude,Position.Z,0,0,49254000,53239000,True
+2019-03-04/08_04_13,0,Altitude,Position.Z,0,1,62887000,66138000,True
+2019-03-04/08_04_13,0,Altitude,Position.Z,0,2,84281000,86693000,True
+2019-03-04/08_04_13,0,Altitude,Position.Z,0,3,110708000,112491000,True
+2019-03-04/08_04_13,0,Altitude,Position.Z,0,4,117525000,121091000,True
+2019-03-04/08_07_05,0,Altitude,Position.Z,0,0,187631000,189891000,True
+2019-03-04/08_07_05,0,Altitude,Position.Z,0,1,200798000,203451000,True
+2019-03-04/08_07_05,0,Altitude,Position.Z,0,2,225854000,229588000,True
+2019-03-04/08_07_05,0,Altitude,Position.Z,0,3,233813000,235582000,True
+2019-03-04/08_10_05,0,Altitude,Position.Z,0,0,77481000,81715000,True
+2019-03-04/08_10_05,0,Altitude,Position.Z,0,1,93710000,99073000,True
+2019-03-04/08_10_05,0,Altitude,Position.Z,0,2,107964000,113327000,True
+2019-03-04/08_14_41,0,Altitude,Position.Z,0,0,69069000,72835000,True
+2019-03-04/08_14_41,0,Altitude,Position.Z,0,1,76720000,79780000,True
+2019-03-04/08_18_44,0,Altitude,Position.Z,0,0,125849000,129426000,True
+2019-03-04/08_18_44,0,Altitude,Position.Z,0,1,150149000,157934000,True
+2019-03-04/08_18_44,0,Altitude,Position.Z,0,2,168242000,171293000,True
+2019-03-04/08_18_44,0,Altitude,Position.Z,0,3,186757000,193699000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,0,51642000,56219000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,1,61800000,66711000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,2,90263000,95956000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,3,106114000,109239000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,4,122299000,126317000,True
+2019-03-04/08_23_15,0,Altitude,Position.Z,0,5,142503000,146298000,True
+2019-03-04/08_28_37,0,Altitude,Position.Z,0,0,113313000,116667000,True
+2019-03-04/08_28_37,0,Altitude,Position.Z,0,1,135916000,138548000,True
+2019-03-04/08_31_08,0,Altitude,Position.Z,0,0,34529000,38977000,True
+2019-03-04/08_31_08,0,Altitude,Position.Z,0,1,50775000,54836000,True
+2019-03-04/08_31_08,0,Altitude,Position.Z,0,2,57608000,60638000,True
+2019-03-04/08_31_08,0,Altitude,Position.Z,0,3,82105000,86940000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,0,30901000,40445000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,1,48625000,53134000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,2,62048000,65719000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,3,83337000,86903000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,4,110289000,112281000,True
+2019-03-04/08_33_41,0,Altitude,Position.Z,0,5,117106000,121405000,True
+2019-03-04/08_36_56,0,Altitude,Position.Z,0,0,48091000,50544000,True
+2019-03-04/08_36_56,0,Altitude,Position.Z,0,1,63093000,66348000,True
+2019-03-04/08_38_53,0,Altitude,Position.Z,0,0,39302000,44100000,True
+2019-03-04/08_38_53,0,Altitude,Position.Z,0,1,48333000,51578000,True
+2019-03-04/08_38_53,0,Altitude,Position.Z,0,2,59832000,62371000,True
+2019-03-04/08_38_53,0,Altitude,Position.Z,0,3,74576000,77892000,True
+2019-03-04/08_38_53,0,Altitude,Position.Z,0,4,90873000,93977000,True
+2019-03-04/08_41_17,0,Altitude,Position.Z,0,0,49636000,56247000,True
+2019-03-04/08_41_17,0,Altitude,Position.Z,0,1,71398000,74244000,True
+2019-03-04/08_41_17,0,Altitude,Position.Z,0,2,83886000,88293000,True
+2019-03-04/08_41_17,0,Altitude,Position.Z,0,3,92425000,96190000,True
+2019-03-04/08_41_17,0,Altitude,Position.Z,0,4,110789000,115472000,True
+2019-03-04/08_44_55,0,Altitude,Position.Z,0,0,44290000,47948000,True
+2019-03-04/08_44_55,0,Altitude,Position.Z,0,1,52843000,57630000,True
+2019-03-04/08_44_55,0,Altitude,Position.Z,0,2,34177000,36543000,True
+2019-03-04/08_44_55,0,Altitude,Position.Z,0,3,79417000,84689000,True
+2019-03-07/07_52_21,0,External Position,Position.X,0,0,486838000,493384000,True
+2019-03-07/07_52_21,0,External Position,Position.Y,1,0,480568000,493164000,True
+2019-03-11/07_31_26,0,External Position,Position.X,0,0,211951000,213489000,True
+2019-03-11/07_38_50,0,Mechanical,Actuator Outputs,0,0,335320000,351657000,True
+2019-03-12/07_38_42,0,External Position,Position.X,0,0,224569000,226001000,True
+2019-03-12/07_45_43,0,Mechanical,Actuator Outputs,0,0,204935000,212614000,True
+2019-03-13/07_57_08,0,Mechanical,Actuator Outputs,0,0,257457000,269945000,True
+2019-12-02/09_40_27,0,Altitude,Position.Z,0,0,152556000,154957000,True
+2021-10-06--/11_54_32,0,Altitude,Position.Z,0,0,740943000,748786000,True
+2021-10-06--/11_54_32,0,Altitude,Position.Z,0,1,749476000,753958000,True
+2021-10-06--/12_14_56,0,External Position,Position.X,0,0,297380000,312185000,True
+2021-10-07_pid--/log_0_2021-10-1-17-16-16,0,Altitude,Position.Z,0,0,36502000,38906000,True
+2021-10-07_pid--/log_1_2021-10-1-17-28-54,0,Altitude,Position.Z,0,0,42217000,49327000,True
+2021-10-07_pid--/log_1_2021-10-1-17-28-54,0,Altitude,Position.Z,0,1,55410000,59314000,True
+2021-10-07_pid--/log_3_2021-10-1-16-15-52,0,Altitude,Position.Z,0,0,1530824000,1532881000,True
+2021-10-07_pid--/log_3_2021-10-1-16-15-52,0,Altitude,Position.Z,0,1,1523252000,1525458000,True
+2022-10-22_dhl/03_51_03,0,External Position,Position.Y,0,0,155787000,175299000,True
+2019-01-18/08_07_57,0,Global Position,Position.Y,0,0,1003440000,1050840000,True
+2019-01-18/08_07_57,0,Global Position,Position.Y,0,1,1056318000,1226622000,True
+2023-08/2023-05-24/02_03_16,0,External Position,Position.Y,0,0,118885000,137528000,True
+2023-08/sess006/log001,0,Altitude,Position.Z,0,0,179589000,180358000,True
+2023-08/sess074/log001,0,Altitude,Position.Z,0,0,273462000,274588000,True
+2023-08/2022-09-08/01_07_35,0,External Position,Position.X,0,0,284267000,297031000,True
+2023-08/2022-09-06/14_15_05,0,Altitude,Position.Z,0,0,419563000,420867000,True
+2023-08/2022-06-15/08_23_52,0,External Position,Position.X,0,0,2025410000,2032316000,True
+2023-08/2021-10-04/01_39_47,0,Altitude,Position.Z,0,0,3965352000,3968032000,True
+2019-03-15/11_05_20,0,Altitude,Position.Z,0,0,82240000,88338000,True
+2019-03-15/11_05_20,0,Altitude,Position.Z,0,1,115226000,120493000,True
+2019-03-15/11_05_20,0,Altitude,Position.Z,0,2,137817000,144331000,True
+2019-03-15/11_05_20,0,Altitude,Position.Z,0,3,174961000,181198000,True
+2019-03-15/11_14_48,0,Altitude,Position.Z,0,0,285859000,290875000,True
+2019-03-15/11_14_48,0,Altitude,Position.Z,0,1,313450000,320107000,True
+2019-03-15/11_19_19,0,Altitude,Position.Z,0,0,162340000,166061000,True
+2019-03-15/11_26_05,0,Altitude,Position.Z,0,0,217189000,221219000,True
+2019-03-15/11_26_05,0,Altitude,Position.Z,0,1,283313000,287217000,True
+2019-03-22/07_46_23,0,Mechanical,Actuator Outputs,0,0,348015000,358623000,True
+2019-04-17/07_45_26,0,Altitude,Position.Z,0,0,170531000,173353000,True
+2019-04-17/07_56_36,0,Altitude,Position.Z,0,0,245110000,247989000,True
+2019-04-17/08_03_14,0,Altitude,Position.Z,0,0,204543000,206955000,True
+2019-04-17/08_09_54,0,Altitude,Position.Z,0,0,182541000,185738000,True
+2019-05-21/07_40_35,0,Altitude,Position.Z,0,0,303029000,350913000,True
+2019-05-21/07_54_18,0,Altitude,Position.Z,0,0,180560000,224721000,True
+2019-05-21/08_04_49,0,Altitude,Position.Z,0,0,259525000,261483000,True
+2019-05-21/08_04_49,0,Altitude,Position.Z,0,1,260504000,305196000,True
+2019-05-21/08_22_58,0,Altitude,Position.Z,0,0,129734000,131782000,True
+2019-05-28/07_32_34,0,Altitude,Position.Z,0,0,199115000,257480000,True
+2019-05-28/07_38_10,0,Altitude,Position.Z,0,0,180165000,229242000,True
+log_31_2021-10-4-10-51-44,0,Altitude,Position.Z,0,0,707588000,709385000,True
+2018-05-26/16_18_10,0,Mechanical,Actuator Outputs,0,0,364121000,368705000,True

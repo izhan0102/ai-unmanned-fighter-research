@@ -1,0 +1,11 @@
+panel,category,count
+class_membership,Normal,900
+class_membership,Mechanical,47
+class_membership,External Position,197
+class_membership,Global Position,41
+class_membership,Altitude,78
+class_membership,Uncategorized,141
+path_join,"Present, nonempty, annotated",1393
+path_join,"Present, zero-size, annotated",2
+path_join,Raw path without mapping,2573
+path_join,Mapping key without raw path,1
