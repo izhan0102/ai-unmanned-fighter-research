@@ -1,0 +1,11 @@
+claim,status,evidence,limit
+Supplied annotation consistency,gate_passed,37 files across 36 folders and 2203 positive time-ordered rows,Not independent physical truth
+Timing mask,predefined_and_verified,144 known-labelled rows excluded in both policy arms,Does not certify all remaining labels
+Paired offline comparison,completed,24 fixed ridge fits and 46967 identical evaluation rows,One corpus and metadata session proxies
+Mean proxy AP difference,measured,+0.015841961910106773 for inclusion minus quarantine,Not accuracy or causal label truth
+Heterogeneity,measured,6 gains 4 losses 2 ties; median change approximately 0.00005593,No uniform policy advantage
+Aggregate direction robustness,negative_result,Deleting one proxy reverses the mean; descriptive range -0.006127 to 0.023233,Not a confidence interval or significance test
+Pooled secondary direction,measured,AP increases while AUROC decreases under inclusion,Metrics pool different fitted score scales
+Prediction and metric verification,passed,All score rows and 24 fits independently checked; separate rank-metric implementation,Same NumPy for linear algebra
+Unknown ground truth,unresolved,Unknown input never scored as known truth,Better AP does not establish its true condition
+Novel method or aircraft capability,not_established,Standard offline statistical baseline only,No fighter or deployed-detector result

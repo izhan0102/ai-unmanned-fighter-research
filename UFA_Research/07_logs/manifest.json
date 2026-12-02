@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-02T10:42:28.516236+00:00",
+  "manifest_generated_utc": "2026-12-02T11:14:03.133253+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -48,9 +48,19 @@
       "sha256": "cea3c72481044644748fa6d4b480ba028d4fb2b1cb1f88313aaae6f042c145eb"
     },
     {
+      "path": "00_admin\\alfa_label_consistency_gate_v0_1.md",
+      "bytes": 1457,
+      "sha256": "d24b2ca53158c829bda931ebb53d809a4af5d07867d95a2b4a06cb01192a66ad"
+    },
+    {
       "path": "00_admin\\alfa_metadata_contract_protocol_v0_1.md",
       "bytes": 1809,
       "sha256": "ab7eeafc88fe856aee29dd743823f5cc6e80d49365ae3726aa15948777961c2f"
+    },
+    {
+      "path": "00_admin\\alfa_paired_ridge_policy_protocol_v0_1.md",
+      "bytes": 5469,
+      "sha256": "b1a51a591966aebd72950524ace0b55f49bee8aa008aba904b11bb2a19ce6115"
     },
     {
       "path": "00_admin\\alfa_payload_followup_protocol_v0_1.md",
@@ -128,6 +138,11 @@
       "sha256": "42fc9df3c6543fb36321b562589a9cd14b0737ac4138bfa4a6285779acb9b02d"
     },
     {
+      "path": "00_admin\\audit_alfa_annotation_values_v0_1.py",
+      "bytes": 4648,
+      "sha256": "8c604e31b25be85453b9b43b5fa64bf05e195d57973ad6af682ca974c114c1e7"
+    },
+    {
       "path": "00_admin\\audit_alfa_directory_v0_1.py",
       "bytes": 3030,
       "sha256": "03e798b84d3d1fab9ee936475840c5f59eec3e2fd67f910f808874a5b5d4d4ee"
@@ -193,6 +208,11 @@
       "sha256": "85476b5ef55b00da3bcc507a585ae7ab5a63e86ec9668c0cb8ca16691db1d716"
     },
     {
+      "path": "00_admin\\check_alfa_paired_ridge_policy_v0_1.py",
+      "bytes": 8937,
+      "sha256": "7cf2f7c23b2365cf44ba23e068fe06bd8bb2e3ca9e8fcce52d9498e12382e249"
+    },
+    {
       "path": "00_admin\\check_alfa_payload_followup_v0_1.py",
       "bytes": 3277,
       "sha256": "521969db86bfff9acde570ce388594667402fe6b6674ce017190721d3bbeb40f"
@@ -236,6 +256,11 @@
       "path": "00_admin\\check_idfds_fullpath_provenance_v0_2.py",
       "bytes": 3147,
       "sha256": "a243278a24957aedea77d5fcb1f24bd8124a7ea14dff725117715b9af46fa96e"
+    },
+    {
+      "path": "00_admin\\check_offline_rank_metric_fixtures_v0_1.py",
+      "bytes": 1705,
+      "sha256": "02976438b046ba11d7385f3774a4f0a0c25ae8f37f7aa3b215730767ed9e15ae"
     },
     {
       "path": "00_admin\\check_part_18_20.py",
@@ -456,6 +481,11 @@
       "path": "00_admin\\plot_alfa_content_case_v0_1.py",
       "bytes": 3812,
       "sha256": "cd76d4948e7b17edba1c17569e3101e6242a3d6be02221f412b0b7361f681455"
+    },
+    {
+      "path": "00_admin\\plot_alfa_paired_policy_v0_1.py",
+      "bytes": 3953,
+      "sha256": "e02462bc90b4026b4fb9ad078314ac0bf993ab5a718f91f19baeb6b5d88e2af5"
     },
     {
       "path": "00_admin\\plot_alfa_replication_v0_1.py",
@@ -791,6 +821,11 @@
       "path": "01_sources\\artifact_metadata\\parts_49_50_review_scope.json",
       "bytes": 747,
       "sha256": "472134fb8772c6b04609fa450e00a61cee5c30696c3bb732fda5a09fdef3335d"
+    },
+    {
+      "path": "01_sources\\artifact_metadata\\parts_51_52_review_scope.json",
+      "bytes": 663,
+      "sha256": "979c1849ad7560d38b5faa026808b97831d46d7a65fca32109d4e38d859c04a6"
     },
     {
       "path": "01_sources\\artifact_metadata\\S20_wind_record.json",
@@ -1226,6 +1261,21 @@
       "path": "01_sources\\web_archive\\S33_rosbags_reader_api.html",
       "bytes": 40370,
       "sha256": "27c04c59b0c0d4085bacab9a930fd976681189c12b588d9fed4aa1920f282e7a"
+    },
+    {
+      "path": "01_sources\\web_archive\\S36_average_precision_documentation.html",
+      "bytes": 125070,
+      "sha256": "1f10687770150353482ca1fa13a1aeb0eafced6577b385f7cb1b4bf9fe30b8ea"
+    },
+    {
+      "path": "01_sources\\web_archive\\S36_ridge_documentation.html",
+      "bytes": 164364,
+      "sha256": "143244c41f38ba1f360c4bb9785e1b91be994cd16e4c6190d9bd72431c30405f"
+    },
+    {
+      "path": "01_sources\\web_archive\\S36_roc_auc_documentation.html",
+      "bytes": 141633,
+      "sha256": "dc457d4cd02dab40e548f93f53ee264ff990702cc6a0b7d51e57f5fd536d46b5"
     },
     {
       "path": "02_extractions\\methods_review_pages\\P18_page_03.png",
@@ -2478,6 +2528,16 @@
       "sha256": "ccea9202faa0643db19fc7a17fe0ddcc2935434e019ed48b2dcb30ca51057328"
     },
     {
+      "path": "03_notes\\part_51_annotation_gate_and_fixed_baseline_design.md",
+      "bytes": 4674,
+      "sha256": "9461e026af86b947e5d6a2cda23e66e9fe02809be767c7e11d38930624397d80"
+    },
+    {
+      "path": "03_notes\\part_52_paired_prediction_results_and_influence.md",
+      "bytes": 6529,
+      "sha256": "c8c239178b8d2f4a3da334372c955f4683a48aa3dec4c8eb1b0a605e5a70a781"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -2513,6 +2573,21 @@
       "sha256": "9db6c78fbb69c6f74c3e4171491f69ba048bb67d438417ef7ea109efa544fcc8"
     },
     {
+      "path": "04_data\\alfa_annotation_value_gate_v0_1\\annotation_files.csv",
+      "bytes": 13217,
+      "sha256": "7bdff7478cab6d79f187792fb7f32044b8159385e9a877557b2ff4a62ddfd54f"
+    },
+    {
+      "path": "04_data\\alfa_annotation_value_gate_v0_1\\folder_annotation_bounds.csv",
+      "bytes": 6728,
+      "sha256": "626032e2c7c228c9b8048ef7c0678ceecce24dd2eea2f12201c34c59773a9db5"
+    },
+    {
+      "path": "04_data\\alfa_annotation_value_gate_v0_1\\result.json",
+      "bytes": 551,
+      "sha256": "4277d34221b377aeb13b104976097f4f4d28171ec23ffb6ea0c5fbee38ce0494"
+    },
+    {
       "path": "04_data\\alfa_content_case_v0_1\\acquisition.json",
       "bytes": 48716,
       "sha256": "85a4e08ac385636600553c3f28ddc3bb01b7009637a72bf07c8ed4a52560b019"
@@ -2546,6 +2621,21 @@
       "path": "04_data\\alfa_evidence_manifest_v0_1\\summary.json",
       "bytes": 2326,
       "sha256": "569d524f03355b487d1a16be25f32a794a8e0391842a8dc47343b91539deb6d0"
+    },
+    {
+      "path": "04_data\\alfa_paired_policy_features_v0_1\\case_membership.csv",
+      "bytes": 6238,
+      "sha256": "c4825030e1b7f3f8ac98abc04a2b332bbc4fc71537e9d7b1e8fa9097b7ec1dff"
+    },
+    {
+      "path": "04_data\\alfa_paired_policy_features_v0_1\\config_before_export.json",
+      "bytes": 1775,
+      "sha256": "29be77f9cad4a8e57059e886f98bc569b88f78c366ef5eaf130074ac990cfcc9"
+    },
+    {
+      "path": "04_data\\alfa_paired_policy_features_v0_1\\result.json",
+      "bytes": 22009,
+      "sha256": "9391a85e5a3ce0a036d135b601f6982842369ed0678900386a2bc175ae0a734e"
     },
     {
       "path": "04_data\\alfa_population_annotation_v0_1\\acquisition.json",
@@ -2933,6 +3023,11 @@
       "sha256": "88b32fa25af20bac5cc4312f6857a04aeffdf625cb8fe6ba5434821282ff37e7"
     },
     {
+      "path": "04_data\\parts_51_52_claim_ledger.csv",
+      "bytes": 1378,
+      "sha256": "2a5e1c7bcf94d54560f40e332d505d37bb351c07a6b6d2b9bd1505c975bf070d"
+    },
+    {
       "path": "04_data\\population_annotation_independent_v0_1\\mapped_topic_time_bounds.csv",
       "bytes": 71959,
       "sha256": "f9947a41e2be3933c99cd168d1546e83ff14f1673d26522729a9016780c56eec"
@@ -2979,8 +3074,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 29507,
-      "sha256": "9f4afadc05cea93e1648bb0ca4d0b5209c9277af05a3cd15359feb7aaa37ac13"
+      "bytes": 29949,
+      "sha256": "8b0bd6b514311760031e55e72da2fe87ac5cbd83a6297c5b1fb0fc9f42d4f855"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -3131,6 +3226,31 @@
       "path": "05_figures\\alfa_content_case_v0_2\\visual_review.json",
       "bytes": 245,
       "sha256": "f633457c2bbe247b2d8f4df258e06690a0c6d1be9d848cb3384dedddef9940c7"
+    },
+    {
+      "path": "05_figures\\alfa_paired_policy_v0_1\\paired_ap_and_influence.png",
+      "bytes": 142105,
+      "sha256": "e16efcb2d55979829aa2aea2df761613427bf3f8ef2a5b6732515bf2cc39f2a0"
+    },
+    {
+      "path": "05_figures\\alfa_paired_policy_v0_1\\paired_ap_and_influence.svg",
+      "bytes": 110576,
+      "sha256": "89545d4b23428b222c4214470439b98851b652820b5b467494d52fd0b721f139"
+    },
+    {
+      "path": "05_figures\\alfa_paired_policy_v0_1\\provenance.json",
+      "bytes": 676,
+      "sha256": "cfb8731215add85910113a89790d7c545e6bfa5fe0db70123c39a8c2ef40431f"
+    },
+    {
+      "path": "05_figures\\alfa_paired_policy_v0_1\\session_values_and_influence.csv",
+      "bytes": 725,
+      "sha256": "78eedf02769a36daf6cd007a235f94212e76613c0c8ae6c247488cf902bcdff7"
+    },
+    {
+      "path": "05_figures\\alfa_paired_policy_v0_1\\visual_review.json",
+      "bytes": 342,
+      "sha256": "752de31ac6b36e96f1eb8822275f6851ae59da0940e60c97ee8085ab452c5179"
     },
     {
       "path": "05_figures\\alfa_replication_v0_1\\exact_time_extents.csv",
@@ -3743,6 +3863,11 @@
       "sha256": "f21fe313532ff7b080e74f34ee3bfddb4de7baaf87e37f2aeb322390974ea5f7"
     },
     {
+      "path": "06_experiments\\export_alfa_paired_policy_features_v0_1.py",
+      "bytes": 6800,
+      "sha256": "0c40bbc819bfbf6ad1dc47502b5eed8a5db01f761206d46618eef2669f0caf74"
+    },
+    {
       "path": "06_experiments\\metadata_parser.py",
       "bytes": 3438,
       "sha256": "a55e8edfe4219aa546ce15dd51714202625869193c0f68625c43b8a0ce0bc06a"
@@ -3801,6 +3926,11 @@
       "path": "06_experiments\\metadata_validation_v2_4.py",
       "bytes": 1081,
       "sha256": "9e0785eeb109d5c470e438db9e754b9daef41f8f20820b4fe648de7bf31710e2"
+    },
+    {
+      "path": "06_experiments\\offline_ridge_metrics_v0_1.py",
+      "bytes": 2617,
+      "sha256": "2b16fee1c2e7569ca5544d4b214baa0839fdf1130856882d8fc852446ff3b908"
     },
     {
       "path": "06_experiments\\pilot_scoring.py",
@@ -3966,6 +4096,161 @@
       "path": "06_experiments\\results\\alfa_content_fingerprints_v0_1\\result.json",
       "bytes": 30826,
       "sha256": "89b376f4336950de91a0b6df76ca90cae4a27669b10be5005ddf41be9ea381f9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\config_before_fits.json",
+      "bytes": 2130,
+      "sha256": "2aa4a1e1db27fbc8a6fece706d48a7fbbfc723737a71803da43aa96d795c2442"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\fit_log.json",
+      "bytes": 25412,
+      "sha256": "8b545182a1d7dedceb9fa95df97dde4b603d4a59c4440e31d884d1fb99fbeb1d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\fit_membership.csv",
+      "bytes": 193644,
+      "sha256": "fac6c5066f42c6bff296177cb9a75990c0bf01c30bba3beee317ae68f2f0fb8e"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_01_include_assumed_zero.npz",
+      "bytes": 3129,
+      "sha256": "c9fbb4124037768bd6b40a0d59f5e5b100dff62671ab213f0e9792b585f384cb"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_01_quarantine.npz",
+      "bytes": 3120,
+      "sha256": "860623f0796aa8e8bdb16b1b0176650da5eeda553e83120d45fc91d126ced52b"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_02_include_assumed_zero.npz",
+      "bytes": 3132,
+      "sha256": "8176219488ce3d75445432e211c8b506946de08406e712ce013f0a4c98fdccf8"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_02_quarantine.npz",
+      "bytes": 3133,
+      "sha256": "bcf7d897dd9635b43a5c4f3eb5540d334b276fd2fdc9c88bcf586961ab3e0d4f"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_03_include_assumed_zero.npz",
+      "bytes": 3131,
+      "sha256": "a623daeac40b97b6615793819f0414a2702c3a887e77dbf235781af73f813af5"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_03_quarantine.npz",
+      "bytes": 3132,
+      "sha256": "32643cfa53777bd4c65b3b42f591d1c40cc5ab1aa18ec2f089359c6e97563ac7"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_04_include_assumed_zero.npz",
+      "bytes": 3132,
+      "sha256": "13445c9a6144fa3b9916b0078ec7fd0c4f5dec1cc2f5ffaff4b7584e5218859c"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_04_quarantine.npz",
+      "bytes": 3134,
+      "sha256": "1dcf3aa28d838484cbcb7541aad64778131b858b15c2a194a71261445863e129"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_05_include_assumed_zero.npz",
+      "bytes": 3139,
+      "sha256": "f39e39064cca1a2a92f9fb010dec22af2f90abd79c2a68aca6303858e984e8ee"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_05_quarantine.npz",
+      "bytes": 3132,
+      "sha256": "d10cbc16b3fa64261fbe3f21612213876513f5ddc8203e3e6a72866007456568"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_06_include_assumed_zero.npz",
+      "bytes": 3136,
+      "sha256": "291a580637febe7e6fa74734498c02210b985b04420d17dcbbb588094c4ac940"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_06_quarantine.npz",
+      "bytes": 3132,
+      "sha256": "0e931d50cf20cb37fe20fc46938af09f74ff4bf4b703dd2c5803afb400007a3d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_07_include_assumed_zero.npz",
+      "bytes": 3136,
+      "sha256": "0af2262ae9b88d07da48caecf60b5b6e8ea04b13eff94a90cfecf66e3c7c9231"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_07_quarantine.npz",
+      "bytes": 3132,
+      "sha256": "cd653fb9975311bec7915e203d7d01bf92fe47856c540ce59b3b68a58c03dad8"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_08_include_assumed_zero.npz",
+      "bytes": 3134,
+      "sha256": "854452f137f6015408ec631b5cb577737dd4df52d9a9e5c804b743cfc0775b08"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_08_quarantine.npz",
+      "bytes": 3137,
+      "sha256": "aca9784ac7698e62c6d117a5a2d353d72c737c4a2703458dcb29c5bd415b814f"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_09_include_assumed_zero.npz",
+      "bytes": 3152,
+      "sha256": "ef576adcfd7121fa73863afd0ff4f2a0d14e39a60292a8a20973d7c8b888146d"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_09_quarantine.npz",
+      "bytes": 3149,
+      "sha256": "448d78776ebcf0b59b49fc3c6e1c59dfbefaede22722dd563a47aef62acd79c9"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_10_include_assumed_zero.npz",
+      "bytes": 3132,
+      "sha256": "a2c4dc5e71de5cc27befaae7ca9c08438dd9fcc5867adac3c8812e4bd4d8afec"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_10_quarantine.npz",
+      "bytes": 3138,
+      "sha256": "efa336953038b3184b258bb22164b85fde2cc09d9e49ce172b3e65e560db8f17"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_11_include_assumed_zero.npz",
+      "bytes": 3132,
+      "sha256": "8bb22a508e09beb01e7cbf3a77d784226035fa0205783e20f558fdc8e0477379"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_11_quarantine.npz",
+      "bytes": 3133,
+      "sha256": "7ae4fbfc3f24e98532f9ff9789e2cc352492b6c14f4a9c6914edbb71eed5e4e4"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_12_include_assumed_zero.npz",
+      "bytes": 3139,
+      "sha256": "84f56c3de46aa7e5a1fe6340dcf8017fc13765a8281dec85393f2ab2823a4b04"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\models\\session_12_quarantine.npz",
+      "bytes": 3139,
+      "sha256": "dcd2d0c3a9d50d088abd7aada03c5a4dec2597d19dbcb1b922689825ea550e92"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\paired_predictions.csv.gz",
+      "bytes": 1086642,
+      "sha256": "9f16e905a4289113c7048bdac37ac13dca2beaac6ea8df7ed9684896a87a9054"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\paired_session_differences.csv",
+      "bytes": 1948,
+      "sha256": "a78907b4dbf3c79aa6e471bfcb0bcc3961c7a8e42cc6f27a41502eb6dd1b06ed"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\result.json",
+      "bytes": 1614,
+      "sha256": "4e725bea34459933794897243190de972545ff347f00f2e3745c2abb886039b4"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\session_metrics.csv",
+      "bytes": 2488,
+      "sha256": "5a70359436636e1cc70aef49e02f2e36c588f3afff22eb3f6e56833bfbbe1167"
     },
     {
       "path": "06_experiments\\results\\alfa_payload_followup_v0_1\\config_before_followup.json",
@@ -5343,6 +5628,11 @@
       "sha256": "d661e430fa50f717d913af8101c0b1b0a5f91782f02a12886fec807c1fea7237"
     },
     {
+      "path": "06_experiments\\run_alfa_paired_ridge_policy_v0_1.py",
+      "bytes": 8826,
+      "sha256": "62fe32506c3015b3ea2bedb80253e7fac56e11eea532ff1fa8ff67a0d05f9c47"
+    },
+    {
       "path": "06_experiments\\run_context_v3.py",
       "bytes": 11174,
       "sha256": "0b4c1294039833e27e081ff8306bbe5b3e50628b1f18d5d0540263c59f3c995d"
@@ -6118,6 +6408,26 @@
       "sha256": "b2136f3791e2d69a5479d5c8aac40d0eb8e1cc9417f3c13f1e93193e9eb70ffa"
     },
     {
+      "path": "07_logs\\part_51_feature_mask_checks.json",
+      "bytes": 458,
+      "sha256": "47762cea6d6116213e2cd14d1b7898347c461dbe032fdfdbdab1ee961356997d"
+    },
+    {
+      "path": "07_logs\\part_52_metric_reference_acquisition.json",
+      "bytes": 1230,
+      "sha256": "b9ba9ba7127c0de1a0a8a72f0f5311950ce63368f15add06b3ed065d6bab329d"
+    },
+    {
+      "path": "07_logs\\part_52_paired_prediction_checks.json",
+      "bytes": 830,
+      "sha256": "49cc117344eace206fad62dea1246f2ad9830f0ae70e2453d073ec58b3fde882"
+    },
+    {
+      "path": "07_logs\\part_52_rank_metric_fixtures.json",
+      "bytes": 2958,
+      "sha256": "586b682ffb47f70c6be80aeba043d8f529626e1c0cfc44f136e4caae3b8812bc"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -6158,6 +6468,21 @@
       "sha256": "89b6d4859e053270f80cdd73385ed0f11cd7b52270dac41bbb8a0f3967576c11"
     },
     {
+      "path": "07_logs\\parts_51_52_archive_checks.json",
+      "bytes": 998,
+      "sha256": "0b7745f3ac8432905f2e857c284d1c2df7e1f386e01e93c7f79855cbb94b8aa4"
+    },
+    {
+      "path": "07_logs\\parts_51_52_finalization_note.json",
+      "bytes": 487,
+      "sha256": "cf26c3c0900eaf5c3022d3c1b9c832e5bab9a8cd193648431c46a7b573c65e4e"
+    },
+    {
+      "path": "07_logs\\parts_51_52_worklog.json",
+      "bytes": 1913,
+      "sha256": "e79eee211d9d3dc00507c8f8a8c653e35a4209ae455b4cb4f40c30143e4346cd"
+    },
+    {
       "path": "07_logs\\reference_review_mapping_v0_1.json",
       "bytes": 795,
       "sha256": "cebfaa8286ae3e67cff863c7e6ddd6185c3a52c845e78db2d3f35dc14865a271"
@@ -6189,8 +6514,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14829,
-      "sha256": "5502ab5c23c1cdc00ac6f4d3ab468f4a047d8a643b9c26a3364f404c8c6236a1"
+      "bytes": 15585,
+      "sha256": "4481e85969640401335fcbd3fb6cdb2b43a2659e8b16a465623e7a84ddffeac0"
     }
   ]
 }

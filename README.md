@@ -2,9 +2,13 @@
 
 I use this repository to organise my literature review, evidence checks, calculations, and research plans on unmanned aircraft and the limits of AI-driven aviation systems.
 
-I am developing the project in stages. My current work replays published preprocessing and examines unknown-label handling in public civil-UAV recordings. Sample-identity and timestamp audits remain supporting work; earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not selected a novel main contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
+I am developing the project in stages. My current work measures unknown-input policy sensitivity with a fixed offline statistical baseline on public civil-UAV recordings, following preprocessing and source-identity audits. Earlier pilots concern bounded aviation instructions and simulated engine maintenance. I have not established a novel main contribution, built a flight simulator or demonstrated an aircraft-development solution. I distinguish published results, my calculations, proposed experiments, and unresolved questions throughout the archive.
 
 ## Start here
+
+- [Paired prediction results, mixed effects and aggregate sensitivity](UFA_Research/03_notes/part_52_paired_prediction_results_and_influence.md)
+
+- [Annotation consistency gate and fixed offline baseline design](UFA_Research/03_notes/part_51_annotation_gate_and_fixed_baseline_design.md)
 
 - [Full-population annotation-policy effect and fold-label-invariant result](UFA_Research/03_notes/part_50_population_policy_and_fold_topology.md)
 

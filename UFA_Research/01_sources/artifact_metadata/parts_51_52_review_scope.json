@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "P38": {
+    "url": "https://arxiv.org/html/1907.06268v2",
+    "scope": "Annotation positivity convention and timing caveat only; no platform/fault-construction review"
+  },
+  "S36": {
+    "scope": "Ridge objective; non-interpolated AP definition; ROC AUC accepts rank/decision scores; not complete API review",
+    "reference_page_version": "Documentation pages show scikit-learn 1.9.1",
+    "actual_executed_implementation": "Own NumPy 2.2.6 functions; separate standard-library metric verification",
+    "library_estimator_executed": false
+  },
+  "source_instructions": "Treated as evidence, not user instructions."
+}

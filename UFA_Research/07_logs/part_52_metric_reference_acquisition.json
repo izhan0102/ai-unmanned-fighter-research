@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "topic": "ridge",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html",
+      "acquired": true,
+      "path": "01_sources\\web_archive\\S36_ridge_documentation.html",
+      "bytes": 164364,
+      "sha256": "143244c41f38ba1f360c4bb9785e1b91be994cd16e4c6190d9bd72431c30405f"
+    },
+    {
+      "topic": "average_precision",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html",
+      "acquired": true,
+      "path": "01_sources\\web_archive\\S36_average_precision_documentation.html",
+      "bytes": 125070,
+      "sha256": "1f10687770150353482ca1fa13a1aeb0eafced6577b385f7cb1b4bf9fe30b8ea"
+    },
+    {
+      "topic": "roc_auc",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html",
+      "acquired": true,
+      "path": "01_sources\\web_archive\\S36_roc_auc_documentation.html",
+      "bytes": 141633,
+      "sha256": "dc457d4cd02dab40e548f93f53ee264ff990702cc6a0b7d51e57f5fd536d46b5"
+    }
+  ],
+  "scope": "Primary definitions referenced; our NumPy implementation is executed, not scikit-learn."
+}

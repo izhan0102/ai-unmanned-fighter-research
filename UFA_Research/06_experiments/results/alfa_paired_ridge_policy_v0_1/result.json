@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-02",
+  "completed_fits": 24,
+  "elapsed_wall_seconds": 8.933552399976179,
+  "evaluated_sessions": 12,
+  "sessions_with_defined_ap": 12,
+  "same_evaluation_rows_both_arms": 46967,
+  "macro_session_ap": {
+    "quarantine": 0.7684863520219181,
+    "include_assumed_zero": 0.7843283139320251
+  },
+  "macro_constant_score_ap": 0.15912223371002893,
+  "mean_paired_delta_ap_include_minus_quarantine": 0.015841961910106773,
+  "median_paired_delta_ap": 5.592844782698059e-05,
+  "sessions_delta_positive": 6,
+  "sessions_delta_negative": 4,
+  "sessions_delta_tied": 2,
+  "paired_delta_ap_range": [
+    -0.06545817393243153,
+    0.25749555242654165
+  ],
+  "mean_delta_leave_one_proxy_out_range": [
+    -0.006126546318660033,
+    0.02323288335033753
+  ],
+  "pooled_oof_secondary": {
+    "quarantine": {
+      "n": 46967,
+      "positives": 7680,
+      "negatives": 39287,
+      "ap": 0.5988130069150159,
+      "auc": 0.7526068611807553,
+      "constant_score_ap": 0.1635190665786616
+    },
+    "include_assumed_zero": {
+      "n": 46967,
+      "positives": 7680,
+      "negatives": 39287,
+      "ap": 0.619332960292553,
+      "auc": 0.7495156834639958,
+      "constant_score_ap": 0.1635190665786616
+    }
+  },
+  "pooled_warning": "Scores come from different fits; within-proxy macro AP is primary.",
+  "no_confidence_interval_or_significance_claim": true,
+  "scope": "Fixed offline ridge sensitivity on one civil-UAV corpus. Not a federated/neural-model reproduction, online detector, physical ground-truth validation, novel method or fighter capability."
+}

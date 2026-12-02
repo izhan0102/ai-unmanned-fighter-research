@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "prior_manifest_artifacts_checked": 1238,
+  "prior_changed_paths": [
+    "04_data\\source_register.csv",
+    "README.md"
+  ],
+  "all_other_prior_evidence_unchanged": true,
+  "source_register_prefix_preserved_and_ids_unique": true,
+  "reference_document_hashes_verified": 3,
+  "annotation_consistency_gate_verified": true,
+  "feature_export_and_fit_source_hashes_bound": true,
+  "feature_schema_count": 52,
+  "post_preprocessing_nonfinite_feature_cells": 0,
+  "completed_statistical_fits": 24,
+  "paired_prediction_rows_independently_verified": 46967,
+  "mixed_result_and_sign_reversing_influence_preserved": true,
+  "all_24_model_parameter_artifacts_present": true,
+  "figure_source_hashes_and_visual_approval_verified": true,
+  "llm_weights_trained_or_changed": false,
+  "scope": "One fixed offline baseline policy sensitivity. No independent physical truth, model-superiority, new-method, published neural-result or aircraft-capability claim."
+}

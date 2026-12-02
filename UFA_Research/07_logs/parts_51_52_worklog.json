@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "parts": [
+    51,
+    52
+  ],
+  "automated_assistance": "Codex assisted frozen design, passive annotation audit, feature export, fixed statistical fitting, independent checks, figures and documentation.",
+  "source_register_original_bytes": 29507,
+  "source_register_original_sha256": "9f4afadc05cea93e1648bb0ca4d0b5209c9277af05a3cd15359feb7aaa37ac13",
+  "completed_steps": [
+    "Validate consistency of supplied positive/time-ordered annotation files before model fitting",
+    "Freeze one ridge family and paired session-proxy protocol; verify hand-derived rank metrics",
+    "Fit 24 fixed models with identical evaluation rows and train-only preprocessing",
+    "Independently reconstruct predictions, memberships, rank metrics and influence summary",
+    "Retain mixed results, full parameters/predictions and all-proxy figure without post-outcome tuning"
+  ],
+  "new_statistical_model_fits": 24,
+  "model_family": "Linear ridge binary-label ranking score, fixed mean-loss lambda=1",
+  "new_llm_training_or_weight_downloads": 0,
+  "qwen_weights_changed": false,
+  "new_package_installs": 0,
+  "known_evaluation_rows": 46967,
+  "unknown_rows_training_sensitivity_only": 2054,
+  "known_timing_rows_excluded": 144,
+  "observed_primary_mean_delta_include_minus_quarantine": 0.015841961910106773,
+  "observed_mean_delta_omitting_most_positive_proxy": -0.006126546318660033,
+  "no_consistent_policy_superiority_claim": true,
+  "new_claims_not_established": [
+    "Physical truth of unannotated sequence",
+    "Independent physical flights/vehicles",
+    "Published neural-model performance reproduction",
+    "Operational aircraft or fighter capability",
+    "Novel method or generalisable main paper contribution"
+  ],
+  "future_reuse": "These proxy outcomes are inspected; adaptive follow-up on them is development, not untouched confirmation."
+}

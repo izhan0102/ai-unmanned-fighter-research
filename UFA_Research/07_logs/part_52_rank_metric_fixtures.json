@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-02",
+  "fixtures": [
+    {
+      "name": "perfect",
+      "y": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "expected_ap": "1",
+      "expected_auc": "1",
+      "observed": {
+        "n": 4,
+        "positives": 2,
+        "negatives": 2,
+        "ap": 1.0,
+        "auc": 1.0,
+        "constant_score_ap": 0.5
+      }
+    },
+    {
+      "name": "one_error",
+      "y": [
+        1,
+        0,
+        1
+      ],
+      "scores": [
+        3,
+        2,
+        1
+      ],
+      "expected_ap": "5/6",
+      "expected_auc": "1/2",
+      "observed": {
+        "n": 3,
+        "positives": 2,
+        "negatives": 1,
+        "ap": 0.8333333333333333,
+        "auc": 0.5,
+        "constant_score_ap": 0.6666666666666666
+      }
+    },
+    {
+      "name": "all_tied",
+      "y": [
+        1,
+        0,
+        1
+      ],
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "expected_ap": "2/3",
+      "expected_auc": "1/2",
+      "observed": {
+        "n": 3,
+        "positives": 2,
+        "negatives": 1,
+        "ap": 0.6666666666666666,
+        "auc": 0.5,
+        "constant_score_ap": 0.6666666666666666
+      }
+    },
+    {
+      "name": "reverse",
+      "y": [
+        0,
+        1
+      ],
+      "scores": [
+        2,
+        1
+      ],
+      "expected_ap": "1/2",
+      "expected_auc": "0",
+      "observed": {
+        "n": 2,
+        "positives": 1,
+        "negatives": 1,
+        "ap": 0.5,
+        "auc": 0.0,
+        "constant_score_ap": 0.5
+      }
+    },
+    {
+      "name": "single_positive_class",
+      "y": [
+        1,
+        1
+      ],
+      "scores": [
+        2,
+        1
+      ],
+      "expected_ap": "1",
+      "expected_auc": null,
+      "observed": {
+        "n": 2,
+        "positives": 2,
+        "negatives": 0,
+        "ap": 1.0,
+        "auc": null,
+        "constant_score_ap": 1.0
+      }
+    },
+    {
+      "name": "single_negative_class",
+      "y": [
+        0,
+        0
+      ],
+      "scores": [
+        2,
+        1
+      ],
+      "expected_ap": null,
+      "expected_auc": null,
+      "observed": {
+        "n": 2,
+        "positives": 0,
+        "negatives": 2,
+        "ap": null,
+        "auc": null,
+        "constant_score_ap": null
+      }
+    },
+    {
+      "name": "tied_top_block",
+      "y": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "scores": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "expected_ap": "7/12",
+      "expected_auc": "5/8",
+      "observed": {
+        "n": 4,
+        "positives": 2,
+        "negatives": 2,
+        "ap": 0.5833333333333333,
+        "auc": 0.625,
+        "constant_score_ap": 0.5
+      }
+    }
+  ],
+  "all_passed": true,
+  "model_fits_before_check": 0
+}

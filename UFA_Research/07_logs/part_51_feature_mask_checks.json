@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "cases_checked": 47,
+  "boundary_mask_reconstructed_from_exact_annotation_times": true,
+  "inclusive_band_half_width_ns": 200000000,
+  "known_rows_excluded": 144,
+  "unknown_rows_never_evaluated": true,
+  "feature_schema_count": 52,
+  "direct_label_time_identity_and_four_declared_proxy_fields_absent": true,
+  "scope": "Mask/schema integrity only; residual physical label or feature-proxy validity not established."
+}

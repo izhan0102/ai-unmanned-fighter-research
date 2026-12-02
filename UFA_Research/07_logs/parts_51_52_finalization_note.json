@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "initial_manifest_completeness_check": "failed",
+  "reason": "The first refresh ran while a yielded archive-check process was still completing; one final check report was not yet in the manifest.",
+  "omitted_path": "07_logs/parts_51_52_archive_checks.json",
+  "correction": "Waited for check completion; regenerate manifest after writing this note and verify exact current-path coverage as well as all hashes.",
+  "research_results_changed": false
+}

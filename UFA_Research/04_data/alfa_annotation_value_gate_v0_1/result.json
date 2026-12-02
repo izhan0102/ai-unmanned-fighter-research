@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "protocol_sha256": "d24b2ca53158c829bda931ebb53d809a4af5d07867d95a2b4a06cb01192a66ad",
+  "source_acquisition_sha256": "ba94de94ee4a5b4440c571b692b50e7f4302aa475975193dbd9ba7b3d34666db",
+  "annotation_files": 37,
+  "annotation_bearing_folders": 36,
+  "annotation_rows": 2203,
+  "failures": [],
+  "passed": true,
+  "physical_ground_truth_independently_verified": false,
+  "scope": "Consistency of supplied generic fault annotation positivity/timestamps only; no actuator-state interpretation or model fitting."
+}

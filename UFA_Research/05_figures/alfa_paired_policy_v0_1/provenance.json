@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\paired_session_differences.csv",
+      "sha256": "a78907b4dbf3c79aa6e471bfcb0bcc3961c7a8e42cc6f27a41502eb6dd1b06ed"
+    },
+    {
+      "path": "06_experiments\\results\\alfa_paired_ridge_policy_v0_1\\result.json",
+      "sha256": "4e725bea34459933794897243190de972545ff347f00f2e3745c2abb886039b4"
+    }
+  ],
+  "plot_script_sha256": "e02462bc90b4026b4fb9ad078314ac0bf993ab5a718f91f19baeb6b5d88e2af5",
+  "scope": "All observed proxy effects and descriptive influence only; no confidence interval, true unknown label or causal interpretation."
+}
