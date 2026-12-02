@@ -1,0 +1,4454 @@
+[
+  {
+    "session": "2018-07-18-15",
+    "n": 2210,
+    "reference_positive_count": 313,
+    "reference_auc_U": 0.9995739026308565,
+    "reference_auc_W": 0.9995705342722072,
+    "reference_difference": 3.368358649336045e-06,
+    "boundary_groups": [
+      "carbonZ_2018-07-18-15-53-31_1_engine_failure",
+      "carbonZ_2018-07-18-15-53-31_2_engine_failure"
+    ],
+    "paired": {
+      "lower": -2.357851054548884e-05,
+      "upper": 2.0210151896133293e-05,
+      "lower_exact": "-2/84823",
+      "upper_exact": "12/593761",
+      "lower_suffix_counts": [
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        4,
+        0
+      ],
+      "positive_count_range": [
+        309,
+        317
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-1/195803",
+          "upper_exact": "-1/195803"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-3/589000",
+          "upper_exact": "-3/589000"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -2,
+          "maximum_linear_contribution": 12,
+          "lower_exact": "-4/590589",
+          "upper_exact": "1/196863"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -12,
+          "maximum_linear_contribution": 18,
+          "lower_exact": "-3/197392",
+          "upper_exact": "1/98696"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -22,
+          "maximum_linear_contribution": 30,
+          "lower_exact": "-2/84823",
+          "upper_exact": "12/593761"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -22,
+          "maximum_linear_contribution": 30,
+          "lower_exact": "-7/297672",
+          "upper_exact": "1/49612"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -10,
+          "maximum_linear_contribution": 28,
+          "lower_exact": "-8/596925",
+          "upper_exact": "11/596925"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -4,
+          "maximum_linear_contribution": 18,
+          "lower_exact": "-5/598504",
+          "upper_exact": "3/299252"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 8,
+          "maximum_linear_contribution": 8,
+          "lower_exact": "1/600081",
+          "upper_exact": "1/600081"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9992539085591677,
+      "upper": 0.9996757720677636,
+      "lower_exact": "593318/593761",
+      "upper_exact": "12333/12337",
+      "lower_suffix_counts": [
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        3,
+        0
+      ],
+      "positive_count_range": [
+        309,
+        317
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "587182/587409",
+          "upper_exact": "587182/587409"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 3734,
+          "maximum_linear_contribution": 3858,
+          "lower_exact": "588739/589000",
+          "upper_exact": "588801/589000"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 7472,
+          "maximum_linear_contribution": 7672,
+          "lower_exact": "590297/590589",
+          "upper_exact": "196799/196863"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 11120,
+          "maximum_linear_contribution": 11470,
+          "lower_exact": "591809/592176",
+          "upper_exact": "12333/12337"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 14764,
+          "maximum_linear_contribution": 15264,
+          "lower_exact": "593318/593761",
+          "upper_exact": "593568/593761"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 18622,
+          "maximum_linear_contribution": 18998,
+          "lower_exact": "198311/198448",
+          "upper_exact": "595121/595344"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 22436,
+          "maximum_linear_contribution": 22736,
+          "lower_exact": "23861/23877",
+          "upper_exact": "23867/23877"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 26234,
+          "maximum_linear_contribution": 26384,
+          "lower_exact": "149527/149626",
+          "upper_exact": "598183/598504"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 30028,
+          "maximum_linear_contribution": 30028,
+          "lower_exact": "199896/200027",
+          "upper_exact": "199896/200027"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9992774870697132,
+      "upper": 0.9996698211446539,
+      "lower_exact": "593332/593761",
+      "upper_exact": "196798/196863",
+      "lower_suffix_counts": [
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        2,
+        0
+      ],
+      "positive_count_range": [
+        309,
+        317
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "587185/587409",
+          "upper_exact": "587185/587409"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 3734,
+          "maximum_linear_contribution": 3858,
+          "lower_exact": "294371/294500",
+          "upper_exact": "147201/147250"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 7474,
+          "maximum_linear_contribution": 7660,
+          "lower_exact": "65589/65621",
+          "upper_exact": "196798/196863"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 11132,
+          "maximum_linear_contribution": 11452,
+          "lower_exact": "295909/296088",
+          "upper_exact": "98663/98696"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 14786,
+          "maximum_linear_contribution": 15234,
+          "lower_exact": "593332/593761",
+          "upper_exact": "593556/593761"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 18644,
+          "maximum_linear_contribution": 18968,
+          "lower_exact": "594947/595344",
+          "upper_exact": "595109/595344"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 22446,
+          "maximum_linear_contribution": 22708,
+          "lower_exact": "85219/85275",
+          "upper_exact": "66296/66325"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 26238,
+          "maximum_linear_contribution": 26366,
+          "lower_exact": "598113/598504",
+          "upper_exact": "598177/598504"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 30020,
+          "maximum_linear_contribution": 30020,
+          "lower_exact": "599687/600081",
+          "upper_exact": "599687/600081"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.00041591258548615045,
+    "independent_subtraction_upper": 0.00039828499805040306,
+    "two_global_corner_differences": [
+      -5.107174047447316e-06,
+      1.6664416970790796e-06
+    ],
+    "bound_computation_seconds": 0.006737300078384578
+  },
+  {
+    "session": "2018-07-18-16",
+    "n": 2932,
+    "reference_positive_count": 323,
+    "reference_auc_U": 0.9746566718918912,
+    "reference_auc_W": 0.9776209287451035,
+    "reference_difference": -0.0029642568532123326,
+    "boundary_groups": [
+      "carbonZ_2018-07-18-16-22-01_engine_failure_with_emr_traj",
+      "carbonZ_2018-07-18-16-37-39_2_engine_failure_with_emr_traj"
+    ],
+    "paired": {
+      "lower": -0.0029969850689127104,
+      "upper": -0.002780325783457358,
+      "lower_exact": "-501/167168",
+      "upper_exact": "-2343/842707",
+      "lower_suffix_counts": [
+        1,
+        0
+      ],
+      "upper_suffix_counts": [
+        0,
+        4
+      ],
+      "positive_count_range": [
+        319,
+        327
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-802/277849",
+          "upper_exact": "-802/277849"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -198,
+          "maximum_linear_contribution": 10,
+          "lower_exact": "-501/167168",
+          "upper_exact": "-2401/835840"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -194,
+          "maximum_linear_contribution": 10,
+          "lower_exact": "-2503/838131",
+          "upper_exact": "-343/119733"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -192,
+          "maximum_linear_contribution": 32,
+          "lower_exact": "-139/46690",
+          "upper_exact": "-239/84042"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -204,
+          "maximum_linear_contribution": 126,
+          "lower_exact": "-132/44353",
+          "upper_exact": "-2343/842707"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -194,
+          "maximum_linear_contribution": -72,
+          "lower_exact": "-2503/844992",
+          "upper_exact": "-407/140832"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -194,
+          "maximum_linear_contribution": -68,
+          "lower_exact": "-2503/847275",
+          "upper_exact": "-488/169455"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -172,
+          "maximum_linear_contribution": -66,
+          "lower_exact": "-623/212389",
+          "upper_exact": "-2439/849556"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": -78,
+          "maximum_linear_contribution": -78,
+          "lower_exact": "-163/56789",
+          "upper_exact": "-163/56789"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9665498600081002,
+      "upper": 0.9809656803995456,
+      "lower_exact": "274447/283945",
+      "upper_exact": "817681/833547",
+      "lower_suffix_counts": [
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0
+      ],
+      "positive_count_range": [
+        319,
+        327
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "817681/833547",
+          "upper_exact": "817681/833547"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 2236,
+          "maximum_linear_contribution": 4780,
+          "lower_exact": "818479/835840",
+          "upper_exact": "819751/835840"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 2330,
+          "maximum_linear_contribution": 7580,
+          "lower_exact": "272735/279377",
+          "upper_exact": "273610/279377"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 2426,
+          "maximum_linear_contribution": 10494,
+          "lower_exact": "817931/840420",
+          "upper_exact": "164393/168084"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 2606,
+          "maximum_linear_contribution": 13890,
+          "lower_exact": "817698/842707",
+          "upper_exact": "823340/842707"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 7386,
+          "maximum_linear_contribution": 16126,
+          "lower_exact": "204941/211248",
+          "upper_exact": "412067/422496"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 10186,
+          "maximum_linear_contribution": 16220,
+          "lower_exact": "273613/282425",
+          "upper_exact": "74896/77025"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 13100,
+          "maximum_linear_contribution": 16316,
+          "lower_exact": "410985/424778",
+          "upper_exact": "411789/424778"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 16496,
+          "maximum_linear_contribution": 16496,
+          "lower_exact": "274447/283945",
+          "upper_exact": "274447/283945"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9694201341809153,
+      "upper": 0.9838521403112243,
+      "lower_exact": "275262/283945",
+      "upper_exact": "820087/833547",
+      "lower_suffix_counts": [
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0
+      ],
+      "positive_count_range": [
+        319,
+        327
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "820087/833547",
+          "upper_exact": "820087/833547"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 2434,
+          "maximum_linear_contribution": 4770,
+          "lower_exact": "102623/104480",
+          "upper_exact": "102769/104480"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 2524,
+          "maximum_linear_contribution": 7570,
+          "lower_exact": "117244/119733",
+          "upper_exact": "823231/838131"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 2618,
+          "maximum_linear_contribution": 10462,
+          "lower_exact": "35671/36540",
+          "upper_exact": "2617/2668"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 2810,
+          "maximum_linear_contribution": 13764,
+          "lower_exact": "820206/842707",
+          "upper_exact": "43457/44353"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 7580,
+          "maximum_linear_contribution": 16198,
+          "lower_exact": "91363/93888",
+          "upper_exact": "51661/52812"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 10380,
+          "maximum_linear_contribution": 16288,
+          "lower_exact": "63334/65175",
+          "upper_exact": "275432/282425"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 13272,
+          "maximum_linear_contribution": 16382,
+          "lower_exact": "412231/424778",
+          "upper_exact": "826017/849556"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 16574,
+          "maximum_linear_contribution": 16574,
+          "lower_exact": "275262/283945",
+          "upper_exact": "275262/283945"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.017302280303124043,
+    "independent_subtraction_upper": 0.01154554621863024,
+    "two_global_corner_differences": [
+      -0.002886459911678685,
+      -0.002870274172815157
+    ],
+    "bound_computation_seconds": 0.008852300001308322
+  },
+  {
+    "session": "2018-07-30-16",
+    "n": 4590,
+    "reference_positive_count": 485,
+    "reference_auc_U": 0.9938616472242802,
+    "reference_auc_W": 0.9784070218616975,
+    "reference_difference": 0.015454625362582686,
+    "boundary_groups": [
+      "carbonZ_2018-07-30-16-29-45_engine_failure_with_emr_traj",
+      "carbonZ_2018-07-30-16-39-00_1_engine_failure",
+      "carbonZ_2018-07-30-16-39-00_2_engine_failure"
+    ],
+    "paired": {
+      "lower": 0.015361340860753317,
+      "upper": 0.015596340835398148,
+      "lower_exact": "30472/1983681",
+      "upper_exact": "31164/1998161",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        0
+      ],
+      "positive_count_range": [
+        479,
+        491
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "30435/1969169",
+          "upper_exact": "30435/1969169"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 4,
+          "maximum_linear_contribution": 192,
+          "lower_exact": "30437/1972800",
+          "upper_exact": "10177/657600"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -6,
+          "maximum_linear_contribution": 382,
+          "lower_exact": "30432/1976429",
+          "upper_exact": "30626/1976429"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 30,
+          "maximum_linear_contribution": 564,
+          "lower_exact": "15225/990028",
+          "upper_exact": "30717/1980056"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 74,
+          "maximum_linear_contribution": 758,
+          "lower_exact": "30472/1983681",
+          "upper_exact": "4402/283383"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 238,
+          "maximum_linear_contribution": 922,
+          "lower_exact": "15277/993652",
+          "upper_exact": "3862/248413"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 366,
+          "maximum_linear_contribution": 1082,
+          "lower_exact": "30618/1990925",
+          "upper_exact": "30976/1990925"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 516,
+          "maximum_linear_contribution": 1264,
+          "lower_exact": "10231/664848",
+          "upper_exact": "31067/1994544"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 708,
+          "maximum_linear_contribution": 1458,
+          "lower_exact": "2799/181651",
+          "upper_exact": "31164/1998161"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 898,
+          "maximum_linear_contribution": 1462,
+          "lower_exact": "1103/71492",
+          "upper_exact": "15583/1000888"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 1080,
+          "maximum_linear_contribution": 1452,
+          "lower_exact": "10325/668463",
+          "upper_exact": "10387/668463"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 1274,
+          "maximum_linear_contribution": 1488,
+          "lower_exact": "3884/251125",
+          "upper_exact": "31179/2009000"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 1532,
+          "maximum_linear_contribution": 1532,
+          "lower_exact": "31201/2012609",
+          "upper_exact": "31201/2012609"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9907418678938631,
+      "upper": 0.9954011057456217,
+      "lower_exact": "1993976/2012609",
+      "upper_exact": "1960113/1969169",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0,
+        0
+      ],
+      "positive_count_range": [
+        479,
+        491
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "1960113/1969169",
+          "upper_exact": "1960113/1969169"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 5838,
+          "maximum_linear_contribution": 8146,
+          "lower_exact": "81773/82200",
+          "upper_exact": "981853/986400"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 11690,
+          "maximum_linear_contribution": 16294,
+          "lower_exact": "1964997/1976429",
+          "upper_exact": "1967299/1976429"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 16630,
+          "maximum_linear_contribution": 24280,
+          "lower_exact": "1966985/1980056",
+          "upper_exact": "985405/990028"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 21552,
+          "maximum_linear_contribution": 32146,
+          "lower_exact": "656321/661227",
+          "upper_exact": "1974260/1983681"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 29538,
+          "maximum_linear_contribution": 40078,
+          "lower_exact": "246559/248413",
+          "upper_exact": "988871/993652"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 36540,
+          "maximum_linear_contribution": 47080,
+          "lower_exact": "1975488/1990925",
+          "upper_exact": "1980758/1990925"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 42364,
+          "maximum_linear_contribution": 54170,
+          "lower_exact": "988957/997272",
+          "upper_exact": "1983817/1994544"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 47286,
+          "maximum_linear_contribution": 60008,
+          "lower_exact": "1979888/1998161",
+          "upper_exact": "1986249/1998161"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 55432,
+          "maximum_linear_contribution": 65860,
+          "lower_exact": "1983473/2001776",
+          "upper_exact": "1988687/2001776"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 63580,
+          "maximum_linear_contribution": 70800,
+          "lower_exact": "1987058/2005389",
+          "upper_exact": "663556/668463"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 71446,
+          "maximum_linear_contribution": 75722,
+          "lower_exact": "1990501/2009000",
+          "upper_exact": "1992639/2009000"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 79378,
+          "maximum_linear_contribution": 79378,
+          "lower_exact": "1993976/2012609",
+          "upper_exact": "1993976/2012609"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9752391050621357,
+      "upper": 0.9799453475044549,
+      "lower_exact": "1962775/2012609",
+      "upper_exact": "1929678/1969169",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0,
+        0
+      ],
+      "positive_count_range": [
+        479,
+        491
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "1929678/1969169",
+          "upper_exact": "1929678/1969169"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 5834,
+          "maximum_linear_contribution": 7954,
+          "lower_exact": "386423/394560",
+          "upper_exact": "77327/78912"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 11696,
+          "maximum_linear_contribution": 15912,
+          "lower_exact": "1934565/1976429",
+          "upper_exact": "1936673/1976429"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 16600,
+          "maximum_linear_contribution": 23734,
+          "lower_exact": "1936535/1980056",
+          "upper_exact": "970051/990028"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 21478,
+          "maximum_linear_contribution": 31418,
+          "lower_exact": "1938491/1983681",
+          "upper_exact": "1943461/1983681"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 29300,
+          "maximum_linear_contribution": 39156,
+          "lower_exact": "88269/90332",
+          "upper_exact": "88493/90332"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 36174,
+          "maximum_linear_contribution": 46030,
+          "lower_exact": "388974/398185",
+          "upper_exact": "1949798/1990925"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 41634,
+          "maximum_linear_contribution": 52970,
+          "lower_exact": "108173/110808",
+          "upper_exact": "51389/52488"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 46512,
+          "maximum_linear_contribution": 58804,
+          "lower_exact": "1949066/1998161",
+          "upper_exact": "1955212/1998161"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 54466,
+          "maximum_linear_contribution": 64666,
+          "lower_exact": "1952555/2001776",
+          "upper_exact": "279665/285968"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 62424,
+          "maximum_linear_contribution": 69570,
+          "lower_exact": "652015/668463",
+          "upper_exact": "653206/668463"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 70108,
+          "maximum_linear_contribution": 74448,
+          "lower_exact": "1959397/2009000",
+          "upper_exact": "1961567/2009000"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 77846,
+          "maximum_linear_contribution": 77846,
+          "lower_exact": "1962775/2012609",
+          "upper_exact": "1962775/2012609"
+        }
+      ]
+    },
+    "independent_subtraction_lower": 0.010796520389408214,
+    "independent_subtraction_upper": 0.020162000683485864,
+    "two_global_corner_differences": [
+      0.01545575824116674,
+      0.015502762831727357
+    ],
+    "bound_computation_seconds": 0.014199399971403182
+  },
+  {
+    "session": "2018-07-30-17",
+    "n": 5095,
+    "reference_positive_count": 807,
+    "reference_auc_U": 0.9960230215095526,
+    "reference_auc_W": 0.9961377476002885,
+    "reference_difference": -0.00011472609073592821,
+    "boundary_groups": [
+      "carbonZ_2018-07-30-17-10-45_engine_failure_with_emr_traj",
+      "carbonZ_2018-07-30-17-20-01_engine_failure_with_emr_traj",
+      "carbonZ_2018-07-30-17-36-35_engine_failure_with_emr_traj",
+      "carbonZ_2018-07-30-17-46-31_engine_failure_with_emr_traj"
+    ],
+    "paired": {
+      "lower": -0.00019600935318640403,
+      "upper": -5.077650330366438e-05,
+      "lower_exact": "-227/1158108",
+      "upper_exact": "-175/3446476",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "upper_suffix_counts": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "positive_count_range": [
+        799,
+        815
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-25/429063",
+          "upper_exact": "-25/429063"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -280,
+          "maximum_linear_contribution": 10,
+          "lower_exact": "-17/171800",
+          "upper_exact": "-39/687200"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -386,
+          "maximum_linear_contribution": 18,
+          "lower_exact": "-131/1146498",
+          "upper_exact": "-191/3439494"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -478,
+          "maximum_linear_contribution": 28,
+          "lower_exact": "-439/3442986",
+          "upper_exact": "-31/573831"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -518,
+          "maximum_linear_contribution": 50,
+          "lower_exact": "-459/3446476",
+          "upper_exact": "-175/3446476"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -654,
+          "maximum_linear_contribution": 40,
+          "lower_exact": "-527/3449964",
+          "upper_exact": "-15/287497"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -760,
+          "maximum_linear_contribution": 38,
+          "lower_exact": "-58/345345",
+          "upper_exact": "-181/3453450"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -852,
+          "maximum_linear_contribution": 36,
+          "lower_exact": "-313/1728467",
+          "upper_exact": "-7/132959"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": -892,
+          "maximum_linear_contribution": 26,
+          "lower_exact": "-323/1730208",
+          "upper_exact": "-187/3460416"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": -906,
+          "maximum_linear_contribution": 24,
+          "lower_exact": "-653/3463896",
+          "upper_exact": "-47/865974"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": -906,
+          "maximum_linear_contribution": 18,
+          "lower_exact": "-653/3467374",
+          "upper_exact": "-191/3467374"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": -922,
+          "maximum_linear_contribution": -38,
+          "lower_exact": "-661/3470850",
+          "upper_exact": "-73/1156950"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": -962,
+          "maximum_linear_contribution": -318,
+          "lower_exact": "-227/1158108",
+          "upper_exact": "-359/3474324"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": -952,
+          "maximum_linear_contribution": -424,
+          "lower_exact": "-169/869449",
+          "upper_exact": "-103/869449"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": -944,
+          "maximum_linear_contribution": -500,
+          "lower_exact": "-112/580211",
+          "upper_exact": "-75/580211"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": -934,
+          "maximum_linear_contribution": -556,
+          "lower_exact": "-667/3484734",
+          "upper_exact": "-239/1742367"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": -912,
+          "maximum_linear_contribution": -912,
+          "lower_exact": "-82/436025",
+          "upper_exact": "-82/436025"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9909615274353535,
+      "upper": 0.9993709516619295,
+      "lower_exact": "432084/436025",
+      "upper_exact": "861077/861619",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "positive_count_range": [
+        799,
+        815
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "100889/100956",
+          "upper_exact": "100889/100956"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 1010,
+          "maximum_linear_contribution": 8684,
+          "lower_exact": "3429931/3436000",
+          "upper_exact": "429221/429500"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 2022,
+          "maximum_linear_contribution": 17346,
+          "lower_exact": "571606/573249",
+          "upper_exact": "190961/191083"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 2988,
+          "maximum_linear_contribution": 25962,
+          "lower_exact": "3429317/3442986",
+          "upper_exact": "1720402/1721493"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 3866,
+          "maximum_linear_contribution": 34576,
+          "lower_exact": "311723/313316",
+          "upper_exact": "861077/861619"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 11488,
+          "maximum_linear_contribution": 43124,
+          "lower_exact": "122570/123213",
+          "upper_exact": "1723889/1724982"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 13046,
+          "maximum_linear_contribution": 51682,
+          "lower_exact": "51999/52325",
+          "upper_exact": "246518/246675"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 14152,
+          "maximum_linear_contribution": 59304,
+          "lower_exact": "3431681/3456934",
+          "upper_exact": "3454257/3456934"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 15030,
+          "maximum_linear_contribution": 66814,
+          "lower_exact": "1143771/1153472",
+          "upper_exact": "3457205/3460416"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 23692,
+          "maximum_linear_contribution": 71324,
+          "lower_exact": "858709/865974",
+          "upper_exact": "288221/288658"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 32240,
+          "maximum_linear_contribution": 72882,
+          "lower_exact": "3438301/3467374",
+          "upper_exact": "1729311/1733687"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 40798,
+          "maximum_linear_contribution": 74296,
+          "lower_exact": "344177/347085",
+          "upper_exact": "3458519/3470850"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 45308,
+          "maximum_linear_contribution": 75306,
+          "lower_exact": "33757/34062",
+          "upper_exact": "3458213/3474324"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 53992,
+          "maximum_linear_contribution": 76318,
+          "lower_exact": "123098/124207",
+          "upper_exact": "3457907/3477796"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 62608,
+          "maximum_linear_contribution": 77284,
+          "lower_exact": "3450239/3481266",
+          "upper_exact": "3457577/3481266"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 71222,
+          "maximum_linear_contribution": 78162,
+          "lower_exact": "575622/580789",
+          "upper_exact": "1728601/1742367"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 78732,
+          "maximum_linear_contribution": 78732,
+          "lower_exact": "432084/436025",
+          "upper_exact": "432084/436025"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9911495900464423,
+      "upper": 0.9994324637687888,
+      "lower_exact": "432166/436025",
+      "upper_exact": "861130/861619",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "positive_count_range": [
+        799,
+        815
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "1715213/1716252",
+          "upper_exact": "1715213/1716252"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 1000,
+          "maximum_linear_contribution": 8698,
+          "lower_exact": "1715063/1718000",
+          "upper_exact": "137359/137440"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 2004,
+          "maximum_linear_contribution": 17370,
+          "lower_exact": "3429827/3439494",
+          "upper_exact": "1718755/1719747"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 2960,
+          "maximum_linear_contribution": 25986,
+          "lower_exact": "3429503/3442986",
+          "upper_exact": "1720508/1721493"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 3816,
+          "maximum_linear_contribution": 34600,
+          "lower_exact": "857282/861619",
+          "upper_exact": "861130/861619"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 11718,
+          "maximum_linear_contribution": 43150,
+          "lower_exact": "490325/492852",
+          "upper_exact": "3447991/3449964"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 13382,
+          "maximum_linear_contribution": 51714,
+          "lower_exact": "1716151/1726725",
+          "upper_exact": "1725734/1726725"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 14642,
+          "maximum_linear_contribution": 59616,
+          "lower_exact": "1716063/1728467",
+          "upper_exact": "3454613/3456934"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 15498,
+          "maximum_linear_contribution": 67182,
+          "lower_exact": "3431747/3460416",
+          "upper_exact": "3457589/3460416"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 24170,
+          "maximum_linear_contribution": 72048,
+          "lower_exact": "3435275/3463896",
+          "upper_exact": "1729607/1731948"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 32720,
+          "maximum_linear_contribution": 73712,
+          "lower_exact": "3438741/3467374",
+          "upper_exact": "3459237/3467374"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 41284,
+          "maximum_linear_contribution": 75218,
+          "lower_exact": "3442213/3470850",
+          "upper_exact": "115306/115695"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 46150,
+          "maximum_linear_contribution": 76218,
+          "lower_exact": "1147945/1158108",
+          "upper_exact": "3458869/3474324"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 54848,
+          "maximum_linear_contribution": 77222,
+          "lower_exact": "861843/869449",
+          "upper_exact": "3458559/3477796"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 63464,
+          "maximum_linear_contribution": 78178,
+          "lower_exact": "1150289/1160422",
+          "upper_exact": "1729112/1740633"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 72078,
+          "maximum_linear_contribution": 79034,
+          "lower_exact": "1727180/1742367",
+          "upper_exact": "1728919/1742367"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 79644,
+          "maximum_linear_contribution": 79644,
+          "lower_exact": "432166/436025",
+          "upper_exact": "432166/436025"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.00847093633343528,
+    "independent_subtraction_upper": 0.00822136161548717,
+    "two_global_corner_differences": [
+      -5.8266501655857006e-05,
+      -0.00018806261108883504
+    ],
+    "bound_computation_seconds": 0.016584599972702563
+  },
+  {
+    "session": "2018-09-11-11",
+    "n": 1244,
+    "reference_positive_count": 208,
+    "reference_auc_U": 0.9999907187407188,
+    "reference_auc_W": 0.9999907187407188,
+    "reference_difference": 0.0,
+    "boundary_groups": [
+      "carbonZ_2018-09-11-11-56-30_engine_failure"
+    ],
+    "paired": {
+      "lower": -4.676656003890978e-06,
+      "upper": 0.0,
+      "lower_exact": "-1/213828",
+      "upper_exact": "0",
+      "lower_suffix_counts": [
+        0
+      ],
+      "upper_suffix_counts": [
+        1
+      ],
+      "positive_count_range": [
+        206,
+        210
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-1/213828",
+          "upper_exact": "-1/213828"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 2,
+          "maximum_linear_contribution": 2,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 2,
+          "maximum_linear_contribution": 2,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 2,
+          "maximum_linear_contribution": 2,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 2,
+          "maximum_linear_contribution": 2,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9999064668799221,
+      "upper": 1.0,
+      "lower_exact": "53452/53457",
+      "upper_exact": "1",
+      "lower_suffix_counts": [
+        0
+      ],
+      "upper_suffix_counts": [
+        1
+      ],
+      "positive_count_range": [
+        206,
+        210
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "53452/53457",
+          "upper_exact": "53452/53457"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 2116,
+          "maximum_linear_contribution": 2116,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 4186,
+          "maximum_linear_contribution": 4186,
+          "lower_exact": "107743/107744",
+          "upper_exact": "107743/107744"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 6258,
+          "maximum_linear_contribution": 6258,
+          "lower_exact": "216313/216315",
+          "upper_exact": "216313/216315"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 8332,
+          "maximum_linear_contribution": 8332,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.999911143535926,
+      "upper": 1.0,
+      "lower_exact": "213809/213828",
+      "upper_exact": "1",
+      "lower_suffix_counts": [
+        0
+      ],
+      "upper_suffix_counts": [
+        1
+      ],
+      "positive_count_range": [
+        206,
+        210
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "213809/213828",
+          "upper_exact": "213809/213828"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 2114,
+          "maximum_linear_contribution": 2114,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 4184,
+          "maximum_linear_contribution": 4184,
+          "lower_exact": "107743/107744",
+          "upper_exact": "107743/107744"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 6256,
+          "maximum_linear_contribution": 6256,
+          "lower_exact": "216313/216315",
+          "upper_exact": "216313/216315"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 8330,
+          "maximum_linear_contribution": 8330,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -9.353312007781955e-05,
+    "independent_subtraction_upper": 8.885646407392858e-05,
+    "two_global_corner_differences": [
+      -4.6766560038991045e-06,
+      0.0
+    ],
+    "bound_computation_seconds": 0.003707899944856763
+  },
+  {
+    "session": "2018-09-11-14",
+    "n": 6150,
+    "reference_positive_count": 1605,
+    "reference_auc_U": 0.6635381045892751,
+    "reference_auc_W": 0.6643301837971959,
+    "reference_difference": -0.0007920792079207928,
+    "boundary_groups": [
+      "carbonZ_2018-09-11-14-22-07_1_engine_failure",
+      "carbonZ_2018-09-11-14-22-07_2_engine_failure",
+      "carbonZ_2018-09-11-14-41-51_elevator_failure",
+      "carbonZ_2018-09-11-14-52-54_left_aileron__right_aileron__failure"
+    ],
+    "paired": {
+      "lower": -0.0008032460477205044,
+      "upper": -0.0007698657176263939,
+      "lower_exact": "-5850/7282949",
+      "upper_exact": "-5625/7306469",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "positive_count_range": [
+        1597,
+        1613
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-5826/7271141",
+          "upper_exact": "-5826/7271141"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -6,
+          "maximum_linear_contribution": 34,
+          "lower_exact": "-5829/7274096",
+          "upper_exact": "-5809/7274096"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -22,
+          "maximum_linear_contribution": 68,
+          "lower_exact": "-449/559773",
+          "upper_exact": "-5792/7277049"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -40,
+          "maximum_linear_contribution": 92,
+          "lower_exact": "-2923/3640000",
+          "upper_exact": "-289/364000"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -48,
+          "maximum_linear_contribution": 222,
+          "lower_exact": "-5850/7282949",
+          "upper_exact": "-5715/7282949"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -38,
+          "maximum_linear_contribution": 256,
+          "lower_exact": "-5845/7285896",
+          "upper_exact": "-2849/3642948"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -24,
+          "maximum_linear_contribution": 290,
+          "lower_exact": "-834/1041263",
+          "upper_exact": "-5681/7288841"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -12,
+          "maximum_linear_contribution": 314,
+          "lower_exact": "-729/911473",
+          "upper_exact": "-5669/7291784"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 2,
+          "maximum_linear_contribution": 328,
+          "lower_exact": "-233/291789",
+          "upper_exact": "-5662/7294725"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 22,
+          "maximum_linear_contribution": 338,
+          "lower_exact": "-5815/7297664",
+          "upper_exact": "-5657/7297664"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 52,
+          "maximum_linear_contribution": 364,
+          "lower_exact": "-5800/7300601",
+          "upper_exact": "-5644/7300601"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 86,
+          "maximum_linear_contribution": 388,
+          "lower_exact": "-5783/7303536",
+          "upper_exact": "-352/456471"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 108,
+          "maximum_linear_contribution": 402,
+          "lower_exact": "-5772/7306469",
+          "upper_exact": "-5625/7306469"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 128,
+          "maximum_linear_contribution": 396,
+          "lower_exact": "-2881/3654700",
+          "upper_exact": "-201/261050"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 158,
+          "maximum_linear_contribution": 380,
+          "lower_exact": "-5747/7312329",
+          "upper_exact": "-5636/7312329"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 200,
+          "maximum_linear_contribution": 362,
+          "lower_exact": "-2863/3657628",
+          "upper_exact": "-5645/7315256"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 354,
+          "maximum_linear_contribution": 354,
+          "lower_exact": "-5649/7318181",
+          "upper_exact": "-5649/7318181"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.6613547997487602,
+      "upper": 0.6655741365238165,
+      "lower_exact": "4808804/7271141",
+      "upper_exact": "4870792/7318181",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        1597,
+        1613
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "4808804/7271141",
+          "upper_exact": "4808804/7271141"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 9414,
+          "maximum_linear_contribution": 11862,
+          "lower_exact": "4811913/7274096",
+          "upper_exact": "4813137/7274096"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 18816,
+          "maximum_linear_contribution": 23734,
+          "lower_exact": "1605005/2425683",
+          "upper_exact": "130202/196677"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 28060,
+          "maximum_linear_contribution": 35502,
+          "lower_exact": "688291/1040000",
+          "upper_exact": "2410879/3640000"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 37560,
+          "maximum_linear_contribution": 47262,
+          "lower_exact": "4821186/7282949",
+          "upper_exact": "4826037/7282949"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 48894,
+          "maximum_linear_contribution": 59016,
+          "lower_exact": "178713/269848",
+          "upper_exact": "201263/303579"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 60160,
+          "maximum_linear_contribution": 70758,
+          "lower_exact": "4829281/7288841",
+          "upper_exact": "4834580/7288841"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 71250,
+          "maximum_linear_contribution": 82342,
+          "lower_exact": "2416611/3645892",
+          "upper_exact": "604846/911473"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 82252,
+          "maximum_linear_contribution": 93676,
+          "lower_exact": "4837118/7294725",
+          "upper_exact": "968566/1458945"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 94020,
+          "maximum_linear_contribution": 104942,
+          "lower_exact": "1210349/1824416",
+          "upper_exact": "4846857/7297664"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 105774,
+          "maximum_linear_contribution": 116032,
+          "lower_exact": "692238/1042943",
+          "upper_exact": "4850795/7300601"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 117502,
+          "maximum_linear_contribution": 127034,
+          "lower_exact": "2424961/3651768",
+          "upper_exact": "303418/456471"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 128504,
+          "maximum_linear_contribution": 137792,
+          "lower_exact": "4853814/7306469",
+          "upper_exact": "4858458/7306469"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 140272,
+          "maximum_linear_contribution": 147206,
+          "lower_exact": "607261/913675",
+          "upper_exact": "972311/1461880"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 152026,
+          "maximum_linear_contribution": 156608,
+          "lower_exact": "4862354/7312329",
+          "upper_exact": "4864645/7312329"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 163768,
+          "maximum_linear_contribution": 165852,
+          "lower_exact": "4866613/7315256",
+          "upper_exact": "374435/562712"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 175352,
+          "maximum_linear_contribution": 175352,
+          "lower_exact": "4870792/7318181",
+          "upper_exact": "4870792/7318181"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.6621560495113491,
+      "upper": 0.6663460496535956,
+      "lower_exact": "4814630/7271141",
+      "upper_exact": "4876441/7318181",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        1597,
+        1613
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "4814630/7271141",
+          "upper_exact": "4814630/7271141"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 9380,
+          "maximum_linear_contribution": 11848,
+          "lower_exact": "2408861/3637048",
+          "upper_exact": "70867/106972"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 18748,
+          "maximum_linear_contribution": 23708,
+          "lower_exact": "4820807/7277049",
+          "upper_exact": "4823287/7277049"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 27968,
+          "maximum_linear_contribution": 35466,
+          "lower_exact": "4823817/7280000",
+          "upper_exact": "2413783/3640000"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 37454,
+          "maximum_linear_contribution": 47206,
+          "lower_exact": "4826959/7282949",
+          "upper_exact": "4831835/7282949"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 48794,
+          "maximum_linear_contribution": 58928,
+          "lower_exact": "4831027/7285896",
+          "upper_exact": "2418047/3642948"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 60076,
+          "maximum_linear_contribution": 70646,
+          "lower_exact": "4835065/7288841",
+          "upper_exact": "4840350/7288841"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 71184,
+          "maximum_linear_contribution": 82200,
+          "lower_exact": "4839015/7291784",
+          "upper_exact": "4844523/7291784"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 82194,
+          "maximum_linear_contribution": 93540,
+          "lower_exact": "322861/486315",
+          "upper_exact": "538732/810525"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 93952,
+          "maximum_linear_contribution": 104822,
+          "lower_exact": "1211797/1824416",
+          "upper_exact": "4852623/7297664"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 105692,
+          "maximum_linear_contribution": 115930,
+          "lower_exact": "441041/663691",
+          "upper_exact": "4856570/7300601"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 117214,
+          "maximum_linear_contribution": 126940,
+          "lower_exact": "1213901/1825884",
+          "upper_exact": "4860467/7303536"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 128224,
+          "maximum_linear_contribution": 137544,
+          "lower_exact": "4859500/7306469",
+          "upper_exact": "4864160/7306469"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 139982,
+          "maximum_linear_contribution": 146924,
+          "lower_exact": "4863769/7309400",
+          "upper_exact": "17383/26105"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 151722,
+          "maximum_linear_contribution": 156292,
+          "lower_exact": "540892/812481",
+          "upper_exact": "286489/430137"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 163444,
+          "maximum_linear_contribution": 165512,
+          "lower_exact": "4872277/7315256",
+          "upper_exact": "4873311/7315256"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 174998,
+          "maximum_linear_contribution": 174998,
+          "lower_exact": "4876441/7318181",
+          "upper_exact": "4876441/7318181"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.004991249904835412,
+    "independent_subtraction_upper": 0.0034180870124674617,
+    "two_global_corner_differences": [
+      -0.0008012497625888848,
+      -0.0007719131297790893
+    ],
+    "bound_computation_seconds": 0.01958949991967529
+  },
+  {
+    "session": "2018-09-11-15",
+    "n": 3525,
+    "reference_positive_count": 540,
+    "reference_auc_U": 0.6385898628947205,
+    "reference_auc_W": 0.6692301011228985,
+    "reference_difference": -0.030640238228177963,
+    "boundary_groups": [
+      "carbonZ_2018-09-11-15-05-11_1_elevator_failure",
+      "carbonZ_2018-09-11-15-06-34_1_rudder_right_failure",
+      "carbonZ_2018-09-11-15-06-34_2_rudder_right_failure",
+      "carbonZ_2018-09-11-15-06-34_3_rudder_left_failure"
+    ],
+    "paired": {
+      "lower": -0.03118994445686552,
+      "upper": -0.03026365149847125,
+      "lower_exact": "-49663/1592276",
+      "upper_exact": "-12343/407849",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        532,
+        548
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-49663/1592276",
+          "upper_exact": "-49663/1592276"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -20,
+          "maximum_linear_contribution": 204,
+          "lower_exact": "-3821/122672",
+          "upper_exact": "-49561/1594736"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -106,
+          "maximum_linear_contribution": 418,
+          "lower_exact": "-2762/88733",
+          "upper_exact": "-24727/798597"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -194,
+          "maximum_linear_contribution": 610,
+          "lower_exact": "-4976/159965",
+          "upper_exact": "-1073/34775"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -288,
+          "maximum_linear_contribution": 822,
+          "lower_exact": "-49807/1602104",
+          "upper_exact": "-1759/57218"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -248,
+          "maximum_linear_contribution": 904,
+          "lower_exact": "-49787/1604556",
+          "upper_exact": "-49211/1604556"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -292,
+          "maximum_linear_contribution": 990,
+          "lower_exact": "-49809/1607006",
+          "upper_exact": "-24584/803503"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -380,
+          "maximum_linear_contribution": 1030,
+          "lower_exact": "-49853/1609454",
+          "upper_exact": "-2234/73157"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": -474,
+          "maximum_linear_contribution": 1058,
+          "lower_exact": "-499/16119",
+          "upper_exact": "-8189/268650"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": -392,
+          "maximum_linear_contribution": 1096,
+          "lower_exact": "-49859/1614344",
+          "upper_exact": "-49115/1614344"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": -306,
+          "maximum_linear_contribution": 1124,
+          "lower_exact": "-24908/808393",
+          "upper_exact": "-49101/1616786"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": -290,
+          "maximum_linear_contribution": 1104,
+          "lower_exact": "-24904/809613",
+          "upper_exact": "-49111/1619226"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": -240,
+          "maximum_linear_contribution": 1018,
+          "lower_exact": "-49783/1621664",
+          "upper_exact": "-24577/810832"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": -36,
+          "maximum_linear_contribution": 930,
+          "lower_exact": "-49681/1624100",
+          "upper_exact": "-24599/812050"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 178,
+          "maximum_linear_contribution": 836,
+          "lower_exact": "-3541/116181",
+          "upper_exact": "-2345/77454"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 370,
+          "maximum_linear_contribution": 694,
+          "lower_exact": "-24739/814483",
+          "upper_exact": "-24658/814483"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 582,
+          "maximum_linear_contribution": 582,
+          "lower_exact": "-12343/407849",
+          "upper_exact": "-12343/407849"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.6355945196054236,
+      "upper": 0.6403516247886336,
+      "lower_exact": "339949/534852",
+      "upper_exact": "518437/809613",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "upper_suffix_counts": [
+        4,
+        2,
+        1,
+        4
+      ],
+      "positive_count_range": [
+        532,
+        548
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "253474/398069",
+          "upper_exact": "253474/398069"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 1000,
+          "maximum_linear_contribution": 6752,
+          "lower_exact": "59639/93808",
+          "upper_exact": "1016739/1594736"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 5456,
+          "maximum_linear_contribution": 13464,
+          "lower_exact": "338519/532398",
+          "upper_exact": "1019561/1597194"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 9894,
+          "maximum_linear_contribution": 20186,
+          "lower_exact": "1017241/1599650",
+          "upper_exact": "1022387/1599650"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 14102,
+          "maximum_linear_contribution": 24642,
+          "lower_exact": "1018809/1602104",
+          "upper_exact": "146297/228872"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 17252,
+          "maximum_linear_contribution": 29080,
+          "lower_exact": "339949/534852",
+          "upper_exact": "1025761/1604556"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 21708,
+          "maximum_linear_contribution": 33566,
+          "lower_exact": "1021537/1607006",
+          "upper_exact": "513733/803503"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 26146,
+          "maximum_linear_contribution": 39806,
+          "lower_exact": "1023217/1609454",
+          "upper_exact": "1030047/1609454"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 30632,
+          "maximum_linear_contribution": 44262,
+          "lower_exact": "1898/2985",
+          "upper_exact": "206347/322380"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 35238,
+          "maximum_linear_contribution": 48700,
+          "lower_exact": "513341/807172",
+          "upper_exact": "1033413/1614344"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 41052,
+          "maximum_linear_contribution": 53186,
+          "lower_exact": "1029047/1616786",
+          "upper_exact": "517557/808393"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 45490,
+          "maximum_linear_contribution": 57792,
+          "lower_exact": "1030723/1619226",
+          "upper_exact": "518437/809613"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 49976,
+          "maximum_linear_contribution": 60984,
+          "lower_exact": "516211/810832",
+          "upper_exact": "518963/810832"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 54582,
+          "maximum_linear_contribution": 64142,
+          "lower_exact": "51709/81205",
+          "upper_exact": "51948/81205"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 60788,
+          "maximum_linear_contribution": 67292,
+          "lower_exact": "8861/13902",
+          "upper_exact": "346663/542178"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 66950,
+          "maximum_linear_contribution": 70204,
+          "lower_exact": "1039271/1628966",
+          "upper_exact": "520449/814483"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 73202,
+          "maximum_linear_contribution": 73202,
+          "lower_exact": "1041849/1631396",
+          "upper_exact": "1041849/1631396"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.6665719364110695,
+      "upper": 0.6706815478506397,
+      "lower_exact": "267388/401139",
+      "upper_exact": "120665/179914",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "upper_suffix_counts": [
+        4,
+        2,
+        1,
+        4
+      ],
+      "positive_count_range": [
+        532,
+        548
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "151937/227468",
+          "upper_exact": "151937/227468"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 796,
+          "maximum_linear_contribution": 6772,
+          "lower_exact": "66464/99671",
+          "upper_exact": "266603/398684"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 5170,
+          "maximum_linear_contribution": 13444,
+          "lower_exact": "1065077/1597194",
+          "upper_exact": "534607/798597"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 9522,
+          "maximum_linear_contribution": 20138,
+          "lower_exact": "533359/799825",
+          "upper_exact": "536013/799825"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 13992,
+          "maximum_linear_contribution": 24512,
+          "lower_exact": "152631/228872",
+          "upper_exact": "1073677/1602104"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 17336,
+          "maximum_linear_contribution": 28864,
+          "lower_exact": "267388/401139",
+          "upper_exact": "268829/401139"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 21710,
+          "maximum_linear_contribution": 33334,
+          "lower_exact": "1071201/1607006",
+          "upper_exact": "1077013/1607006"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 26062,
+          "maximum_linear_contribution": 38936,
+          "lower_exact": "536419/804727",
+          "upper_exact": "1079275/1609454"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 30532,
+          "maximum_linear_contribution": 43310,
+          "lower_exact": "1074533/1611900",
+          "upper_exact": "540461/805950"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 35088,
+          "maximum_linear_contribution": 47662,
+          "lower_exact": "538135/807172",
+          "upper_exact": "1082557/1614344"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 41080,
+          "maximum_linear_contribution": 52132,
+          "lower_exact": "539362/808393",
+          "upper_exact": "542125/808393"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 45592,
+          "maximum_linear_contribution": 56688,
+          "lower_exact": "1080437/1619226",
+          "upper_exact": "120665/179914"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 50062,
+          "maximum_linear_contribution": 59966,
+          "lower_exact": "67633/101354",
+          "upper_exact": "135885/202708"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 54618,
+          "maximum_linear_contribution": 63212,
+          "lower_exact": "1083861/1624100",
+          "upper_exact": "544079/812050"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 60610,
+          "maximum_linear_contribution": 66456,
+          "lower_exact": "1086311/1626534",
+          "upper_exact": "20171/30121"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 66580,
+          "maximum_linear_contribution": 69510,
+          "lower_exact": "1088749/1628966",
+          "upper_exact": "545107/814483"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 72620,
+          "maximum_linear_contribution": 72620,
+          "lower_exact": "1091221/1631396",
+          "upper_exact": "1091221/1631396"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.035087028245216194,
+    "independent_subtraction_upper": -0.026220311622435898,
+    "two_global_corner_differences": [
+      -0.031189944456865515,
+      -0.03026365149847121
+    ],
+    "bound_computation_seconds": 0.011006399989128113
+  },
+  {
+    "session": "2018-09-11-17",
+    "n": 4597,
+    "reference_positive_count": 1156,
+    "reference_auc_U": 0.6383695895918242,
+    "reference_auc_W": 0.6313368005800197,
+    "reference_difference": 0.007032789011804486,
+    "boundary_groups": [
+      "carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure",
+      "carbonZ_2018-09-11-17-27-13_2_both_ailerons_failure",
+      "carbonZ_2018-09-11-17-55-30_1_right_aileron_failure",
+      "carbonZ_2018-09-11-17-55-30_2_left_aileron_failure"
+    ],
+    "paired": {
+      "lower": 0.006910389658489514,
+      "upper": 0.007164627832336394,
+      "lower_exact": "13807/1998006",
+      "upper_exact": "7092/989863",
+      "lower_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "positive_count_range": [
+        1148,
+        1164
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "7092/989863",
+          "upper_exact": "7092/989863"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -210,
+          "maximum_linear_contribution": -24,
+          "lower_exact": "9421/1320584",
+          "upper_exact": "2363/330146"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -436,
+          "maximum_linear_contribution": -60,
+          "lower_exact": "563/79281",
+          "upper_exact": "4723/660675"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -620,
+          "maximum_linear_contribution": -108,
+          "lower_exact": "14029/1983173",
+          "upper_exact": "14157/1983173"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -806,
+          "maximum_linear_contribution": -156,
+          "lower_exact": "5593/793728",
+          "upper_exact": "943/132288"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -902,
+          "maximum_linear_contribution": -206,
+          "lower_exact": "27917/3970932",
+          "upper_exact": "28265/3970932"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -1000,
+          "maximum_linear_contribution": -262,
+          "lower_exact": "13934/1986611",
+          "upper_exact": "2567/361202"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -1082,
+          "maximum_linear_contribution": -312,
+          "lower_exact": "27827/3975510",
+          "upper_exact": "4702/662585"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": -1128,
+          "maximum_linear_contribution": -380,
+          "lower_exact": "2317/331483",
+          "upper_exact": "14089/1988898"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": -1166,
+          "maximum_linear_contribution": -476,
+          "lower_exact": "5557/796016",
+          "upper_exact": "2813/398008"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": -1218,
+          "maximum_linear_contribution": -574,
+          "lower_exact": "487/69866",
+          "upper_exact": "28081/3982362"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": -1284,
+          "maximum_linear_contribution": -634,
+          "lower_exact": "4621/664107",
+          "upper_exact": "28051/3984642"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": -1330,
+          "maximum_linear_contribution": -702,
+          "lower_exact": "27703/3986920",
+          "upper_exact": "28017/3986920"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": -1356,
+          "maximum_linear_contribution": -912,
+          "lower_exact": "4615/664866",
+          "upper_exact": "2326/332433"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": -1420,
+          "maximum_linear_contribution": -1138,
+          "lower_exact": "13829/1995735",
+          "upper_exact": "27799/3991470"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": -1466,
+          "maximum_linear_contribution": -1322,
+          "lower_exact": "27635/3993742",
+          "upper_exact": "27707/3993742"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": -1508,
+          "maximum_linear_contribution": -1508,
+          "lower_exact": "13807/1998006",
+          "upper_exact": "13807/1998006"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.635558531837234,
+      "upper": 0.6412185448892546,
+      "lower_exact": "5032927/7918904",
+      "upper_exact": "2562317/3996012",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        1148,
+        1164
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "5032927/7918904",
+          "upper_exact": "5032927/7918904"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 6694,
+          "maximum_linear_contribution": 8686,
+          "lower_exact": "5037323/7923504",
+          "upper_exact": "5039315/7923504"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 13620,
+          "maximum_linear_contribution": 17344,
+          "lower_exact": "5041949/7928100",
+          "upper_exact": "1681891/2642700"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 20628,
+          "maximum_linear_contribution": 25956,
+          "lower_exact": "5046655/7932692",
+          "upper_exact": "5051983/7932692"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 27644,
+          "maximum_linear_contribution": 34490,
+          "lower_exact": "561263/881920",
+          "upper_exact": "1686071/2645760"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 35707,
+          "maximum_linear_contribution": 42990,
+          "lower_exact": "421427/661822",
+          "upper_exact": "5064407/7941864"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 43765,
+          "maximum_linear_contribution": 51416,
+          "lower_exact": "2531437/3973222",
+          "upper_exact": "5070525/7946444"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 51969,
+          "maximum_linear_contribution": 59916,
+          "lower_exact": "1267192/1987755",
+          "upper_exact": "145049/227172"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 60387,
+          "maximum_linear_contribution": 68328,
+          "lower_exact": "149261/233988",
+          "upper_exact": "5082815/7955592"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 69045,
+          "maximum_linear_contribution": 76391,
+          "lower_exact": "2540609/3980080",
+          "upper_exact": "97857/153080"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 77497,
+          "maximum_linear_contribution": 84449,
+          "lower_exact": "2543677/3982362",
+          "upper_exact": "849051/1327454"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 85993,
+          "maximum_linear_contribution": 92659,
+          "lower_exact": "141487/221369",
+          "upper_exact": "850033/1328214"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 94411,
+          "maximum_linear_contribution": 101071,
+          "lower_exact": "509963/797384",
+          "upper_exact": "72947/113912"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 103069,
+          "maximum_linear_contribution": 107765,
+          "lower_exact": "2552983/3989196",
+          "upper_exact": "851777/1329732"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 111681,
+          "maximum_linear_contribution": 114691,
+          "lower_exact": "365161/570210",
+          "upper_exact": "60896/95035"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 120215,
+          "maximum_linear_contribution": 121699,
+          "lower_exact": "150543/234926",
+          "upper_exact": "2559973/3993742"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 128715,
+          "maximum_linear_contribution": 128715,
+          "lower_exact": "2562317/3996012",
+          "upper_exact": "2562317/3996012"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.6283939040048977,
+      "upper": 0.6343081552307651,
+      "lower_exact": "4976191/7918904",
+      "upper_exact": "844901/1332004",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        1148,
+        1164
+      ],
+      "uncertain_rows": 16,
+      "groups": 4,
+      "reachable_count_states": 17,
+      "dp_transitions": 140,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "4976191/7918904",
+          "upper_exact": "4976191/7918904"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 6904,
+          "maximum_linear_contribution": 8710,
+          "lower_exact": "4980797/7923504",
+          "upper_exact": "4982603/7923504"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 14056,
+          "maximum_linear_contribution": 17404,
+          "lower_exact": "553961/880900",
+          "upper_exact": "554333/880900"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 21248,
+          "maximum_linear_contribution": 26064,
+          "lower_exact": "4990539/7932692",
+          "upper_exact": "4995355/7932692"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 28450,
+          "maximum_linear_contribution": 34648,
+          "lower_exact": "4995437/7937280",
+          "upper_exact": "1000327/1587456"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 36609,
+          "maximum_linear_contribution": 43216,
+          "lower_exact": "357235/567276",
+          "upper_exact": "1669299/2647288"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 44765,
+          "maximum_linear_contribution": 51688,
+          "lower_exact": "2503569/3973222",
+          "upper_exact": "5014061/7946444"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 53051,
+          "maximum_linear_contribution": 60254,
+          "lower_exact": "835519/1325170",
+          "upper_exact": "1673439/2650340"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 61515,
+          "maximum_linear_contribution": 68708,
+          "lower_exact": "2509633/3977796",
+          "upper_exact": "5026459/7955592"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 70209,
+          "maximum_linear_contribution": 76867,
+          "lower_exact": "2512823/3980080",
+          "upper_exact": "314519/497510"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 78697,
+          "maximum_linear_contribution": 85023,
+          "lower_exact": "2515909/3982362",
+          "upper_exact": "1259536/1991181"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 87253,
+          "maximum_linear_contribution": 93319,
+          "lower_exact": "139946/221369",
+          "upper_exact": "280229/442738"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 95717,
+          "maximum_linear_contribution": 101773,
+          "lower_exact": "18015/28478",
+          "upper_exact": "315641/498365"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 104411,
+          "maximum_linear_contribution": 108677,
+          "lower_exact": "420881/664866",
+          "upper_exact": "842473/1329732"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 113071,
+          "maximum_linear_contribution": 115829,
+          "lower_exact": "421409/665245",
+          "upper_exact": "2529833/3991470"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 121655,
+          "maximum_linear_contribution": 123021,
+          "lower_exact": "2531583/3993742",
+          "upper_exact": "1266133/1996871"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 130223,
+          "maximum_linear_contribution": 130223,
+          "lower_exact": "844901/1332004",
+          "upper_exact": "844901/1332004"
+        }
+      ]
+    },
+    "independent_subtraction_lower": 0.0012503766064689687,
+    "independent_subtraction_upper": 0.01282464088435694,
+    "two_global_corner_differences": [
+      0.00716462783233629,
+      0.006910389658489446
+    ],
+    "bound_computation_seconds": 0.015348699991591275
+  },
+  {
+    "session": "2018-10-05-14",
+    "n": 5431,
+    "reference_positive_count": 1056,
+    "reference_auc_U": 0.6721515151515152,
+    "reference_auc_W": 0.6802839826839827,
+    "reference_difference": -0.008132467532467547,
+    "boundary_groups": [
+      "carbonZ_2018-10-05-14-34-20_2_right_aileron_failure_with_emr_traj",
+      "carbonZ_2018-10-05-14-37-22_2_right_aileron_failure",
+      "carbonZ_2018-10-05-14-37-22_3_left_aileron_failure"
+    ],
+    "paired": {
+      "lower": -0.008253823328007304,
+      "upper": -0.007974132078472753,
+      "lower_exact": "-904/109525",
+      "upper_exact": "-4111/515542",
+      "lower_suffix_counts": [
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        1050,
+        1062
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-904/109525",
+          "upper_exact": "-904/109525"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -8,
+          "maximum_linear_contribution": 354,
+          "lower_exact": "-9493/1150845",
+          "upper_exact": "-12597/1534460"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -32,
+          "maximum_linear_contribution": 768,
+          "lower_exact": "-9496/1151677",
+          "upper_exact": "-324/39713"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -8,
+          "maximum_linear_contribution": 1124,
+          "lower_exact": "-1726/209547",
+          "upper_exact": "-18703/2305017"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 24,
+          "maximum_linear_contribution": 1572,
+          "lower_exact": "-6326/768893",
+          "upper_exact": "-6197/768893"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 88,
+          "maximum_linear_contribution": 1596,
+          "lower_exact": "-9481/1154170",
+          "upper_exact": "-3717/461668"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 120,
+          "maximum_linear_contribution": 1628,
+          "lower_exact": "-3159/385000",
+          "upper_exact": "-18577/2310000"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 192,
+          "maximum_linear_contribution": 1700,
+          "lower_exact": "-2104/256851",
+          "upper_exact": "-18559/2311659"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 366,
+          "maximum_linear_contribution": 1874,
+          "lower_exact": "-37785/4626634",
+          "upper_exact": "-37031/4626634"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 720,
+          "maximum_linear_contribution": 1866,
+          "lower_exact": "-3134/385829",
+          "upper_exact": "-12345/1543316"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 1134,
+          "maximum_linear_contribution": 1842,
+          "lower_exact": "-12467/1544420",
+          "upper_exact": "-233/29140"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 1490,
+          "maximum_linear_contribution": 1906,
+          "lower_exact": "-37223/4636570",
+          "upper_exact": "-7403/927314"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 1938,
+          "maximum_linear_contribution": 1938,
+          "lower_exact": "-4111/515542",
+          "upper_exact": "-4111/515542"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.671165473646716,
+      "upper": 0.6730875860923865,
+      "lower_exact": "3105237/4626634",
+      "upper_exact": "1552597/2306679",
+      "lower_suffix_counts": [
+        0,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        4,
+        0,
+        0
+      ],
+      "positive_count_range": [
+        1050,
+        1062
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "3095227/4600050",
+          "upper_exact": "3095227/4600050"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 4426,
+          "maximum_linear_contribution": 7378,
+          "lower_exact": "3096389/4603380",
+          "upper_exact": "619573/920676"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 8986,
+          "maximum_linear_contribution": 14386,
+          "lower_exact": "3097617/4606708",
+          "upper_exact": "3100317/4606708"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 13524,
+          "maximum_linear_contribution": 21468,
+          "lower_exact": "3098833/4610034",
+          "upper_exact": "3102805/4610034"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 17764,
+          "maximum_linear_contribution": 28354,
+          "lower_exact": "182347/271374",
+          "upper_exact": "1552597/2306679"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 22190,
+          "maximum_linear_contribution": 32914,
+          "lower_exact": "3101057/4616680",
+          "upper_exact": "3106419/4616680"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 27138,
+          "maximum_linear_contribution": 37728,
+          "lower_exact": "124099/184800",
+          "upper_exact": "310777/462000"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 32084,
+          "maximum_linear_contribution": 42674,
+          "lower_exact": "443413/660474",
+          "upper_exact": "1554593/2311659"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 36892,
+          "maximum_linear_contribution": 47482,
+          "lower_exact": "3105237/4626634",
+          "upper_exact": "1555266/2313317"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 44270,
+          "maximum_linear_contribution": 52042,
+          "lower_exact": "3107867/4629948",
+          "upper_exact": "1037251/1543316"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 51278,
+          "maximum_linear_contribution": 56590,
+          "lower_exact": "3110311/4633260",
+          "upper_exact": "3112967/4633260"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 58360,
+          "maximum_linear_contribution": 61006,
+          "lower_exact": "3112791/4636570",
+          "upper_exact": "1557057/2318285"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 65246,
+          "maximum_linear_contribution": 65246,
+          "lower_exact": "1557586/2319939",
+          "upper_exact": "1557586/2319939"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.6793323180523897,
+      "upper": 0.6811687289074224,
+      "lower_exact": "1571511/2313317",
+      "upper_exact": "1046737/1536678",
+      "lower_suffix_counts": [
+        0,
+        4,
+        4
+      ],
+      "upper_suffix_counts": [
+        3,
+        0,
+        0
+      ],
+      "positive_count_range": [
+        1050,
+        1062
+      ],
+      "uncertain_rows": 12,
+      "groups": 3,
+      "reachable_count_states": 13,
+      "dp_transitions": 75,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "48203/70770",
+          "upper_exact": "48203/70770"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 4434,
+          "maximum_linear_contribution": 7024,
+          "lower_exact": "1044787/1534460",
+          "upper_exact": "783914/1150845"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 8970,
+          "maximum_linear_contribution": 13618,
+          "lower_exact": "3135577/4606708",
+          "upper_exact": "3137901/4606708"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 13396,
+          "maximum_linear_contribution": 20344,
+          "lower_exact": "1045579/1536678",
+          "upper_exact": "1046737/1536678"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 17462,
+          "maximum_linear_contribution": 26782,
+          "lower_exact": "1568858/2306679",
+          "upper_exact": "1571188/2306679"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 21896,
+          "maximum_linear_contribution": 31318,
+          "lower_exact": "1569439/2308340",
+          "upper_exact": "3143589/4616680"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 26868,
+          "maximum_linear_contribution": 36188,
+          "lower_exact": "785077/1155000",
+          "upper_exact": "393121/577500"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 31750,
+          "maximum_linear_contribution": 41070,
+          "lower_exact": "1570846/2311659",
+          "upper_exact": "524392/770553"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 36526,
+          "maximum_linear_contribution": 45846,
+          "lower_exact": "1571511/2313317",
+          "upper_exact": "1573841/2313317"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 43550,
+          "maximum_linear_contribution": 50382,
+          "lower_exact": "3145475/4629948",
+          "upper_exact": "3148891/4629948"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 50144,
+          "maximum_linear_contribution": 54898,
+          "lower_exact": "786928/1158315",
+          "upper_exact": "3150089/4633260"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 56870,
+          "maximum_linear_contribution": 59242,
+          "lower_exact": "1575007/2318285",
+          "upper_exact": "315120/463657"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 63308,
+          "maximum_linear_contribution": 63308,
+          "lower_exact": "3152171/4639878",
+          "upper_exact": "3152171/4639878"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.010003255260706426,
+    "independent_subtraction_upper": -0.006244731960003207,
+    "two_global_corner_differences": [
+      -0.008253823328007392,
+      -0.007974132078472751
+    ],
+    "bound_computation_seconds": 0.01671689993236214
+  },
+  {
+    "session": "2018-10-05-15",
+    "n": 3179,
+    "reference_positive_count": 306,
+    "reference_auc_U": 0.9989899196713145,
+    "reference_auc_W": 0.9985406159215049,
+    "reference_difference": 0.0004493037498095598,
+    "boundary_groups": [
+      "carbonZ_2018-10-05-15-52-12_3_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-05-15-55-10_engine_failure_with_emr_traj"
+    ],
+    "paired": {
+      "lower": 0.00014156578665690668,
+      "upper": 0.0007049775688955351,
+      "lower_exact": "41/289618",
+      "upper_exact": "33/46810",
+      "lower_suffix_counts": [
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4
+      ],
+      "positive_count_range": [
+        302,
+        310
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "41/289618",
+          "upper_exact": "41/289618"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 12,
+          "maximum_linear_contribution": 254,
+          "lower_exact": "43/290476",
+          "upper_exact": "125/435714"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 26,
+          "maximum_linear_contribution": 518,
+          "lower_exact": "17/109250",
+          "upper_exact": "191/437000"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 30,
+          "maximum_linear_contribution": 768,
+          "lower_exact": "23/146095",
+          "upper_exact": "169/292190"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 38,
+          "maximum_linear_contribution": 970,
+          "lower_exact": "71/439569",
+          "upper_exact": "304/439569"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 292,
+          "maximum_linear_contribution": 982,
+          "lower_exact": "269/881704",
+          "upper_exact": "1/1436"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 556,
+          "maximum_linear_contribution": 996,
+          "lower_exact": "401/884268",
+          "upper_exact": "69/98252"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 806,
+          "maximum_linear_contribution": 1000,
+          "lower_exact": "263/443415",
+          "upper_exact": "89/126690"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 1008,
+          "maximum_linear_contribution": 1008,
+          "lower_exact": "33/46810",
+          "upper_exact": "33/46810"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9984041185797906,
+      "upper": 0.999646348836944,
+      "lower_exact": "877735/879138",
+      "upper_exact": "87626/87657",
+      "lower_suffix_counts": [
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        3,
+        0
+      ],
+      "positive_count_range": [
+        302,
+        310
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "144757/144809",
+          "upper_exact": "144757/144809"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 5164,
+          "maximum_linear_contribution": 5750,
+          "lower_exact": "870821/871428",
+          "upper_exact": "435557/435714"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 10348,
+          "maximum_linear_contribution": 11504,
+          "lower_exact": "873109/874000",
+          "upper_exact": "873687/874000"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 15544,
+          "maximum_linear_contribution": 17260,
+          "lower_exact": "437701/438285",
+          "upper_exact": "87626/87657"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 20822,
+          "maximum_linear_contribution": 22978,
+          "lower_exact": "877735/879138",
+          "upper_exact": "67601/67626"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 26572,
+          "maximum_linear_contribution": 28142,
+          "lower_exact": "880303/881704",
+          "upper_exact": "110136/110213"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 32326,
+          "maximum_linear_contribution": 33326,
+          "lower_exact": "220718/221067",
+          "upper_exact": "31549/31581"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 38082,
+          "maximum_linear_contribution": 38522,
+          "lower_exact": "295147/295610",
+          "upper_exact": "126523/126690"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 43800,
+          "maximum_linear_contribution": 43800,
+          "lower_exact": "88799/88939",
+          "upper_exact": "88799/88939"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9977125320484383,
+      "upper": 0.9994993405106036,
+      "lower_exact": "877127/879138",
+      "upper_exact": "289473/289618",
+      "lower_suffix_counts": [
+        0,
+        4
+      ],
+      "upper_suffix_counts": [
+        0,
+        0
+      ],
+      "positive_count_range": [
+        302,
+        310
+      ],
+      "uncertain_rows": 8,
+      "groups": 2,
+      "reachable_count_states": 9,
+      "dp_transitions": 30,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "289473/289618",
+          "upper_exact": "289473/289618"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 4910,
+          "maximum_linear_contribution": 5738,
+          "lower_exact": "870571/871428",
+          "upper_exact": "870985/871428"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 9830,
+          "maximum_linear_contribution": 11478,
+          "lower_exact": "45933/46000",
+          "upper_exact": "873551/874000"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 14776,
+          "maximum_linear_contribution": 17230,
+          "lower_exact": "174979/175314",
+          "upper_exact": "438061/438285"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 19852,
+          "maximum_linear_contribution": 22940,
+          "lower_exact": "877127/879138",
+          "upper_exact": "878671/879138"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 25590,
+          "maximum_linear_contribution": 27850,
+          "lower_exact": "879689/881704",
+          "upper_exact": "880819/881704"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 31330,
+          "maximum_linear_contribution": 32770,
+          "lower_exact": "882251/884268",
+          "upper_exact": "882971/884268"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 37082,
+          "maximum_linear_contribution": 37716,
+          "lower_exact": "442409/443415",
+          "upper_exact": "59009/59122"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 42792,
+          "maximum_linear_contribution": 42792,
+          "lower_exact": "887363/889390",
+          "upper_exact": "887363/889390"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.0010952219308129642,
+    "independent_subtraction_upper": 0.0019338167885056409,
+    "two_global_corner_differences": [
+      0.00014156578665691644,
+      0.0007049775688955373
+    ],
+    "bound_computation_seconds": 0.009610099950805306
+  },
+  {
+    "session": "2018-10-05-16",
+    "n": 922,
+    "reference_positive_count": 160,
+    "reference_auc_U": 0.999983595800525,
+    "reference_auc_W": 0.999983595800525,
+    "reference_difference": 0.0,
+    "boundary_groups": [
+      "carbonZ_2018-10-05-16-04-46_engine_failure_with_emr_traj"
+    ],
+    "paired": {
+      "lower": 0.0,
+      "upper": 0.0,
+      "lower_exact": "0",
+      "upper_exact": "0",
+      "lower_suffix_counts": [
+        0
+      ],
+      "upper_suffix_counts": [
+        0
+      ],
+      "positive_count_range": [
+        158,
+        162
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "0",
+          "upper_exact": "0"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9999835142642828,
+      "upper": 1.0,
+      "lower_exact": "121315/121317",
+      "upper_exact": "1",
+      "lower_suffix_counts": [
+        1
+      ],
+      "upper_suffix_counts": [
+        0
+      ],
+      "positive_count_range": [
+        158,
+        162
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 1524,
+          "maximum_linear_contribution": 1524,
+          "lower_exact": "121315/121317",
+          "upper_exact": "121315/121317"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 3050,
+          "maximum_linear_contribution": 3050,
+          "lower_exact": "60959/60960",
+          "upper_exact": "60959/60960"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 4578,
+          "maximum_linear_contribution": 4578,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 6100,
+          "maximum_linear_contribution": 6100,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9999835142642828,
+      "upper": 1.0,
+      "lower_exact": "121315/121317",
+      "upper_exact": "1",
+      "lower_suffix_counts": [
+        1
+      ],
+      "upper_suffix_counts": [
+        0
+      ],
+      "positive_count_range": [
+        158,
+        162
+      ],
+      "uncertain_rows": 4,
+      "groups": 1,
+      "reachable_count_states": 5,
+      "dp_transitions": 5,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 1524,
+          "maximum_linear_contribution": 1524,
+          "lower_exact": "121315/121317",
+          "upper_exact": "121315/121317"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 3050,
+          "maximum_linear_contribution": 3050,
+          "lower_exact": "60959/60960",
+          "upper_exact": "60959/60960"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 4578,
+          "maximum_linear_contribution": 4578,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 6100,
+          "maximum_linear_contribution": 6100,
+          "lower_exact": "1",
+          "upper_exact": "1"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -1.6485735717170717e-05,
+    "independent_subtraction_upper": 1.6485735717170717e-05,
+    "two_global_corner_differences": [
+      0.0,
+      0.0
+    ],
+    "bound_computation_seconds": 0.0028046000516042113
+  },
+  {
+    "session": "2018-10-18-11",
+    "n": 7236,
+    "reference_positive_count": 793,
+    "reference_auc_U": 0.9983496757578681,
+    "reference_auc_W": 0.9983582875067597,
+    "reference_difference": -8.611748891551585e-06,
+    "boundary_groups": [
+      "carbonZ_2018-10-18-11-03-57_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-18-11-04-00_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-18-11-04-08_1_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-18-11-04-08_2_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-18-11-04-35_engine_failure_with_emr_traj",
+      "carbonZ_2018-10-18-11-06-06_engine_failure_with_emr_traj"
+    ],
+    "paired": {
+      "lower": -0.00017574918024855672,
+      "upper": 0.00010903231877014649,
+      "lower_exact": "-178/1012807",
+      "upper_exact": "562/5154435",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        0,
+        4,
+        4,
+        4
+      ],
+      "positive_count_range": [
+        781,
+        805
+      ],
+      "uncertain_rows": 24,
+      "groups": 6,
+      "reachable_count_states": 25,
+      "dp_transitions": 330,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "-256/5041355",
+          "upper_exact": "-256/5041355"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": -30,
+          "maximum_linear_contribution": 100,
+          "lower_exact": "-271/5047028",
+          "upper_exact": "-103/2523514"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": -42,
+          "maximum_linear_contribution": 198,
+          "lower_exact": "-277/5052699",
+          "upper_exact": "-157/5052699"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": -610,
+          "maximum_linear_contribution": 324,
+          "lower_exact": "-561/5058368",
+          "upper_exact": "-47/2529184"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": -1268,
+          "maximum_linear_contribution": 682,
+          "lower_exact": "-178/1012807",
+          "upper_exact": "17/1012807"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": -1250,
+          "maximum_linear_contribution": 750,
+          "lower_exact": "-881/5069700",
+          "upper_exact": "119/5069700"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": -1228,
+          "maximum_linear_contribution": 808,
+          "lower_exact": "-870/5075363",
+          "upper_exact": "148/5075363"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": -1208,
+          "maximum_linear_contribution": 1006,
+          "lower_exact": "-215/1270256",
+          "upper_exact": "19/390848"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": -1176,
+          "maximum_linear_contribution": 1292,
+          "lower_exact": "-844/5086683",
+          "upper_exact": "130/1695561"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": -1154,
+          "maximum_linear_contribution": 1332,
+          "lower_exact": "-833/5092340",
+          "upper_exact": "41/509234"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": -1132,
+          "maximum_linear_contribution": 1366,
+          "lower_exact": "-822/5097995",
+          "upper_exact": "61/728285"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": -1112,
+          "maximum_linear_contribution": 1406,
+          "lower_exact": "-203/1275912",
+          "upper_exact": "149/1701216"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": -1078,
+          "maximum_linear_contribution": 1446,
+          "lower_exact": "-795/5109299",
+          "upper_exact": "467/5109299"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": -1038,
+          "maximum_linear_contribution": 1478,
+          "lower_exact": "-775/5114948",
+          "upper_exact": "483/5114948"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": -1004,
+          "maximum_linear_contribution": 1504,
+          "lower_exact": "-758/5120595",
+          "upper_exact": "496/5120595"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": -964,
+          "maximum_linear_contribution": 1534,
+          "lower_exact": "-369/2563120",
+          "upper_exact": "73/732320"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": -924,
+          "maximum_linear_contribution": 1552,
+          "lower_exact": "-718/5131883",
+          "upper_exact": "520/5131883"
+        },
+        {
+          "uncertain_positives": 17,
+          "minimum_linear_contribution": -868,
+          "maximum_linear_contribution": 1574,
+          "lower_exact": "-115/856254",
+          "upper_exact": "59/570836"
+        },
+        {
+          "uncertain_positives": 18,
+          "minimum_linear_contribution": -828,
+          "maximum_linear_contribution": 1598,
+          "lower_exact": "-670/5143163",
+          "upper_exact": "543/5143163"
+        },
+        {
+          "uncertain_positives": 19,
+          "minimum_linear_contribution": -728,
+          "maximum_linear_contribution": 1628,
+          "lower_exact": "-31/257440",
+          "upper_exact": "279/2574400"
+        },
+        {
+          "uncertain_positives": 20,
+          "minimum_linear_contribution": -630,
+          "maximum_linear_contribution": 1636,
+          "lower_exact": "-571/5154435",
+          "upper_exact": "562/5154435"
+        },
+        {
+          "uncertain_positives": 21,
+          "minimum_linear_contribution": -542,
+          "maximum_linear_contribution": 1606,
+          "lower_exact": "-527/5160068",
+          "upper_exact": "547/5160068"
+        },
+        {
+          "uncertain_positives": 22,
+          "minimum_linear_contribution": -314,
+          "maximum_linear_contribution": 1594,
+          "lower_exact": "-59/737957",
+          "upper_exact": "541/5165699"
+        },
+        {
+          "uncertain_positives": 23,
+          "minimum_linear_contribution": -28,
+          "maximum_linear_contribution": 1026,
+          "lower_exact": "-15/287296",
+          "upper_exact": "257/5171328"
+        },
+        {
+          "uncertain_positives": 24,
+          "minimum_linear_contribution": 368,
+          "maximum_linear_contribution": 368,
+          "lower_exact": "-72/5176955",
+          "upper_exact": "-72/5176955"
+        }
+      ]
+    },
+    "marginal_U": {
+      "lower": 0.9955418541760817,
+      "upper": 0.9984642409719964,
+      "lower_exact": "5086521/5109299",
+      "upper_exact": "5112731/5120595",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4,
+        4,
+        4,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        2,
+        0,
+        0,
+        4
+      ],
+      "positive_count_range": [
+        781,
+        805
+      ],
+      "uncertain_rows": 24,
+      "groups": 6,
+      "reachable_count_states": 25,
+      "dp_transitions": 330,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "457488/458305",
+          "upper_exact": "457488/458305"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 12822,
+          "maximum_linear_contribution": 13244,
+          "lower_exact": "5037997/5047028",
+          "upper_exact": "179936/180251"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 25656,
+          "maximum_linear_contribution": 26492,
+          "lower_exact": "5043631/5052699",
+          "upper_exact": "5044049/5052699"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 33302,
+          "maximum_linear_contribution": 39660,
+          "lower_exact": "2523335/2529184",
+          "upper_exact": "721407/722624"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 40018,
+          "maximum_linear_contribution": 52760,
+          "lower_exact": "5049243/5064035",
+          "upper_exact": "5055614/5064035"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 52840,
+          "maximum_linear_contribution": 65862,
+          "lower_exact": "140413/140825",
+          "upper_exact": "5061379/5069700"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 65674,
+          "maximum_linear_contribution": 78880,
+          "lower_exact": "5060498/5075363",
+          "upper_exact": "5067101/5075363"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 76756,
+          "maximum_linear_contribution": 91906,
+          "lower_exact": "5065251/5081024",
+          "upper_exact": "2536413/2540512"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 83472,
+          "maximum_linear_contribution": 104992,
+          "lower_exact": "5067820/5086683",
+          "upper_exact": "1692860/1695561"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 96312,
+          "maximum_linear_contribution": 118010,
+          "lower_exact": "507345/509234",
+          "upper_exact": "462209/462940"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 109184,
+          "maximum_linear_contribution": 131036,
+          "lower_exact": "145117/145657",
+          "upper_exact": "5090021/5097995"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 120490,
+          "maximum_linear_contribution": 144066,
+          "lower_exact": "141221/141768",
+          "upper_exact": "159242/159489"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 127206,
+          "maximum_linear_contribution": 156984,
+          "lower_exact": "5086521/5109299",
+          "upper_exact": "5101410/5109299"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 140224,
+          "maximum_linear_contribution": 169886,
+          "lower_exact": "1273059/1278737",
+          "upper_exact": "5107067/5114948"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 153250,
+          "maximum_linear_contribution": 182804,
+          "lower_exact": "1699318/1706865",
+          "upper_exact": "5112731/5120595"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 166280,
+          "maximum_linear_contribution": 195644,
+          "lower_exact": "5103673/5126240",
+          "upper_exact": "1023671/1025248"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 179198,
+          "maximum_linear_contribution": 208516,
+          "lower_exact": "5109335/5131883",
+          "upper_exact": "5123994/5131883"
+        },
+        {
+          "uncertain_positives": 17,
+          "minimum_linear_contribution": 192366,
+          "maximum_linear_contribution": 221338,
+          "lower_exact": "5115121/5137524",
+          "upper_exact": "8423/8436"
+        },
+        {
+          "uncertain_positives": 18,
+          "minimum_linear_contribution": 205372,
+          "maximum_linear_contribution": 234172,
+          "lower_exact": "301225/302539",
+          "upper_exact": "5135225/5143163"
+        },
+        {
+          "uncertain_positives": 19,
+          "minimum_linear_contribution": 218388,
+          "maximum_linear_contribution": 247024,
+          "lower_exact": "5126533/5148800",
+          "upper_exact": "5140851/5148800"
+        },
+        {
+          "uncertain_positives": 20,
+          "minimum_linear_contribution": 231496,
+          "maximum_linear_contribution": 259074,
+          "lower_exact": "570254/572715",
+          "upper_exact": "93565/93717"
+        },
+        {
+          "uncertain_positives": 21,
+          "minimum_linear_contribution": 244740,
+          "maximum_linear_contribution": 266556,
+          "lower_exact": "2569053/2580034",
+          "upper_exact": "2574507/2580034"
+        },
+        {
+          "uncertain_positives": 22,
+          "minimum_linear_contribution": 257980,
+          "maximum_linear_contribution": 273272,
+          "lower_exact": "5143923/5165699",
+          "upper_exact": "5151569/5165699"
+        },
+        {
+          "uncertain_positives": 23,
+          "minimum_linear_contribution": 271082,
+          "maximum_linear_contribution": 279244,
+          "lower_exact": "2574835/2585664",
+          "upper_exact": "572639/574592"
+        },
+        {
+          "uncertain_positives": 24,
+          "minimum_linear_contribution": 284190,
+          "maximum_linear_contribution": 284190,
+          "lower_exact": "5155419/5176955",
+          "upper_exact": "5155419/5176955"
+        }
+      ]
+    },
+    "marginal_W": {
+      "lower": 0.9955896102381168,
+      "upper": 0.9984847464015413,
+      "lower_exact": "5086765/5109299",
+      "upper_exact": "5112836/5120595",
+      "lower_suffix_counts": [
+        0,
+        0,
+        4,
+        4,
+        4,
+        0
+      ],
+      "upper_suffix_counts": [
+        4,
+        4,
+        2,
+        0,
+        0,
+        4
+      ],
+      "positive_count_range": [
+        781,
+        805
+      ],
+      "uncertain_rows": 24,
+      "groups": 6,
+      "reachable_count_states": 25,
+      "dp_transitions": 330,
+      "states": [
+        {
+          "uncertain_positives": 0,
+          "minimum_linear_contribution": 0,
+          "maximum_linear_contribution": 0,
+          "lower_exact": "5032624/5041355",
+          "upper_exact": "5032624/5041355"
+        },
+        {
+          "uncertain_positives": 1,
+          "minimum_linear_contribution": 12722,
+          "maximum_linear_contribution": 13204,
+          "lower_exact": "5038203/5047028",
+          "upper_exact": "1259611/1261757"
+        },
+        {
+          "uncertain_positives": 2,
+          "minimum_linear_contribution": 25458,
+          "maximum_linear_contribution": 26418,
+          "lower_exact": "5043788/5052699",
+          "upper_exact": "5044268/5052699"
+        },
+        {
+          "uncertain_positives": 3,
+          "minimum_linear_contribution": 33912,
+          "maximum_linear_contribution": 39554,
+          "lower_exact": "721033/722624",
+          "upper_exact": "180359/180656"
+        },
+        {
+          "uncertain_positives": 4,
+          "minimum_linear_contribution": 41286,
+          "maximum_linear_contribution": 52614,
+          "lower_exact": "5050133/5064035",
+          "upper_exact": "5055797/5064035"
+        },
+        {
+          "uncertain_positives": 5,
+          "minimum_linear_contribution": 54008,
+          "maximum_linear_contribution": 65676,
+          "lower_exact": "421309/422475",
+          "upper_exact": "2530771/2534850"
+        },
+        {
+          "uncertain_positives": 6,
+          "minimum_linear_contribution": 66744,
+          "maximum_linear_contribution": 78676,
+          "lower_exact": "5061289/5075363",
+          "upper_exact": "5067255/5075363"
+        },
+        {
+          "uncertain_positives": 7,
+          "minimum_linear_contribution": 76684,
+          "maximum_linear_contribution": 91680,
+          "lower_exact": "5065471/5081024",
+          "upper_exact": "5072969/5081024"
+        },
+        {
+          "uncertain_positives": 8,
+          "minimum_linear_contribution": 84058,
+          "maximum_linear_contribution": 104742,
+          "lower_exact": "5068369/5086683",
+          "upper_exact": "5078711/5086683"
+        },
+        {
+          "uncertain_positives": 9,
+          "minimum_linear_contribution": 96830,
+          "maximum_linear_contribution": 117742,
+          "lower_exact": "1014793/1018468",
+          "upper_exact": "5084421/5092340"
+        },
+        {
+          "uncertain_positives": 10,
+          "minimum_linear_contribution": 109674,
+          "maximum_linear_contribution": 130746,
+          "lower_exact": "5079596/5097995",
+          "upper_exact": "5090132/5097995"
+        },
+        {
+          "uncertain_positives": 11,
+          "minimum_linear_contribution": 119808,
+          "maximum_linear_contribution": 143756,
+          "lower_exact": "5083871/5103648",
+          "upper_exact": "188735/189024"
+        },
+        {
+          "uncertain_positives": 12,
+          "minimum_linear_contribution": 127182,
+          "maximum_linear_contribution": 156684,
+          "lower_exact": "5086765/5109299",
+          "upper_exact": "5101516/5109299"
+        },
+        {
+          "uncertain_positives": 13,
+          "minimum_linear_contribution": 140182,
+          "maximum_linear_contribution": 169618,
+          "lower_exact": "5092471/5114948",
+          "upper_exact": "5107189/5114948"
+        },
+        {
+          "uncertain_positives": 14,
+          "minimum_linear_contribution": 153186,
+          "maximum_linear_contribution": 182502,
+          "lower_exact": "5098178/5120595",
+          "upper_exact": "5112836/5120595"
+        },
+        {
+          "uncertain_positives": 15,
+          "minimum_linear_contribution": 166196,
+          "maximum_linear_contribution": 195274,
+          "lower_exact": "5103887/5126240",
+          "upper_exact": "2559213/2563120"
+        },
+        {
+          "uncertain_positives": 16,
+          "minimum_linear_contribution": 179080,
+          "maximum_linear_contribution": 208118,
+          "lower_exact": "5109532/5131883",
+          "upper_exact": "5124051/5131883"
+        },
+        {
+          "uncertain_positives": 17,
+          "minimum_linear_contribution": 192216,
+          "maximum_linear_contribution": 220840,
+          "lower_exact": "2557651/2568762",
+          "upper_exact": "366401/366966"
+        },
+        {
+          "uncertain_positives": 18,
+          "minimum_linear_contribution": 205196,
+          "maximum_linear_contribution": 233576,
+          "lower_exact": "5120993/5143163",
+          "upper_exact": "5135183/5143163"
+        },
+        {
+          "uncertain_positives": 19,
+          "minimum_linear_contribution": 218182,
+          "maximum_linear_contribution": 246340,
+          "lower_exact": "2563343/2574400",
+          "upper_exact": "1028153/1029760"
+        },
+        {
+          "uncertain_positives": 20,
+          "minimum_linear_contribution": 231282,
+          "maximum_linear_contribution": 258162,
+          "lower_exact": "93317/93717",
+          "upper_exact": "1029175/1030887"
+        },
+        {
+          "uncertain_positives": 21,
+          "minimum_linear_contribution": 244486,
+          "maximum_linear_contribution": 266212,
+          "lower_exact": "5138235/5160068",
+          "upper_exact": "2574549/2580034"
+        },
+        {
+          "uncertain_positives": 22,
+          "minimum_linear_contribution": 257660,
+          "maximum_linear_contribution": 273586,
+          "lower_exact": "5144019/5165699",
+          "upper_exact": "468362/469609"
+        },
+        {
+          "uncertain_positives": 23,
+          "minimum_linear_contribution": 270722,
+          "maximum_linear_contribution": 279272,
+          "lower_exact": "286097/287296",
+          "upper_exact": "572669/574592"
+        },
+        {
+          "uncertain_positives": 24,
+          "minimum_linear_contribution": 283822,
+          "maximum_linear_contribution": 283822,
+          "lower_exact": "5155491/5176955",
+          "upper_exact": "5155491/5176955"
+        }
+      ]
+    },
+    "independent_subtraction_lower": -0.0029428922254595377,
+    "independent_subtraction_upper": 0.002874630733879604,
+    "two_global_corner_differences": [
+      -5.077999863134508e-05,
+      -1.3907789424560946e-05
+    ],
+    "bound_computation_seconds": 0.02354860003106296
+  }
+]

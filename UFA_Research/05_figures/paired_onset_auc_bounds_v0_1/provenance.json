@@ -1,0 +1,10 @@
+{
+  "source_hashes": {
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\session_bounds.csv": "0f599d61a69368d1a290a73c1eabf34940c9299594ca4b0897cf6c21a0b9170d",
+    "06_experiments\\results\\paired_onset_auc_bounds_v0_1\\result.json": "f98da5d172515c765273b65eafdc6e7d0d0c30f378f3f284c850f33bc6326b67"
+  },
+  "plot_script_sha256": "61d09c158266fab99238b9ce6b7a4b93cf27d997f88c13c9bcb2a8119dee692a",
+  "all_sessions_shown": 12,
+  "units": "100 times AUC difference; percentage points",
+  "no_confidence_intervals": true
+}

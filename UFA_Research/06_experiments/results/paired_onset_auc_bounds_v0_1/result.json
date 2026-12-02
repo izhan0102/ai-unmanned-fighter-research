@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "evaluated_rows": 47111,
+  "uncertain_rows": 144,
+  "event_bands": 36,
+  "sessions": 12,
+  "new_model_fits": 0,
+  "primary_macro_reference_difference": -0.0016426910982133374,
+  "primary_macro_paired_interval": [
+    -0.0017692263579658868,
+    -0.0015202969061695883
+  ],
+  "primary_macro_paired_exact": [
+    "-46430884159730166912190046771249192338976243198613333401/26243608654526625760406065625307483649899853965109168819200",
+    "-9264929922226527682693832834070198585958440699809/6094158242793286096724854943935966905240188991346224"
+  ],
+  "independent_marginal_subtraction_macro_interval": [
+    -0.005697658220749484,
+    0.002418222296017943
+  ],
+  "paired_width": 0.0002489294517962984,
+  "independent_width": 0.008115880516767428,
+  "sessions_with_certified_U_higher": 3,
+  "sessions_with_certified_W_higher": 5,
+  "sessions_without_certified_sign": 4,
+  "sessions_where_two_global_corners_miss_a_bound": 6,
+  "total_paired_dp_transitions": 1140,
+  "elapsed_seconds": 2.2578761999029666,
+  "novelty_established": false,
+  "scope": "Sharp finite-set AUC comparison only under the declared per-sequence onset contract; not a confidence interval, calibrated physical truth, new detector or external validation."
+}

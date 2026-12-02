@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "frozen_models_reconstructed_without_refitting": 24,
+  "rows_matched_to_original_feature_export": 47111,
+  "previously_excluded_boundary_rows_checked": 144,
+  "max_prediction_difference": 0.0,
+  "unknown_recording_excluded": true,
+  "new_model_fits": 0
+}

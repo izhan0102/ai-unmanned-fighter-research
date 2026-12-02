@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "path": "01_sources\\artifact_metadata\\S41_onset_bound_prior_art\\P48_metric_taxonomy.html",
+  "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+  "local_content_status": "Client Challenge HTML, not article text",
+  "correction": "Original retrieval bytes and original acquisition log retained. P48 article passages were visible through the web tool primary publisher page; the local urllib snapshot is a challenge page and must not be cited as archived article text.",
+  "script_hardened_to_flag_challenge_content": true
+}

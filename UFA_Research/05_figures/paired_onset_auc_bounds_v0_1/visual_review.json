@@ -1,0 +1,6 @@
+{
+  "reviewed": true,
+  "method": "Rendered PNG inspected with view_image; final annotation rounds displayed macro bounds outward",
+  "findings": "All 12 session intervals and macro comparison readable; zero reference, units and hypothetical-contract limits visible; no clipped labels.",
+  "png_sha256": "0b0791d61c691f2c1615c266f26a53f9c65d2fb834c58f9710190ba5273dcbe5"
+}

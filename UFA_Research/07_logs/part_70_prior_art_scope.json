@@ -1,0 +1,39 @@
+{
+  "accessed_utc": "2026-12-02T15:30:05.436618+00:00",
+  "primary_sources": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s10618-023-00988-8",
+      "path": "01_sources\\artifact_metadata\\S41_onset_bound_prior_art\\P48_metric_taxonomy.html",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+    },
+    {
+      "url": "https://arxiv.org/abs/2008.05788v1",
+      "path": "01_sources\\artifact_metadata\\S41_onset_bound_prior_art\\P49_statistical_sequence_abstract.html",
+      "bytes": 40951,
+      "sha256": "0f6f4d39b83cbbd0b2c5c28c75b7c24937015ead078d461999e9cc9e5b929f33"
+    }
+  ],
+  "unresolved_closest_lead": {
+    "title": "Bag Design for Model Evaluation from Aggregate Labels",
+    "primary_forum": "https://openreview.net/forum?id=R5trgSDrJp",
+    "primary_api": "https://api2.openreview.net/notes?id=R5trgSDrJp",
+    "primary_api_attempt_observed_http_status": 403,
+    "primary_forum_and_pdf_browser_outcome": "Verification challenge; substantive primary content not acquired",
+    "secondary_discovery_url": "https://acceptodds.com/papers/iclr2027-61719",
+    "status": "Potentially close prior art; primary methods unavailable in this session. Do not treat secondary text as a verified technical comparison or infer priority. No challenge bypass attempted."
+  },
+  "representative_executed_search_queries": [
+    "time series anomaly detection evaluation uncertain labels partial identification precision recall bounds",
+    "\"average precision\" \"bounds\" \"incomplete\" judgments",
+    "\"AUC\" \"uncertain labels\" \"bounds\"",
+    "\"AUC difference\" \"unknown labels\"",
+    "\"Bag Design for Model Evaluation from Aggregate Labels\"",
+    "\"AUC\" \"onset uncertainty\" bounds",
+    "\"AUC\" \"label uncertainty\" \"dynamic programming\"",
+    "\"ROC\" \"imprecise labels\" bounds",
+    "\"sharp\" \"AUC\" \"temporal\" labels"
+  ],
+  "scope": "Bounded narrative search; representative queries only; full result pages not mirrored. No proof that an exact method is absent from literature.",
+  "reading_depth": "P48 temporal tolerance and label-imprecision taxonomy passages via primary HTML; P49 primary abstract only. No source method reproduced."
+}

@@ -31,3 +31,6 @@ UFA_Research/01_sources/artifact_metadata/S38_uav_sead_audit/* -whitespace
 
 # Preserve selected primary literature snapshots without whitespace rewriting.
 UFA_Research/01_sources/artifact_metadata/S40_novelty_decision/*.html -whitespace
+
+# Preserve primary access snapshots, including challenge HTML, without rewriting.
+UFA_Research/01_sources/artifact_metadata/S41_onset_bound_prior_art/*.html -whitespace

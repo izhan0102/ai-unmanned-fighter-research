@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "actual_sessions_exhaustively_checked": 12,
+  "actual_label_assignments_enumerated": 18460,
+  "three_bound_modes_checked_per_session": true,
+  "independent_endpoint_auc_checks": 72,
+  "reference_labels_feasible": true,
+  "shared_label_marginal_containment_checked": true,
+  "all_frozen_model_hashes_unchanged": true,
+  "prediction_rows": 47111,
+  "uncertain_rows": 144,
+  "scope": "Exact optimisation/endpoint verification under the declared hypothetical contract; not physical truth, novelty or external personnel validation."
+}
