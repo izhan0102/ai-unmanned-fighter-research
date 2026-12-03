@@ -1,0 +1,416 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T14:50:34.329294+00:00",
+  "reviewed_works": 6,
+  "accepted_pdf_files": 7,
+  "pages_read_including_supplement": 60,
+  "visual_pages_inspected": 10,
+  "records": [
+    {
+      "source_id": "P54",
+      "name": "li_2026",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\li_2026.pdf",
+      "bytes": 239608,
+      "sha256": "1a040b02e5d8c368a5f19900719acd3e480de7db9cc1d71d10f041be3044f5ae",
+      "pages": 22,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\li_2026.txt",
+      "extraction_sha256": "dc795ea62297e598f3daa79e6ab68ca0495a7c8c776efccf657fdf1c9953ee4e",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 2,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\li_2026_p2.png",
+          "sha256": "5333a91d457c051ea74f76bdb040ba7fc2d005a415f2801c9c4fefec66723138"
+        },
+        {
+          "pdf_page": 12,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\li_2026_p12.png",
+          "sha256": "8264474f105c857894833f4c305cb26245ed1788c29fab9767e87b296ca1d1fc"
+        }
+      ],
+      "metadata": {
+        "/Author": "Peida Li",
+        "/Creator": "arXiv GenPDF (tex2pdf:0c8af78)",
+        "/DOI": "https://doi.org/10.48550/arXiv.2612.01729",
+        "/License": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "/Producer": "pikepdf 8.15.1",
+        "/Title": "Certifying Remaining AUC with Selective Verification",
+        "/arXivID": "https://arxiv.org/abs/2612.01729v1"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P53",
+      "name": "moffat_2007",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\moffat_2007.pdf",
+      "bytes": 143658,
+      "sha256": "27a8d8253b5866dd1080d8eeba4a46fbe34633c933c485c8e387f1a26cf41ffc",
+      "pages": 8,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\moffat_2007.txt",
+      "extraction_sha256": "4e5618cdf8db85aded95f45d67f285b7339d8c10b277647b47c3594a2de79780",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 3,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\moffat_2007_p3.png",
+          "sha256": "e577d87328ca6620bdf9d84c3b62c42c313c926def4fb386aca61307729526ba"
+        }
+      ],
+      "metadata": {
+        "/Producer": "GPL Ghostscript 8.63",
+        "/CreationDate": "D:20090814154004+10'00'",
+        "/ModDate": "D:20090814154004+10'00'",
+        "/Creator": "dvips(k) 5.96.1 Copyright 2007 Radical Eye Software",
+        "/Title": "mwz07_sigir.dvi"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P49",
+      "name": "scharwaechter_2020",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\scharwaechter_2020.pdf",
+      "bytes": 737566,
+      "sha256": "ec79a15e9d5c0cb593b2338c2f0b342a66c106a34b1ac66f3909832f02b4cae2",
+      "pages": 5,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\scharwaechter_2020.txt",
+      "extraction_sha256": "8f4e3a38ddaa4d5797e0c2f6d1066e28a16d88c617ce7ff5f8ddbe3d113b7d02",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 3,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\scharwaechter_2020_p3.png",
+          "sha256": "e9ba23a06d1674123307e8fdf8adb75fdf3d714b06547e584ee6803d73d579a9"
+        }
+      ],
+      "metadata": {
+        "/Author": "Erik Scharw\u00e4chter and Emmanuel M\u00fcller",
+        "/CreationDate": "D:20200814002929Z",
+        "/Creator": "LaTeX with acmart 2019/03/29 v1.59 Typesetting articles for the Association for Computing Machinery and hyperref 2016/06/24 v6.83q Hypertext links for LaTeX",
+        "/Keywords": "anomaly detection, precision, recall, confusion matrix, simulations",
+        "/ModDate": "D:20200814002929Z",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.14159265-2.6-1.40.17 (TeX Live 2016) kpathsea version 6.2.2",
+        "/Producer": "pdfTeX-1.40.17",
+        "/Subject": "",
+        "/Title": "Statistical Evaluation of Anomaly Detectors for Sequences",
+        "/Trapped": "/False"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P55",
+      "name": "yilmaz_inferred_ap_brief",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\yilmaz_inferred_ap_brief.pdf",
+      "bytes": 267656,
+      "sha256": "5e4021aa583e6f791c36105e767b24d4648c7b19260ae2e240a67b1ef3d5aafe",
+      "pages": 4,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\yilmaz_inferred_ap_brief.txt",
+      "extraction_sha256": "ea0c14a610814f0ca814565c339f0804a8e3b6344f3d5fec6f6f4d44e50ab734",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 3,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\yilmaz_inferred_ap_brief_p3.png",
+          "sha256": "0a03f5c24fe813a24636097063be93cd4f0b272cd87d5084b5ec0f0582a8f079"
+        }
+      ],
+      "metadata": {
+        "/Creator": "TeX",
+        "/Producer": "pdfTeX-0.13d",
+        "/CreationDate": "D:20060920141300"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P56",
+      "name": "adams_2017",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\adams_2017.pdf",
+      "bytes": 557763,
+      "sha256": "4349adee05a6b60ee0366d8b5c07f38c8a674a5650abf3f7e74f48a70b371775",
+      "pages": 9,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\adams_2017.txt",
+      "extraction_sha256": "0c40371c6df8d4a3ce1824da5aa1d6497fc452886a7768dcd9c1f3c6bc5d8251",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 3,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\adams_2017_p3.png",
+          "sha256": "c998eab9aa866878255869af36c94791d91b50a2458979887eb79b43ae653683"
+        },
+        {
+          "pdf_page": 6,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\adams_2017_p6.png",
+          "sha256": "a8ebb6c9c8fb6d08f8241130170b8c78b80f70c09daf646a1e7e623c99b85b08"
+        }
+      ],
+      "metadata": {
+        "/Author": "",
+        "/Title": "",
+        "/Subject": "",
+        "/Creator": "LaTeX with hyperref package",
+        "/Producer": "pdfTeX-1.40.14",
+        "/Keywords": "",
+        "/CreationDate": "D:20170301143104-05'00'",
+        "/ModDate": "D:20170301143104-05'00'",
+        "/Trapped": "/False",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) kpathsea version 6.1.1"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P56supp",
+      "name": "adams_2017_supp",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\adams_2017_supp.pdf",
+      "bytes": 244343,
+      "sha256": "7c6195fb9f22f80cc587fcb71e8c7466098157d817d214b28db60779db143419",
+      "pages": 4,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\adams_2017_supp.txt",
+      "extraction_sha256": "70beceee7cfa27d7f4031de202db74952665455b17c703e54763dae6abb465f2",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 4,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\adams_2017_supp_p4.png",
+          "sha256": "7c9d35f4792e3e971e1ddedd326e5fc72de976abca2a1a47d8b657b7b4807951"
+        }
+      ],
+      "metadata": {
+        "/Author": "",
+        "/Title": "",
+        "/Subject": "",
+        "/Creator": "LaTeX with hyperref package",
+        "/Producer": "pdfTeX-1.40.14",
+        "/Keywords": "",
+        "/CreationDate": "D:20170301150227-05'00'",
+        "/ModDate": "D:20170301150227-05'00'",
+        "/Trapped": "/False",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) kpathsea version 6.1.1"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    },
+    {
+      "source_id": "P57",
+      "name": "carterette_2006",
+      "pdf_local_only": ".local_runtime\\closest_methods_v0_1\\carterette_2006.pdf",
+      "bytes": 254178,
+      "sha256": "0ceed4deb628c3aadb9ca18b1e939361dc43dec124e7e962e178a5c62cf0752d",
+      "pages": 8,
+      "text_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "text_extraction_local_only": ".local_runtime\\closest_methods_v0_1\\carterette_2006.txt",
+      "extraction_sha256": "37cf09e5f10a627b8775ef03976548b77487fa8fb0776b04b6b98739da3c9c42",
+      "complete_pages_visually_inspected": [
+        {
+          "pdf_page": 2,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\carterette_2006_p2.png",
+          "sha256": "5ee0ddfdc69d34a9679aaaa39ac47dd4ca95589bcd4e238cbec51909dc11c261"
+        },
+        {
+          "pdf_page": 3,
+          "local_path": ".local_runtime\\closest_methods_v0_1\\renders\\carterette_2006_p3.png",
+          "sha256": "d656f55eadcb136311737b567ad27a13d14ecd882854bc84e5bc06e1aab259ca"
+        }
+      ],
+      "metadata": {
+        "/Creator": "TeX",
+        "/Producer": "pdfTeX-0.13d",
+        "/CreationDate": "D:20060602113100"
+      },
+      "reading_status": "Full available PDF text read; listed complete pages rendered and inspected; no code or empirical replication."
+    }
+  ],
+  "rejected_source": {
+    "url": "https://www.ceas.cc/2006/26.pdf",
+    "bytes": 202950,
+    "sha256": "0d274867451cd43bb2dee3bc8ae8fb6e4baec7f6cb41389d140dd6ea75220592",
+    "pdf_pages": 10,
+    "actual_title": "An Exploratory Study of the W3C Mailing List Test Collection for Retrieval of Emails with Pro/Con Arguments",
+    "decision": "Rejected as the intended Yilmaz/Aslam source; valid PDF and HTTP 200 do not establish bibliographic identity. First page inspected; no full review."
+  },
+  "acquisition_records": [
+    {
+      "final_url": "https://www.codalism.com/research/papers/mwz07_sigir.pdf",
+      "name": "moffat_2007",
+      "status": 200,
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\moffat_2007.pdf",
+      "url": "https://www.codalism.com/research/papers/mwz07_sigir.pdf",
+      "id": "P53",
+      "recorded_utc": "2026-12-03T14:42:31.7403663Z",
+      "tls": "default Windows certificate validation",
+      "bytes": 143658,
+      "content_type": "application/pdf",
+      "acquired": true
+    },
+    {
+      "final_url": "https://arxiv.org/pdf/2008.05788v1",
+      "name": "scharwaechter_2020",
+      "status": 200,
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\scharwaechter_2020.pdf",
+      "url": "https://arxiv.org/pdf/2008.05788v1",
+      "id": "P49",
+      "recorded_utc": "2026-12-03T14:42:33.8198950Z",
+      "tls": "default Windows certificate validation",
+      "bytes": 737566,
+      "content_type": "application/pdf",
+      "acquired": true
+    },
+    {
+      "final_url": "https://arxiv.org/pdf/2612.01729v1",
+      "name": "li_2026",
+      "status": 200,
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\li_2026.pdf",
+      "url": "https://arxiv.org/pdf/2612.01729v1",
+      "id": "P54",
+      "recorded_utc": "2026-12-03T14:42:35.5266442Z",
+      "tls": "default Windows certificate validation",
+      "bytes": 239608,
+      "content_type": "application/pdf",
+      "acquired": true
+    },
+    {
+      "final_url": "https://www.khoury.northeastern.edu/~vip/study/sampling_files/Jay.Emine_inferredAP.pdf",
+      "name": "yilmaz_inferred_ap_brief",
+      "status": 200,
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\yilmaz_inferred_ap_brief.pdf",
+      "url": "https://www.khoury.northeastern.edu/~vip/study/sampling_files/Jay.Emine_inferredAP.pdf",
+      "id": "P55",
+      "recorded_utc": "2026-12-03T14:42:36.1440021Z",
+      "tls": "default Windows certificate validation",
+      "bytes": 267656,
+      "content_type": "application/pdf",
+      "acquired": true
+    },
+    {
+      "final_url": "https://www.ceas.cc/2006/26.pdf",
+      "name": "yilmaz_ceas_2006",
+      "status": 200,
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\yilmaz_ceas_2006.pdf",
+      "url": "https://www.ceas.cc/2006/26.pdf",
+      "id": "lead",
+      "recorded_utc": "2026-12-03T14:42:38.4866000Z",
+      "tls": "default Windows certificate validation",
+      "bytes": 202950,
+      "content_type": "application/pdf",
+      "acquired": true
+    },
+    {
+      "bytes": 557763,
+      "url": "https://proceedings.mlr.press/v54/adams17a/adams17a.pdf",
+      "tls": "default Windows certificate validation",
+      "name": "adams_2017",
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\adams_2017.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "id": "P56",
+      "recorded_utc": "2026-12-03T14:44:59.6711890Z",
+      "final_url": "https://proceedings.mlr.press/v54/adams17a/adams17a.pdf",
+      "acquired": true
+    },
+    {
+      "bytes": 244343,
+      "url": "https://proceedings.mlr.press/v54/adams17a/adams17a-supp.pdf",
+      "tls": "default Windows certificate validation",
+      "name": "adams_2017_supp",
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\adams_2017_supp.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "id": "P56supp",
+      "recorded_utc": "2026-12-03T14:45:01.1043405Z",
+      "final_url": "https://proceedings.mlr.press/v54/adams17a/adams17a-supp.pdf",
+      "acquired": true
+    },
+    {
+      "name": "carterette_2006",
+      "content_type": "application/pdf",
+      "url": "https://ciir.cs.umass.edu/pubfiles/ir-475.pdf",
+      "tls": "default Windows certificate validation",
+      "acquired": true,
+      "final_url": "https://ciir.cs.umass.edu/pubfiles/ir-475.pdf",
+      "saved_path": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\closest_methods_v0_1\\carterette_2006.pdf",
+      "recorded_utc": "2026-12-03T14:45:41.9808291Z",
+      "status": 200,
+      "bytes": 254178,
+      "id": "P57"
+    },
+    {
+      "error": "Exception calling \"EnsureSuccessStatusCode\" with \"0\" argument(s): \"Response status code does not indicate success: 403 (Forbidden).\"",
+      "status": 403,
+      "id": "P52",
+      "content_type": "text/html; charset=UTF-8",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/1183614.1183633",
+      "acquired": false,
+      "recorded_utc": "2026-12-03T14:49:15.0755270Z",
+      "final_url": "https://dl.acm.org/doi/pdf/10.1145/1183614.1183633",
+      "tls": "default Windows certificate validation",
+      "name": "yilmaz_cikm_2006_publisher_response"
+    }
+  ],
+  "render_notes": "Poppler emitted display-font mapping warnings. All 10 listed renders were opened; equations and protocol text were legible. Not every source page was visually inspected.",
+  "copyright": "Full PDFs, extracts and page renders remain in ignored local runtime; tracked review is paraphrased and sources retain original attribution.",
+  "assistance": "One automated research process; full reading does not imply theorem certification or experimental reproduction."
+}

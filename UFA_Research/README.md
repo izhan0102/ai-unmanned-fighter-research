@@ -1,5 +1,7 @@
 # UFA research workspace
 
+Task 2 core review, 3 December 2026: [six primary works read in full](03_notes/part_80_closest_methods_full_text_review.md) establish explicit prior work for common-label AUC rank contrasts and quadratic paired AP. Those general ideas cannot be claimed as this project's inventions. Two close primary leads remain unreviewed because of access barriers; this is not novelty clearance. Exact source versions, reading coverage and rejected downloads are documented.
+
 Research question fixed on 3 December 2026: [study specification version 1.0](00_admin/research_question_v1_0.md) defines the paired fault-monitoring comparison, onset-label assumptions, metrics, sign rules and recording-group stress analysis. This completes task 1 of the ten-step plan. The definition follows inspected results; novelty review, realistic timing evidence and external evaluation remain separate tasks.
 
 Latest verified extension: [paired AP onset bounds](03_notes/part_78_paired_ap_results.md) use the same frozen scores and no new model fits. Across the declared label contract, macro AP difference is +1.489 to +1.576 percentage points. Removing the dominant session makes the entire range negative (-0.677 to -0.628 points), so boundary timing within this contract does not explain away the reversal. Full real enumeration and exact endpoint checks pass. [Part 79](03_notes/part_79_ap_prior_art_and_decision.md) retains this as a bounded sensitivity result; methodological novelty and external validation remain unestablished.

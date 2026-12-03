@@ -1,0 +1,63 @@
+{
+  "client_date": "2026-12-03",
+  "task": "Task 2: closest primary methods full-text review",
+  "strategy": "Targeted searches followed by primary-source retrieval and reference following; not a systematic or exhaustive review.",
+  "representative_queries_executed": [
+    "\"paired\" \"AUC\" \"bounds\" \"labels\" aggregate",
+    "\"Estimating average precision with incomplete and imperfect judgments\" pdf",
+    "\"uncertain\" \"onset\" \"evaluation\" \"anomaly\" metrics",
+    "\"Bag Design for Model Evaluation from Aggregate Labels\"",
+    "\"Certifying Remaining AUC with Selective Verification\" arxiv",
+    "Emine Yilmaz publications 2006 CIKM pdf personal",
+    "Javed Aslam CIKM 2006 estimating average precision publication pdf",
+    "\"Minimal Test Collections for Retrieval Evaluation\" pdf",
+    "\"average precision\" \"difference\" \"unjudged\" bounds"
+  ],
+  "reference_following": [
+    "Moffat et al. related work led to Carterette et al. SIGIR 2006 paired AP analysis.",
+    "Scharwaechter and Mueller reference list led to Adams and Marlin AISTATS 2017 and its primary supplement.",
+    "NIST linked inferred-AP note and historical CEAS URL were inspected as distinct resources."
+  ],
+  "primary_identity_checks": [
+    "arXiv 2612.01729v1 abstract, version date, author and actual PDF metadata match.",
+    "arXiv 2008.05788v1 abstract and actual paper match.",
+    "PMLR 54 author/venue/page metadata and main/supplement links match acquired PDFs.",
+    "Primary author/university PDFs checked by first-page title before admission to the reviewed core."
+  ],
+  "unresolved_access": [
+    {
+      "source_id": "S42",
+      "url": "https://openreview.net/forum?id=R5trgSDrJp",
+      "pdf_url": "https://openreview.net/pdf?id=R5trgSDrJp",
+      "result": "Both return browser-verification pages through web tool; no primary methods read; no challenge bypass attempted."
+    },
+    {
+      "source_id": "P52",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/1183614.1183633",
+      "result": "Web PDF unavailable; normal native HTTP request returns 403. Full CIKM paper not read; separate four-page P55 note reviewed instead and clearly distinguished."
+    }
+  ],
+  "rejected_download": {
+    "url": "https://www.ceas.cc/2006/26.pdf",
+    "result": "HTTP 200 and valid ten-page PDF, but first-page title belongs to unrelated W3C email test-collection paper. Excluded from AP reading and page count; bytes/hash preserved in inventory."
+  },
+  "additional_unreviewed_leads": [
+    {
+      "title": "Incremental Test Collections",
+      "discovered_in": "Carterette et al. 2006 references",
+      "scope": "Reference discovery only; no full-method claims."
+    },
+    {
+      "title": "Extending ROC analysis to uncertainty-aware risk prediction with an interval-based AUC",
+      "url": "https://arxiv.org/abs/2602.04775v2",
+      "discovered_in": "Li 2026 references",
+      "scope": "Reference discovery only; not reviewed as a primary method here."
+    }
+  ],
+  "review_limits": "Full available texts read for six core works and one supplement; key-page visual checks only; no theorem certification, source-code reproduction, statistical replication or comprehensive priority clearance.",
+  "recovery_notes": [
+    "Some large tool outputs were truncated; missing Li pages 11-12, Scharwaechter pages 1-3 and Moffat page 1 were retrieved again before recording complete reading coverage.",
+    "pdftotext was unavailable; pypdf supplied text and installed pdftoppm supplied complete-page renders.",
+    "Several author homepage and publisher web opens failed; alternate legitimate primary author/university links supplied accessible core copies."
+  ]
+}

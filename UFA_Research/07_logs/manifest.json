@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-03T14:37:18.070513+00:00",
+  "manifest_generated_utc": "2026-12-03T14:52:44.889063+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -21,6 +21,11 @@
       "path": "00_admin\\acquire_clock_study_member_v0_1.py",
       "bytes": 1946,
       "sha256": "860d9025de266104910d2fe5b0ec5e1ddfbe00583dcda2d49a14f77535826530"
+    },
+    {
+      "path": "00_admin\\acquire_closest_methods_v0_1.ps1",
+      "bytes": 4130,
+      "sha256": "16094e6f4ca91d655e422903bde6f95a3cd0445e24249cf9fd871df0bf4252e7"
     },
     {
       "path": "00_admin\\acquire_idfds_content_audit_v0_1.py",
@@ -581,6 +586,11 @@
       "path": "00_admin\\inspect_part_35_remote_archives.py",
       "bytes": 4037,
       "sha256": "509462e2764ebbf6b2d44bb7a865b89222f55cbed14f29368155e87de1f82fa0"
+    },
+    {
+      "path": "00_admin\\inventory_closest_methods_v0_1.py",
+      "bytes": 4430,
+      "sha256": "fe49f645baeed43f52ed00eb5247b281a5af4c505703d45a149b18efc8bc2ab3"
     },
     {
       "path": "00_admin\\inventory_cmapss_training.py",
@@ -3138,6 +3148,11 @@
       "sha256": "70513ef94b635aea6fcc8e44cfcc5dbfdfa15a9e8c1ade106843459572d6a9ea"
     },
     {
+      "path": "03_notes\\part_80_closest_methods_full_text_review.md",
+      "bytes": 9956,
+      "sha256": "aed579c87b3b8e444c67cec1b944079823553bcaaae0b6aed2367ab752cd9e77"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -3296,6 +3311,11 @@
       "path": "04_data\\closest_methods_matrix.csv",
       "bytes": 2472,
       "sha256": "8cf240548868f3d438c357c4e3ca20f9459feb5febe63600d5338453f47e5380"
+    },
+    {
+      "path": "04_data\\closest_methods_review_v0_1\\reading_inventory.json",
+      "bytes": 17045,
+      "sha256": "70f03cdedd283950bba38305825db65f65a175fcfc85d99b13bc00864fbf2246"
     },
     {
       "path": "04_data\\cmapss_source_audit\\training_inventory.json",
@@ -3699,8 +3719,8 @@
     },
     {
       "path": "04_data\\source_register.csv",
-      "bytes": 35137,
-      "sha256": "3d57a0f8c33ec58de3ae68aa43f43d6f7fd7656077b3b04321876c20608899e3"
+      "bytes": 36784,
+      "sha256": "a6bbbd39cddae87dfc6c1a3c8ab66869aa4f9a1c8703e5d34b95ebc105d1c3c0"
     },
     {
       "path": "04_data\\span_evidence_v0_1\\cases.jsonl",
@@ -8088,6 +8108,16 @@
       "sha256": "9e4572b854d5f036181a85ef63e2c0ebdea1c77092f5efd5ad0e6b4f99fe35e6"
     },
     {
+      "path": "07_logs\\part_80_review_worklog.json",
+      "bytes": 1485,
+      "sha256": "b5e7256aa997295f1b34f9490e6ddf0b1a361f3fcde0f97130a4dfacef84c12d"
+    },
+    {
+      "path": "07_logs\\part_80_search_and_access.json",
+      "bytes": 3675,
+      "sha256": "7c3cb0e31815571096824a2a3192d3e2b44b2e09764e9df5eadf347cedb7d7ec"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -8279,8 +8309,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22156,
-      "sha256": "06cdb1b11e974dd1e47043f7bedcdba24234ae3c7b88cbb7543cec7ecd78936e"
+      "bytes": 22622,
+      "sha256": "0e76f51111e069c75bb37937bc6c181b1f1cea25de69c8a133e1a92103630892"
     }
   ]
 }

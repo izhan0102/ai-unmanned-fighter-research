@@ -1,0 +1,31 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T14:52:12.807307+00:00",
+  "task": "Task 2 closest published methods",
+  "status": "Core full-text review complete with unresolved primary leads; comprehensive literature clearance incomplete",
+  "core_work_count": 6,
+  "pages_including_supplement": 60,
+  "new_model_fits": 0,
+  "new_empirical_experiments": 0,
+  "independent_personnel": false,
+  "automated_assistance": true,
+  "prior_artifacts_unchanged_excluding_readmes_and_source_register": 1654,
+  "source_register_prefix": {
+    "bytes": 35137,
+    "sha256": "3d57a0f8c33ec58de3ae68aa43f43d6f7fd7656077b3b04321876c20608899e3",
+    "preserved": true
+  },
+  "note_sha256": "aed579c87b3b8e444c67cec1b944079823553bcaaae0b6aed2367ab752cd9e77",
+  "reading_inventory_sha256": "70f03cdedd283950bba38305825db65f65a175fcfc85d99b13bc00864fbf2246",
+  "reviewed_scope": "All text pages of admitted core PDFs; 10 complete key pages visually checked. Full PDFs and extracted text local only.",
+  "primary_access_gaps": [
+    "S42 OpenReview verification challenge",
+    "P52 CIKM publisher PDF HTTP 403"
+  ],
+  "claim_changes": [
+    "Generic paired AUC rank-difference novelty rejected",
+    "Basic paired quadratic AP expression novelty rejected",
+    "Specific onset-constrained contribution remains unestablished"
+  ],
+  "remaining_task": "Task 3 explicit method-comparison table; no external experiment design or novelty clearance completed."
+}
