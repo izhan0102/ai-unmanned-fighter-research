@@ -1,0 +1,15 @@
+{
+  "client_date": "2026-12-03",
+  "primary_source": "P38 arXiv 1907.06268v2; scope supplement P38R",
+  "url": "https://arxiv.org/pdf/1907.06268v2",
+  "related_primary_pages": ["https://arxiv.org/html/1907.06268v2", "https://theairlab.org/alfa-dataset/", "https://github.com/castacks/alfa-dataset-tools"],
+  "review_scope": "All six PDF text pages read; complete pages 2, 4 and 5 rendered and visually inspected. Primary creator description and tools landing page inspected for provenance; helper repository implementation not reviewed anew.",
+  "source_file": "Local ignored PDF, extraction and three page images; hashes in 04_data/onset_timing_evidence_v0_1/result.json",
+  "acquisition": "Normal native HTTPS with default Windows TLS validation and 10 MB cap; 5,317,906 bytes; not redistributed.",
+  "relevant_locations": ["Section 2.2 periodic fault-status publisher", "Section 3.3 approximately 5 Hz and first-message delay statement", "Section 4 online detection-time versus offline evaluation"],
+  "search_scope": "Targeted primary dataset and annotation documentation; not an exhaustive survey of every possible clock-calibration source.",
+  "queries_executed": ["ALFA dataset fault onset delay failure timestamp ground truth 0.2 seconds", "site:github.com/castacks/alfa-dataset Hz failure", "site:github.com/castacks/alfa-dataset-tools timestamp ground"],
+  "tools_issue_scope": "Open-issue listing showed build-error titles; no issue-body or closed-issue technical review and no absence-of-discussion claim.",
+  "limitations": "No common-clock physical activation reference, publisher timing measurements, complete release-to-publication version trace or empirical initial-delay distribution acquired. Later gaps do not supply these missing quantities.",
+  "access_recovery": "Web PDF find calls were unavailable after initial open; native PDF download, local extraction and complete-page visual inspection supplied the reviewed content. Some initial PowerShell rg wildcard/path guesses failed and were corrected or abandoned; they changed no source files."
+}

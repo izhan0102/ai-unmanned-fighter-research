@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-03T15:12:00.559980+00:00",
+  "input_hashes": {
+    "06_experiments/results/paired_onset_auc_bounds_v0_1/session_bound_details.json": "91ebc54baf36d5b55df98e6aa1be8c5968b0e9f0e398bb99e4f7c7d25750cce4",
+    "06_experiments/results/paired_onset_ap_v0_1/details.json": "ad7e3525ce70b49940406c24453c0ff99615beaeb1e77936664a390c5a6b559b",
+    "06_experiments/results/onset_structure_ablation_v0_1/unordered_witnesses.json": "cfbd3f1c65945a75b894239c569c4b0924dc862ba2e849d74f1e5b8878a5b064",
+    "00_admin/decision_usefulness_protocol_v0_1.md": "307ec585dd620a2974ce14621733d1820269ff9cef27791b8b682c3a6d1a8800"
+  },
+  "script_sha256": "3cb4bb9af9772e162a47c45b5317c4f450c5c782801628cf1fbc2feee7e0a9b3",
+  "new_model_fits": 0,
+  "outcomes_previously_inspected": true
+}

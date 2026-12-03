@@ -1,5 +1,7 @@
 # AI-driven unmanned aircraft research
 
+Tasks 5 and 6, 3 December 2026: [conditional decision usefulness](UFA_Research/03_notes/part_83_decision_usefulness.md) shows shared labels add four AUC and five AP session winner decisions, while temporal order adds no further zero-margin AUC winners. The [timing-evidence investigation](UFA_Research/03_notes/part_84_onset_timing_evidence.md) verifies released status-message spacings but cannot calibrate first-fault latency. The present branch is retained as a conditional sensitivity report; physical timing coverage and a novel-method claim remain unsupported.
+
 Task 4 decision, 3 December 2026: **no-go for a novel-method claim on current evidence; conditional continuation for a bounded empirical sensitivity study.** The [claim-by-claim decision](UFA_Research/03_notes/part_82_novelty_decision.md) revises the contribution, records four unmet conditions and specifies when the branch should close or a stronger claim could be reconsidered. Novelty remains unestablished. Prior calculations are retained.
 
 Task 3 completed on 3 December 2026: the [method comparison](UFA_Research/03_notes/part_81_method_comparison.md) covers six reviewed primary works, five project calculations and two unresolved leads. It records targets, assumptions, guarantees, costs, limitations and conditions for fair comparisons. A [structured source](UFA_Research/04_data/method_comparison_v0_1/comparison.json) and checked generator preserve the table; the task 4 novelty decision remains open.

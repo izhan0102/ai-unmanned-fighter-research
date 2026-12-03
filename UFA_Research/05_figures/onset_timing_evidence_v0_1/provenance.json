@@ -1,0 +1,10 @@
+{
+  "source_hashes": {
+    "04_data\\onset_timing_evidence_v0_1\\files.json": "5d60ec2dc908b8546e4765bc629ff482146ad3c2bbe768f205de4c33da09c37c",
+    "04_data\\onset_timing_evidence_v0_1\\result.json": "f513a3752f6b7841ebcde24de2cab58ccc1e84cebd93c5b29c96d227b4b2981b",
+    "04_data\\onset_timing_evidence_v0_1\\gap_records.json": "70de87d96daafc2700abaab8fdb29744e1214e57016ecd015c920ab3d8afecd8"
+  },
+  "script_sha256": "90c59a77deceff2de41b7cb4b85a443dc64027ce4b117cc78b5398c7d47047a9",
+  "spacing_units": "milliseconds",
+  "not_initial_onset_latency": true
+}

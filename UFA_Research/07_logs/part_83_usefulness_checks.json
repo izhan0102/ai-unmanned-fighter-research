@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exact_aggregate_records": 125,
+  "nested_interval_comparisons": 75,
+  "frontier_strictness_checks": true,
+  "source_hashes_verified": true,
+  "scope": "Separate aggregation and decision implementation in the same automated process; original solver checks reused, not repeated."
+}

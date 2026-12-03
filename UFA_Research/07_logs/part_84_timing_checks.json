@@ -1,0 +1,197 @@
+{
+  "passed": true,
+  "zip_sha256_verified": true,
+  "annotation_members_checked": 37,
+  "annotation_rows": 2203,
+  "post_onset_gaps_checked": 2166,
+  "median_exact_ns": "492524432",
+  "no_initial_latency_claim": true,
+  "scope": "Independent ZIP-backed decimal timestamp parsing; still the same automated research process. No physical onset reference is present.",
+  "records": [
+    {
+      "member": "processed/carbonZ_2018-07-18-15-53-31_1_engine_failure/carbonZ_2018-07-18-15-53-31_1_engine_failure-failure_status-engines.csv",
+      "gap_count": 80,
+      "median_exact_ns": "399704799/2"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-18-15-53-31_2_engine_failure/carbonZ_2018-07-18-15-53-31_2_engine_failure-failure_status-engines.csv",
+      "gap_count": 76,
+      "median_exact_ns": "200047937"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-18-16-22-01_engine_failure_with_emr_traj/carbonZ_2018-07-18-16-22-01_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 79,
+      "median_exact_ns": "200133999"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-18-16-37-39_2_engine_failure_with_emr_traj/carbonZ_2018-07-18-16-37-39_2_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 82,
+      "median_exact_ns": "400062525/2"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-16-29-45_engine_failure_with_emr_traj/carbonZ_2018-07-30-16-29-45_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 95,
+      "median_exact_ns": "200032736"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-16-39-00_1_engine_failure/carbonZ_2018-07-30-16-39-00_1_engine_failure-failure_status-engines.csv",
+      "gap_count": 74,
+      "median_exact_ns": "199716240"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-16-39-00_2_engine_failure/carbonZ_2018-07-30-16-39-00_2_engine_failure-failure_status-engines.csv",
+      "gap_count": 73,
+      "median_exact_ns": "200346464"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-17-10-45_engine_failure_with_emr_traj/carbonZ_2018-07-30-17-10-45_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 79,
+      "median_exact_ns": "200045036"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-17-20-01_engine_failure_with_emr_traj/carbonZ_2018-07-30-17-20-01_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 95,
+      "median_exact_ns": "200249167"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-17-36-35_engine_failure_with_emr_traj/carbonZ_2018-07-30-17-36-35_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 117,
+      "median_exact_ns": "200082983"
+    },
+    {
+      "member": "processed/carbonZ_2018-07-30-17-46-31_engine_failure_with_emr_traj/carbonZ_2018-07-30-17-46-31_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 111,
+      "median_exact_ns": "200121095"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-11-56-30_engine_failure/carbonZ_2018-09-11-11-56-30_engine_failure-failure_status-engines.csv",
+      "gap_count": 41,
+      "median_exact_ns": "500040064"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-14-22-07_1_engine_failure/carbonZ_2018-09-11-14-22-07_1_engine_failure-failure_status-engines.csv",
+      "gap_count": 18,
+      "median_exact_ns": "500295731"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-14-22-07_2_engine_failure/carbonZ_2018-09-11-14-22-07_2_engine_failure-failure_status-engines.csv",
+      "gap_count": 24,
+      "median_exact_ns": "1000839163/2"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-14-41-51_elevator_failure/carbonZ_2018-09-11-14-41-51_elevator_failure-failure_status-elevator.csv",
+      "gap_count": 21,
+      "median_exact_ns": "501801632"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-14-52-54_left_aileron__right_aileron__failure/carbonZ_2018-09-11-14-52-54_left_aileron__right_aileron__failure-failure_status-aileron.csv",
+      "gap_count": 256,
+      "median_exact_ns": "500228112"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-15-05-11_1_elevator_failure/carbonZ_2018-09-11-15-05-11_1_elevator_failure-failure_status-elevator.csv",
+      "gap_count": 25,
+      "median_exact_ns": "501650016"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-15-06-34_1_rudder_right_failure/carbonZ_2018-09-11-15-06-34_1_rudder_right_failure-failure_status-rudder.csv",
+      "gap_count": 29,
+      "median_exact_ns": "499408800"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-15-06-34_2_rudder_right_failure/carbonZ_2018-09-11-15-06-34_2_rudder_right_failure-failure_status-rudder.csv",
+      "gap_count": 34,
+      "median_exact_ns": "500484256"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-15-06-34_3_rudder_left_failure/carbonZ_2018-09-11-15-06-34_3_rudder_left_failure-failure_status-rudder.csv",
+      "gap_count": 18,
+      "median_exact_ns": "500649456"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure-failure_status-aileron.csv",
+      "gap_count": 54,
+      "median_exact_ns": "998877749/2"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure/carbonZ_2018-09-11-17-27-13_1_rudder_zero__left_aileron_failure-failure_status-rudder.csv",
+      "gap_count": 54,
+      "median_exact_ns": "1000531719/2"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-17-27-13_2_both_ailerons_failure/carbonZ_2018-09-11-17-27-13_2_both_ailerons_failure-failure_status-aileron.csv",
+      "gap_count": 71,
+      "median_exact_ns": "499932486"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-17-55-30_1_right_aileron_failure/carbonZ_2018-09-11-17-55-30_1_right_aileron_failure-failure_status-aileron.csv",
+      "gap_count": 42,
+      "median_exact_ns": "500068505"
+    },
+    {
+      "member": "processed/carbonZ_2018-09-11-17-55-30_2_left_aileron_failure/carbonZ_2018-09-11-17-55-30_2_left_aileron_failure-failure_status-aileron.csv",
+      "gap_count": 62,
+      "median_exact_ns": "500438188"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-14-34-20_2_right_aileron_failure_with_emr_traj/carbonZ_2018-10-05-14-34-20_2_right_aileron_failure_with_emr_traj-failure_status-aileron.csv",
+      "gap_count": 19,
+      "median_exact_ns": "499603680"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-14-37-22_2_right_aileron_failure/carbonZ_2018-10-05-14-37-22_2_right_aileron_failure-failure_status-aileron.csv",
+      "gap_count": 142,
+      "median_exact_ns": "500092352"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-14-37-22_3_left_aileron_failure/carbonZ_2018-10-05-14-37-22_3_left_aileron_failure-failure_status-aileron.csv",
+      "gap_count": 48,
+      "median_exact_ns": "499980704"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-15-52-12_3_engine_failure_with_emr_traj/carbonZ_2018-10-05-15-52-12_3_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 34,
+      "median_exact_ns": "499825744"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-15-55-10_engine_failure_with_emr_traj/carbonZ_2018-10-05-15-55-10_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 26,
+      "median_exact_ns": "500212784"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-05-16-04-46_engine_failure_with_emr_traj/carbonZ_2018-10-05-16-04-46_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 32,
+      "median_exact_ns": "500518240"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-03-57_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-03-57_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 24,
+      "median_exact_ns": "499562992"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-04-00_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-04-00_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 22,
+      "median_exact_ns": "500027744"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-04-08_1_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-04-08_1_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 28,
+      "median_exact_ns": "499752752"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-04-08_2_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-04-08_2_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 39,
+      "median_exact_ns": "500132928"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-04-35_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-04-35_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 15,
+      "median_exact_ns": "499608192"
+    },
+    {
+      "member": "processed/carbonZ_2018-10-18-11-06-06_engine_failure_with_emr_traj/carbonZ_2018-10-18-11-06-06_engine_failure_with_emr_traj-failure_status-engines.csv",
+      "gap_count": 27,
+      "median_exact_ns": "499897216"
+    }
+  ]
+}

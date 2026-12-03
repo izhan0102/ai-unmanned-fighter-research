@@ -1,0 +1,60 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T15:34:00.185251+00:00",
+  "tasks_completed": [
+    5,
+    6
+  ],
+  "scope": "Conditional model-comparison usefulness and annotation-timing evidence investigation.",
+  "novelty_established": false,
+  "new_model_fits": 0,
+  "new_physical_experiments": 0,
+  "new_score_predictions": 0,
+  "decision_replay": {
+    "exact_aggregate_records": 125,
+    "dependent_views_per_metric": 25,
+    "compatible_bound_comparisons": 75,
+    "additional_AUC_session_winners_from_pairing": 4,
+    "additional_AP_session_winners_from_pairing": 5,
+    "additional_AUC_session_winners_from_temporal_order": 0,
+    "operational_value_established": false
+  },
+  "timing_audit": {
+    "annotation_files": 37,
+    "rows": 2203,
+    "gaps": 2166,
+    "pooled_median_gap_ns": 492524432,
+    "gaps_over_200ms": 1693,
+    "initial_fault_latency_observed": false,
+    "physical_coverage_established": false,
+    "one_sided_calibrated_replay_performed": false
+  },
+  "decision": "Current novel-method promotion remains closed; preserve conditional report and unresolved clock/latency assumptions.",
+  "protocols_frozen_before_new_outputs": [
+    "00_admin/decision_usefulness_protocol_v0_1.md",
+    "00_admin/onset_timing_evidence_protocol_v0_1.md"
+  ],
+  "checks": {
+    "07_logs\\part_83_usefulness_checks.json": "def96bca60911c0c122e1099a131860931193aef6497104e622560749e9cc157",
+    "07_logs\\part_84_timing_checks.json": "ad63b8552617c6eb31fc9f9356b25964bc997fcd538aa54c316074f07960420d"
+  },
+  "visual_review": [
+    "Decision figure opened; overlapping legend moved outside the data and axes clarified as percentage points; latest version opened and inspected.",
+    "All-gap and all-file timing plot opened and inspected; source pages 2 4 5 opened in full."
+  ],
+  "source_register_prefix": {
+    "bytes": 36784,
+    "sha256": "a6bbbd39cddae87dfc6c1a3c8ab66869aa4f9a1c8703e5d34b95ebc105d1c3c0",
+    "preserved": true
+  },
+  "prior_artifacts_unchanged_excluding_archive_readme_and_source_register": 1670,
+  "internal_links_checked": 13,
+  "automated_assistance": true,
+  "independent_personnel": false,
+  "execution_notes": [
+    "Independent timing checker reads original ZIP members and uses Decimal/Fraction parsing; gap data exported for plot reproduction without the large ZIP.",
+    "No runtime result was used to widen the timing bands or claim a physical onset bound.",
+    "Optional one-sided replay remains design-only because its clock and latency premises are unresolved; task 6 completed as an evidence assessment."
+  ],
+  "next_task": "Task 7 external-dataset qualification; external predictive experiments remain unexecuted."
+}

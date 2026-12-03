@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "annotation_files": 37,
+  "annotated_folders": 36,
+  "annotation_rows": 2203,
+  "gaps": 2166,
+  "minimum_gap_ns": 174444928,
+  "median_gap_ns": 492524432.0,
+  "maximum_gap_ns": 535141472,
+  "gaps_over_200ms": 1693,
+  "files_with_gap_over_200ms": 37,
+  "first_messages_match_existing_gate": true,
+  "first_message_latency_measured": false,
+  "physical_onset_coverage_established": false,
+  "publication_delay_model": "One-sided 0 to 0.2 s stated first-message delay; approximately 5 Hz status sampling.",
+  "csv_clock_transfer_verified": false,
+  "reviewed_preprocessor": {
+    "zip_sha256": "f5d51e3d7d86b7a54fcb0c1ae9435d9c6693c14f83dfd162b2661a451fb7c577",
+    "function_hashes": {
+      "read_topic": "114a7c3b6c52a9d22db49eaf9e3a267c799c2fc475523c88f0c318d38ffcbe8e",
+      "failure_onsets": "913cc1d88ff0aeeeaa1563c64aae59b68ecca123bd8048e81f0f98114f79f0e0",
+      "build_flight": "97f9c2f86edc9957a9068b3c053cc6df2bf4dd096043b80de38a80ba1d14f326"
+    },
+    "interpretation": "Uses first %time per status CSV, minimum across surfaces, then grid>=onset; 100 ms feature means plus forward/backward fill. No physical clock calibration."
+  },
+  "primary_pdf": {
+    "url": "https://arxiv.org/pdf/1907.06268v2",
+    "local_only": ".local_runtime\\alfa_timing_evidence_v0_1\\alfa_1907.06268v2.pdf",
+    "sha256": "4b6b370357d98704369488af3ff799099b05029c5742f9e84e51edd20d459c54",
+    "bytes": 5317906,
+    "text_pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "visual_pages": [
+      2,
+      4,
+      5
+    ],
+    "render_hashes": {
+      "page_2.png": "f2859aa662fab26b1f16439c7f539b0605d5d020c4f8ba8e16c181d8eaf4e7d8",
+      "page_4.png": "4683c72871496e742a6f85895a12fdfa010665c72f71181f66c0bc6de1db9675",
+      "page_5.png": "263968d0593713fd5b32b71545fe669a0094504107628524faa85265d1d52747"
+    }
+  },
+  "scope": "Inter-message gaps are observable after the status starts; they do not measure the unseen initial phase or physical onset latency."
+}

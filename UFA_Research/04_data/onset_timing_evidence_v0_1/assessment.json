@@ -1,0 +1,23 @@
+{
+  "client_date": "2026-12-03",
+  "task_6_status": "COMPLETE_AS_EVIDENCE_ASSESSMENT",
+  "documented_directional_delay_hypothesis": "If the same-clock and onset-target mapping holds: onset in [first status timestamp minus 0.2 seconds, first status timestamp].",
+  "documented_symmetric_error_distribution": false,
+  "physical_onset_reference_observed": false,
+  "empirical_initial_delay_distribution_identified": false,
+  "physical_coverage_calibrated": false,
+  "post_onset_spacing_observations": "Released consecutive status-message gaps differ from a uniform nominal 200 ms cadence; this does not directly measure or refute initial latency.",
+  "new_calibrated_one_sided_replay_executed": false,
+  "reason_replay_not_executed": "Unresolved clock-transfer and first-event latency assumptions prevent treating the source-motivated interval as calibrated physical truth. A narrower conditional replay would not resolve those assumptions.",
+  "replacement_uncertainty_width_chosen_from_observed_gaps": false,
+  "existing_symmetric_results": "Preserved as mathematical hypothetical-contract sensitivity results; not retracted as calculations and not promoted to physical timing guarantees.",
+  "task_5_status": "COMPLETE_AS_CONDITIONAL_DECISION_USEFULNESS_ASSESSMENT",
+  "operational_model_selection_value_established": false,
+  "current_novel_method_branch": "CLOSED_FOR_PROMOTION_ON_CURRENT_EVIDENCE",
+  "retained_output": "Reproducible conditional sensitivity report; novelty and external validity remain unestablished.",
+  "next_plan_task": "Task 7 may qualify an external dataset and its annotation semantics; no external predictive run has been performed or implied.",
+  "new_model_fits": 0,
+  "new_physical_experiments": 0,
+  "automated_assistance": true,
+  "independent_personnel": false
+}

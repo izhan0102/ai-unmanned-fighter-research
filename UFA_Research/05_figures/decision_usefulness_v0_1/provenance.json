@@ -1,0 +1,6 @@
+{
+  "input_sha256": "73fdfaca2ad31d0a13181eac985125cd3aca6d49089709274dd2154b6265ed9d",
+  "script_sha256": "90c59a77deceff2de41b7cb4b85a443dc64027ce4b117cc78b5398c7d47047a9",
+  "counts_are_dependent_recorded_sessions": true,
+  "frontier_units": "100 times raw metric difference"
+}
