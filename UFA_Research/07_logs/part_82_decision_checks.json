@@ -1,0 +1,42 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T15:07:05.183889+00:00",
+  "passed": true,
+  "claim_count": 9,
+  "gate_count": 4,
+  "decision_sha256": "eddc78051f5116a709da9e0fac4ecd6ef8a9a94020577b1b747aed76a6670f90",
+  "generator_sha256": "06b96f29f76f2c69376dcea7a3ad9fbce8195243bc685142fc0a8b1e70e22643",
+  "report_sha256": "0049c53a515d233e96c5325802795b4c04ee8f982b476b9c3f0a7ea6a6075499",
+  "input_hashes": {
+    "00_admin/paired_onset_ap_protocol_v0_1.md": "1bb9bda92889fd21516ed64013c7ad9e6867232c85df0d3da0a5e31497b45caf",
+    "00_admin/paired_onset_auc_protocol_v0_1.md": "0ffdd8d5644b5b5bc7feeb44db7aaac7d38dee20392eea4132a564bd1099781e",
+    "00_admin/research_question_v1_0.md": "7604b9450de9b662eedd1ed2c10cc2d9179d773d438f49cab32fd2b6a495968f",
+    "03_notes/part_76_temporal_capability_and_contribution_decision.md": "6191a77ef1e1cccb17ec2effe2054344c04777dcbb65a699ac6bdcdd57a0950b",
+    "03_notes/part_79_ap_prior_art_and_decision.md": "70513ef94b635aea6fcc8e44cfcc5dbfdfa15a9e8c1ade106843459572d6a9ea",
+    "03_notes/part_80_closest_methods_full_text_review.md": "aed579c87b3b8e444c67cec1b944079823553bcaaae0b6aed2367ab752cd9e77",
+    "03_notes/part_81_method_comparison.md": "206504918b795fd4b52e976fcd0daccfd27bd52be1f0bd672a806bc315455b8c",
+    "04_data/method_comparison_v0_1/comparison.json": "daeaed5b04d0d8b5eb88ee0f314b49328932cae4f8fdeb4a519920f253359b12",
+    "06_experiments/paired_onset_ap_bounds_v0_1.py": "b09f354d9dff1bc5b0a3603e93459b05f5ab137189e53bdc6c6d251ef7a9449e",
+    "06_experiments/results/onset_structure_ablation_v0_1/result.json": "8a876b057a8e6471473d25d79971bfb3f785c24460f089ceb60c98a1af2d0034",
+    "06_experiments/results/paired_onset_ap_v0_1/details.json": "ad7e3525ce70b49940406c24453c0ff99615beaeb1e77936664a390c5a6b559b",
+    "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json": "0b8e902590ea74a82aa041f0240c947752c1c501a6746b43a0586488623c9716",
+    "06_experiments/results/paired_onset_ap_v0_1/result.json": "12495f273deeaac7b322e45ab6d87918d5f4b0088ad4fe8dcb9e474ba1f761ba",
+    "06_experiments/results/paired_onset_ap_v0_1/sessions.csv": "8c536d88f2cbe78d81ac459c78a2727f2270fab248bd7d699d268bf1d4d48a24",
+    "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json": "f98da5d172515c765273b65eafdc6e7d0d0c30f378f3f284c850f33bc6326b67",
+    "07_logs/part_78_ap_real_checks.json": "9e4572b854d5f036181a85ef63e2c0ebdea1c77092f5efd5ad0e6b4f99fe35e6",
+    "07_logs/part_81_comparison_checks.json": "f57f2829d6f9576e51bf9a5d5ab93e6515b4d1439af7273a7d408b6e130e8f15"
+  },
+  "exact_ap_macro_reconstruction": true,
+  "exact_deleted_ap_reconstruction": true,
+  "all_single_deletions_recorded": 12,
+  "dominant_session": "2018-07-30-16",
+  "outward_percentage_point_ranges": {
+    "macro_ap": "[+1.4888, +1.5757]",
+    "deleted_macro_ap": "[-0.6774, -0.6281]",
+    "macro_auc": "[-0.1770, -0.1520]"
+  },
+  "conditional_support_separated_from_priority": true,
+  "not_a_novelty_proof": true,
+  "new_model_fits": 0,
+  "new_experiments": 0
+}

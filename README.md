@@ -1,5 +1,7 @@
 # AI-driven unmanned aircraft research
 
+Task 4 decision, 3 December 2026: **no-go for a novel-method claim on current evidence; conditional continuation for a bounded empirical sensitivity study.** The [claim-by-claim decision](UFA_Research/03_notes/part_82_novelty_decision.md) revises the contribution, records four unmet conditions and specifies when the branch should close or a stronger claim could be reconsidered. Novelty remains unestablished. Prior calculations are retained.
+
 Task 3 completed on 3 December 2026: the [method comparison](UFA_Research/03_notes/part_81_method_comparison.md) covers six reviewed primary works, five project calculations and two unresolved leads. It records targets, assumptions, guarantees, costs, limitations and conditions for fair comparisons. A [structured source](UFA_Research/04_data/method_comparison_v0_1/comparison.json) and checked generator preserve the table; the task 4 novelty decision remains open.
 
 Task 2 core review, 3 December 2026: [six primary works read in full](UFA_Research/03_notes/part_80_closest_methods_full_text_review.md) establish explicit prior work for common-label AUC rank contrasts and quadratic paired AP. Those general ideas cannot be claimed as this project's inventions. Two close primary leads remain unreviewed because of access barriers; this is not novelty clearance. Exact source versions, reading coverage and rejected downloads are documented.

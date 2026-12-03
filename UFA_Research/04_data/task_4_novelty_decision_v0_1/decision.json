@@ -1,0 +1,118 @@
+{
+  "client_date": "2026-12-03",
+  "task": 4,
+  "version": "0.1",
+  "scope": "Decision for the current onset-bound and public unarmed UAV evaluation work, based on tasks 1-3 and already inspected experiments.",
+  "task_status": "complete",
+  "novel_method_paper": "NO_GO_ON_CURRENT_EVIDENCE",
+  "empirical_sensitivity_study": "CONDITIONAL_GO_FOR_BOUNDED_VALIDATION",
+  "established_novelty": false,
+  "exact_onset_method_proven_already_published": false,
+  "publication_readiness": "NOT_READY_FOR_A_NOVEL_CONTRIBUTION_CLAIM",
+  "working_title": "Fault Onset and Recording Group Sensitivity in UAV Model Evaluation",
+  "revised_contribution": "I evaluate two frozen training-label policies on the same released UAV telemetry, using common-label AP and AUC bounds and all single-session deletions. Within the declared hypothetical onset bands, the positive full-cohort AP comparison reverses after removal of the dominant session for every permitted labeling. This identifies a conditional dependence on recording-group composition that boundary timing within this contract does not resolve.",
+  "claim_limits": "This is an adaptive same-corpus sensitivity result. It does not establish the actual fault onset, a general model benefit, a causal explanation, a defective session, deployment performance, external replication or first-in-literature priority.",
+  "claims": [
+    {
+      "id": "N1",
+      "claim": "Evaluation under incomplete or temporally uncertain labels is a new general research idea.",
+      "decision": "REJECT_AS_NEW_GENERAL_IDEA",
+      "reason": "The reviewed incomplete-assessment, temporal-tolerance and imprecise-timestamp works already study these general concerns.",
+      "evidence": ["03_notes/part_80_closest_methods_full_text_review.md", "03_notes/part_81_method_comparison.md"]
+    },
+    {
+      "id": "N2",
+      "claim": "A paired AUC rank-difference representation and common-label endpoints are our invention.",
+      "decision": "REJECT_AS_OUR_INVENTION",
+      "reason": "P54 Appendix D explicitly supplies paired midrank-difference completion bounds. Our count conditioning and onset restrictions do not establish originality of that foundation.",
+      "evidence": ["04_data/method_comparison_v0_1/comparison.json", "03_notes/part_80_closest_methods_full_text_review.md"]
+    },
+    {
+      "id": "N3",
+      "claim": "The basic quadratic expression for paired AP is our invention.",
+      "decision": "REJECT_AS_OUR_INVENTION",
+      "reason": "P57 Section 3, Equation 2 already expresses paired AP using common binary label products.",
+      "evidence": ["04_data/method_comparison_v0_1/comparison.json", "03_notes/part_80_closest_methods_full_text_review.md"]
+    },
+    {
+      "id": "N4",
+      "claim": "The ordered-onset AUC dynamic program is a sufficiently novel and useful main contribution.",
+      "decision": "NOT_ESTABLISHED_DO_NOT_PROMOTE",
+      "reason": "The constraint-specific implementation is checked, but its priority remains unresolved. The AUC ablation gives only 0.6484 percent additional width reduction and zero extra session sign decisions on this corpus.",
+      "evidence": ["06_experiments/results/onset_structure_ablation_v0_1/result.json", "03_notes/part_76_temporal_capability_and_contribution_decision.md", "03_notes/part_81_method_comparison.md"]
+    },
+    {
+      "id": "N5",
+      "claim": "Exact ordered-onset AP enumeration establishes a new scalable method.",
+      "decision": "NOT_ESTABLISHED_DO_NOT_PROMOTE",
+      "reason": "Exact computation is supported; enumeration is exponential, basic paired AP algebra has precedent, temporal-order increment for AP is unmeasured, and no matched efficiency comparison establishes an advantage.",
+      "evidence": ["06_experiments/paired_onset_ap_bounds_v0_1.py", "07_logs/part_78_ap_real_checks.json", "03_notes/part_81_method_comparison.md"]
+    },
+    {
+      "id": "E1",
+      "claim": "Within the declared onset contract, timing ambiguity does not remove the observed group-deletion reversal in macro AP.",
+      "decision": "SUPPORTED_CONDITIONALLY_PRIORITY_UNASSESSED",
+      "reason": "The full-cohort paired AP range is positive; removing session 2018-07-30-16 yields an entirely negative range across all permitted labels. All twelve single-session deletions are retained.",
+      "evidence": ["06_experiments/results/paired_onset_ap_v0_1/result.json", "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json", "07_logs/part_78_ap_real_checks.json"]
+    },
+    {
+      "id": "E2",
+      "claim": "Model U is generally superior to model W.",
+      "decision": "UNSUPPORTED_BY_CURRENT_STUDY",
+      "reason": "Session effects vary, the AP average reverses under one deletion, macro AUC favors W, and the cohort is not a defined deployment population.",
+      "evidence": ["06_experiments/results/paired_onset_auc_bounds_v0_1/result.json", "06_experiments/results/paired_onset_ap_v0_1/sessions.csv", "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json"]
+    },
+    {
+      "id": "E3",
+      "claim": "Our onset intervals have calibrated physical or population coverage.",
+      "decision": "UNSUPPORTED",
+      "reason": "The plus/minus 0.2 second band is a hypothetical sensitivity contract. Exact optimization cannot establish that the physical onset lies within it or supply sampling coverage.",
+      "evidence": ["00_admin/research_question_v1_0.md", "00_admin/paired_onset_ap_protocol_v0_1.md", "00_admin/paired_onset_auc_protocol_v0_1.md"]
+    },
+    {
+      "id": "S1",
+      "claim": "The present results demonstrate an integrated autonomous fighter aircraft or improved flight capability.",
+      "decision": "OUTSIDE_EVIDENCE_SCOPE",
+      "reason": "This work evaluates frozen fault-monitoring scores offline on public unarmed UAV data. No integrated aircraft or flight-control result is demonstrated.",
+      "evidence": ["00_admin/research_question_v1_0.md", "03_notes/part_79_ap_prior_art_and_decision.md"]
+    }
+  ],
+  "gates": [
+    {
+      "gate": "Verified distinction from closest primary methods",
+      "current_status": "NOT_MET",
+      "why": "General formulations overlap; specific onset-priority comparison remains incomplete and two close sources are unread."
+    },
+    {
+      "gate": "Evidence that the ambiguity contract describes the intended annotation process",
+      "current_status": "NOT_MET",
+      "why": "The timing width is hypothetical; outside-band label correctness and single-transition structure are assumed."
+    },
+    {
+      "gate": "Useful incremental inference beyond compatible baselines",
+      "current_status": "INSUFFICIENT",
+      "why": "AUC temporal ablation adds no real-session sign decisions; AP temporal increment is unmeasured. Narrower paired ranges alone do not establish the temporal component's value."
+    },
+    {
+      "gate": "External predictive or empirical validation",
+      "current_status": "NOT_MET",
+      "why": "Current findings reuse inspected ALFA scores. External metadata review is not a predictive replication."
+    }
+  ],
+  "continuation": {
+    "method_development_on_current_claim": "CLOSED_FOR_NOVELTY_PROMOTION",
+    "next_authorized_plan_step": "Task 5: assess practical decision usefulness under compatible targets and assumptions.",
+    "scope_of_conditional_go": "One bounded assessment for the revised empirical contribution, followed by the planned annotation-evidence and external-data feasibility gates; not indefinite model or metric searching.",
+    "before_any_new_outcome": "Write the distinct question, justified inputs, comparator, metric and decision rule; disclose already inspected outcomes and distinguish descriptive analysis from independent confirmation.",
+    "reopen_novel_method_claim_only_if": "Both a verified methodological distinction and useful evidence under justified assumptions are obtained. Neither new data alone nor clearing an access barrier alone is sufficient.",
+    "if_additional_value_or_annotation_basis_is_not_supported": "Retain the current results as a reproducible sensitivity report and close this contribution branch; do not label it a novel discovery.",
+    "practices_not_supported": ["Result-dependent widening of onset bands", "New model sweeps to manufacture novelty", "Presenting constructed examples as independent aircraft evidence", "Replacing negative outcomes with a favorable subset", "Claiming guaranteed publication or recognition"]
+  },
+  "access_gaps": ["S42 primary OpenReview methods unreviewed", "P52 full CIKM article unreviewed"],
+  "interpretation": "These gaps prevent positive literature clearance. They are not the sole reason for no-go: known overlap and insufficient demonstrated incremental value already defeat the present strong claim. No result here proves that every specific onset-constrained extension has been published or is useless.",
+  "source_snapshot": "Task 2 reviewed primary versions and task 3 comparison as recorded on 3 December 2026; not an exhaustive originality or priority search.",
+  "automated_assistance": true,
+  "independent_human_replication": false,
+  "new_model_fits": 0,
+  "new_experiments": 0
+}
