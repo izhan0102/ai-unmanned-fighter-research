@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "generated_utc": "2026-12-03T18:42:05.770348+00:00",
+  "script_sha256": "f03043be410b32752d687872339f1071f649635b58e2c3b5227fca7882f1f808",
+  "source_json_paths": {
+    "control": "06_experiments/results/alfa_class_mass_control_v0_1/result.json",
+    "ap": "06_experiments/results/paired_onset_ap_v0_1/result.json",
+    "ap_delete": "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json",
+    "auc": "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+    "ablation": "06_experiments/results/onset_structure_ablation_v0_1/result.json",
+    "usefulness": "06_experiments/results/decision_usefulness_v0_1/result.json",
+    "timing": "04_data/onset_timing_evidence_v0_1/result.json",
+    "timing_decision": "04_data/onset_timing_evidence_v0_1/assessment.json",
+    "external": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "external_deletions": "06_experiments/results/external_recording_experiment_v1_0/group_deletion_views.json",
+    "admission": "06_experiments/results/external_recording_experiment_v1_0/admission_before_fits.json",
+    "quality": "04_data/external_recording_execution_v1_0/content_admission.json",
+    "cohort": "04_data/external_recording_design_v1_0/cohort_before_features.json",
+    "feature_records": "04_data/external_recording_execution_v1_0/feature_records.json",
+    "novelty": "04_data/task_4_novelty_decision_v0_1/decision.json",
+    "reading": "04_data/closest_methods_review_v0_1/reading_inventory.json"
+  },
+  "facts": 31,
+  "claims": 12,
+  "new_model_fits": 0,
+  "new_primary_papers_read": 0,
+  "new_source_acquisitions": 0,
+  "new_physical_experiments": 0
+}

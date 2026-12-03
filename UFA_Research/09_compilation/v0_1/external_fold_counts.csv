@@ -1,0 +1,4 @@
+fold,test_normal,test_anomaly,train_normal,train_anomaly,unknown_train,admission_passed
+0,15,8,28,13,31,True
+1,15,8,28,13,24,True
+2,13,5,30,16,31,True

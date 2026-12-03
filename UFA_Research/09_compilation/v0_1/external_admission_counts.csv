@@ -1,0 +1,4 @@
+category,selected,admitted,excluded
+Normal,44,43,1
+Named anomaly,24,21,3
+Unannotated training pool,45,43,2

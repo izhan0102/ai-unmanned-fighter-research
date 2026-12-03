@@ -1,0 +1,232 @@
+{
+  "figures": [
+    {
+      "id": "F1",
+      "placement": "Main ALFA results",
+      "path": "05_figures/paired_onset_ap_v0_1/paired_ap_bounds.png",
+      "purpose": "All session AP bounds and dominant-group influence; hypothetical onset contract"
+    },
+    {
+      "id": "F2",
+      "placement": "Main external results",
+      "path": "05_figures/external_recording_experiment_v1_0/external_recording_results.png",
+      "purpose": "Distinct recording-level AP folds and dependent group deletions; not paired onset bounds"
+    },
+    {
+      "id": "F3",
+      "placement": "Methods or appendix",
+      "path": "05_figures/onset_structure_ablation_v0_1/structure_ablation.png",
+      "purpose": "Separate incremental temporal constraint from common-label pairing"
+    },
+    {
+      "id": "F4",
+      "placement": "Timing appendix",
+      "path": "05_figures/onset_timing_evidence_v0_1/annotation_spacing.png",
+      "purpose": "Later-message gaps; do not interpret as first-delay calibration"
+    }
+  ],
+  "checks": [
+    "07_logs/part_67_class_mass_control_checks.json",
+    "07_logs/part_78_ap_real_checks.json",
+    "07_logs/part_83_usefulness_checks.json",
+    "07_logs/part_84_timing_checks.json",
+    "07_logs/part_87_external_execution_checks.json"
+  ],
+  "artifacts": [
+    {
+      "path": "00_admin/compilation_scope_v1_0.md",
+      "bytes": 2890,
+      "sha256": "eed90c2e9196c7a5fc2ca6cdfa02dd5a21f45dd2712460759a3feac67cda36b1"
+    },
+    {
+      "path": "00_admin/external_recording_experiment_protocol_v1_0.md",
+      "bytes": 10059,
+      "sha256": "79e4d96620993ff7d8baaa3e6d2a74be92b035dd45fa9cff4f063444f0ee0b12"
+    },
+    {
+      "path": "00_admin/paired_onset_ap_protocol_v0_1.md",
+      "bytes": 2303,
+      "sha256": "1bb9bda92889fd21516ed64013c7ad9e6867232c85df0d3da0a5e31497b45caf"
+    },
+    {
+      "path": "00_admin/research_question_v1_0.md",
+      "bytes": 12915,
+      "sha256": "7604b9450de9b662eedd1ed2c10cc2d9179d773d438f49cab32fd2b6a495968f"
+    },
+    {
+      "path": "03_notes/part_56_uav_sead_methods_review.md",
+      "bytes": 2907,
+      "sha256": "d890337810b9c0e1c97c9ca3a5a91b49f83dc7a870976b8d7d9035f9ed761a41"
+    },
+    {
+      "path": "03_notes/part_67_controlled_result_and_decision.md",
+      "bytes": 3871,
+      "sha256": "76c6e24db16ee6a86a18cd229f2c9c2a15de6d2e12cdaff34f66afc56be0e620"
+    },
+    {
+      "path": "03_notes/part_78_paired_ap_results.md",
+      "bytes": 3320,
+      "sha256": "caeda1dc705ee277d1901ec1056be619df5fc385cf2fc099585277600b406f9c"
+    },
+    {
+      "path": "03_notes/part_80_closest_methods_full_text_review.md",
+      "bytes": 9956,
+      "sha256": "aed579c87b3b8e444c67cec1b944079823553bcaaae0b6aed2367ab752cd9e77"
+    },
+    {
+      "path": "03_notes/part_81_method_comparison.md",
+      "bytes": 18805,
+      "sha256": "206504918b795fd4b52e976fcd0daccfd27bd52be1f0bd672a806bc315455b8c"
+    },
+    {
+      "path": "03_notes/part_84_onset_timing_evidence.md",
+      "bytes": 7272,
+      "sha256": "8ea88ce999347dd6ba24082d63af1199b17c33d443d36212f6e09b049168305d"
+    },
+    {
+      "path": "04_data/closest_methods_review_v0_1/reading_inventory.json",
+      "bytes": 17045,
+      "sha256": "70f03cdedd283950bba38305825db65f65a175fcfc85d99b13bc00864fbf2246"
+    },
+    {
+      "path": "04_data/external_recording_design_v1_0/cohort_before_features.json",
+      "bytes": 64327,
+      "sha256": "e0ffc0093570fbd6605872bd7c2bae34d92dd33ba697d3b4db51aef19254268b"
+    },
+    {
+      "path": "04_data/external_recording_execution_v1_0/content_admission.json",
+      "bytes": 47479,
+      "sha256": "163bf8e3bbab2060c034ec49cb234eb4b48efe29274e6d5a5dfb40dbf017a8c0"
+    },
+    {
+      "path": "04_data/external_recording_execution_v1_0/feature_records.json",
+      "bytes": 93744,
+      "sha256": "f4c87537a74a6c0e183f1c4d5188e93a709c7c9ec1313f820ada9958cf88170e"
+    },
+    {
+      "path": "04_data/onset_timing_evidence_v0_1/assessment.json",
+      "bytes": 1796,
+      "sha256": "1e1e3c261d2d78c4a7ade0fb813283bf38ef02559cd51781533ac5e0e99f77f5"
+    },
+    {
+      "path": "04_data/onset_timing_evidence_v0_1/result.json",
+      "bytes": 2065,
+      "sha256": "f513a3752f6b7841ebcde24de2cab58ccc1e84cebd93c5b29c96d227b4b2981b"
+    },
+    {
+      "path": "04_data/source_register.csv",
+      "bytes": 37159,
+      "sha256": "58f8bc6d273761bb780310a507800cc57d11c5eb0d0b2c8aaa3e0750a79b1812"
+    },
+    {
+      "path": "04_data/task_4_novelty_decision_v0_1/decision.json",
+      "bytes": 9178,
+      "sha256": "eddc78051f5116a709da9e0fac4ecd6ef8a9a94020577b1b747aed76a6670f90"
+    },
+    {
+      "path": "05_figures/external_recording_experiment_v1_0/external_recording_results.png",
+      "bytes": 143659,
+      "sha256": "306f81e871784a4116f90620bf2d5ac5a74dccb73d3c8c1ce48d65d6ee3cae8b"
+    },
+    {
+      "path": "05_figures/onset_structure_ablation_v0_1/structure_ablation.png",
+      "bytes": 97566,
+      "sha256": "3a7f487353ae35fff8c76d1929b59adec4b3cb7770a2683dad1660e32935d62f"
+    },
+    {
+      "path": "05_figures/onset_timing_evidence_v0_1/annotation_spacing.png",
+      "bytes": 130514,
+      "sha256": "4b0d61669f22ff8e917fdc67bdf73f23a34eb9871c95a46f42636c637f59593d"
+    },
+    {
+      "path": "05_figures/paired_onset_ap_v0_1/paired_ap_bounds.png",
+      "bytes": 109330,
+      "sha256": "76218b97ac7d83bfb920de76630028b9594602618f41728fd0e46d3c3792e72c"
+    },
+    {
+      "path": "06_experiments/results/alfa_class_mass_control_v0_1/result.json",
+      "bytes": 2576,
+      "sha256": "089cd5768a4eb40e94554c08f0aa0aba25493950c2c0820ba5a42721fcc2e1e2"
+    },
+    {
+      "path": "06_experiments/results/decision_usefulness_v0_1/result.json",
+      "bytes": 29947,
+      "sha256": "73fdfaca2ad31d0a13181eac985125cd3aca6d49089709274dd2154b6265ed9d"
+    },
+    {
+      "path": "06_experiments/results/external_recording_experiment_v1_0/admission_before_fits.json",
+      "bytes": 24390,
+      "sha256": "e4727e53bfc3263d4b79fd1f0d24996f83df04c742934a3b4addb6d73628e6f1"
+    },
+    {
+      "path": "06_experiments/results/external_recording_experiment_v1_0/fold_metrics.json",
+      "bytes": 1856,
+      "sha256": "f5b96c4cc842e19e47fe00d61c03c98d40611f4c74dbf7658c63d86d9a2a5aa9"
+    },
+    {
+      "path": "06_experiments/results/external_recording_experiment_v1_0/group_deletion_views.json",
+      "bytes": 11717,
+      "sha256": "c0a470677614725a7904560a1b781a8a8f72f989345591596f4aca5f20fe8033"
+    },
+    {
+      "path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+      "bytes": 2553,
+      "sha256": "728693a13fdf2997d050f38b126ceec17ec454f2dfd148b92952dff246bde3c0"
+    },
+    {
+      "path": "06_experiments/results/external_recording_experiment_v1_0/verified_completion.json",
+      "bytes": 658,
+      "sha256": "9b912a50e0c8b9b72cfc42a308cfbb1f2152e12fe9bbff3c64dd47c19e8105ea"
+    },
+    {
+      "path": "06_experiments/results/onset_structure_ablation_v0_1/result.json",
+      "bytes": 1335,
+      "sha256": "8a876b057a8e6471473d25d79971bfb3f785c24460f089ceb60c98a1af2d0034"
+    },
+    {
+      "path": "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json",
+      "bytes": 1877,
+      "sha256": "0b8e902590ea74a82aa041f0240c947752c1c501a6746b43a0586488623c9716"
+    },
+    {
+      "path": "06_experiments/results/paired_onset_ap_v0_1/result.json",
+      "bytes": 8350,
+      "sha256": "12495f273deeaac7b322e45ab6d87918d5f4b0088ad4fe8dcb9e474ba1f761ba"
+    },
+    {
+      "path": "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+      "bytes": 1284,
+      "sha256": "f98da5d172515c765273b65eafdc6e7d0d0c30f378f3f284c850f33bc6326b67"
+    },
+    {
+      "path": "07_logs/part_67_class_mass_control_checks.json",
+      "bytes": 624,
+      "sha256": "784abf7d1bd98c2f05ebf479ed0b42788b7be8ef00445894fbd37ad424032de4"
+    },
+    {
+      "path": "07_logs/part_78_ap_real_checks.json",
+      "bytes": 3937,
+      "sha256": "9e4572b854d5f036181a85ef63e2c0ebdea1c77092f5efd5ad0e6b4f99fe35e6"
+    },
+    {
+      "path": "07_logs/part_83_usefulness_checks.json",
+      "bytes": 311,
+      "sha256": "def96bca60911c0c122e1099a131860931193aef6497104e622560749e9cc157"
+    },
+    {
+      "path": "07_logs/part_84_timing_checks.json",
+      "bytes": 9358,
+      "sha256": "ad63b8552617c6eb31fc9f9356b25964bc997fcd538aa54c316074f07960420d"
+    },
+    {
+      "path": "07_logs/part_87_external_execution_checks.json",
+      "bytes": 1104,
+      "sha256": "93a883cb10176d57658983519a470341bcb920563c8622982a64dbc7341b1b00"
+    },
+    {
+      "path": "09_compilation/v0_1/paper_outline.md",
+      "bytes": 7329,
+      "sha256": "af166c804c0df3b57920333d8eff648ae22f56140e79107005d745a948839e90"
+    }
+  ]
+}

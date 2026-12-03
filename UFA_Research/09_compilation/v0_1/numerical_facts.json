@@ -1,0 +1,312 @@
+[
+  {
+    "fact_id": "A01",
+    "study": "ALFA original control",
+    "source_path": "06_experiments/results/alfa_class_mass_control_v0_1/result.json",
+    "json_pointer": "/evaluation_rows",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 46967,
+    "unit": "telemetry_rows"
+  },
+  {
+    "fact_id": "A02",
+    "study": "ALFA original control",
+    "source_path": "06_experiments/results/alfa_class_mass_control_v0_1/result.json",
+    "json_pointer": "/comparisons/U_minus_W_ap/mean",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 1.541362140721221,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "A03",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_ap_v0_1/result.json",
+    "json_pointer": "/rows",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 47111,
+    "unit": "telemetry_rows"
+  },
+  {
+    "fact_id": "A04_lower",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_ap_v0_1/result.json",
+    "json_pointer": "/paired_macro_interval/0",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 1.488813366976693,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "A05_lower",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json",
+    "json_pointer": "/records/2/macro_lower",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -0.6773371393692871,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "A06_lower",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+    "json_pointer": "/primary_macro_paired_interval/0",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -0.17692263579658868,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "A04_upper",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_ap_v0_1/result.json",
+    "json_pointer": "/paired_macro_interval/1",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 1.5756188559861102,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "A05_upper",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json",
+    "json_pointer": "/records/2/macro_upper",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -0.628141621701612,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "A06_upper",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+    "json_pointer": "/primary_macro_paired_interval/1",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -0.15202969061695884,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "A07",
+    "study": "ALFA onset sensitivity",
+    "source_path": "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+    "json_pointer": "/uncertain_rows",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 144,
+    "unit": "ambiguous_telemetry_rows"
+  },
+  {
+    "fact_id": "A08",
+    "study": "ALFA ablation",
+    "source_path": "06_experiments/results/onset_structure_ablation_v0_1/result.json",
+    "json_pointer": "/relative_width_reduction_from_temporal_constraint",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 0.6484281093355007,
+    "unit": "percent_of_unordered_interval_width"
+  },
+  {
+    "fact_id": "A09",
+    "study": "ALFA ablation",
+    "source_path": "06_experiments/results/onset_structure_ablation_v0_1/result.json",
+    "json_pointer": "/sessions_where_temporal_order_resolves_otherwise_unidentified_sign",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 0,
+    "unit": "session_decisions"
+  },
+  {
+    "fact_id": "A10",
+    "study": "ALFA pairing assessment",
+    "source_path": "06_experiments/results/decision_usefulness_v0_1/result.json",
+    "json_pointer": "/new_session_sign_decisions/0/count",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 4,
+    "unit": "additional_AUC_session_winners"
+  },
+  {
+    "fact_id": "A11",
+    "study": "ALFA pairing assessment",
+    "source_path": "06_experiments/results/decision_usefulness_v0_1/result.json",
+    "json_pointer": "/new_session_sign_decisions/2/count",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 5,
+    "unit": "additional_AP_session_winners"
+  },
+  {
+    "fact_id": "T01",
+    "study": "ALFA timestamp audit",
+    "source_path": "04_data/onset_timing_evidence_v0_1/result.json",
+    "json_pointer": "/annotation_files",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 37,
+    "unit": "status_CSV_files"
+  },
+  {
+    "fact_id": "T02",
+    "study": "ALFA timestamp audit",
+    "source_path": "04_data/onset_timing_evidence_v0_1/result.json",
+    "json_pointer": "/median_gap_ns",
+    "operation": "pointer_times_scale",
+    "scale": 1e-09,
+    "value": 0.492524432,
+    "unit": "seconds_between_later_status_messages"
+  },
+  {
+    "fact_id": "E01",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/primary_endpoint",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -5.1472231472231424,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "E02",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/macro_differences/auc_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -1.666666666666668,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "E03_fold_0",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/0/ap_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -11.17521367521367,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "E04_fold_0",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/0/auc_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -8.333333333333337,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "E03_fold_1",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/1/ap_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -2.205849705849694,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "E04_fold_1",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/1/auc_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 3.3333333333333326,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "E03_fold_2",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/2/ap_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": -2.0606060606060628,
+    "unit": "AP_difference_percentage_points"
+  },
+  {
+    "fact_id": "E04_fold_2",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/fold_differences/2/auc_U_minus_W",
+    "operation": "pointer_times_scale",
+    "scale": 100,
+    "value": 0.0,
+    "unit": "AUC_difference_percentage_points"
+  },
+  {
+    "fact_id": "E05_lower",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/group_deletion_views.json",
+    "json_pointer": "/*/mean_ap_U_minus_W",
+    "operation": "min_defined_then_times_scale",
+    "scale": 100,
+    "value": -9.271862396862392,
+    "unit": "dependent_deletion_AP_mean_percentage_points"
+  },
+  {
+    "fact_id": "E05_upper",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/group_deletion_views.json",
+    "json_pointer": "/*/mean_ap_U_minus_W",
+    "operation": "max_defined_then_times_scale",
+    "scale": 100,
+    "value": -2.9462160932749115,
+    "unit": "dependent_deletion_AP_mean_percentage_points"
+  },
+  {
+    "fact_id": "E06",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/selected",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 113,
+    "unit": "content_identities"
+  },
+  {
+    "fact_id": "E07",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/admitted",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 107,
+    "unit": "content_identities"
+  },
+  {
+    "fact_id": "E08",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/excluded",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 6,
+    "unit": "content_identities"
+  },
+  {
+    "fact_id": "E09",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/new_real_fits",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 9,
+    "unit": "real_fits"
+  },
+  {
+    "fact_id": "E10",
+    "study": "UAV-SEAD recording experiment",
+    "source_path": "06_experiments/results/external_recording_experiment_v1_0/result.json",
+    "json_pointer": "/group_deletion_views",
+    "operation": "pointer_times_scale",
+    "scale": 1,
+    "value": 49,
+    "unit": "dependent_deletion_views"
+  }
+]

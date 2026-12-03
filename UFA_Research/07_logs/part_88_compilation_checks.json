@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "all_passed": true,
+  "claims_checked": 12,
+  "source_backed_facts_checked": 31,
+  "artifact_hashes_checked": 39,
+  "local_markdown_links_checked": 22,
+  "ALFA_populations_distinguished": true,
+  "cross_dataset_effect_pooling_not_performed": true,
+  "reference_scope_and_two_access_gaps_preserved": true,
+  "external_negative_and_metric_disagreement_preserved": true,
+  "new_model_fits": 0,
+  "limitation": "Document consistency and source arithmetic checks; reuses earlier experiment validation, does not establish novelty, physical labels or independent personnel replication."
+}

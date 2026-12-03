@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "status": "observed_development_case",
+      "proposed_statement": "ALFA original-control mean AP(U)-AP(W) is positive, but a uniform benefit is unsupported.",
+      "necessary_limits": "46,967 fixed-label rows; adaptive previously inspected corpus; unknown labels are assumed, not verified.",
+      "fact_ids": [
+        "A01",
+        "A02"
+      ],
+      "evidence": [
+        "06_experiments/results/alfa_class_mass_control_v0_1/result.json",
+        "03_notes/part_67_controlled_result_and_decision.md",
+        "07_logs/part_67_class_mass_control_checks.json"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C02",
+      "status": "conditional_finite_contract",
+      "proposed_statement": "ALFA paired macro AP is positive throughout the declared onset-label set.",
+      "necessary_limits": "47,111 rows include 144 ambiguous boundary rows; hypothetical +/-0.2 s, fixed labels elsewhere; deterministic range, not physical coverage.",
+      "fact_ids": [
+        "A03",
+        "A04_lower",
+        "A04_upper",
+        "A07"
+      ],
+      "evidence": [
+        "06_experiments/results/paired_onset_ap_v0_1/result.json",
+        "00_admin/paired_onset_ap_protocol_v0_1.md",
+        "07_logs/part_78_ap_real_checks.json"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C03",
+      "status": "conditional_group_stress",
+      "proposed_statement": "Deleting 2018-07-30-16 makes the entire ALFA AP range negative.",
+      "necessary_limits": "Evaluation-only deletion without refitting; no evidence the deleted group is faulty or invalid.",
+      "fact_ids": [
+        "A05_lower",
+        "A05_upper"
+      ],
+      "evidence": [
+        "06_experiments/results/paired_onset_ap_v0_1/group_deletion_sensitivity.json",
+        "03_notes/part_78_paired_ap_results.md"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C04",
+      "status": "conditional_metric_disagreement",
+      "proposed_statement": "ALFA macro AUC favours W despite the positive AP range.",
+      "necessary_limits": "Same declared label contract and fixed scores; metric disagreement does not select a deployment objective.",
+      "fact_ids": [
+        "A06_lower",
+        "A06_upper"
+      ],
+      "evidence": [
+        "06_experiments/results/paired_onset_auc_bounds_v0_1/result.json",
+        "06_experiments/results/paired_onset_ap_v0_1/result.json"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C05",
+      "status": "conditional_ablation",
+      "proposed_statement": "Pairing adds session winner decisions; temporal order adds no further zero-margin AUC winners and only a small width reduction.",
+      "necessary_limits": "Four AUC and five AP pairing gains; the 32.6-fold outer-to-paired ratio does not isolate order; AP temporal increment unmeasured.",
+      "fact_ids": [
+        "A08",
+        "A09",
+        "A10",
+        "A11"
+      ],
+      "evidence": [
+        "06_experiments/results/onset_structure_ablation_v0_1/result.json",
+        "06_experiments/results/decision_usefulness_v0_1/result.json",
+        "07_logs/part_83_usefulness_checks.json"
+      ],
+      "outline_section": "Fixed controls and conditional comparisons"
+    },
+    {
+      "claim_id": "C06",
+      "status": "measurement_limit",
+      "proposed_statement": "Later ALFA status-message gaps do not identify initial physical fault-to-message latency.",
+      "necessary_limits": "The pooled median is not each file sampling rate, a timing-width calibration or a refutation of the documented first-delay statement.",
+      "fact_ids": [
+        "T01",
+        "T02"
+      ],
+      "evidence": [
+        "04_data/onset_timing_evidence_v0_1/result.json",
+        "04_data/onset_timing_evidence_v0_1/assessment.json",
+        "03_notes/part_84_onset_timing_evidence.md",
+        "07_logs/part_84_timing_checks.json"
+      ],
+      "outline_section": "Interpretation and limits"
+    },
+    {
+      "claim_id": "C07",
+      "status": "observed_external_admission",
+      "proposed_statement": "The frozen external cohort admits 107 of 113 identities after six unchanged sample-count exclusions.",
+      "necessary_limits": "64 labelled recordings supply evaluation truth; 43 unknown-only recordings are eligible for training folds; no replacements.",
+      "fact_ids": [
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "evidence": [
+        "06_experiments/results/external_recording_experiment_v1_0/admission_before_fits.json",
+        "04_data/external_recording_execution_v1_0/content_admission.json",
+        "04_data/external_recording_design_v1_0/cohort_before_features.json",
+        "04_data/external_recording_execution_v1_0/feature_records.json"
+      ],
+      "outline_section": "Data and annotation targets"
+    },
+    {
+      "claim_id": "C08",
+      "status": "observed_external_AP",
+      "proposed_statement": "On the admitted external cohort, AP(U)-AP(W) is negative in all three folds and all declared deletion means.",
+      "necessary_limits": "Fixed eight-predictor ridge experiment; selected source-annotated recordings; 49 dependent views include three empty deletions, not 49 independent replications.",
+      "fact_ids": [
+        "E01",
+        "E03_fold_0",
+        "E03_fold_1",
+        "E03_fold_2",
+        "E05_lower",
+        "E05_upper",
+        "E09",
+        "E10"
+      ],
+      "evidence": [
+        "06_experiments/results/external_recording_experiment_v1_0/result.json",
+        "06_experiments/results/external_recording_experiment_v1_0/group_deletion_views.json",
+        "07_logs/part_87_external_execution_checks.json"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C09",
+      "status": "observed_metric_limit",
+      "proposed_statement": "The negative external macro AUC does not imply every fold AUC worsens.",
+      "necessary_limits": "Fold 1 AUC improves and fold 2 ties; AP consistency must not be transferred to AUC.",
+      "fact_ids": [
+        "E02",
+        "E04_fold_0",
+        "E04_fold_1",
+        "E04_fold_2"
+      ],
+      "evidence": [
+        "06_experiments/results/external_recording_experiment_v1_0/result.json",
+        "06_experiments/results/external_recording_experiment_v1_0/fold_metrics.json"
+      ],
+      "outline_section": "Results"
+    },
+    {
+      "claim_id": "C10",
+      "status": "scope_limit",
+      "proposed_statement": "The two case studies do not establish a general inclusion benefit or a quantitative cross-dataset replication.",
+      "necessary_limits": "Different row/recording units, predictors, annotation targets and group proxies; no pooled effect, causal mechanism or population interval.",
+      "fact_ids": [],
+      "evidence": [
+        "00_admin/compilation_scope_v1_0.md",
+        "00_admin/research_question_v1_0.md",
+        "00_admin/external_recording_experiment_protocol_v1_0.md"
+      ],
+      "outline_section": "Interpretation and limits"
+    },
+    {
+      "claim_id": "C11",
+      "status": "prior_art_attribution",
+      "proposed_statement": "Common-label AUC midrank contrasts and the paired AP quadratic foundation precede this project.",
+      "necessary_limits": "Li Appendix D and Carterette et al Section 3; targeted six-work review, two unresolved leads; no proof that every exact onset extension was previously published.",
+      "fact_ids": [],
+      "evidence": [
+        "03_notes/part_80_closest_methods_full_text_review.md",
+        "03_notes/part_81_method_comparison.md",
+        "04_data/closest_methods_review_v0_1/reading_inventory.json"
+      ],
+      "outline_section": "Closest work and attribution"
+    },
+    {
+      "claim_id": "C12",
+      "status": "claim_boundary",
+      "proposed_statement": "A new-method, physical-timing, operational or integrated-aircraft claim is not supported by the completed studies.",
+      "necessary_limits": "Computational checks do not establish originality, physical labels or independent personnel replication.",
+      "fact_ids": [],
+      "evidence": [
+        "04_data/task_4_novelty_decision_v0_1/decision.json",
+        "04_data/onset_timing_evidence_v0_1/assessment.json",
+        "06_experiments/results/external_recording_experiment_v1_0/verified_completion.json"
+      ],
+      "outline_section": "Reproducibility and conclusion boundaries"
+    }
+  ],
+  "new_model_fits": 0
+}

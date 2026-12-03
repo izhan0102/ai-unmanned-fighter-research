@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "task": 10,
+  "work": "Evidence compilation outline rather than full manuscript",
+  "scope_extension": "00_admin/compilation_scope_v1_0.md",
+  "claim_ledger_entries": 12,
+  "source_backed_numerical_facts": 31,
+  "source_artifact_hashes": 39,
+  "reference_entries": 10,
+  "complete_primary_methodological_works_reused": 6,
+  "unreviewed_close_leads": [
+    "P52",
+    "S42"
+  ],
+  "new_primary_full_readings": 0,
+  "new_source_acquisitions": 0,
+  "new_fits": 0,
+  "prior_model_results_changed": false,
+  "ALFA_original_and_onset_populations_distinguished": true,
+  "external_negative_result_retained": true,
+  "pooling_incompatible_effects_performed": false,
+  "assistance_provenance_and_same_process_checks_preserved": true,
+  "initial_check_failure": "README linked a completion artifact before it was created. Pending records were created, then checks passed and completion was finalized; no scientific values changed.",
+  "consistency_checks_passed": true,
+  "manuscript_or_submission_readiness_claimed": false,
+  "novelty_established": false,
+  "writing_skill": "C:/Users/muham/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/write-page/SKILL.md"
+}
