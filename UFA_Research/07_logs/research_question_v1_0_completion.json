@@ -1,0 +1,26 @@
+{
+  "task": "First task of ten-step plan: fix the research question",
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T14:37:00.089203+00:00",
+  "status": "complete",
+  "canonical_specification": "00_admin\\research_question_v1_0.md",
+  "specification_sha256": "7604b9450de9b662eedd1ed2c10cc2d9179d773d438f49cab32fd2b6a495968f",
+  "internal_links_verified": 11,
+  "prior_artifacts_verified_unchanged_except_archive_readme": 1653,
+  "existing_numeric_claims_checked": true,
+  "new_experiments": 0,
+  "new_model_fits": 0,
+  "external_literature_review_performed_this_task": false,
+  "automated_assistance": true,
+  "review": [
+    "Question and target comparisons explicitly defined",
+    "U/W training assumptions separated from evaluation labels",
+    "Retrospective metric priority disclosed; original protocols unchanged",
+    "Finite-set range endpoints distinguished from attainable intermediate values",
+    "Strict sign identification distinguished from practical importance",
+    "One-session deletion scope distinguished from arbitrary population shifts",
+    "Novelty and external validity left open",
+    "Repository links and existing numeric claims checked"
+  ],
+  "remaining_plan_tasks": "Tasks 2-10 remain; this specification is not their execution."
+}
