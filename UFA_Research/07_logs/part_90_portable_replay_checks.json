@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "all_passed": true,
+  "archive_sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db",
+  "archive_bytes": 94027,
+  "stdlib_import_roots": [
+    "argparse",
+    "fractions",
+    "hashlib",
+    "json",
+    "math",
+    "pathlib",
+    "statistics",
+    "sys"
+  ],
+  "published_package_unchanged": true,
+  "new_model_fits": 0,
+  "scope": "Isolated derived-input arithmetic replay and two specified modification tests, not raw-data re-extraction, new fitting, independent personnel replication or general tamper resistance.",
+  "parameter_sets_verified": 9,
+  "primary_AP_difference_pp": -5.147223147223143,
+  "modified_score_rejected": true,
+  "rehashed_modified_feature_rejected": true,
+  "overwrite_rejected": true
+}

@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-03T18:55:36.378210+00:00",
+  "manifest_generated_utc": "2026-12-03T19:18:33.748729+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -248,6 +248,11 @@
       "sha256": "0324a4ddb9b71837c1e3eea494e46b5fad8aa98fae15c67d9181831d07cdf921"
     },
     {
+      "path": "00_admin\\build_external_portable_replay_v0_1.py",
+      "bytes": 7756,
+      "sha256": "92884668c59d9c7a39a6d3cf62d5d7367532d0166b6ac4fdbc655c438406c4b0"
+    },
+    {
       "path": "00_admin\\build_frozen_stress.py",
       "bytes": 9643,
       "sha256": "ffc8d75214d8dfe5965c4d5da139c9525c21f14b53caac2a8b4733b7fda8bfb9"
@@ -346,6 +351,11 @@
       "path": "00_admin\\check_elapsed_clock_study_v0_1.py",
       "bytes": 4742,
       "sha256": "649f4d6cc7cfd7ccede4884b8ba4ac51197beb1ef86ce2756b1aab9be64cb5a8"
+    },
+    {
+      "path": "00_admin\\check_external_portable_replay_v0_1.py",
+      "bytes": 5741,
+      "sha256": "17f6bdef048bee75322b42356b5708d1b68161a75bb9db66ff068a60d35a00eb"
     },
     {
       "path": "00_admin\\check_external_qualification_and_design_v1_0.py",
@@ -576,6 +586,16 @@
       "path": "00_admin\\external_content_qualification_protocol_v0_1.md",
       "bytes": 2535,
       "sha256": "16ca3ca38daafe30b2ada0ae19fca416e9c695ba7340930a84063a0684031019"
+    },
+    {
+      "path": "00_admin\\external_portable_replay_protocol_v0_1.md",
+      "bytes": 2689,
+      "sha256": "3c8746e45ab5418ed16649c6f23e89a4eb0395d9771a324b0c8833c4005ff34d"
+    },
+    {
+      "path": "00_admin\\external_portable_replay_v0_1.py",
+      "bytes": 12800,
+      "sha256": "80a86cc73a33b4a32a91d9852a4943176a68860bab4db596cb756a2d3289fa20"
     },
     {
       "path": "00_admin\\external_recording_experiment_protocol_v1_0.md",
@@ -3308,6 +3328,11 @@
       "sha256": "222a6a13eb5396d7dae55cc835eba1d682d6fd929be4ee5715c18253e9f901ad"
     },
     {
+      "path": "03_notes\\part_90_portable_external_result_replay.md",
+      "bytes": 4980,
+      "sha256": "64783c61f5082772cc63bf7f6decd2dcb5dc7a9f878761a926d43e0092d2a540"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -3541,6 +3566,26 @@
       "path": "04_data\\export_explanation_review_v0_1\\processing_file_inventory.json",
       "bytes": 1335,
       "sha256": "527f33f216ef7bac636722c51be2339f894839c911dc0428280e459ae6f6bb21"
+    },
+    {
+      "path": "04_data\\external_portable_replay_v0_1\\build_record.json",
+      "bytes": 583,
+      "sha256": "24738f731d90aa06e62fa078d64e3cc2bd6ceb3dc928c7a0efcaf679827932c9"
+    },
+    {
+      "path": "04_data\\external_portable_replay_v0_1\\source_binding_checks.json",
+      "bytes": 189,
+      "sha256": "08094eb6fb13dbc628bc473d3d59a62d3933cda05be1219a68e650673b57a9e5"
+    },
+    {
+      "path": "04_data\\external_portable_replay_v0_1\\validation.json",
+      "bytes": 5227,
+      "sha256": "2e86cbedb938866761d856f84c13abb3f7cf62f3e08413743cd19566f21253bb"
+    },
+    {
+      "path": "04_data\\external_portable_replay_v0_1\\verified_completion.json",
+      "bytes": 677,
+      "sha256": "ceeacc4da8d1347d52eec5fa42c3107f6159a981df8ce09ce0f2383ef056925d"
     },
     {
       "path": "04_data\\external_qualification_v0_1\\acquisition_record.json",
@@ -8668,6 +8713,16 @@
       "sha256": "81c01d24f7f893fb7561746cdd6deb6b33c452a09fc083b5a64ce7f0911db851"
     },
     {
+      "path": "07_logs\\part_90_portable_replay_checks.json",
+      "bytes": 787,
+      "sha256": "98edfdb8e66c00cc3f06479fb876f24f0f87e40b1c20dcdfa04ad7269803f30e"
+    },
+    {
+      "path": "07_logs\\part_90_replay_worklog.json",
+      "bytes": 1260,
+      "sha256": "3d33ced41c0e0b93a3b82bc25dcdcf79e08c5347b27f9b67a887f4c0eaa57c72"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -8808,6 +8863,136 @@
       "sha256": "bd26afd9871ed36c6d023836713b75ad8aa646fd5e60ceb0219bbb88d89ebae2"
     },
     {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\admission.json",
+      "bytes": 47479,
+      "sha256": "163bf8e3bbab2060c034ec49cb234eb4b48efe29274e6d5a5dfb40dbf017a8c0"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\admission_before_fits.json",
+      "bytes": 24390,
+      "sha256": "e4727e53bfc3263d4b79fd1f0d24996f83df04c742934a3b4addb6d73628e6f1"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\cohort.json",
+      "bytes": 64327,
+      "sha256": "e0ffc0093570fbd6605872bd7c2bae34d92dd33ba697d3b4db51aef19254268b"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\deletions.json",
+      "bytes": 11717,
+      "sha256": "c0a470677614725a7904560a1b781a8a8f72f989345591596f4aca5f20fe8033"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\expected_result.json",
+      "bytes": 2553,
+      "sha256": "728693a13fdf2997d050f38b126ceec17ec454f2dfd148b92952dff246bde3c0"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\feature_records.json",
+      "bytes": 93744,
+      "sha256": "f4c87537a74a6c0e183f1c4d5188e93a709c7c9ec1313f820ada9958cf88170e"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\fold_metrics.json",
+      "bytes": 1856,
+      "sha256": "f5b96c4cc842e19e47fe00d61c03c98d40611f4c74dbf7658c63d86d9a2a5aa9"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\manifest.json",
+      "bytes": 3883,
+      "sha256": "2ae9b4e39a4c8f37afda83700d9feba0b33dcddcb5efe86e6c2c823a8e39c10b"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_0_Q.json",
+      "bytes": 5384,
+      "sha256": "02e9abd4d8a63ed9377a84dc5519ed97e812b37379b0371ff2f5c035dbe92f09"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_0_U.json",
+      "bytes": 8424,
+      "sha256": "11684d5e1463c5a09d18189d36fc9eb0d5a15feb6421562cd17334a754a9f496"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_0_W.json",
+      "bytes": 5795,
+      "sha256": "a86b8ff9150973ac7ea4b14e334f4c852371f14e672d0fa42ebe957db2a18086"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_1_Q.json",
+      "bytes": 5390,
+      "sha256": "72a8c62b67c445a064cf9db08f72b02b70c0d67fffb9e86fda0fd1289bdcb3c9"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_1_U.json",
+      "bytes": 7743,
+      "sha256": "35aa320e146e517ecfe6f3958499fe61c272919a86370f6dc54761d13750d156"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_1_W.json",
+      "bytes": 5808,
+      "sha256": "816324d9b52782d775aa3277c3bf9f5148538c3e3d80df8aa221528bcc160a28"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_2_Q.json",
+      "bytes": 5884,
+      "sha256": "2881c717d4dbf371cca305cde28ad48bf2e280af9430675d6c9b23848c299796"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_2_U.json",
+      "bytes": 8921,
+      "sha256": "7760ca6e011177649936a5756aa989790983855df82d2500d4d2adc75ebd53b9"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\model_fold_2_W.json",
+      "bytes": 6302,
+      "sha256": "f306e452404744a63e2e5689fbaa8192ed8dfd19fbbe858f75191096027e200b"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\original_raw_dependent_check.json",
+      "bytes": 1104,
+      "sha256": "93a883cb10176d57658983519a470341bcb920563c8622982a64dbc7341b1b00"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\original_study_fixtures.json",
+      "bytes": 325,
+      "sha256": "c9482c504cd760ee41826af7d9eabfb39f0df9c85fcb6feb58374c7b7e05f1d1"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\predictions.json",
+      "bytes": 41198,
+      "sha256": "b9fd7f57e105dba0a4ed29b333e2565d8c8e55f09373d599218cb34606f0ef10"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\protocol.md",
+      "bytes": 10059,
+      "sha256": "79e4d96620993ff7d8baaa3e6d2a74be92b035dd45fa9cff4f063444f0ee0b12"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\provenance.json",
+      "bytes": 7724,
+      "sha256": "d03e2e3a52d80e62e4145700b45a18edc48222bae58608b7358fb608fbdaab4c"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\README.md",
+      "bytes": 3701,
+      "sha256": "0bfbcdce781cd11db43dbbe0f6987904bdb57557f0946a6ffbfc122f6d287d2f"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\replay.py",
+      "bytes": 12800,
+      "sha256": "80a86cc73a33b4a32a91d9852a4943176a68860bab4db596cb756a2d3289fa20"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1\\replay_protocol.md",
+      "bytes": 2689,
+      "sha256": "3c8746e45ab5418ed16649c6f23e89a4eb0395d9771a324b0c8833c4005ff34d"
+    },
+    {
+      "path": "08_reproducibility\\external_recording_replay_v0_1.zip",
+      "bytes": 94027,
+      "sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db"
+    },
+    {
       "path": "08_reproducibility\\uav_policy_score_replay_v0_1\\inputs\\feature_export_metadata.json",
       "bytes": 22009,
       "sha256": "9391a85e5a3ce0a036d135b601f6982842369ed0678900386a2bc175ae0a734e"
@@ -8866,6 +9051,11 @@
       "path": "08_reproducibility\\uav_policy_score_replay_v0_1.zip",
       "bytes": 1545781,
       "sha256": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767"
+    },
+    {
+      "path": "09_compilation\\reproducibility_index_v0_1.json",
+      "bytes": 1161,
+      "sha256": "34e58553c5a0387728b440fe332f577a29210b0d7e6bb221c4e09dfd5bf68696"
     },
     {
       "path": "09_compilation\\v0_1\\artifact_index.json",
@@ -8964,8 +9154,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 26343,
-      "sha256": "bf039e8871c24a2f7fb06f1b83912124c6bafa1fe510061f288dba5731725596"
+      "bytes": 26955,
+      "sha256": "6bc4e4ffab7dba503a33e1fafd8cb54effbc2178d1fca3bcb7fcfb3763539f58"
     }
   ]
 }

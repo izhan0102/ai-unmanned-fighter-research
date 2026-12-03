@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "artifacts": [
+    {
+      "artifact": "08_reproducibility/uav_policy_score_replay_v0_1.zip",
+      "bytes": 1545781,
+      "sha256": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767",
+      "requirements": "Python 3.10+ standard library",
+      "scope": "ALFA saved-score and membership replay; no raw features or model-parameter reproduction",
+      "validation_evidence": "03_notes/part_68_standalone_score_replay.md",
+      "validated_in_this_run": false,
+      "new_model_fits_in_this_run": 0
+    },
+    {
+      "artifact": "08_reproducibility/external_recording_replay_v0_1.zip",
+      "bytes": 94027,
+      "sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db",
+      "requirements": "Python 3.10+ standard library",
+      "scope": "External derived-feature, parameter, objective, score and metric replay; no raw feature re-extraction",
+      "validation_evidence": "03_notes/part_90_portable_external_result_replay.md",
+      "validated_in_this_run": true,
+      "new_model_fits_in_this_run": 0
+    }
+  ],
+  "two_distinct_studies_not_a_pooled_effect": true
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "all_passed": true,
+  "scratch_outside_checkout": "C:\\Users\\muham\\AppData\\Local\\Temp\\ufa_external_replay_0wn_6n7j",
+  "scratch_retained_locally": true,
+  "archive_sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db",
+  "archive_bytes": 94027,
+  "stdlib_import_roots": [
+    "argparse",
+    "fractions",
+    "hashlib",
+    "json",
+    "math",
+    "pathlib",
+    "statistics",
+    "sys"
+  ],
+  "isolated_clean_run": {
+    "exit_code": 0,
+    "stdout": "{\n  \"passed\": true,\n  \"python\": \"3.13.14\",\n  \"standard_library_only\": true,\n  \"manifest_files_verified\": 24,\n  \"admitted_recordings\": 107,\n  \"labelled_evaluation_recordings\": 64,\n  \"unknown_training_pool\": 43,\n  \"parameter_sets_verified\": 9,\n  \"model_fits\": 0,\n  \"raw_logs_read\": 0,\n  \"feature_vectors_reextracted_from_raw\": 0,\n  \"hand_metric_fixtures\": 4,\n  \"fold_metric_sets_verified\": 9,\n  \"deletion_views_verified\": 49,\n  \"nonempty_deletions\": 46,\n  \"empty_selected_deletions\": 3,\n  \"primary_AP_U_minus_W\": -0.051472231472231435,\n  \"AP_difference_percentage_points\": -5.147223147223143,\n  \"deletion_mean_range\": [\n    -0.09271862396862394,\n    -0.029462160932749133\n  ],\n  \"consistent_AP_harm_descriptive_only\": true,\n  \"maximum_prediction_difference\": 1.1102230246251565e-16,\n  \"maximum_objective_gradient\": 1.737926042393995e-16,\n  \"class_mass_checks\": [\n    {\n      \"fold\": 0,\n      \"U_W_total_mass\": 72.0,\n      \"U_W_positive_mass\": 13.0\n    },\n    {\n      \"fold\": 1,\n      \"U_W_total_mass\": 65.0,\n      \"U_W_positive_mass\": 13.0\n    },\n    {\n      \"fold\": 2,\n      \"U_W_total_mass\": 77.0,\n      \"U_W_positive_mass\": 16.0\n    }\n  ],\n  \"novelty_established\": false,\n  \"scope\": \"Derived-artifact replay only; does not verify raw feature extraction, physical labels, new fitting, flight independence or population generalisation.\"\n}\n",
+    "stderr": "",
+    "isolated_flags": [
+      "-I",
+      "-S"
+    ]
+  },
+  "clean_report": {
+    "passed": true,
+    "python": "3.13.14",
+    "standard_library_only": true,
+    "manifest_files_verified": 24,
+    "admitted_recordings": 107,
+    "labelled_evaluation_recordings": 64,
+    "unknown_training_pool": 43,
+    "parameter_sets_verified": 9,
+    "model_fits": 0,
+    "raw_logs_read": 0,
+    "feature_vectors_reextracted_from_raw": 0,
+    "hand_metric_fixtures": 4,
+    "fold_metric_sets_verified": 9,
+    "deletion_views_verified": 49,
+    "nonempty_deletions": 46,
+    "empty_selected_deletions": 3,
+    "primary_AP_U_minus_W": -0.051472231472231435,
+    "AP_difference_percentage_points": -5.147223147223143,
+    "deletion_mean_range": [
+      -0.09271862396862394,
+      -0.029462160932749133
+    ],
+    "consistent_AP_harm_descriptive_only": true,
+    "maximum_prediction_difference": 1.1102230246251565e-16,
+    "maximum_objective_gradient": 1.737926042393995e-16,
+    "class_mass_checks": [
+      {
+        "fold": 0,
+        "U_W_total_mass": 72.0,
+        "U_W_positive_mass": 13.0
+      },
+      {
+        "fold": 1,
+        "U_W_total_mass": 65.0,
+        "U_W_positive_mass": 13.0
+      },
+      {
+        "fold": 2,
+        "U_W_total_mass": 77.0,
+        "U_W_positive_mass": 16.0
+      }
+    ],
+    "novelty_established": false,
+    "scope": "Derived-artifact replay only; does not verify raw feature extraction, physical labels, new fitting, flight independence or population generalisation."
+  },
+  "overwrite_rejected_and_original_preserved": {
+    "exit_code": 2,
+    "stdout": "{\n  \"passed\": false,\n  \"error\": \"[Errno 17] File exists: 'C:\\\\\\\\Users\\\\\\\\muham\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\ufa_external_replay_0wn_6n7j\\\\\\\\successful_report.json'\",\n  \"model_fits\": 0\n}\n",
+    "stderr": "",
+    "isolated_flags": [
+      "-I",
+      "-S"
+    ]
+  },
+  "score_tamper": {
+    "identity": "sha256:0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "original": 0.4409462131968029,
+    "modified": 0.5409462131968029,
+    "manifest_changed": false,
+    "run": {
+      "exit_code": 2,
+      "stdout": "{\n  \"passed\": false,\n  \"error\": \"Integrity mismatch: predictions.json\",\n  \"model_fits\": 0\n}\n",
+      "stderr": "",
+      "isolated_flags": [
+        "-I",
+        "-S"
+      ]
+    }
+  },
+  "rehashed_feature_tamper": {
+    "identity": "sha256:0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "feature_index": 0,
+    "original": 0.15603561814688677,
+    "modified": 1.1560356181468867,
+    "only_feature_manifest_entry_updated": true,
+    "run": {
+      "exit_code": 2,
+      "stdout": "{\n  \"passed\": false,\n  \"error\": \"Training-only mean\",\n  \"model_fits\": 0\n}\n",
+      "stderr": "",
+      "isolated_flags": [
+        "-I",
+        "-S"
+      ]
+    }
+  },
+  "published_package_unchanged": true,
+  "new_model_fits": 0,
+  "scope": "Isolated derived-input arithmetic replay and two specified modification tests, not raw-data re-extraction, new fitting, independent personnel replication or general tamper resistance."
+}

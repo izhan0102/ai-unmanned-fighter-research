@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "part": 90,
+  "work": "Portable standard-library replay and isolated modification checks for the external recording result",
+  "scientific_results_changed": false,
+  "new_model_fits": 0,
+  "new_source_acquisitions": 0,
+  "package_bytes": 94027,
+  "package_files_including_manifest": 25,
+  "source_artifacts_copied_exactly": 22,
+  "raw_ULog_files_distributed": 0,
+  "runs": "Clean isolated replay; existing-output rejection; modified-score hash rejection; rehashed-feature numerical rejection",
+  "isolation": "Fresh directory outside checkout; Python -I -S; only standard-library imports",
+  "scratch_path": "C:\\Users\\muham\\AppData\\Local\\Temp\\ufa_external_replay_0wn_6n7j",
+  "scratch_retained_locally": true,
+  "copied_source_hashes_and_zip_member_bytes_verified": true,
+  "numerical_checks_scope": "Derived features, saved parameters, memberships, weights, objectives, predictions, rank metrics and group deletions",
+  "not_verified_by_portable_replay": [
+    "Raw sensor feature extraction",
+    "Physical anomaly truth",
+    "Physical flight independence",
+    "Fresh model fitting",
+    "Novelty"
+  ],
+  "prior_raw_dependent_checks_preserved": true,
+  "prior_literature_gaps_preserved": true
+}

@@ -1,0 +1,13 @@
+# Portable external result replay
+
+4 December 2026. This is a reproducibility task after the external results were inspected. It does not create a new hypothesis, experiment or novelty claim. The completed nine-fit branch remains closed.
+
+Package the frozen cohort, content-admission ledger, eight derived features for each admitted recording, nine saved parameter/weight files, held-out scores, metrics, all selected group-deletion views and the original protocol. Bind every copied artifact to its source path and SHA256. Include source attribution, a standard-library replay script and an integrity manifest. Exclude raw ULogs, upstream PDFs, parser installations, network credentials and local interpreter caches.
+
+The replay must run with Python 3.10 or later and only its standard library. It must not import project modules, download anything, access raw telemetry, solve for new coefficients or fit a model. Check all manifest hashes before reading analytical inputs. Explain that hashes are an integrity reference, not an authenticity signature.
+
+Reconstruct admitted identities, recorded sample-count exclusions, original folds and Q/U/W membership. Verify held-out identity and calendar-date separation; labelled-training medians, means and scales; expected assigned labels and weights; U/W class mass; saved-parameter predictions; weighted objectives and normal-equation gradients. Verify hand-derived tie-block metric fixtures, all nine fold metrics, macro contrasts, pooled secondary metrics and all 49 declared group-deletion means with separate standard-library arithmetic. Preserve the three empty selected deletion groups.
+
+Validate the ZIP in a new folder outside the checkout, using `-I -S` to disable environment path injection and site packages. Verify extracted paths remain inside that folder. Run there without the research checkout on the import path. Test a modified input against the original manifest, and separately test a modified feature vector after updating only its manifest entry, so structural/numerical checks are exercised beyond hash detection. Both modified copies must fail; record the changes and reasons. Never modify the published package or scientific source artifacts for these tests. A replay result must not overwrite an existing output file.
+
+This verifies a derived-artifact chain. It cannot independently re-extract sensor features, establish annotation truth, recover physical onset timing, certify flight independence or reproduce the fitting process from raw data. The earlier raw-dependent checks retain their separate scope. Successful packaging does not establish novelty, independent personnel replication or aircraft capability.

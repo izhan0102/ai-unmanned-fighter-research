@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "recorded_utc": "2026-12-03T19:15:10.997357+00:00",
+  "builder_sha256": "92884668c59d9c7a39a6d3cf62d5d7367532d0166b6ac4fdbc655c438406c4b0",
+  "package_path": "08_reproducibility/external_recording_replay_v0_1",
+  "zip_path": "08_reproducibility/external_recording_replay_v0_1.zip",
+  "zip_sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db",
+  "zip_bytes": 94027,
+  "manifest_files": 24,
+  "copied_source_artifacts": 22,
+  "raw_ULog_files": 0,
+  "new_model_fits": 0,
+  "validation_status": "PENDING_ISOLATED_CHECK"
+}

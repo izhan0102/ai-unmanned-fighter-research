@@ -1,0 +1,2286 @@
+[
+  {
+    "identity": "sha256:0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "sha256": "0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "aliases": [
+      "2018-10-04/07_01_22"
+    ],
+    "canonical_key": "2018-10-04/07_01_22",
+    "path": "ulg_files/2018-10-04/07_01_22.ulg",
+    "bytes": 3811541,
+    "classes": [
+      "Global Position"
+    ],
+    "dates": [
+      "2018-10-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-10-04",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "sha256": "0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "aliases": [
+      "2018-09-14/08_18_08"
+    ],
+    "canonical_key": "2018-09-14/08_18_08",
+    "path": "ulg_files/2018-09-14/08_18_08.ulg",
+    "bytes": 7725281,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-09-14"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-09-14",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:09acb9a8e22f8b7bb5929f2c6173051bac946e8af784fa275292b9518cc58cca",
+    "sha256": "09acb9a8e22f8b7bb5929f2c6173051bac946e8af784fa275292b9518cc58cca",
+    "aliases": [
+      "2018-09-17/08_24_05"
+    ],
+    "canonical_key": "2018-09-17/08_24_05",
+    "path": "ulg_files/2018-09-17/08_24_05.ulg",
+    "bytes": 7157791,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-17"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-09-17",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:0aeb2b7abf251b3812d92eb7b04a2ad369ab155abd2397fedbe53b75d7da99d5",
+    "sha256": "0aeb2b7abf251b3812d92eb7b04a2ad369ab155abd2397fedbe53b75d7da99d5",
+    "aliases": [
+      "2019-02-08/07_45_39"
+    ],
+    "canonical_key": "2019-02-08/07_45_39",
+    "path": "ulg_files/2019-02-08/07_45_39.ulg",
+    "bytes": 3635565,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-08"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-08",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:0c97033ea34ce34b720be2d803197945d3ed83810bc3790c264b6c5a00273df1",
+    "sha256": "0c97033ea34ce34b720be2d803197945d3ed83810bc3790c264b6c5a00273df1",
+    "aliases": [
+      "2019-04-02/10_40_30"
+    ],
+    "canonical_key": "2019-04-02/10_40_30",
+    "path": "ulg_files/2019-04-02/10_40_30.ulg",
+    "bytes": 6205054,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-04-02"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-04-02",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:0dde4ca48f3e70a017e0d6624b8dc26478f550a92eb36587387e729b21bfddaa",
+    "sha256": "0dde4ca48f3e70a017e0d6624b8dc26478f550a92eb36587387e729b21bfddaa",
+    "aliases": [
+      "2019-01-04/sess003/log002"
+    ],
+    "canonical_key": "2019-01-04/sess003/log002",
+    "path": "ulg_files/2019-01-04/sess003/log002.ulg",
+    "bytes": 3479110,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-04"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:1316a22f36a9c1c40d54384ef80cb8c1dc2382caad7b81a58f4ba770990389b0",
+    "sha256": "1316a22f36a9c1c40d54384ef80cb8c1dc2382caad7b81a58f4ba770990389b0",
+    "aliases": [
+      "2021-10-07_pid--/log_1_2021-10-1-17-28-54"
+    ],
+    "canonical_key": "2021-10-07_pid--/log_1_2021-10-1-17-28-54",
+    "path": "ulg_files/2021-10-07_pid--/log_1_2021-10-1-17-28-54.ulg",
+    "bytes": 6060575,
+    "classes": [
+      "Altitude"
+    ],
+    "dates": [
+      "2021-10-01",
+      "2021-10-07"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2021-07-05",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:19901bc0ae165f969c1c262280aabb995c6d6600482ede8e5a01156fd2dd36b1",
+    "sha256": "19901bc0ae165f969c1c262280aabb995c6d6600482ede8e5a01156fd2dd36b1",
+    "aliases": [
+      "2019-01-18/07_23_51"
+    ],
+    "canonical_key": "2019-01-18/07_23_51",
+    "path": "ulg_files/2019-01-18/07_23_51.ulg",
+    "bytes": 2245392,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-18"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-18",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:1b3b1507233c0648dfc810bbd415c57c198cd38665a070d9a82c0ab4469757a0",
+    "sha256": "1b3b1507233c0648dfc810bbd415c57c198cd38665a070d9a82c0ab4469757a0",
+    "aliases": [
+      "2018-08-26-29/sess004/log001"
+    ],
+    "canonical_key": "2018-08-26-29/sess004/log001",
+    "path": "ulg_files/2018-08-26-29/sess004/log001.ulg",
+    "bytes": 348135,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-08-26"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-08-26",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:1d52691943cebd26506f8700346e042f0068ce7ba6f3a627520d257de3a60f7b",
+    "sha256": "1d52691943cebd26506f8700346e042f0068ce7ba6f3a627520d257de3a60f7b",
+    "aliases": [
+      "2018-07-04/19_39_24"
+    ],
+    "canonical_key": "2018-07-04/19_39_24",
+    "path": "ulg_files/2018-07-04/19_39_24.ulg",
+    "bytes": 2121673,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-07-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-07-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:2483dc00415e2d5589d46638110655d42d324e0c3bf17aef43723c4cbb7473f3",
+    "sha256": "2483dc00415e2d5589d46638110655d42d324e0c3bf17aef43723c4cbb7473f3",
+    "aliases": [
+      "2019-03-08/07_50_16"
+    ],
+    "canonical_key": "2019-03-08/07_50_16",
+    "path": "ulg_files/2019-03-08/07_50_16.ulg",
+    "bytes": 1450832,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-08"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-08",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:29616b9b769ab103fafafba2119ffc6714052d201bebc10d0c75c053e7224d6f",
+    "sha256": "29616b9b769ab103fafafba2119ffc6714052d201bebc10d0c75c053e7224d6f",
+    "aliases": [
+      "2018-09-07/12_39_45"
+    ],
+    "canonical_key": "2018-09-07/12_39_45",
+    "path": "ulg_files/2018-09-07/12_39_45.ulg",
+    "bytes": 5067304,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-07"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-09-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:29cd4cdc7bf1588285da0caeeee73df2084d88b0acc29d96af5411c9096cd024",
+    "sha256": "29cd4cdc7bf1588285da0caeeee73df2084d88b0acc29d96af5411c9096cd024",
+    "aliases": [
+      "2019-01-30/18_04_15"
+    ],
+    "canonical_key": "2019-01-30/18_04_15",
+    "path": "ulg_files/2019-01-30/18_04_15.ulg",
+    "bytes": 5145260,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-30"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-30",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:2b7686079d67f3c490e868f79da97facdd605197bf57d3f44fe6d7836750867b",
+    "sha256": "2b7686079d67f3c490e868f79da97facdd605197bf57d3f44fe6d7836750867b",
+    "aliases": [
+      "2018-06-04/18_36_56"
+    ],
+    "canonical_key": "2018-06-04/18_36_56",
+    "path": "ulg_files/2018-06-04/18_36_56.ulg",
+    "bytes": 7771441,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-06-04"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-06-04",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:2c59e32de4e2f147456c131e8d31642e500f837f81da1af4bc272502fd75cf8a",
+    "sha256": "2c59e32de4e2f147456c131e8d31642e500f837f81da1af4bc272502fd75cf8a",
+    "aliases": [
+      "2019-02-15/08_04_17"
+    ],
+    "canonical_key": "2019-02-15/08_04_17",
+    "path": "ulg_files/2019-02-15/08_04_17.ulg",
+    "bytes": 8042421,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-15"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-15",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:2dfc6eca38e1a26a9552f8127e2c8a7042fd408e1ca575bfb279aacac1ce4696",
+    "sha256": "2dfc6eca38e1a26a9552f8127e2c8a7042fd408e1ca575bfb279aacac1ce4696",
+    "aliases": [
+      "2019-01-25/17_54_48"
+    ],
+    "canonical_key": "2019-01-25/17_54_48",
+    "path": "ulg_files/2019-01-25/17_54_48.ulg",
+    "bytes": 6402879,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-25"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-25",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:342d0cfb0b71bdc705a8ce721b56f2b4cb64a976d87d30a8004a47040d1c697d",
+    "sha256": "342d0cfb0b71bdc705a8ce721b56f2b4cb64a976d87d30a8004a47040d1c697d",
+    "aliases": [
+      "2018-07-03/19_12_45"
+    ],
+    "canonical_key": "2018-07-03/19_12_45",
+    "path": "ulg_files/2018-07-03/19_12_45.ulg",
+    "bytes": 4484511,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-07-03"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-07-03",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:4baad38904651c773806e0377160951418f5bac9f443d821131bbb6028da1908",
+    "sha256": "4baad38904651c773806e0377160951418f5bac9f443d821131bbb6028da1908",
+    "aliases": [
+      "2018-09-10/08_13_04"
+    ],
+    "canonical_key": "2018-09-10/08_13_04",
+    "path": "ulg_files/2018-09-10/08_13_04.ulg",
+    "bytes": 7637538,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-09-10"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-09-10",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:4cea914b5b4d60820898057d72f8e5d2879783ae081c7ce6f1b63600395ec48f",
+    "sha256": "4cea914b5b4d60820898057d72f8e5d2879783ae081c7ce6f1b63600395ec48f",
+    "aliases": [
+      "2019-05-21/07_23_26"
+    ],
+    "canonical_key": "2019-05-21/07_23_26",
+    "path": "ulg_files/2019-05-21/07_23_26.ulg",
+    "bytes": 2672086,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-05-21"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-05-21",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:5091814003eadc88ac6556c38e7f0b0b7cfc0d2d146698bbd2adb00f79aaa71a",
+    "sha256": "5091814003eadc88ac6556c38e7f0b0b7cfc0d2d146698bbd2adb00f79aaa71a",
+    "aliases": [
+      "2018-07-09/19_09_44"
+    ],
+    "canonical_key": "2018-07-09/19_09_44",
+    "path": "ulg_files/2018-07-09/19_09_44.ulg",
+    "bytes": 2806543,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-07-09"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-07-09",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:5cb53100673a5b16f2411e39a2d083c05e64b880ce051bd235ca9cbdf5ff66cf",
+    "sha256": "5cb53100673a5b16f2411e39a2d083c05e64b880ce051bd235ca9cbdf5ff66cf",
+    "aliases": [
+      "2019-12-02/09_55_28"
+    ],
+    "canonical_key": "2019-12-02/09_55_28",
+    "path": "ulg_files/2019-12-02/09_55_28.ulg",
+    "bytes": 7262510,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-12-02"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-12-02",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:5eb7d0755a7a87a4b6e821ba2ed9cd38415dc37567024e1ef557e420299f5198",
+    "sha256": "5eb7d0755a7a87a4b6e821ba2ed9cd38415dc37567024e1ef557e420299f5198",
+    "aliases": [
+      "2018-07-25/sess009/log001"
+    ],
+    "canonical_key": "2018-07-25/sess009/log001",
+    "path": "ulg_files/2018-07-25/sess009/log001.ulg",
+    "bytes": 334698,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-07-25"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-07-25",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:5ed3d087ecffc617bf62e25ef6872c24932e7a45734e824c76bf6773636af383",
+    "sha256": "5ed3d087ecffc617bf62e25ef6872c24932e7a45734e824c76bf6773636af383",
+    "aliases": [
+      "2019-03-19/07_49_49"
+    ],
+    "canonical_key": "2019-03-19/07_49_49",
+    "path": "ulg_files/2019-03-19/07_49_49.ulg",
+    "bytes": 1526763,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-19"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-19",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:62e8c11396532140970352b7b612a124b6e78a250863fea72a8c59e1a1db7c6a",
+    "sha256": "62e8c11396532140970352b7b612a124b6e78a250863fea72a8c59e1a1db7c6a",
+    "aliases": [
+      "2023-08/2022-09-06/14_15_05"
+    ],
+    "canonical_key": "2023-08/2022-09-06/14_15_05",
+    "path": "ulg_files/2023-08/2022-09-06/14_15_05.ulg",
+    "bytes": 2180661,
+    "classes": [
+      "Altitude"
+    ],
+    "dates": [
+      "2022-09-06"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2022-09-06",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:66232c8f83430903a45e8df2f5820f9896ed412eee1338a0262dc1cbf46ca77c",
+    "sha256": "66232c8f83430903a45e8df2f5820f9896ed412eee1338a0262dc1cbf46ca77c",
+    "aliases": [
+      "2019-03-15/11_14_48"
+    ],
+    "canonical_key": "2019-03-15/11_14_48",
+    "path": "ulg_files/2019-03-15/11_14_48.ulg",
+    "bytes": 4589283,
+    "classes": [
+      "Altitude"
+    ],
+    "dates": [
+      "2019-03-15"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-03-15",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:6b15a978a302b4ee945936cb95ac0f705b8be4a7450a9778ba7cd89d900d8690",
+    "sha256": "6b15a978a302b4ee945936cb95ac0f705b8be4a7450a9778ba7cd89d900d8690",
+    "aliases": [
+      "2019-03-06/07_59_53"
+    ],
+    "canonical_key": "2019-03-06/07_59_53",
+    "path": "ulg_files/2019-03-06/07_59_53.ulg",
+    "bytes": 1059649,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-06"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-06",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:6ddeabefb51cccd183f1450aaac6438198d9761e8851abf063da20c414edcfa0",
+    "sha256": "6ddeabefb51cccd183f1450aaac6438198d9761e8851abf063da20c414edcfa0",
+    "aliases": [
+      "2019-01-30/18_15_57"
+    ],
+    "canonical_key": "2019-01-30/18_15_57",
+    "path": "ulg_files/2019-01-30/18_15_57.ulg",
+    "bytes": 2505344,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-30"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-30",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:747541a6ef3cd810e6a9e571eed061dacf6431fdbb7ef17c369b82c720cf9de2",
+    "sha256": "747541a6ef3cd810e6a9e571eed061dacf6431fdbb7ef17c369b82c720cf9de2",
+    "aliases": [
+      "2019-02-13/07_36_10"
+    ],
+    "canonical_key": "2019-02-13/07_36_10",
+    "path": "ulg_files/2019-02-13/07_36_10.ulg",
+    "bytes": 4710567,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-13"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-13",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:74d0d9d1d310ae50dfc66b329db97c54a1811dea3b38633e9b190f2574521433",
+    "sha256": "74d0d9d1d310ae50dfc66b329db97c54a1811dea3b38633e9b190f2574521433",
+    "aliases": [
+      "2019-01-04/08_35_09"
+    ],
+    "canonical_key": "2019-01-04/08_35_09",
+    "path": "ulg_files/2019-01-04/08_35_09.ulg",
+    "bytes": 3539139,
+    "classes": [
+      "Global Position"
+    ],
+    "dates": [
+      "2019-01-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-01-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:7dfd1366e9fc94e3cb3cc82709afba8f88b6eebfd0c4e9edeba8ebf2b5ab35e0",
+    "sha256": "7dfd1366e9fc94e3cb3cc82709afba8f88b6eebfd0c4e9edeba8ebf2b5ab35e0",
+    "aliases": [
+      "2018-12-20/07_54_50"
+    ],
+    "canonical_key": "2018-12-20/07_54_50",
+    "path": "ulg_files/2018-12-20/07_54_50.ulg",
+    "bytes": 4266982,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-12-20"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-12-20",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:8073a1e78f43ea7b607ea71aa330fc523b9813c806256f0bf02ca9a51f1fe9ce",
+    "sha256": "8073a1e78f43ea7b607ea71aa330fc523b9813c806256f0bf02ca9a51f1fe9ce",
+    "aliases": [
+      "2019-03-04/08_18_44"
+    ],
+    "canonical_key": "2019-03-04/08_18_44",
+    "path": "ulg_files/2019-03-04/08_18_44.ulg",
+    "bytes": 4946523,
+    "classes": [
+      "Altitude"
+    ],
+    "dates": [
+      "2019-03-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-07-23",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:83c928aa9112998160e6be94ec8831c4e9c265fe3e8ddb9920e1564ea0748bf4",
+    "sha256": "83c928aa9112998160e6be94ec8831c4e9c265fe3e8ddb9920e1564ea0748bf4",
+    "aliases": [
+      "2019-02-06/07_57_05"
+    ],
+    "canonical_key": "2019-02-06/07_57_05",
+    "path": "ulg_files/2019-02-06/07_57_05.ulg",
+    "bytes": 2074937,
+    "classes": [
+      "Altitude"
+    ],
+    "dates": [
+      "2019-02-06"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-02-06",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:861a25c8af1c091d08ad4e5b8994aeb212924cdf15499737a6c721d64edc2c07",
+    "sha256": "861a25c8af1c091d08ad4e5b8994aeb212924cdf15499737a6c721d64edc2c07",
+    "aliases": [
+      "2019-03-12/07_45_43"
+    ],
+    "canonical_key": "2019-03-12/07_45_43",
+    "path": "ulg_files/2019-03-12/07_45_43.ulg",
+    "bytes": 7379201,
+    "classes": [
+      "Mechanical"
+    ],
+    "dates": [
+      "2019-03-12"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-03-12",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:8b95078115dfef5fa3b90389ff713297699c269d50f067b46ad6ba57bd169784",
+    "sha256": "8b95078115dfef5fa3b90389ff713297699c269d50f067b46ad6ba57bd169784",
+    "aliases": [
+      "2019-01-15/07_49_03"
+    ],
+    "canonical_key": "2019-01-15/07_49_03",
+    "path": "ulg_files/2019-01-15/07_49_03.ulg",
+    "bytes": 5033412,
+    "classes": [
+      "Mechanical"
+    ],
+    "dates": [
+      "2019-01-15"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-01-15",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:8c0561f9ae5bc4bd8f4b215042fc9fd5cd296e37ec22a315d7ff5dbdaa87df46",
+    "sha256": "8c0561f9ae5bc4bd8f4b215042fc9fd5cd296e37ec22a315d7ff5dbdaa87df46",
+    "aliases": [
+      "2023-08/2022-09-11/02_58_17"
+    ],
+    "canonical_key": "2023-08/2022-09-11/02_58_17",
+    "path": "ulg_files/2023-08/2022-09-11/02_58_17.ulg",
+    "bytes": 2563214,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2022-09-11"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2022-09-11",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:8d85a661f4e4d874390a92289f8fe4ee16feb172863bf9a709df41ba9770c71d",
+    "sha256": "8d85a661f4e4d874390a92289f8fe4ee16feb172863bf9a709df41ba9770c71d",
+    "aliases": [
+      "2019-01-04/09_03_36"
+    ],
+    "canonical_key": "2019-01-04/09_03_36",
+    "path": "ulg_files/2019-01-04/09_03_36.ulg",
+    "bytes": 1345502,
+    "classes": [
+      "Global Position"
+    ],
+    "dates": [
+      "2019-01-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-01-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:8e357962252f31fd3118a3293f36fa4dd4bfa9bd02dc4b6163e17ad4b25a5b66",
+    "sha256": "8e357962252f31fd3118a3293f36fa4dd4bfa9bd02dc4b6163e17ad4b25a5b66",
+    "aliases": [
+      "2018-09-06/14_21_27"
+    ],
+    "canonical_key": "2018-09-06/14_21_27",
+    "path": "ulg_files/2018-09-06/14_21_27.ulg",
+    "bytes": 1325808,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-06"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2016-02-12",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:8eaa607d2d1eee87384c62c96e5e837dd585673d60dc6886eceecad15efab76a",
+    "sha256": "8eaa607d2d1eee87384c62c96e5e837dd585673d60dc6886eceecad15efab76a",
+    "aliases": [
+      "2019-02-08/07_53_34"
+    ],
+    "canonical_key": "2019-02-08/07_53_34",
+    "path": "ulg_files/2019-02-08/07_53_34.ulg",
+    "bytes": 3470459,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-08"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-08",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:8eb8bc614f25ef49d8737114cd9eab931b02e735bb81f8c381117154d1e9e4f8",
+    "sha256": "8eb8bc614f25ef49d8737114cd9eab931b02e735bb81f8c381117154d1e9e4f8",
+    "aliases": [
+      "2019-05-21/07_28_09"
+    ],
+    "canonical_key": "2019-05-21/07_28_09",
+    "path": "ulg_files/2019-05-21/07_28_09.ulg",
+    "bytes": 2342903,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-05-21"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-05-21",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:93c3e23c28df27357a4d8a90d2b5af18441da342b3cc4dcbde32fee5efe0172a",
+    "sha256": "93c3e23c28df27357a4d8a90d2b5af18441da342b3cc4dcbde32fee5efe0172a",
+    "aliases": [
+      "2019-02-14/08_41_47"
+    ],
+    "canonical_key": "2019-02-14/08_41_47",
+    "path": "ulg_files/2019-02-14/08_41_47.ulg",
+    "bytes": 2423196,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-14"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-14",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:96016db882f06b35f135506c11b4ee24f22563e45046f3df8adca73d42ec378e",
+    "sha256": "96016db882f06b35f135506c11b4ee24f22563e45046f3df8adca73d42ec378e",
+    "aliases": [
+      "2019-08-01/08_08_44"
+    ],
+    "canonical_key": "2019-08-01/08_08_44",
+    "path": "ulg_files/2019-08-01/08_08_44.ulg",
+    "bytes": 3072031,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-08-01"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-08-01",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:a00598da2b07a541a00f8909ba3d52f68197d1a52fe5461cb3106387e8031854",
+    "sha256": "a00598da2b07a541a00f8909ba3d52f68197d1a52fe5461cb3106387e8031854",
+    "aliases": [
+      "2018-09-07/12_48_42"
+    ],
+    "canonical_key": "2018-09-07/12_48_42",
+    "path": "ulg_files/2018-09-07/12_48_42.ulg",
+    "bytes": 1506652,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-07"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-09-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:a9e3736abc6b4e23062ce82da987f23545bda98a275ab74b978110fb4af69679",
+    "sha256": "a9e3736abc6b4e23062ce82da987f23545bda98a275ab74b978110fb4af69679",
+    "aliases": [
+      "2019-02-21/08_10_04"
+    ],
+    "canonical_key": "2019-02-21/08_10_04",
+    "path": "ulg_files/2019-02-21/08_10_04.ulg",
+    "bytes": 5474502,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-21"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-21",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:b3fb5be553049671f1f460f82038c296da4d8bcc413351eb831ea43276f2f50e",
+    "sha256": "b3fb5be553049671f1f460f82038c296da4d8bcc413351eb831ea43276f2f50e",
+    "aliases": [
+      "2019-10-09/09_38_34"
+    ],
+    "canonical_key": "2019-10-09/09_38_34",
+    "path": "ulg_files/2019-10-09/09_38_34.ulg",
+    "bytes": 4472787,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-10-09"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-10-09",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:b74ac8f953d223ffcfc003b900ffffac157adadae17f3e75f7e10aa849f71c26",
+    "sha256": "b74ac8f953d223ffcfc003b900ffffac157adadae17f3e75f7e10aa849f71c26",
+    "aliases": [
+      "2018-09-07/13_52_43"
+    ],
+    "canonical_key": "2018-09-07/13_52_43",
+    "path": "ulg_files/2018-09-07/13_52_43.ulg",
+    "bytes": 2642163,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-07"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-09-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:be02230a37efe6a7a2e804417cdf32c58c74d32582b7b6075ddd2ceddfa70cb9",
+    "sha256": "be02230a37efe6a7a2e804417cdf32c58c74d32582b7b6075ddd2ceddfa70cb9",
+    "aliases": [
+      "2019-02-14/08_09_04"
+    ],
+    "canonical_key": "2019-02-14/08_09_04",
+    "path": "ulg_files/2019-02-14/08_09_04.ulg",
+    "bytes": 1690363,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-14"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-14",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:c350b7c28401ec677ebe727f8890a5d1d110bb50d951662f1f82eac0cfd591aa",
+    "sha256": "c350b7c28401ec677ebe727f8890a5d1d110bb50d951662f1f82eac0cfd591aa",
+    "aliases": [
+      "2019-02-27/07_59_36"
+    ],
+    "canonical_key": "2019-02-27/07_59_36",
+    "path": "ulg_files/2019-02-27/07_59_36.ulg",
+    "bytes": 6216128,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-27"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-27",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:c5461dddcaf691c4a9ff1ccb04cfb6b351e1ee864180d45391471e486181129a",
+    "sha256": "c5461dddcaf691c4a9ff1ccb04cfb6b351e1ee864180d45391471e486181129a",
+    "aliases": [
+      "2019-01-25/17_29_58"
+    ],
+    "canonical_key": "2019-01-25/17_29_58",
+    "path": "ulg_files/2019-01-25/17_29_58.ulg",
+    "bytes": 7708302,
+    "classes": [
+      "Global Position"
+    ],
+    "dates": [
+      "2019-01-25"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-01-25",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:c5d205bb6f3c2f704a201faeffc04e8ea0b014ce6952e8ffb4b96ce2102d5776",
+    "sha256": "c5d205bb6f3c2f704a201faeffc04e8ea0b014ce6952e8ffb4b96ce2102d5776",
+    "aliases": [
+      "2018-08-19/sess076/log001"
+    ],
+    "canonical_key": "2018-08-19/sess076/log001",
+    "path": "ulg_files/2018-08-19/sess076/log001.ulg",
+    "bytes": 273663,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-08-19"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-08-19",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:c66e39ff927e9a2e38568ccf4b367c0bc43db75255d655a8ddce22058786152c",
+    "sha256": "c66e39ff927e9a2e38568ccf4b367c0bc43db75255d655a8ddce22058786152c",
+    "aliases": [
+      "2019-07-02/08_09_41"
+    ],
+    "canonical_key": "2019-07-02/08_09_41",
+    "path": "ulg_files/2019-07-02/08_09_41.ulg",
+    "bytes": 3229760,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-07-02"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-07-02",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:c93a6cdf9279d9ef1314f39deff341ad53c2f5ebb895ecf538a707af9cf6bda5",
+    "sha256": "c93a6cdf9279d9ef1314f39deff341ad53c2f5ebb895ecf538a707af9cf6bda5",
+    "aliases": [
+      "2023-08/2021-10-06/00_38_23"
+    ],
+    "canonical_key": "2023-08/2021-10-06/00_38_23",
+    "path": "ulg_files/2023-08/2021-10-06/00_38_23.ulg",
+    "bytes": 3093364,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2021-10-06"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2021-10-06",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:cdd15bd8b8e3ae9a9c3a6e302a6139f0a06f5f86a50db4ef489d9d854dd5f713",
+    "sha256": "cdd15bd8b8e3ae9a9c3a6e302a6139f0a06f5f86a50db4ef489d9d854dd5f713",
+    "aliases": [
+      "2019-03-05/07_29_30"
+    ],
+    "canonical_key": "2019-03-05/07_29_30",
+    "path": "ulg_files/2019-03-05/07_29_30.ulg",
+    "bytes": 2373921,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-05"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-05",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:cfef1be72a7073fe28766aa9ffeb9d38338f2bc2065ae296614ebb76706385dc",
+    "sha256": "cfef1be72a7073fe28766aa9ffeb9d38338f2bc2065ae296614ebb76706385dc",
+    "aliases": [
+      "2018-08-19/sess072/log001"
+    ],
+    "canonical_key": "2018-08-19/sess072/log001",
+    "path": "ulg_files/2018-08-19/sess072/log001.ulg",
+    "bytes": 309103,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-08-19"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-08-19",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:d65629c0e67ca150f38e4e2c242a7518c7aad618dee8c7d3102dace94ac3b4f2",
+    "sha256": "d65629c0e67ca150f38e4e2c242a7518c7aad618dee8c7d3102dace94ac3b4f2",
+    "aliases": [
+      "2018-07-04/19_31_44"
+    ],
+    "canonical_key": "2018-07-04/19_31_44",
+    "path": "ulg_files/2018-07-04/19_31_44.ulg",
+    "bytes": 4486152,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-07-04"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-07-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:daec231e1b36f8958e1ecc9d8ba855cf1d0b0be4e8e113a021351c835c7e7019",
+    "sha256": "daec231e1b36f8958e1ecc9d8ba855cf1d0b0be4e8e113a021351c835c7e7019",
+    "aliases": [
+      "2019-02-13/07_41_19"
+    ],
+    "canonical_key": "2019-02-13/07_41_19",
+    "path": "ulg_files/2019-02-13/07_41_19.ulg",
+    "bytes": 3037341,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-02-13"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-02-13",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:dd98d2fe72ac7e44e1ecbaf8d5decb1efd71dc4745dd1a26f0524fe5962f20f5",
+    "sha256": "dd98d2fe72ac7e44e1ecbaf8d5decb1efd71dc4745dd1a26f0524fe5962f20f5",
+    "aliases": [
+      "2018-07-09/19_32_44"
+    ],
+    "canonical_key": "2018-07-09/19_32_44",
+    "path": "ulg_files/2018-07-09/19_32_44.ulg",
+    "bytes": 5024148,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-07-09"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-07-09",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:ddd76b0d98ac354ffc0dee861ee3f6925f20f1a4ac1c15bfb1dc34762e22819f",
+    "sha256": "ddd76b0d98ac354ffc0dee861ee3f6925f20f1a4ac1c15bfb1dc34762e22819f",
+    "aliases": [
+      "2019-03-08/07_44_36"
+    ],
+    "canonical_key": "2019-03-08/07_44_36",
+    "path": "ulg_files/2019-03-08/07_44_36.ulg",
+    "bytes": 1711099,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-08"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-08",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:de1fc1fefc6e6ec373a37977a39ec5988a4226cc1021135ccb901a4fd95d27c5",
+    "sha256": "de1fc1fefc6e6ec373a37977a39ec5988a4226cc1021135ccb901a4fd95d27c5",
+    "aliases": [
+      "2018-09-07/13_04_43"
+    ],
+    "canonical_key": "2018-09-07/13_04_43",
+    "path": "ulg_files/2018-09-07/13_04_43.ulg",
+    "bytes": 3320439,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-09-07"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-09-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:e08b0768dd5a26b9bd7538e3e9f84f5c9641bf016ba645d61bc0094b6d5daa45",
+    "sha256": "e08b0768dd5a26b9bd7538e3e9f84f5c9641bf016ba645d61bc0094b6d5daa45",
+    "aliases": [
+      "2023-08/2021-10-04/02_35_01"
+    ],
+    "canonical_key": "2023-08/2021-10-04/02_35_01",
+    "path": "ulg_files/2023-08/2021-10-04/02_35_01.ulg",
+    "bytes": 7827927,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2021-10-04"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2021-10-04",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:e1483d1ce4541c79938dc80ec21b940b2eff048141f081b2648c378573c4983c",
+    "sha256": "e1483d1ce4541c79938dc80ec21b940b2eff048141f081b2648c378573c4983c",
+    "aliases": [
+      "2019-03-25/07_56_29"
+    ],
+    "canonical_key": "2019-03-25/07_56_29",
+    "path": "ulg_files/2019-03-25/07_56_29.ulg",
+    "bytes": 3902136,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-03-25"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-03-25",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:ee97f82dd19c58f19d62394b47184e22cb1f7b05a6a77f6208d0c69592646671",
+    "sha256": "ee97f82dd19c58f19d62394b47184e22cb1f7b05a6a77f6208d0c69592646671",
+    "aliases": [
+      "2019-01-31/17_31_39"
+    ],
+    "canonical_key": "2019-01-31/17_31_39",
+    "path": "ulg_files/2019-01-31/17_31_39.ulg",
+    "bytes": 6418638,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-31"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-31",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:f3d95ec03e33d02029c8fe85e6a189e1777de5eabeb17566b1150b1322962ed5",
+    "sha256": "f3d95ec03e33d02029c8fe85e6a189e1777de5eabeb17566b1150b1322962ed5",
+    "aliases": [
+      "2018-09-10/08_41_34"
+    ],
+    "canonical_key": "2018-09-10/08_41_34",
+    "path": "ulg_files/2018-09-10/08_41_34.ulg",
+    "bytes": 5634020,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-09-10"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-09-10",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:f44e470986226383f495be82e788a11810b0c76f0062c3988f1b7dbbffcf6c37",
+    "sha256": "f44e470986226383f495be82e788a11810b0c76f0062c3988f1b7dbbffcf6c37",
+    "aliases": [
+      "2019-04-11/10_26_03"
+    ],
+    "canonical_key": "2019-04-11/10_26_03",
+    "path": "ulg_files/2019-04-11/10_26_03.ulg",
+    "bytes": 1295785,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-04-11"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-04-11",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:f556c4bf407d31163c3e5c86de96d0b3833268260eae17f84d5e1ad88584af73",
+    "sha256": "f556c4bf407d31163c3e5c86de96d0b3833268260eae17f84d5e1ad88584af73",
+    "aliases": [
+      "2019-01-04/09_01_28"
+    ],
+    "canonical_key": "2019-01-04/09_01_28",
+    "path": "ulg_files/2019-01-04/09_01_28.ulg",
+    "bytes": 1538534,
+    "classes": [
+      "Global Position"
+    ],
+    "dates": [
+      "2019-01-04"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2019-01-04",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:f9024ec852e9086fc24e16c82c99e73bfdffefc7d8ce5d729ac2dfc81397459f",
+    "sha256": "f9024ec852e9086fc24e16c82c99e73bfdffefc7d8ce5d729ac2dfc81397459f",
+    "aliases": [
+      "2018-07-09/18_56_32"
+    ],
+    "canonical_key": "2018-07-09/18_56_32",
+    "path": "ulg_files/2018-07-09/18_56_32.ulg",
+    "bytes": 4468412,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2018-07-09"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2018-07-09",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:f95c99c6b2db103924d1d924d00cfcb90ad0e750de314a667cdb69d90451c9b5",
+    "sha256": "f95c99c6b2db103924d1d924d00cfcb90ad0e750de314a667cdb69d90451c9b5",
+    "aliases": [
+      "2019-01-09/08_06_58"
+    ],
+    "canonical_key": "2019-01-09/08_06_58",
+    "path": "ulg_files/2019-01-09/08_06_58.ulg",
+    "bytes": 7088852,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-09"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-09",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:fbfd5cabd69708c7cb0640dafe0f6b3565bf6a1d3c80da2b528d2e1a7f502826",
+    "sha256": "fbfd5cabd69708c7cb0640dafe0f6b3565bf6a1d3c80da2b528d2e1a7f502826",
+    "aliases": [
+      "2018-09-15/18_16_47"
+    ],
+    "canonical_key": "2018-09-15/18_16_47",
+    "path": "ulg_files/2018-09-15/18_16_47.ulg",
+    "bytes": 7768618,
+    "classes": [
+      "External Position"
+    ],
+    "dates": [
+      "2018-09-15"
+    ],
+    "label_state": "labelled",
+    "label": 1,
+    "initial_exclusion": null,
+    "group": "2018-09-15",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:fdd0f7cde2212256f9966114a47fc2a544289d883cd965c5a9ced3acd2a23bf1",
+    "sha256": "fdd0f7cde2212256f9966114a47fc2a544289d883cd965c5a9ced3acd2a23bf1",
+    "aliases": [
+      "2019-01-31/17_23_21"
+    ],
+    "canonical_key": "2019-01-31/17_23_21",
+    "path": "ulg_files/2019-01-31/17_23_21.ulg",
+    "bytes": 3507967,
+    "classes": [
+      "Normal"
+    ],
+    "dates": [
+      "2019-01-31"
+    ],
+    "label_state": "labelled",
+    "label": 0,
+    "initial_exclusion": null,
+    "group": "2019-01-31",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:0f6bf01fe2bd4e689081fb4bfec752bc821e7effac22e130961fa8336a078a26",
+    "sha256": "0f6bf01fe2bd4e689081fb4bfec752bc821e7effac22e130961fa8336a078a26",
+    "aliases": [
+      "2019-03-07/08_29_21"
+    ],
+    "canonical_key": "2019-03-07/08_29_21",
+    "path": "ulg_files/2019-03-07/08_29_21.ulg",
+    "bytes": 3756981,
+    "classes": [],
+    "dates": [
+      "2019-03-07"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-03-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:17db2e4960dfa3fc60af38f1e61208fa7c199cf22068f36b08c09df271d5ff34",
+    "sha256": "17db2e4960dfa3fc60af38f1e61208fa7c199cf22068f36b08c09df271d5ff34",
+    "aliases": [
+      "2023-08/2022-09-06/22_14_01"
+    ],
+    "canonical_key": "2023-08/2022-09-06/22_14_01",
+    "path": "ulg_files/2023-08/2022-09-06/22_14_01.ulg",
+    "bytes": 4262305,
+    "classes": [],
+    "dates": [
+      "2022-09-06"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2022-09-06",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:17fe25a50861c46f3278506a990162f9c4d14205e7a4df7f78cb29a4a5177dbe",
+    "sha256": "17fe25a50861c46f3278506a990162f9c4d14205e7a4df7f78cb29a4a5177dbe",
+    "aliases": [
+      "2020-10-18--/07_11_54"
+    ],
+    "canonical_key": "2020-10-18--/07_11_54",
+    "path": "ulg_files/2020-10-18--/07_11_54.ulg",
+    "bytes": 1805691,
+    "classes": [],
+    "dates": [
+      "2020-10-18"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-18",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:18621d933bfa4c3daf166e81eb7cee9276b1fd5315b67daab89c438c0ea008bf",
+    "sha256": "18621d933bfa4c3daf166e81eb7cee9276b1fd5315b67daab89c438c0ea008bf",
+    "aliases": [
+      "2020-10-19--/10_52_53"
+    ],
+    "canonical_key": "2020-10-19--/10_52_53",
+    "path": "ulg_files/2020-10-19--/10_52_53.ulg",
+    "bytes": 4721665,
+    "classes": [],
+    "dates": [
+      "2020-10-19"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-19",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:18a4b959b2c26cfe7787c945ddb51fa351449888d8ad835cbeb0851cf21919b3",
+    "sha256": "18a4b959b2c26cfe7787c945ddb51fa351449888d8ad835cbeb0851cf21919b3",
+    "aliases": [
+      "2020-06-09/20_27_01"
+    ],
+    "canonical_key": "2020-06-09/20_27_01",
+    "path": "ulg_files/2020-06-09/20_27_01.ulg",
+    "bytes": 1822321,
+    "classes": [],
+    "dates": [
+      "2020-06-09"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-06-09",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:1c58e0377382acf3b4417dc6b9d21bb7a0198d94bc07ffbff241a558ee1d3017",
+    "sha256": "1c58e0377382acf3b4417dc6b9d21bb7a0198d94bc07ffbff241a558ee1d3017",
+    "aliases": [
+      "2020-02-13/10_46_59"
+    ],
+    "canonical_key": "2020-02-13/10_46_59",
+    "path": "ulg_files/2020-02-13/10_46_59.ulg",
+    "bytes": 1072447,
+    "classes": [],
+    "dates": [
+      "2020-02-13"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-02-13",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:22b23d073f50ae3e21ed0191fc1542b99fd9e3e1171bf385b4d3812c7a807bed",
+    "sha256": "22b23d073f50ae3e21ed0191fc1542b99fd9e3e1171bf385b4d3812c7a807bed",
+    "aliases": [
+      "2019-06-03/12_10_03"
+    ],
+    "canonical_key": "2019-06-03/12_10_03",
+    "path": "ulg_files/2019-06-03/12_10_03.ulg",
+    "bytes": 1618641,
+    "classes": [],
+    "dates": [
+      "2019-06-03"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-06-03",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:2ab9409297182507ff479968975ba32fdda5f139ccaa57ebaa6b57cc88775163",
+    "sha256": "2ab9409297182507ff479968975ba32fdda5f139ccaa57ebaa6b57cc88775163",
+    "aliases": [
+      "2019-05-16/08_27_33"
+    ],
+    "canonical_key": "2019-05-16/08_27_33",
+    "path": "ulg_files/2019-05-16/08_27_33.ulg",
+    "bytes": 3173415,
+    "classes": [],
+    "dates": [
+      "2019-05-16"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-05-16",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:2cb6a56df411fc110b8b202eb219029620153fb03f093953c1f632609d383e5f",
+    "sha256": "2cb6a56df411fc110b8b202eb219029620153fb03f093953c1f632609d383e5f",
+    "aliases": [
+      "2019-08-07/19_50_53"
+    ],
+    "canonical_key": "2019-08-07/19_50_53",
+    "path": "ulg_files/2019-08-07/19_50_53.ulg",
+    "bytes": 4402942,
+    "classes": [],
+    "dates": [
+      "2019-08-07"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-08-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:31ce8a45a9121018626b7410365b6babf83d3f5ca2b81efd162222a9c1a54bfc",
+    "sha256": "31ce8a45a9121018626b7410365b6babf83d3f5ca2b81efd162222a9c1a54bfc",
+    "aliases": [
+      "2019-11-26/10_07_02"
+    ],
+    "canonical_key": "2019-11-26/10_07_02",
+    "path": "ulg_files/2019-11-26/10_07_02.ulg",
+    "bytes": 1984673,
+    "classes": [],
+    "dates": [
+      "2019-11-26"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-11-26",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:38f65164823eb50e785d2eb300879488204cf4d69e67692f90c283990284bb3b",
+    "sha256": "38f65164823eb50e785d2eb300879488204cf4d69e67692f90c283990284bb3b",
+    "aliases": [
+      "2018-08-26-29/sess011/log002"
+    ],
+    "canonical_key": "2018-08-26-29/sess011/log002",
+    "path": "ulg_files/2018-08-26-29/sess011/log002.ulg",
+    "bytes": 102664,
+    "classes": [],
+    "dates": [
+      "2018-08-26"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2018-08-26",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:398e6760d5ef5faa46fbf21bb902b26a211bb2b4846cdd23bed807540bc79711",
+    "sha256": "398e6760d5ef5faa46fbf21bb902b26a211bb2b4846cdd23bed807540bc79711",
+    "aliases": [
+      "2020-02-21/10_35_09"
+    ],
+    "canonical_key": "2020-02-21/10_35_09",
+    "path": "ulg_files/2020-02-21/10_35_09.ulg",
+    "bytes": 3433773,
+    "classes": [],
+    "dates": [
+      "2020-02-21"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-02-21",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:448f685269fadeb983bd81ecfe21e33dcd27ee861695f5241ae35adb6aad6381",
+    "sha256": "448f685269fadeb983bd81ecfe21e33dcd27ee861695f5241ae35adb6aad6381",
+    "aliases": [
+      "2019-01-22/07_29_33"
+    ],
+    "canonical_key": "2019-01-22/07_29_33",
+    "path": "ulg_files/2019-01-22/07_29_33.ulg",
+    "bytes": 438463,
+    "classes": [],
+    "dates": [
+      "2019-01-22"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2018-07-23",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:544055d735d878304d3930c134fa177ab2ec0cb298fcb8e0ca1a13c96de0e410",
+    "sha256": "544055d735d878304d3930c134fa177ab2ec0cb298fcb8e0ca1a13c96de0e410",
+    "aliases": [
+      "2018-06-04/18_32_01"
+    ],
+    "canonical_key": "2018-06-04/18_32_01",
+    "path": "ulg_files/2018-06-04/18_32_01.ulg",
+    "bytes": 379029,
+    "classes": [],
+    "dates": [
+      "2018-06-04"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2018-06-04",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:6929f671bae6aff27ba9a5039bff60b02e6be298114662e49c3662794846a553",
+    "sha256": "6929f671bae6aff27ba9a5039bff60b02e6be298114662e49c3662794846a553",
+    "aliases": [
+      "2019-06-19/08_06_27"
+    ],
+    "canonical_key": "2019-06-19/08_06_27",
+    "path": "ulg_files/2019-06-19/08_06_27.ulg",
+    "bytes": 289108,
+    "classes": [],
+    "dates": [
+      "2019-06-19"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-06-19",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:6c81b11f14d9d37c0958182c8f3bbf839ab80e62ad163a785094360bf9bc2f7e",
+    "sha256": "6c81b11f14d9d37c0958182c8f3bbf839ab80e62ad163a785094360bf9bc2f7e",
+    "aliases": [
+      "2020-02-27/12_11_07"
+    ],
+    "canonical_key": "2020-02-27/12_11_07",
+    "path": "ulg_files/2020-02-27/12_11_07.ulg",
+    "bytes": 7711899,
+    "classes": [],
+    "dates": [
+      "2020-02-27"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-02-27",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:751264ef68b55ac4fc53d82f4b68b00261d98d8fd92212bd2180f63e0f7e0937",
+    "sha256": "751264ef68b55ac4fc53d82f4b68b00261d98d8fd92212bd2180f63e0f7e0937",
+    "aliases": [
+      "2020-10-19--/10_43_35"
+    ],
+    "canonical_key": "2020-10-19--/10_43_35",
+    "path": "ulg_files/2020-10-19--/10_43_35.ulg",
+    "bytes": 4151473,
+    "classes": [],
+    "dates": [
+      "2020-10-19"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-19",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:83efd16895591095b6396f0f941a407a417e399253732b29cf5ac859bb6cd698",
+    "sha256": "83efd16895591095b6396f0f941a407a417e399253732b29cf5ac859bb6cd698",
+    "aliases": [
+      "2020-09-05/09_29_34"
+    ],
+    "canonical_key": "2020-09-05/09_29_34",
+    "path": "ulg_files/2020-09-05/09_29_34.ulg",
+    "bytes": 5278924,
+    "classes": [],
+    "dates": [
+      "2020-09-05"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-09-05",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:852821ddd7da0f42eb2031fee748dce6037d6f756080c4cf498ccbc3b34bb86c",
+    "sha256": "852821ddd7da0f42eb2031fee748dce6037d6f756080c4cf498ccbc3b34bb86c",
+    "aliases": [
+      "2020-07-10/14_33_56"
+    ],
+    "canonical_key": "2020-07-10/14_33_56",
+    "path": "ulg_files/2020-07-10/14_33_56.ulg",
+    "bytes": 1090258,
+    "classes": [],
+    "dates": [
+      "2020-07-10"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-07-10",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:8f79dc9386a0069ccc83776ae2f7cac73a5ba29de2bcede655f506c7e7b5fe58",
+    "sha256": "8f79dc9386a0069ccc83776ae2f7cac73a5ba29de2bcede655f506c7e7b5fe58",
+    "aliases": [
+      "2019-05-20/08_44_17"
+    ],
+    "canonical_key": "2019-05-20/08_44_17",
+    "path": "ulg_files/2019-05-20/08_44_17.ulg",
+    "bytes": 3578183,
+    "classes": [],
+    "dates": [
+      "2019-05-20"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-05-20",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:901c75677b100cad5d7ba9e402edc2dcbb6b5f698eae2c891662a5bfb1b8f82f",
+    "sha256": "901c75677b100cad5d7ba9e402edc2dcbb6b5f698eae2c891662a5bfb1b8f82f",
+    "aliases": [
+      "2020-09-03/23_33_31"
+    ],
+    "canonical_key": "2020-09-03/23_33_31",
+    "path": "ulg_files/2020-09-03/23_33_31.ulg",
+    "bytes": 2889822,
+    "classes": [],
+    "dates": [
+      "2020-09-03"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-09-03",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:924167c1128e315f266b9df13a344032ba01dc306b2cdc3f7c7c0d434e4abe5a",
+    "sha256": "924167c1128e315f266b9df13a344032ba01dc306b2cdc3f7c7c0d434e4abe5a",
+    "aliases": [
+      "2020-09-03/22_57_32"
+    ],
+    "canonical_key": "2020-09-03/22_57_32",
+    "path": "ulg_files/2020-09-03/22_57_32.ulg",
+    "bytes": 6849042,
+    "classes": [],
+    "dates": [
+      "2020-09-03"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-09-03",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:9348fa78e0411068d1a43c9d0412cff1e0e87a68694818a00954dbdb2cbe8c79",
+    "sha256": "9348fa78e0411068d1a43c9d0412cff1e0e87a68694818a00954dbdb2cbe8c79",
+    "aliases": [
+      "2020-08-07/00_02_31"
+    ],
+    "canonical_key": "2020-08-07/00_02_31",
+    "path": "ulg_files/2020-08-07/00_02_31.ulg",
+    "bytes": 1270717,
+    "classes": [],
+    "dates": [
+      "2020-08-07"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-08-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:948dd98adb15fb603b9f8522b1d6c62932b5e9e77a0f82eac7fc300d6202760d",
+    "sha256": "948dd98adb15fb603b9f8522b1d6c62932b5e9e77a0f82eac7fc300d6202760d",
+    "aliases": [
+      "2019-12-12/10_36_40"
+    ],
+    "canonical_key": "2019-12-12/10_36_40",
+    "path": "ulg_files/2019-12-12/10_36_40.ulg",
+    "bytes": 1758738,
+    "classes": [],
+    "dates": [
+      "2019-12-12"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-12-12",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:a1dfd5c77291c869ca85152166b7e6cb2667f287de60869c8f58bb8ce6420e1f",
+    "sha256": "a1dfd5c77291c869ca85152166b7e6cb2667f287de60869c8f58bb8ce6420e1f",
+    "aliases": [
+      "2019-08-31/14_13_55"
+    ],
+    "canonical_key": "2019-08-31/14_13_55",
+    "path": "ulg_files/2019-08-31/14_13_55.ulg",
+    "bytes": 1517667,
+    "classes": [],
+    "dates": [
+      "2019-08-31"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-08-31",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:a4c88424706066431fa966661c6b2e9f4cf45b0451c122571e0f68b2ea7a84e2",
+    "sha256": "a4c88424706066431fa966661c6b2e9f4cf45b0451c122571e0f68b2ea7a84e2",
+    "aliases": [
+      "2020-10-18--/15_51_01"
+    ],
+    "canonical_key": "2020-10-18--/15_51_01",
+    "path": "ulg_files/2020-10-18--/15_51_01.ulg",
+    "bytes": 3233801,
+    "classes": [],
+    "dates": [
+      "2020-10-18"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-18",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:a77f52b3dd8821635fb37a98c893fb019a08aadafcec06840da27e3bf7b7de40",
+    "sha256": "a77f52b3dd8821635fb37a98c893fb019a08aadafcec06840da27e3bf7b7de40",
+    "aliases": [
+      "2019-06-27/08_45_34"
+    ],
+    "canonical_key": "2019-06-27/08_45_34",
+    "path": "ulg_files/2019-06-27/08_45_34.ulg",
+    "bytes": 457458,
+    "classes": [],
+    "dates": [
+      "2019-06-27"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-06-27",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:a95dcde85d916a050f2d6fa55232c739f443fafbf83d5157a14436d693b79e63",
+    "sha256": "a95dcde85d916a050f2d6fa55232c739f443fafbf83d5157a14436d693b79e63",
+    "aliases": [
+      "2023-08/2022-09-06/19_43_42"
+    ],
+    "canonical_key": "2023-08/2022-09-06/19_43_42",
+    "path": "ulg_files/2023-08/2022-09-06/19_43_42.ulg",
+    "bytes": 3159989,
+    "classes": [],
+    "dates": [
+      "2022-09-06"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2022-09-06",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:ab8296d2310a14f3bcc2103f7dc0502f144b42607cea806e2a138cb04a6abc34",
+    "sha256": "ab8296d2310a14f3bcc2103f7dc0502f144b42607cea806e2a138cb04a6abc34",
+    "aliases": [
+      "2019-11-07/10_19_59"
+    ],
+    "canonical_key": "2019-11-07/10_19_59",
+    "path": "ulg_files/2019-11-07/10_19_59.ulg",
+    "bytes": 5198876,
+    "classes": [],
+    "dates": [
+      "2019-11-07"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-11-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:c670f8e291af92a8182eb841c58528281fba4a24483212a6d7c4db6cd6672ea9",
+    "sha256": "c670f8e291af92a8182eb841c58528281fba4a24483212a6d7c4db6cd6672ea9",
+    "aliases": [
+      "2023-08/2022-09-11/08_27_11"
+    ],
+    "canonical_key": "2023-08/2022-09-11/08_27_11",
+    "path": "ulg_files/2023-08/2022-09-11/08_27_11.ulg",
+    "bytes": 7548106,
+    "classes": [],
+    "dates": [
+      "2022-09-11"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2022-09-11",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:c879936ecc0590311ce4eaf7a8021b6ce0b616d694a8ae8fadbe4d20d8b90541",
+    "sha256": "c879936ecc0590311ce4eaf7a8021b6ce0b616d694a8ae8fadbe4d20d8b90541",
+    "aliases": [
+      "2018-08-31-09.01/sess004/log002"
+    ],
+    "canonical_key": "2018-08-31-09.01/sess004/log002",
+    "path": "ulg_files/2018-08-31-09.01/sess004/log002.ulg",
+    "bytes": 293097,
+    "classes": [],
+    "dates": [
+      "2018-08-31"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2016-02-11",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:c9138b9e9bf3fd2d05038c76d2c235fe0579ca903bc72116939d0458f73f1a4a",
+    "sha256": "c9138b9e9bf3fd2d05038c76d2c235fe0579ca903bc72116939d0458f73f1a4a",
+    "aliases": [
+      "2023-08/2023-05-23/19_15_44"
+    ],
+    "canonical_key": "2023-08/2023-05-23/19_15_44",
+    "path": "ulg_files/2023-08/2023-05-23/19_15_44.ulg",
+    "bytes": 4907225,
+    "classes": [],
+    "dates": [
+      "2023-05-23"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2023-05-23",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:cc0fcd626ae82a2e73084daded5c7637fdb6e2d391bdc0072cbf12cd22b55fb8",
+    "sha256": "cc0fcd626ae82a2e73084daded5c7637fdb6e2d391bdc0072cbf12cd22b55fb8",
+    "aliases": [
+      "2023-08/2021-10-04/01_56_45"
+    ],
+    "canonical_key": "2023-08/2021-10-04/01_56_45",
+    "path": "ulg_files/2023-08/2021-10-04/01_56_45.ulg",
+    "bytes": 326825,
+    "classes": [],
+    "dates": [
+      "2021-10-04"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2021-10-04",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:d16c67d046efd396e947a47ce9f960314880339bcc2c36538152bfc20104ffb7",
+    "sha256": "d16c67d046efd396e947a47ce9f960314880339bcc2c36538152bfc20104ffb7",
+    "aliases": [
+      "2019-11-07/10_29_05"
+    ],
+    "canonical_key": "2019-11-07/10_29_05",
+    "path": "ulg_files/2019-11-07/10_29_05.ulg",
+    "bytes": 7499652,
+    "classes": [],
+    "dates": [
+      "2019-11-07"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-11-07",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:d43015d3dae74ee67d5439292daefcbf795c3bda0e106b9533e62fb9a00adb78",
+    "sha256": "d43015d3dae74ee67d5439292daefcbf795c3bda0e106b9533e62fb9a00adb78",
+    "aliases": [
+      "2020-06-14/23_31_50"
+    ],
+    "canonical_key": "2020-06-14/23_31_50",
+    "path": "ulg_files/2020-06-14/23_31_50.ulg",
+    "bytes": 2396960,
+    "classes": [],
+    "dates": [
+      "2020-06-14"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-06-14",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:d7c8f0e8c7d30556619694458a364729b45c0089081f1db40fb2ee017936a31a",
+    "sha256": "d7c8f0e8c7d30556619694458a364729b45c0089081f1db40fb2ee017936a31a",
+    "aliases": [
+      "2020-02-17/17_09_56"
+    ],
+    "canonical_key": "2020-02-17/17_09_56",
+    "path": "ulg_files/2020-02-17/17_09_56.ulg",
+    "bytes": 2363237,
+    "classes": [],
+    "dates": [
+      "2020-02-17"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-02-17",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:d9f2ac7e87f01869a6941c53c95bba4e815b222b0d413ba2841ef3336be8ef86",
+    "sha256": "d9f2ac7e87f01869a6941c53c95bba4e815b222b0d413ba2841ef3336be8ef86",
+    "aliases": [
+      "2020-10-16/12_25_07"
+    ],
+    "canonical_key": "2020-10-16/12_25_07",
+    "path": "ulg_files/2020-10-16/12_25_07.ulg",
+    "bytes": 6757535,
+    "classes": [],
+    "dates": [
+      "2020-10-16"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-16",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:dc78902de1ceca4c3636856b11b6e9040d85e587af0cc23251b8717e81e53fda",
+    "sha256": "dc78902de1ceca4c3636856b11b6e9040d85e587af0cc23251b8717e81e53fda",
+    "aliases": [
+      "2019-08-19/20_14_47"
+    ],
+    "canonical_key": "2019-08-19/20_14_47",
+    "path": "ulg_files/2019-08-19/20_14_47.ulg",
+    "bytes": 4196162,
+    "classes": [],
+    "dates": [
+      "2019-08-19"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2018-07-23",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:df12908a58ba3f817f6217625f35aa24ddcd72f2170d84ad1c05d1f11f13fc9f",
+    "sha256": "df12908a58ba3f817f6217625f35aa24ddcd72f2170d84ad1c05d1f11f13fc9f",
+    "aliases": [
+      "2023-08/2022-09-09/08_43_26"
+    ],
+    "canonical_key": "2023-08/2022-09-09/08_43_26",
+    "path": "ulg_files/2023-08/2022-09-09/08_43_26.ulg",
+    "bytes": 488362,
+    "classes": [],
+    "dates": [
+      "2022-09-09"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2022-09-09",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:eecd15bc0dd9fdd3eccf33bd0b780801d6e29ec6b8d99cc0192ac8a463280c62",
+    "sha256": "eecd15bc0dd9fdd3eccf33bd0b780801d6e29ec6b8d99cc0192ac8a463280c62",
+    "aliases": [
+      "2018-08-26-29/sess015/log002"
+    ],
+    "canonical_key": "2018-08-26-29/sess015/log002",
+    "path": "ulg_files/2018-08-26-29/sess015/log002.ulg",
+    "bytes": 210389,
+    "classes": [],
+    "dates": [
+      "2018-08-26"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2018-08-26",
+    "fold": 2
+  },
+  {
+    "identity": "sha256:f188ed37e50190982913272120bdd518b3cb01c8a791c90435c2b96b6f20503f",
+    "sha256": "f188ed37e50190982913272120bdd518b3cb01c8a791c90435c2b96b6f20503f",
+    "aliases": [
+      "2019-02-06/08_04_57"
+    ],
+    "canonical_key": "2019-02-06/08_04_57",
+    "path": "ulg_files/2019-02-06/08_04_57.ulg",
+    "bytes": 416570,
+    "classes": [],
+    "dates": [
+      "2019-02-06"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-02-06",
+    "fold": 0
+  },
+  {
+    "identity": "sha256:f47c7ddb7212d4580d7f57e294afb704ff202b37927d133f891d0ea78e971af1",
+    "sha256": "f47c7ddb7212d4580d7f57e294afb704ff202b37927d133f891d0ea78e971af1",
+    "aliases": [
+      "2020-10-15/17_24_39"
+    ],
+    "canonical_key": "2020-10-15/17_24_39",
+    "path": "ulg_files/2020-10-15/17_24_39.ulg",
+    "bytes": 4216890,
+    "classes": [],
+    "dates": [
+      "2020-10-15"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2020-10-15",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:f96f37b40100dc3ca36d5f7df4da7579204f6ed7ea039c14c4cd6937db5a69cc",
+    "sha256": "f96f37b40100dc3ca36d5f7df4da7579204f6ed7ea039c14c4cd6937db5a69cc",
+    "aliases": [
+      "2023-08/2021-10-06/01_41_43"
+    ],
+    "canonical_key": "2023-08/2021-10-06/01_41_43",
+    "path": "ulg_files/2023-08/2021-10-06/01_41_43.ulg",
+    "bytes": 1394940,
+    "classes": [],
+    "dates": [
+      "2021-10-06"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2021-10-06",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:fc22b8930bd6af50578e6bad9d1420e3d68bad29287e41045744a5c2a9de5331",
+    "sha256": "fc22b8930bd6af50578e6bad9d1420e3d68bad29287e41045744a5c2a9de5331",
+    "aliases": [
+      "2019-05-16/08_50_42"
+    ],
+    "canonical_key": "2019-05-16/08_50_42",
+    "path": "ulg_files/2019-05-16/08_50_42.ulg",
+    "bytes": 3381744,
+    "classes": [],
+    "dates": [
+      "2019-05-16"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2019-05-16",
+    "fold": 1
+  },
+  {
+    "identity": "sha256:fc6f0e92e7e11ef7077b4158c8ca6b270b9e65cebf303af847fc45b4cfb6a4f5",
+    "sha256": "fc6f0e92e7e11ef7077b4158c8ca6b270b9e65cebf303af847fc45b4cfb6a4f5",
+    "aliases": [
+      "2022-11-28/19_34_46"
+    ],
+    "canonical_key": "2022-11-28/19_34_46",
+    "path": "ulg_files/2022-11-28/19_34_46.ulg",
+    "bytes": 6404236,
+    "classes": [],
+    "dates": [
+      "2022-11-28"
+    ],
+    "label_state": "unannotated",
+    "label": null,
+    "initial_exclusion": null,
+    "group": "2022-11-27",
+    "fold": 1
+  }
+]

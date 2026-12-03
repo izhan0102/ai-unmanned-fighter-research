@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "all_passed": true,
+  "new_fits_in_checker": 0,
+  "real_fits_verified": 9,
+  "raw_payloads_rehashed": 113,
+  "admitted_feature_vectors_recomputed": 107,
+  "finite_sensor_rows_used_for_independent_features": 2007513,
+  "maximum_feature_absolute_difference": 1.7763568394002505e-15,
+  "maximum_prediction_absolute_difference": 1.1102230246251565e-16,
+  "maximum_independent_normal_equation_residual": 1.737926042393995e-16,
+  "class_mass_checks": [
+    {
+      "fold": 0,
+      "U_and_W_mass": [
+        72.0,
+        13.0
+      ]
+    },
+    {
+      "fold": 1,
+      "U_and_W_mass": [
+        65.0,
+        13.0
+      ]
+    },
+    {
+      "fold": 2,
+      "U_and_W_mass": [
+        77.0,
+        16.0
+      ]
+    }
+  ],
+  "exact_fraction_AP_and_pairwise_AUC_agree": true,
+  "all_group_deletion_views_verified": 49,
+  "input_and_execution_hashes_verified": true,
+  "limitation": "Separate arithmetic and structural checks use the same pyulog raw format parser. This is not independent researcher replication or proof of physical labels."
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-04",
+  "status": "EXECUTED_PENDING_SEPARATE_CHECKS",
+  "selected": 113,
+  "admitted": 107,
+  "excluded": 6,
+  "new_real_fits": 9,
+  "synthetic_fixture_fits": 2,
+  "primary_endpoint": -0.05147223147223142,
+  "macro_differences": {
+    "ap_U_minus_W": -0.05147223147223142,
+    "ap_U_minus_Q": -0.05478872978872973,
+    "ap_W_minus_Q": -0.00331649831649831,
+    "auc_U_minus_W": -0.01666666666666668,
+    "auc_U_minus_Q": -0.02692307692307694,
+    "auc_W_minus_Q": -0.010256410256410256
+  },
+  "fold_differences": [
+    {
+      "fold": 0,
+      "ap_U_minus_W": -0.11175213675213669,
+      "ap_U_minus_Q": -0.11591880341880334,
+      "ap_W_minus_Q": -0.004166666666666652,
+      "auc_U_minus_W": -0.08333333333333337,
+      "auc_U_minus_Q": -0.09166666666666667,
+      "auc_W_minus_Q": -0.008333333333333304
+    },
+    {
+      "fold": 1,
+      "ap_U_minus_W": -0.02205849705849694,
+      "ap_U_minus_Q": -0.01511405261405252,
+      "ap_W_minus_Q": 0.00694444444444442,
+      "auc_U_minus_W": 0.033333333333333326,
+      "auc_U_minus_Q": 0.04166666666666663,
+      "auc_W_minus_Q": 0.008333333333333304
+    },
+    {
+      "fold": 2,
+      "ap_U_minus_W": -0.020606060606060628,
+      "ap_U_minus_Q": -0.033333333333333326,
+      "ap_W_minus_Q": -0.012727272727272698,
+      "auc_U_minus_W": 0.0,
+      "auc_U_minus_Q": -0.03076923076923077,
+      "auc_W_minus_Q": -0.03076923076923077
+    }
+  ],
+  "group_deletion_views": 49,
+  "undefined_deletion_views": 0,
+  "consistent_benefit": false,
+  "consistent_harm": true,
+  "direction": "consistent_harm_descriptive",
+  "pooled_metrics_secondary_descriptive": {
+    "Q": {
+      "n": 64,
+      "positives": 21,
+      "negatives": 43,
+      "ap": 0.5496068596621563,
+      "auc": 0.7308970099667774,
+      "constant_score_ap": 0.328125
+    },
+    "U": {
+      "n": 64,
+      "positives": 21,
+      "negatives": 43,
+      "ap": 0.5122536120240392,
+      "auc": 0.7109634551495017,
+      "constant_score_ap": 0.328125
+    },
+    "W": {
+      "n": 64,
+      "positives": 21,
+      "negatives": 43,
+      "ap": 0.5501344744179923,
+      "auc": 0.7297895902547066,
+      "constant_score_ap": 0.328125
+    }
+  },
+  "maximum_normal_equation_residual": 4.163336342344337e-17,
+  "runtime_seconds": 10.801367100095376,
+  "novelty_established": false,
+  "physical_onset_replication": false,
+  "scope": "Curated public unarmed UAV recording-level annotation-policy comparison; no aircraft control or deployment claim."
+}

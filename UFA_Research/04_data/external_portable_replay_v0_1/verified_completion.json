@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "status": "PORTABLE_DERIVED_ARTIFACT_REPLAY_VERIFIED",
+  "package_zip": "08_reproducibility/external_recording_replay_v0_1.zip",
+  "zip_sha256": "d8da2ce6cd6daf5973596eeb588e22304cbee69ffd7ab0cf1b730f94869b96db",
+  "zip_bytes": 94027,
+  "validation_sha256": "2e86cbedb938866761d856f84c13abb3f7cf62f3e08413743cd19566f21253bb",
+  "source_binding_checks_sha256": "08094eb6fb13dbc628bc473d3d59a62d3933cda05be1219a68e650673b57a9e5",
+  "parameter_sets_verified": 9,
+  "source_copies_verified": 22,
+  "new_model_fits": 0,
+  "raw_sensor_features_reextracted": false,
+  "novelty_established": false,
+  "original_branch_remains_closed": true
+}
