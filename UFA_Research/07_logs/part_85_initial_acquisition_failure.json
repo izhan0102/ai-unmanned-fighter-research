@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-03",
+  "stage": "Frozen external raw content qualification",
+  "completed_indices": [0, 1, 2, 3, 4],
+  "failed_index": 5,
+  "failed_key": "2020-10-16/05_56_05",
+  "cause": "Normal HTTPS GetAsync timed out at 60 seconds before a local payload file was created.",
+  "secondary_errors": "Original PowerShell script continued after the method exception and attempted a hash of the absent file. It then stopped on mismatch. Error handling was corrected to stop immediately.",
+  "recovery": "Retry the same frozen object; preserve and reverify the five completed payloads. No replacement object, changed revision or relaxed hash check.",
+  "models_fitted": 0
+}

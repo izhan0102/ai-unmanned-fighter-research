@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "task_7_complete": true,
+  "decision": "CONDITIONAL_ELIGIBLE_RECORDING_SUBSET_ONLY",
+  "strict_original_gate": "CONTENT_GATE_INCOMPLETE_OR_FAILED",
+  "paths_acquired_and_parsed": 6,
+  "unique_identities": 5,
+  "eligible_paths": 5,
+  "eligible_unique_identities": 4,
+  "failed_rows": 138,
+  "minimum_rows_unchanged": 256,
+  "population_quality_estimated": false,
+  "physical_onset_replication_qualified": false,
+  "all_pilot_identities_excluded_from_experiment": true,
+  "new_model_fits": 0,
+  "remaining_gates": [
+    "Per selected object hash/format/schema/quality",
+    "Unchanged post-admission fold class and unknown training requirements"
+  ],
+  "rationale": "Schema exists in several pilot contents, but one short log fails the unchanged admission rule. Source-wide qualification is not inferred."
+}

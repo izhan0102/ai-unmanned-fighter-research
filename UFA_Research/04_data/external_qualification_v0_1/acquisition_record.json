@@ -1,0 +1,56 @@
+{
+  "wheel": {
+    "url": "https://files.pythonhosted.org/packages/19/5f/cfe852817d9010a612084bcd10fb29f1f03e0679eb515845a2f0b75af61c/pyulog-1.4.0-py3-none-any.whl",
+    "sha256": "fbcfcf6c7e263421f9ba81755b708a2769e4d5da4ab87a7e6eba56eb55985b08",
+    "filename": "pyulog-1.4.0-py3-none-any.whl",
+    "bytes": 54216
+  },
+  "raw_records": [
+    {
+      "verified": true,
+      "sha256": "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+      "bytes": 1759756,
+      "index": 0,
+      "key": "2023-08/2022-06-15/08_23_52"
+    },
+    {
+      "verified": true,
+      "sha256": "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+      "bytes": 1759756,
+      "index": 1,
+      "key": "log_135_2022-6-15-11-24-32"
+    },
+    {
+      "verified": true,
+      "sha256": "1b4e14595d2191217a0a8aa9c163d278628abf8c8cd180a23d7da40af207c07d",
+      "bytes": 317892,
+      "index": 2,
+      "key": "2018-07-25/sess006/log001"
+    },
+    {
+      "verified": true,
+      "sha256": "3ee88141f8f8e2479f9bc8c75065f4dc6d34323df07c7b8c317e586331de65f6",
+      "bytes": 6824130,
+      "index": 3,
+      "key": "2022-10-21/05_26_56"
+    },
+    {
+      "verified": true,
+      "sha256": "35cfbaa691f9b352b4a1c13203663e6783eb3d3a8996d507ea817119d5a1d8bb",
+      "bytes": 1113953,
+      "index": 4,
+      "key": "2018-09-03/2016-02-11/19_35_56"
+    },
+    {
+      "verified": true,
+      "sha256": "8592abd962a0e7d3eb1e8fd41b5a3248cefd5bbcb31cc06f2ac329dcfb645d70",
+      "bytes": 1916753,
+      "index": 5,
+      "key": "2020-10-16/05_56_05"
+    }
+  ],
+  "plan_sha256": "2b2257550dcaa8adeda6fcf663082491000b5dfd5af4d43e08ca7a4774a01dc3",
+  "raw_bytes": 13692240,
+  "recorded_utc": "2026-12-03T17:15:14.9018635Z",
+  "tls": "default Windows certificate validation"
+}

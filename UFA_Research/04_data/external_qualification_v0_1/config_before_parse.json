@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-12-03T17:27:15.875800+00:00",
+  "plan_sha256": "2b2257550dcaa8adeda6fcf663082491000b5dfd5af4d43e08ca7a4774a01dc3",
+  "script_sha256": "823cfd1ad4172d48eabf96000dd44ed03d2128defb0f2d5f9265c05b81e628c9",
+  "parser_module_sha256": "5f16a01a5fe84cbb73b9f7a36d6d06098817583d255f5a4f3e948ba09aab0728",
+  "parser_version": "1.4.0",
+  "numpy_version": "2.2.6",
+  "parser_interface": "(log_file, message_name_filter_list=None, disable_str_exceptions=True, parse_header_only=False)",
+  "filtered_topics": [
+    "sensor_combined",
+    "vehicle_local_position",
+    "vehicle_status"
+  ],
+  "disable_str_exceptions": false,
+  "minimum_finite_joint_rows_for_future_features": 256,
+  "wheel": {
+    "url": "https://files.pythonhosted.org/packages/19/5f/cfe852817d9010a612084bcd10fb29f1f03e0679eb515845a2f0b75af61c/pyulog-1.4.0-py3-none-any.whl",
+    "sha256": "fbcfcf6c7e263421f9ba81755b708a2769e4d5da4ab87a7e6eba56eb55985b08",
+    "filename": "pyulog-1.4.0-py3-none-any.whl",
+    "bytes": 54216
+  }
+}

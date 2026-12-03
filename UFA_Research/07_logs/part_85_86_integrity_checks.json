@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "checks_passed": true,
+  "pilot_headers": [
+    {
+      "index": 0,
+      "version": 1,
+      "start_timestamp": 1992250810
+    },
+    {
+      "index": 1,
+      "version": 1,
+      "start_timestamp": 1992250810
+    },
+    {
+      "index": 2,
+      "version": 1,
+      "start_timestamp": 344852517
+    },
+    {
+      "index": 3,
+      "version": 1,
+      "start_timestamp": 123627043
+    },
+    {
+      "index": 4,
+      "version": 1,
+      "start_timestamp": 583159351
+    },
+    {
+      "index": 5,
+      "version": 1,
+      "start_timestamp": 331743045
+    }
+  ],
+  "pilot_paths_verified": 6,
+  "pilot_unique_identities": 5,
+  "pilot_eligible_paths": 5,
+  "short_pilot_failure_preserved": true,
+  "prospective_unique_identities": 113,
+  "prospective_date_components": 78,
+  "pilot_identity_overlap": 0,
+  "identity_or_shared_calendar_date_fold_leakage": false,
+  "cohort_metadata_and_budgets_verified": true,
+  "frozen_input_hashes_verified": true,
+  "new_model_fits": 0,
+  "limitation": "Independent byte/header and manifest checks; sensor schema counts rely on the same pyulog parse, not an independent ULog parser. Calendar dates are dependence proxies, not confirmed flight IDs."
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "paths_checked": 6,
+  "unique_content_identities": 5,
+  "raw_bytes_verified": 13692240,
+  "all_planned_paths_acquired": true,
+  "all_planned_paths_parse": true,
+  "schema_eligible_paths": 5,
+  "duplicate_alias_bytes_equal": true,
+  "duplicate_metadata_class_sets_differ": true,
+  "qualification": "CONTENT_GATE_INCOMPLETE_OR_FAILED",
+  "onset_replication_qualified": false,
+  "physical_ground_truth_qualified": false,
+  "future_cohort_requires_per_object_checks": true,
+  "new_model_fits": 0,
+  "predictive_metrics_computed": false,
+  "feature_aggregates_computed": false,
+  "pilot_identities_excluded_from_future_cohort": [
+    "1b4e14595d2191217a0a8aa9c163d278628abf8c8cd180a23d7da40af207c07d",
+    "35cfbaa691f9b352b4a1c13203663e6783eb3d3a8996d507ea817119d5a1d8bb",
+    "3ee88141f8f8e2479f9bc8c75065f4dc6d34323df07c7b8c317e586331de65f6",
+    "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+    "8592abd962a0e7d3eb1e8fd41b5a3248cefd5bbcb31cc06f2ac329dcfb645d70"
+  ],
+  "scope": "Five unique pilot contents across six paths; schema availability does not certify the entire source or physical state-estimation truth."
+}

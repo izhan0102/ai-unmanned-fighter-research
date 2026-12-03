@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-12-03T17:31:51.464297+00:00",
+  "input_hashes": {
+    "01_sources/artifact_metadata/S39_uav_sead_inventory_v0_2/current_tree_combined.json": "58953af46ecc316a34c4f2c31863555a32640a79281683e6c9bea887361dc5ec",
+    "01_sources/artifact_metadata/S38_uav_sead_audit/mapping_source.json": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a",
+    "04_data/external_qualification_v0_1/plan_before_download.json": "2b2257550dcaa8adeda6fcf663082491000b5dfd5af4d43e08ca7a4774a01dc3",
+    "04_data/external_qualification_v0_1/result.json": "46e1af8e6efbd127dfcaee9168aaca230ab45be0577f952ad34e4523128524d1",
+    "00_admin/external_recording_experiment_protocol_v1_0.md": "79e4d96620993ff7d8baaa3e6d2a74be92b035dd45fa9cff4f063444f0ee0b12",
+    "06_experiments/offline_weighted_ridge_v0_1.py": "d3e45739e152f6b40381c11f8adc87d09f845a3f7851cc0fef25a0a1d674f407"
+  },
+  "script_sha256": "ef8190a3bde298ea1bb85f9a710049b9abc37fb73c7a6a887977654f7e1d4146",
+  "seed": "uav-sead-recording-policy-v1-2026-12-03",
+  "source_revision": "774a336a1d1d06b248927a35c2ea1f6869e9e1a4",
+  "predictive_outcomes_inspected": false,
+  "feature_aggregates_computed": false,
+  "new_model_fits": 0
+}

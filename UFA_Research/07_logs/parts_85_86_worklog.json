@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "tasks_completed": [
+    7,
+    8
+  ],
+  "scope": "Offline public unarmed UAV recording-level fault-monitoring research",
+  "pilot": "Six frozen paths, five unique identities; all payload hashes and formats checked; one 138-row failure retained; all pilot identities excluded",
+  "acquisition_failure": "One timeout; same frozen object successfully retried with hash verification. No substitution.",
+  "software": "pyulog 1.4.0 wheel hash checked and installed --no-deps into ignored isolated local path; NumPy 2.2.6 / Python 3.13",
+  "task_7_decision": "CONDITIONAL_ELIGIBLE_RECORDING_SUBSET_ONLY",
+  "task_8_status": "FROZEN_CONDITIONAL_DESIGN",
+  "selected_identities": 113,
+  "planned_fits": 9,
+  "new_model_fits": 0,
+  "external_predictive_outcomes_inspected": false,
+  "cohort_raw_content_acquired": false,
+  "checks": "Six payload hashes and headers; frozen inputs; aliases and class union; identity and calendar-date separation; pilot exclusion; cohort budgets; fold counts and arm memberships",
+  "not_independent_full_parser": true,
+  "novelty_established": false,
+  "aircraft_capability_established": false,
+  "task_9_execution_started": false,
+  "primary_software_sources": [
+    "https://github.com/PX4/pyulog",
+    "https://pypi.org/project/pyulog/1.4.0/"
+  ]
+}

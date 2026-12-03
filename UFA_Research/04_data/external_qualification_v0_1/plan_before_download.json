@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-03",
+  "revision": "774a336a1d1d06b248927a35c2ea1f6869e9e1a4",
+  "protocol_sha256": "16ca3ca38daafe30b2ada0ae19fca416e9c695ba7340930a84063a0684031019",
+  "script_sha256": "783fee1043cba6eedbf42b167a38e2aa2e2725335c243e7bafe4e883bd14d913",
+  "input_hashes": {
+    "01_sources\\artifact_metadata\\S39_uav_sead_inventory_v0_2\\current_tree_combined.json": "58953af46ecc316a34c4f2c31863555a32640a79281683e6c9bea887361dc5ec",
+    "01_sources\\artifact_metadata\\S38_uav_sead_audit\\mapping_source.json": "afb1e2abbff684d6860ed0939655bca3124bf4463ab963349c4936a94377800a"
+  },
+  "records": [
+    {
+      "index": 0,
+      "role": "duplicate_named",
+      "key": "2023-08/2022-06-15/08_23_52",
+      "path": "ulg_files/2023-08/2022-06-15/08_23_52.ulg",
+      "bytes": 1759756,
+      "sha256": "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+      "classes": [
+        "External Position"
+      ],
+      "range_topics": [
+        "Position.X"
+      ],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/2023-08/2022-06-15/08_23_52.ulg"
+    },
+    {
+      "index": 1,
+      "role": "duplicate_uncategorized",
+      "key": "log_135_2022-6-15-11-24-32",
+      "path": "ulg_files/log_135_2022-6-15-11-24-32.ulg",
+      "bytes": 1759756,
+      "sha256": "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+      "classes": [
+        "Uncategorized"
+      ],
+      "range_topics": [],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/log_135_2022-6-15-11-24-32.ulg"
+    },
+    {
+      "index": 2,
+      "role": "named_no_ranges",
+      "key": "2018-07-25/sess006/log001",
+      "path": "ulg_files/2018-07-25/sess006/log001.ulg",
+      "bytes": 317892,
+      "sha256": "1b4e14595d2191217a0a8aa9c163d278628abf8c8cd180a23d7da40af207c07d",
+      "classes": [
+        "External Position"
+      ],
+      "range_topics": [],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/2018-07-25/sess006/log001.ulg"
+    },
+    {
+      "index": 3,
+      "role": "normal_reference",
+      "key": "2022-10-21/05_26_56",
+      "path": "ulg_files/2022-10-21/05_26_56.ulg",
+      "bytes": 6824130,
+      "sha256": "3ee88141f8f8e2479f9bc8c75065f4dc6d34323df07c7b8c317e586331de65f6",
+      "classes": [
+        "Normal"
+      ],
+      "range_topics": [],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/2022-10-21/05_26_56.ulg"
+    },
+    {
+      "index": 4,
+      "role": "named_range_reference",
+      "key": "2018-09-03/2016-02-11/19_35_56",
+      "path": "ulg_files/2018-09-03/2016-02-11/19_35_56.ulg",
+      "bytes": 1113953,
+      "sha256": "35cfbaa691f9b352b4a1c13203663e6783eb3d3a8996d507ea817119d5a1d8bb",
+      "classes": [
+        "External Position"
+      ],
+      "range_topics": [
+        "Position.Y"
+      ],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/2018-09-03/2016-02-11/19_35_56.ulg"
+    },
+    {
+      "index": 5,
+      "role": "unmapped_reference",
+      "key": "2020-10-16/05_56_05",
+      "path": "ulg_files/2020-10-16/05_56_05.ulg",
+      "bytes": 1916753,
+      "sha256": "8592abd962a0e7d3eb1e8fd41b5a3248cefd5bbcb31cc06f2ac329dcfb645d70",
+      "classes": [],
+      "range_topics": [],
+      "url": "https://huggingface.co/datasets/aykutkabaoglu/uav-flight-anomaly-dataset/resolve/774a336a1d1d06b248927a35c2ea1f6869e9e1a4/ulg_files/2020-10-16/05_56_05.ulg"
+    }
+  ],
+  "bytes_requested": 13692240,
+  "max_requested_bytes": 33554432,
+  "model_outcomes_inspected": false,
+  "future_cohort_excluded_identities": [
+    "1b4e14595d2191217a0a8aa9c163d278628abf8c8cd180a23d7da40af207c07d",
+    "35cfbaa691f9b352b4a1c13203663e6783eb3d3a8996d507ea817119d5a1d8bb",
+    "3ee88141f8f8e2479f9bc8c75065f4dc6d34323df07c7b8c317e586331de65f6",
+    "6b853b7f6ea4142fa6a92cd2c2eb95d250c21e2cb3ef580b530b718e17e8d54b",
+    "8592abd962a0e7d3eb1e8fd41b5a3248cefd5bbcb31cc06f2ac329dcfb645d70"
+  ]
+}

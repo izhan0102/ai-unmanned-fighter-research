@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "task_8_status": "FROZEN_CONDITIONAL_DESIGN",
+  "selected_labelled": 68,
+  "selected_normal": 44,
+  "selected_named_anomaly": 24,
+  "selected_unannotated": 45,
+  "selected_bytes": 402457385,
+  "labelled_bytes": 268244490,
+  "unannotated_bytes": 134212895,
+  "selected_date_components": 78,
+  "folds": [
+    {
+      "fold": 0,
+      "test_labels": {
+        "normal": 15,
+        "named_anomaly": 8
+      },
+      "training_labels": {
+        "normal": 29,
+        "named_anomaly": 16
+      },
+      "unknown_training_recordings": 33,
+      "test_groups": 16,
+      "metadata_gate_passed": true
+    },
+    {
+      "fold": 1,
+      "test_labels": {
+        "normal": 15,
+        "named_anomaly": 8
+      },
+      "training_labels": {
+        "normal": 29,
+        "named_anomaly": 16
+      },
+      "unknown_training_recordings": 26,
+      "test_groups": 17,
+      "metadata_gate_passed": true
+    },
+    {
+      "fold": 2,
+      "test_labels": {
+        "normal": 14,
+        "named_anomaly": 8
+      },
+      "training_labels": {
+        "normal": 30,
+        "named_anomaly": 16
+      },
+      "unknown_training_recordings": 31,
+      "test_groups": 16,
+      "metadata_gate_passed": true
+    }
+  ],
+  "initial_exclusion_counts": {
+    "no_lfs_sha256": 68,
+    "empty": 1,
+    "over_8MiB": 1305,
+    "uncategorized_quarantine": 121,
+    "no_calendar_date_proxy": 78,
+    "qualification_pilot": 5
+  },
+  "not_selected_counts": {
+    "byte_budget": 2260
+  },
+  "raw_content_acquired_for_selected_experiment": false,
+  "features_extracted": false,
+  "new_model_fits": 0,
+  "planned_real_fits": 9,
+  "no_prospective_onset_replication_claim": true,
+  "scope": "Frozen metadata-admitted recording cohort. Per-object parse/quality gates and fold rechecks remain mandatory before any fit."
+}
