@@ -1,0 +1,30 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T15:01:01.641007+00:00",
+  "task": 3,
+  "status": "complete",
+  "deliverable": "03_notes/part_81_method_comparison.md",
+  "canonical_data": "04_data/method_comparison_v0_1/comparison.json",
+  "generator": "00_admin/build_method_comparison_v0_1.py",
+  "checks": "07_logs/part_81_comparison_checks.json",
+  "coverage": {
+    "reviewed_primary_works": 6,
+    "project_calculations": 5,
+    "unread_close_leads": 2,
+    "tables": 4
+  },
+  "source_basis": "Previously reviewed full texts and exact versions; existing project code and checked results. No new full-text acquisitions or searches.",
+  "prior_artifacts_verified_unchanged_except_archive_readme": 1661,
+  "automated_assistance": true,
+  "independent_personnel": false,
+  "new_model_fits": 0,
+  "new_experiments": 0,
+  "verification_scope": "Source PDF hashes, coverage records, 27 local links, table coverage, frozen numerical statements and distinction between known and unread methods. No timing benchmark or literature-method replication.",
+  "cost_review": "Published inference/implementation costs distinguished from code-derived operation counts, extrapolated implementation observations and measured timings. No blanket efficiency superiority claimed.",
+  "content_corrections_during_review": [
+    "Corrected one draft evidence filename after checking repository paths.",
+    "Replaced unsupported physical-plausibility wording with precise inclusion relative to the monotone-onset contract.",
+    "Made finite ranges and potentially unattainable intermediate values explicit."
+  ],
+  "remaining": "Task 4 novelty decision and tasks 5-10 are not executed by this documentation task; literature access gaps remain."
+}

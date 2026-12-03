@@ -1,0 +1,19 @@
+{
+  "client_date": "2026-12-03",
+  "recorded_utc": "2026-12-03T15:00:17.113003+00:00",
+  "passed": true,
+  "method_rows": 13,
+  "primary_works": 6,
+  "project_calculations": 5,
+  "unread_leads": 2,
+  "tables": 4,
+  "internal_links_checked": 27,
+  "core_pdf_hashes_checked": 6,
+  "numeric_project_claims_checked": true,
+  "canonical_json_sha256": "daeaed5b04d0d8b5eb88ee0f314b49328932cae4f8fdeb4a519920f253359b12",
+  "generator_sha256": "1b1dcfbc775dd7a2bae4434cd350dce71fccca8b95e4c1a5b54143447c47e0c8",
+  "rendered_markdown_sha256": "206504918b795fd4b52e976fcd0daccfd27bd52be1f0bd672a806bc315455b8c",
+  "new_experiments": 0,
+  "new_model_fits": 0,
+  "scope": "Documentation and source-integrity checks, not literature-method replication or novelty clearance."
+}
