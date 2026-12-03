@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "status": "LITERATURE_FOLLOWUP_COMPLETE_WITH_ACCESS_GAPS_RETAINED",
+  "new_distinct_main_readings": 1,
+  "new_main_pages_read": 8,
+  "original_full_text_gaps_closed": 0,
+  "required_open_leads": [
+    "P52",
+    "S42",
+    "P59"
+  ],
+  "check_report_sha256": "e1e5568f1d5f327dec54a563d32ee8615433f864ab5979ebaaaeffc8334343b8",
+  "new_model_fits": 0,
+  "novelty_established": false,
+  "base_compilation_changed": false
+}

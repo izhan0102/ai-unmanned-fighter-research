@@ -1,0 +1,77 @@
+{
+  "base_version": "0.1",
+  "files": [
+    {
+      "path": "09_compilation/v0_1/artifact_index.json",
+      "bytes": 8904,
+      "sha256": "3295028e502f8b9fefd89065128f6a44e5262d520ed80d8eca2efa72cbb231da"
+    },
+    {
+      "path": "09_compilation/v0_1/claim_evidence.csv",
+      "bytes": 5447,
+      "sha256": "ba554d055dca22f812dfb0d91eb99fd6dc3cc8b4914aa71ca5d7da296c0b4187"
+    },
+    {
+      "path": "09_compilation/v0_1/claim_evidence.json",
+      "bytes": 8654,
+      "sha256": "9c38c940db6ed8e13ee618be3911f5a9c65a9c8475bd1776ef16b2909e95cd92"
+    },
+    {
+      "path": "09_compilation/v0_1/external_admission_counts.csv",
+      "bytes": 111,
+      "sha256": "da44b9e664ba04ad68570c1a027b5fc0b83022661f0e58eafbd882aaad54075f"
+    },
+    {
+      "path": "09_compilation/v0_1/external_fold_counts.csv",
+      "bytes": 155,
+      "sha256": "94d40b910993bc4d26fa966c0b6aca19b07b4a0cb66c0b685cf7c982cc10dd5a"
+    },
+    {
+      "path": "09_compilation/v0_1/generation_record.json",
+      "bytes": 1718,
+      "sha256": "8dcde7be822817245ece945524f48d74a51d89c1dd53d1d8325448a82dfb20a8"
+    },
+    {
+      "path": "09_compilation/v0_1/numerical_facts.json",
+      "bytes": 10872,
+      "sha256": "60a0a1ef04360ad0781b62d8a36728c2b26c69f69f5da6a4e6a5cd3369595f64"
+    },
+    {
+      "path": "09_compilation/v0_1/paper_outline.md",
+      "bytes": 7329,
+      "sha256": "af166c804c0df3b57920333d8eff648ae22f56140e79107005d745a948839e90"
+    },
+    {
+      "path": "09_compilation/v0_1/readiness.json",
+      "bytes": 1543,
+      "sha256": "4382d802e64e32433f6453e3a916fb290aa3f002745b93ba3de11cd4836e9666"
+    },
+    {
+      "path": "09_compilation/v0_1/README.md",
+      "bytes": 2467,
+      "sha256": "be1fcd78a9dc9d86e896277b39dd14bb9aca773c3c9a2887beadf0fb76f895b5"
+    },
+    {
+      "path": "09_compilation/v0_1/reference_map.csv",
+      "bytes": 2810,
+      "sha256": "57814f1cfc08b3188c98f544a5d7f01409d060245504c1df14d0e659cde8ad55"
+    },
+    {
+      "path": "09_compilation/v0_1/results_for_compilation.csv",
+      "bytes": 6005,
+      "sha256": "3e452eed2a7a65fcc86550a0c41567418436a713c8f42ea531d1da35687dcbca"
+    },
+    {
+      "path": "09_compilation/v0_1/study_comparison.csv",
+      "bytes": 1917,
+      "sha256": "82e5424cde4fefa57c294feb10091769e1a8df5430f91460022fc1534a056397"
+    },
+    {
+      "path": "09_compilation/v0_1/verified_completion.json",
+      "bytes": 731,
+      "sha256": "3ede535b89cee6f33a808626c21995aa49b62b23e1f73706272e1f953c13203d"
+    }
+  ],
+  "source_register_sha256": "58f8bc6d273761bb780310a507800cc57d11c5eb0d0b2c8aaa3e0750a79b1812",
+  "base_modified": false
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "new_distinct_primary_main_papers_read": 1,
+  "new_main_paper_pages_read": 8,
+  "new_primary_experiments_reproduced": 0,
+  "new_model_fits": 0,
+  "P58": {
+    "title": "Towards a Rigorous Evaluation of Time-Series Anomaly Detection",
+    "authors": "Siwon Kim, Kukjin Choi, Hyun-Soo Choi, Byunghan Lee, Sungroh Yoon",
+    "publisher_url": "https://cdn.aaai.org/ojs/20680/20680-13-24693-1-2-20220628.pdf",
+    "doi": "10.1609/aaai.v36i7.20680",
+    "local_only": ".local_runtime\\literature_followup_v0_1\\kim_2022.pdf",
+    "bytes": 5767998,
+    "sha256": "153966cc6b9ccf4d19e20a71430e865aaa540858db605f8aa88e28c4e062b8bb",
+    "main_pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplement_acquired_or_read": false,
+    "complete_pages_visually_inspected": [
+      {
+        "pdf_page": 3,
+        "sha256": "0a86018130cc89048c01cbc0e4b718da7fd13b32315bf1cea2ef8d3b0fd96f60",
+        "local_only": ".local_runtime\\literature_followup_v0_1\\kim_render-3.png"
+      },
+      {
+        "pdf_page": 4,
+        "sha256": "5dc7cf862ac0dc2ead3b6c5873dce9008ab54176bbea1f2cd59824807bf84f24",
+        "local_only": ".local_runtime\\literature_followup_v0_1\\kim_render-4.png"
+      }
+    ],
+    "page_text_hashes": {
+      "1": "e6d0a14d9cbe005fdea85819613483d6593b3d9d7f25542ec4ef50218c2a3d7b",
+      "2": "cd795453313723b968544f071e99916cf4eefef7b40fea144bb2337a8ec4f053",
+      "3": "b4e54c4f0ffd8d675bcf4efea1b6a932ff09944992cc49fe15152e14d4b0d6b7",
+      "4": "31bbc7ef77225f307e0bfa69fbec55c5048109153f673ce83ae2c12481961ce7",
+      "5": "61eab4d98826c0b3ed4ac3b9afa9a5035db46c9e85eb894f2fbfbd9a2b1f258c",
+      "6": "5736b56bdfcfa58c5ee0db0a8fbded399e78f7644998b5d5989f1bb11b3642de",
+      "7": "606a6c5422595d759a3d3709282f898e5c988129a7ee075cb19e2524ef041198",
+      "8": "91a706391006801eac25919a41d0e6e9812b1bb064f2a1dc27ed4016136c871a"
+    },
+    "proofs_or_experiments_independently_reproduced": false
+  },
+  "P55_mirror": {
+    "url": "https://trec.nist.gov/data/terabyte/06/inferredAP.pdf",
+    "bytes": 267656,
+    "sha256": "5e4021aa583e6f791c36105e767b24d4648c7b19260ae2e240a67b1ef3d5aafe",
+    "pages": 4,
+    "same_bytes_as_prior_P55": true,
+    "additional_distinct_work": false,
+    "resolves_P52_full_article": false
+  }
+}

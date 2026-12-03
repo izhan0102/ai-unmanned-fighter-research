@@ -1,0 +1,70 @@
+[
+  {
+    "status": 200,
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\response_1.bin",
+    "bytes": 56191,
+    "utc": "2026-12-03T18:47:02.3716803Z",
+    "url": "https://www.khoury.northeastern.edu/home/jaa/papers/chron.html",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "9583e55d116a01a37f32d742370a763161bbea8ddd478788cfb5c284f78d69a6"
+  },
+  {
+    "status": 200,
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\response_2.bin",
+    "bytes": 12917,
+    "utc": "2026-12-03T18:47:03.4031851Z",
+    "url": "https://www.khoury.northeastern.edu/home/jaa/IIS-0534482/",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "126530358b30f9f3064ad75677361ae03151da9d237ed5a7eac5a45e0da9eb44"
+  },
+  {
+    "status": 403,
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\response_3.bin",
+    "bytes": 5654,
+    "utc": "2026-12-03T18:47:03.6658614Z",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/1183614.1183633",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "ece3e6f9e7e30221c702cd2bb80e376bb412d3792b64629113bf9d8da768bebc"
+  },
+  {
+    "status": 403,
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\response_4.bin",
+    "bytes": 12692,
+    "utc": "2026-12-03T18:47:04.4312096Z",
+    "url": "https://openreview.net/pdf?id=R5trgSDrJp",
+    "content_type": "text/html",
+    "sha256": "a2d811e0d24af89d9bd4b19cc9e8fbc474c67ef3827648550a6560eca2a5e332"
+  },
+  {
+    "url": "https://net.pku.edu.cn/~webg/src/paradise/reference/click-through%20evaluation/2006-CIKM-Estimating%20average%20precision%20with%20incomplete%20and%20imperfect%20judgments.pdf",
+    "error": "No such host is known. (net.pku.edu.cn:443)",
+    "utc": "2026-12-03T18:48:12.4540405Z"
+  },
+  {
+    "bytes": 267656,
+    "sha256": "5e4021aa583e6f791c36105e767b24d4648c7b19260ae2e240a67b1ef3d5aafe",
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\nist_inferredAP.pdf",
+    "url": "https://trec.nist.gov/data/terabyte/06/inferredAP.pdf",
+    "content_type": "application/pdf",
+    "utc": "2026-12-03T18:48:49.7493647Z",
+    "status": 200
+  },
+  {
+    "url": "https://cdn.aaai.org/ojs/20680/20680-13-24693-1-2-20220628.pdf",
+    "utc": "2026-12-03T18:50:10.2573285Z",
+    "status": 200,
+    "sha256": "153966cc6b9ccf4d19e20a71430e865aaa540858db605f8aa88e28c4e062b8bb",
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\kim_2022.pdf",
+    "bytes": 5767998,
+    "content_type": "application/pdf"
+  },
+  {
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7415960",
+    "utc": "2026-12-03T18:50:10.7606675Z",
+    "status": 403,
+    "sha256": "84c6e91c3d31a757cce4bc2b023db03f8ab49c5595d13990b1a9fc38f025e9fd",
+    "local_only": "C:\\Users\\muham\\Desktop\\RESEARCH-P\\.local_runtime\\literature_followup_v0_1\\contamination_candidate.bin",
+    "bytes": 5688,
+    "content_type": "text/html; charset=UTF-8"
+  }
+]

@@ -1,0 +1,6 @@
+source_id,title,url,review_scope,status
+P58,Towards a Rigorous Evaluation of Time-Series Anomaly Detection,https://cdn.aaai.org/ojs/20680/20680-13-24693-1-2-20220628.pdf,All eight publisher main-paper pages read; PDF pages 3 and 4 visually inspected; appendix not acquired,PRIMARY_MAIN_TEXT_REVIEWED
+P59,Contaminated by Construction: Training Contamination and Sampling Granularity Decide Which Anomaly Detector Wins,https://ssrn.com/abstract=7415960,Indexed primary metadata and abstract only; ordinary PDF request HTTP 403,NEW_UNRESOLVED_PRIORITY_LEAD
+P55R,NIST-hosted mirror of the previously reviewed inferred AP note,https://trec.nist.gov/data/terabyte/06/inferredAP.pdf,Byte identity to prior P55 and four-page count verified; not another paper or P52,DUPLICATE_CONTENT_CONFIRMED
+S43,Primary literature retrieval follow up,https://www.khoury.northeastern.edu/home/jaa/papers/chron.html,Two primary author pages inspected; direct ACM and OpenReview requests blocked; university mirror DNS failed,ACCESS_AUDIT
+P60,Estimating average precision when judgments are incomplete,https://doi.org/10.1007/s10115-007-0101-7,"Publisher preview only; no full text; optional related extension, not a substitute for P52",OPTIONAL_UNREVIEWED_RELATED_WORK

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "systematic_or_exhaustive_search": false,
+  "selected_queries": [
+    "\"Bag Design for Model Evaluation from Aggregate Labels\"",
+    "\"R5trgSDrJp\" pdf",
+    "\"Estimating average precision with incomplete and imperfect judgments\" pdf",
+    "\"Estimating average precision with incomplete and imperfect judgments\" site:ccs.neu.edu",
+    "\"Estimating average precision with incomplete and imperfect judgments\" site:khoury.northeastern.edu",
+    "\"Estimating average precision\" \"imperfect\" \"pdf\" site:discovery.ucl.ac.uk",
+    "\"Towards a Rigorous Evaluation of Time-series Anomaly Detection\" arxiv",
+    "\"anomaly detection\" \"training contamination\" \"time series\" arxiv",
+    "\"Contaminated by Construction: Training Contamination and Sampling Granularity Decide Which Anomaly Detector Wins\""
+  ],
+  "secondary_discovery_not_method_evidence": [
+    "https://acceptodds.com/papers/iclr2027-61719",
+    "https://www.sciweavers.org/publications/estimating-average-precision-incomplete-and-imperfect-judgments"
+  ],
+  "challenge_bypass": false,
+  "messages_sent": 0,
+  "paid_access_purchased": false
+}

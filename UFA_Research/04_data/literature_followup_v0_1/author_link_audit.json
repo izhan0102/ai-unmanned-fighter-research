@@ -1,0 +1,19 @@
+{
+  "retrieved_primary_pages": [
+    "https://www.khoury.northeastern.edu/home/jaa/papers/chron.html",
+    "https://www.khoury.northeastern.edu/home/jaa/IIS-0534482/"
+  ],
+  "target_title": "Estimating Average Precision with Incomplete and Imperfect Judgments",
+  "observed_links_for_target": [
+    {
+      "text": "publisher link",
+      "href": "http://doi.acm.org/10.1145/1183614.1183633"
+    },
+    {
+      "text": "bibliographic info",
+      "href": "bibinfo.html#YilmazAs06"
+    }
+  ],
+  "target_entry_direct_pdf_link_found": false,
+  "scope": "Only the retrieved target entries, not a proof that no author copy exists elsewhere."
+}

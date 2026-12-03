@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "primary_listing_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7415960",
+  "acquisition_channel": "Indexed primary SSRN search result; direct PDF HTTP 403",
+  "authors": [
+    "Hossein Tabasi",
+    "Gaurav Gupta"
+  ],
+  "date_written": "2026-08-31",
+  "date_posted": "2026-09-11",
+  "listed_pages": 18,
+  "doi": "10.2139/ssrn.7415960",
+  "primary_full_text_read": false,
+  "theorems_or_results_verified": false,
+  "priority_status": "UNRESOLVED_POTENTIALLY_CLOSE",
+  "abstract_topic_only": "Training contamination, sampling granularity and detector ranking; this abstract-level overlap does not establish method equivalence."
+}

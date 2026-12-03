@@ -1,0 +1,5 @@
+source_id,reading_status,comparison_role,allowed_change,not_established
+P58,Eight main-paper pages read,Established evaluation-bias context; different objective,Expand attribution context only; retain completed ranking protocols,Priority for project-specific empirical findings
+P59,Indexed primary abstract only; full text blocked,Potential training-label overlap requires methods review,Add unresolved priority lead,"Equivalence, distinction, theorem validity or project novelty"
+P52,Full target unread; mirror is prior P55,Existing access gap remains,Record author links and duplicate mirror,Full CIKM review
+S42,Primary full text blocked,Existing access gap remains,Retain unknown methods; secondary copy excluded,Verified paired method capabilities or priority

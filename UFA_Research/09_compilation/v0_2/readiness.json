@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "version": "0.2",
+  "change_scope": "Literature-only addendum to frozen v0.1 evidence outline",
+  "new_distinct_primary_main_readings": 1,
+  "methodological_primary_works_read_at_recorded_scope": 7,
+  "original_full_text_gaps_closed": 0,
+  "new_unresolved_priority_lead": "P59",
+  "required_unresolved_leads": [
+    "P52",
+    "S42",
+    "P59"
+  ],
+  "optional_preview_only_extension": "P60",
+  "novel_method_claim": "NO_GO_ON_CURRENT_EVIDENCE",
+  "empirical_priority_established": false,
+  "submission_ready": false,
+  "full_manuscript_written": false,
+  "new_model_fits": 0,
+  "numerical_results_changed": false,
+  "next_access_action": "Use a new permitted public primary location or a user-supplied lawful copy; do not repeat blocked requests without new evidence."
+}
