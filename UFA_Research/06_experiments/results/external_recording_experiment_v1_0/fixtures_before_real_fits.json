@@ -1,0 +1,16 @@
+{
+  "rank_fixtures": 4,
+  "synthetic_solver_fits": 2,
+  "all_passed": true,
+  "real_fits_before_check": 0,
+  "expected_intercept_fixture": {
+    "intercept": 0.75,
+    "beta": 0,
+    "objective": 0.09375
+  },
+  "expected_slope_fixture": {
+    "intercept": 0.5,
+    "beta": 0.25,
+    "objective": 0.0625
+  }
+}

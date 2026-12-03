@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-03T18:31:49.505797+00:00",
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.2.6",
+  "pyulog": "1.4.0",
+  "feature_names": [
+    "gyro_magnitude_median",
+    "gyro_magnitude_iqr",
+    "gyro_magnitude_mad",
+    "gyro_magnitude_p95_absolute_deviation",
+    "acceleration_magnitude_median",
+    "acceleration_magnitude_iqr",
+    "acceleration_magnitude_mad",
+    "acceleration_magnitude_p95_absolute_deviation"
+  ],
+  "input_hashes": {
+    "04_data\\external_recording_design_v1_0\\cohort_before_features.json": "e0ffc0093570fbd6605872bd7c2bae34d92dd33ba697d3b4db51aef19254268b",
+    "04_data\\external_recording_design_v1_0\\config_before_cohort.json": "93051e6b00ad8b010671ffc2bbe08b54b18b3e9e6a07cf52dda53de1545bad10",
+    "04_data\\external_recording_execution_v1_0\\acquisition.json": "6cd8366f79d472cbb48bdda6f9ad47304daf7378e28102f9d3b9a2cac512ddd8",
+    "00_admin\\external_recording_experiment_protocol_v1_0.md": "79e4d96620993ff7d8baaa3e6d2a74be92b035dd45fa9cff4f063444f0ee0b12",
+    "06_experiments\\offline_weighted_ridge_v0_1.py": "d3e45739e152f6b40381c11f8adc87d09f845a3f7851cc0fef25a0a1d674f407",
+    "06_experiments\\offline_ridge_metrics_v0_1.py": "2b16fee1c2e7569ca5544d4b214baa0839fdf1130856882d8fc852446ff3b908",
+    "00_admin\\acquire_external_recordings_v1_0.ps1": "c52c39a5fb6f8b2a07402681962c2ad60ebcefb4e3c6926ef1e343a3dd51f443"
+  },
+  "execution_script_sha256": "4913e05bdff326b0ce7c5baf1d28fe5c90ad6342df74c286526d949106f71c12",
+  "parser_core_sha256": "5f16a01a5fe84cbb73b9f7a36d6d06098817583d255f5a4f3e948ba09aab0728",
+  "predictive_outcomes_inspected_before_this_execution": false,
+  "planned_real_fits": 9,
+  "predeclared_protocol_version": "1.0"
+}

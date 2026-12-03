@@ -1,0 +1,1538 @@
+[
+  {
+    "identity": "sha256:0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "group": "2018-09-14",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.4409462131968029
+  },
+  {
+    "identity": "sha256:09acb9a8e22f8b7bb5929f2c6173051bac946e8af784fa275292b9518cc58cca",
+    "group": "2018-09-17",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.4384000325199029
+  },
+  {
+    "identity": "sha256:0dde4ca48f3e70a017e0d6624b8dc26478f550a92eb36587387e729b21bfddaa",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.38524761099834715
+  },
+  {
+    "identity": "sha256:19901bc0ae165f969c1c262280aabb995c6d6600482ede8e5a01156fd2dd36b1",
+    "group": "2019-01-18",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2674097218503733
+  },
+  {
+    "identity": "sha256:1d52691943cebd26506f8700346e042f0068ce7ba6f3a627520d257de3a60f7b",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.4529584447761894
+  },
+  {
+    "identity": "sha256:2483dc00415e2d5589d46638110655d42d324e0c3bf17aef43723c4cbb7473f3",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.25964767898345337
+  },
+  {
+    "identity": "sha256:2c59e32de4e2f147456c131e8d31642e500f837f81da1af4bc272502fd75cf8a",
+    "group": "2019-02-15",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.24978076598456692
+  },
+  {
+    "identity": "sha256:342d0cfb0b71bdc705a8ce721b56f2b4cb64a976d87d30a8004a47040d1c697d",
+    "group": "2018-07-03",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.0961409338484227
+  },
+  {
+    "identity": "sha256:4cea914b5b4d60820898057d72f8e5d2879783ae081c7ce6f1b63600395ec48f",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.30569199574180056
+  },
+  {
+    "identity": "sha256:747541a6ef3cd810e6a9e571eed061dacf6431fdbb7ef17c369b82c720cf9de2",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.27054035792936953
+  },
+  {
+    "identity": "sha256:74d0d9d1d310ae50dfc66b329db97c54a1811dea3b38633e9b190f2574521433",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.41516791002367626
+  },
+  {
+    "identity": "sha256:83c928aa9112998160e6be94ec8831c4e9c265fe3e8ddb9920e1564ea0748bf4",
+    "group": "2019-02-06",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.44981151393820046
+  },
+  {
+    "identity": "sha256:861a25c8af1c091d08ad4e5b8994aeb212924cdf15499737a6c721d64edc2c07",
+    "group": "2019-03-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.26786549200873166
+  },
+  {
+    "identity": "sha256:8d85a661f4e4d874390a92289f8fe4ee16feb172863bf9a709df41ba9770c71d",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.301086687772951
+  },
+  {
+    "identity": "sha256:8e357962252f31fd3118a3293f36fa4dd4bfa9bd02dc4b6163e17ad4b25a5b66",
+    "group": "2016-02-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.48433575643718274
+  },
+  {
+    "identity": "sha256:8eb8bc614f25ef49d8737114cd9eab931b02e735bb81f8c381117154d1e9e4f8",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3654574833601097
+  },
+  {
+    "identity": "sha256:a9e3736abc6b4e23062ce82da987f23545bda98a275ab74b978110fb4af69679",
+    "group": "2019-02-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.22452024325782122
+  },
+  {
+    "identity": "sha256:b3fb5be553049671f1f460f82038c296da4d8bcc413351eb831ea43276f2f50e",
+    "group": "2019-10-09",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3291194316897474
+  },
+  {
+    "identity": "sha256:d65629c0e67ca150f38e4e2c242a7518c7aad618dee8c7d3102dace94ac3b4f2",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.23493009103928017
+  },
+  {
+    "identity": "sha256:daec231e1b36f8958e1ecc9d8ba855cf1d0b0be4e8e113a021351c835c7e7019",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2841894332348773
+  },
+  {
+    "identity": "sha256:ddd76b0d98ac354ffc0dee861ee3f6925f20f1a4ac1c15bfb1dc34762e22819f",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.23285364758481078
+  },
+  {
+    "identity": "sha256:f44e470986226383f495be82e788a11810b0c76f0062c3988f1b7dbbffcf6c37",
+    "group": "2019-04-11",
+    "fold": 0,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2520675363256226
+  },
+  {
+    "identity": "sha256:f556c4bf407d31163c3e5c86de96d0b3833268260eae17f84d5e1ad88584af73",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.3068756657439516
+  },
+  {
+    "identity": "sha256:0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "group": "2018-09-14",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.3777483214990023
+  },
+  {
+    "identity": "sha256:09acb9a8e22f8b7bb5929f2c6173051bac946e8af784fa275292b9518cc58cca",
+    "group": "2018-09-17",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.3896485947284545
+  },
+  {
+    "identity": "sha256:0dde4ca48f3e70a017e0d6624b8dc26478f550a92eb36587387e729b21bfddaa",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.22632660646616648
+  },
+  {
+    "identity": "sha256:19901bc0ae165f969c1c262280aabb995c6d6600482ede8e5a01156fd2dd36b1",
+    "group": "2019-01-18",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.14777379805093585
+  },
+  {
+    "identity": "sha256:1d52691943cebd26506f8700346e042f0068ce7ba6f3a627520d257de3a60f7b",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.3537960355111608
+  },
+  {
+    "identity": "sha256:2483dc00415e2d5589d46638110655d42d324e0c3bf17aef43723c4cbb7473f3",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1956803031512617
+  },
+  {
+    "identity": "sha256:2c59e32de4e2f147456c131e8d31642e500f837f81da1af4bc272502fd75cf8a",
+    "group": "2019-02-15",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.14635740236548644
+  },
+  {
+    "identity": "sha256:342d0cfb0b71bdc705a8ce721b56f2b4cb64a976d87d30a8004a47040d1c697d",
+    "group": "2018-07-03",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.21378752440897048
+  },
+  {
+    "identity": "sha256:4cea914b5b4d60820898057d72f8e5d2879783ae081c7ce6f1b63600395ec48f",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.17824913641070395
+  },
+  {
+    "identity": "sha256:747541a6ef3cd810e6a9e571eed061dacf6431fdbb7ef17c369b82c720cf9de2",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.16953945683498098
+  },
+  {
+    "identity": "sha256:74d0d9d1d310ae50dfc66b329db97c54a1811dea3b38633e9b190f2574521433",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.2679088377644942
+  },
+  {
+    "identity": "sha256:83c928aa9112998160e6be94ec8831c4e9c265fe3e8ddb9920e1564ea0748bf4",
+    "group": "2019-02-06",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.27297178144270606
+  },
+  {
+    "identity": "sha256:861a25c8af1c091d08ad4e5b8994aeb212924cdf15499737a6c721d64edc2c07",
+    "group": "2019-03-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.17418526281719515
+  },
+  {
+    "identity": "sha256:8d85a661f4e4d874390a92289f8fe4ee16feb172863bf9a709df41ba9770c71d",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.1823657490350257
+  },
+  {
+    "identity": "sha256:8e357962252f31fd3118a3293f36fa4dd4bfa9bd02dc4b6163e17ad4b25a5b66",
+    "group": "2016-02-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.36486926647511064
+  },
+  {
+    "identity": "sha256:8eb8bc614f25ef49d8737114cd9eab931b02e735bb81f8c381117154d1e9e4f8",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2250000084936144
+  },
+  {
+    "identity": "sha256:a9e3736abc6b4e23062ce82da987f23545bda98a275ab74b978110fb4af69679",
+    "group": "2019-02-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.14408044976553797
+  },
+  {
+    "identity": "sha256:b3fb5be553049671f1f460f82038c296da4d8bcc413351eb831ea43276f2f50e",
+    "group": "2019-10-09",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2178616896840623
+  },
+  {
+    "identity": "sha256:d65629c0e67ca150f38e4e2c242a7518c7aad618dee8c7d3102dace94ac3b4f2",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.24262754338270168
+  },
+  {
+    "identity": "sha256:daec231e1b36f8958e1ecc9d8ba855cf1d0b0be4e8e113a021351c835c7e7019",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.18269990386499296
+  },
+  {
+    "identity": "sha256:ddd76b0d98ac354ffc0dee861ee3f6925f20f1a4ac1c15bfb1dc34762e22819f",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.17629773363492784
+  },
+  {
+    "identity": "sha256:f44e470986226383f495be82e788a11810b0c76f0062c3988f1b7dbbffcf6c37",
+    "group": "2019-04-11",
+    "fold": 0,
+    "label": 0,
+    "arm": "U",
+    "score": 0.12179946676017063
+  },
+  {
+    "identity": "sha256:f556c4bf407d31163c3e5c86de96d0b3833268260eae17f84d5e1ad88584af73",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "U",
+    "score": 0.19203594709650515
+  },
+  {
+    "identity": "sha256:0625538bbd96588d33959e4ec4899fd7b59e99b4457fa406ad571ead5ca08370",
+    "group": "2018-09-14",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.2761721593895826
+  },
+  {
+    "identity": "sha256:09acb9a8e22f8b7bb5929f2c6173051bac946e8af784fa275292b9518cc58cca",
+    "group": "2018-09-17",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.2750987846674793
+  },
+  {
+    "identity": "sha256:0dde4ca48f3e70a017e0d6624b8dc26478f550a92eb36587387e729b21bfddaa",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.23712146731657008
+  },
+  {
+    "identity": "sha256:19901bc0ae165f969c1c262280aabb995c6d6600482ede8e5a01156fd2dd36b1",
+    "group": "2019-01-18",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.15195376419279177
+  },
+  {
+    "identity": "sha256:1d52691943cebd26506f8700346e042f0068ce7ba6f3a627520d257de3a60f7b",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.29016934893895346
+  },
+  {
+    "identity": "sha256:2483dc00415e2d5589d46638110655d42d324e0c3bf17aef43723c4cbb7473f3",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.14565656249291653
+  },
+  {
+    "identity": "sha256:2c59e32de4e2f147456c131e8d31642e500f837f81da1af4bc272502fd75cf8a",
+    "group": "2019-02-15",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.13954710412722288
+  },
+  {
+    "identity": "sha256:342d0cfb0b71bdc705a8ce721b56f2b4cb64a976d87d30a8004a47040d1c697d",
+    "group": "2018-07-03",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.03135905564693511
+  },
+  {
+    "identity": "sha256:4cea914b5b4d60820898057d72f8e5d2879783ae081c7ce6f1b63600395ec48f",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1793622310394486
+  },
+  {
+    "identity": "sha256:747541a6ef3cd810e6a9e571eed061dacf6431fdbb7ef17c369b82c720cf9de2",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.15393340820900897
+  },
+  {
+    "identity": "sha256:74d0d9d1d310ae50dfc66b329db97c54a1811dea3b38633e9b190f2574521433",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.25851398954643456
+  },
+  {
+    "identity": "sha256:83c928aa9112998160e6be94ec8831c4e9c265fe3e8ddb9920e1564ea0748bf4",
+    "group": "2019-02-06",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.2840195765959427
+  },
+  {
+    "identity": "sha256:861a25c8af1c091d08ad4e5b8994aeb212924cdf15499737a6c721d64edc2c07",
+    "group": "2019-03-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.15166239451357877
+  },
+  {
+    "identity": "sha256:8d85a661f4e4d874390a92289f8fe4ee16feb172863bf9a709df41ba9770c71d",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.1762056483554864
+  },
+  {
+    "identity": "sha256:8e357962252f31fd3118a3293f36fa4dd4bfa9bd02dc4b6163e17ad4b25a5b66",
+    "group": "2016-02-12",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.3117021009723571
+  },
+  {
+    "identity": "sha256:8eb8bc614f25ef49d8737114cd9eab931b02e735bb81f8c381117154d1e9e4f8",
+    "group": "2019-05-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.222607356779072
+  },
+  {
+    "identity": "sha256:a9e3736abc6b4e23062ce82da987f23545bda98a275ab74b978110fb4af69679",
+    "group": "2019-02-21",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.12037274532080493
+  },
+  {
+    "identity": "sha256:b3fb5be553049671f1f460f82038c296da4d8bcc413351eb831ea43276f2f50e",
+    "group": "2019-10-09",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.19608385883373458
+  },
+  {
+    "identity": "sha256:d65629c0e67ca150f38e4e2c242a7518c7aad618dee8c7d3102dace94ac3b4f2",
+    "group": "2018-07-04",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.13172469691921732
+  },
+  {
+    "identity": "sha256:daec231e1b36f8958e1ecc9d8ba855cf1d0b0be4e8e113a021351c835c7e7019",
+    "group": "2019-02-13",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.16373327496780107
+  },
+  {
+    "identity": "sha256:ddd76b0d98ac354ffc0dee861ee3f6925f20f1a4ac1c15bfb1dc34762e22819f",
+    "group": "2019-03-08",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.12651547652593648
+  },
+  {
+    "identity": "sha256:f44e470986226383f495be82e788a11810b0c76f0062c3988f1b7dbbffcf6c37",
+    "group": "2019-04-11",
+    "fold": 0,
+    "label": 0,
+    "arm": "W",
+    "score": 0.14172821992074025
+  },
+  {
+    "identity": "sha256:f556c4bf407d31163c3e5c86de96d0b3833268260eae17f84d5e1ad88584af73",
+    "group": "2019-01-04",
+    "fold": 0,
+    "label": 1,
+    "arm": "W",
+    "score": 0.18021604243987993
+  },
+  {
+    "identity": "sha256:0aeb2b7abf251b3812d92eb7b04a2ad369ab155abd2397fedbe53b75d7da99d5",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2481346492625358
+  },
+  {
+    "identity": "sha256:0c97033ea34ce34b720be2d803197945d3ed83810bc3790c264b6c5a00273df1",
+    "group": "2019-04-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.24569684340467085
+  },
+  {
+    "identity": "sha256:29616b9b769ab103fafafba2119ffc6714052d201bebc10d0c75c053e7224d6f",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.39332373042420465
+  },
+  {
+    "identity": "sha256:2b7686079d67f3c490e868f79da97facdd605197bf57d3f44fe6d7836750867b",
+    "group": "2018-06-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.26314796252763706
+  },
+  {
+    "identity": "sha256:2dfc6eca38e1a26a9552f8127e2c8a7042fd408e1ca575bfb279aacac1ce4696",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.21856386850293488
+  },
+  {
+    "identity": "sha256:5cb53100673a5b16f2411e39a2d083c05e64b880ce051bd235ca9cbdf5ff66cf",
+    "group": "2019-12-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.14811534949258104
+  },
+  {
+    "identity": "sha256:7dfd1366e9fc94e3cb3cc82709afba8f88b6eebfd0c4e9edeba8ebf2b5ab35e0",
+    "group": "2018-12-20",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.36729617539088877
+  },
+  {
+    "identity": "sha256:8073a1e78f43ea7b607ea71aa330fc523b9813c806256f0bf02ca9a51f1fe9ce",
+    "group": "2018-07-23",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.2818255584751195
+  },
+  {
+    "identity": "sha256:8b95078115dfef5fa3b90389ff713297699c269d50f067b46ad6ba57bd169784",
+    "group": "2019-01-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.2699341827784923
+  },
+  {
+    "identity": "sha256:8eaa607d2d1eee87384c62c96e5e837dd585673d60dc6886eceecad15efab76a",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.24954889108698722
+  },
+  {
+    "identity": "sha256:96016db882f06b35f135506c11b4ee24f22563e45046f3df8adca73d42ec378e",
+    "group": "2019-08-01",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.26743866544820505
+  },
+  {
+    "identity": "sha256:a00598da2b07a541a00f8909ba3d52f68197d1a52fe5461cb3106387e8031854",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.5001980305985396
+  },
+  {
+    "identity": "sha256:b74ac8f953d223ffcfc003b900ffffac157adadae17f3e75f7e10aa849f71c26",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.3090985510520886
+  },
+  {
+    "identity": "sha256:c350b7c28401ec677ebe727f8890a5d1d110bb50d951662f1f82eac0cfd591aa",
+    "group": "2019-02-27",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.24035640015967302
+  },
+  {
+    "identity": "sha256:c5461dddcaf691c4a9ff1ccb04cfb6b351e1ee864180d45391471e486181129a",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.29185429226802984
+  },
+  {
+    "identity": "sha256:c66e39ff927e9a2e38568ccf4b367c0bc43db75255d655a8ddce22058786152c",
+    "group": "2019-07-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3604385142922517
+  },
+  {
+    "identity": "sha256:c93a6cdf9279d9ef1314f39deff341ad53c2f5ebb895ecf538a707af9cf6bda5",
+    "group": "2021-10-06",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.34488257272508105
+  },
+  {
+    "identity": "sha256:de1fc1fefc6e6ec373a37977a39ec5988a4226cc1021135ccb901a4fd95d27c5",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3613040285645939
+  },
+  {
+    "identity": "sha256:e08b0768dd5a26b9bd7538e3e9f84f5c9641bf016ba645d61bc0094b6d5daa45",
+    "group": "2021-10-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.31445571322556665
+  },
+  {
+    "identity": "sha256:ee97f82dd19c58f19d62394b47184e22cb1f7b05a6a77f6208d0c69592646671",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.28538327967252575
+  },
+  {
+    "identity": "sha256:f95c99c6b2db103924d1d924d00cfcb90ad0e750de314a667cdb69d90451c9b5",
+    "group": "2019-01-09",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.27696216422831815
+  },
+  {
+    "identity": "sha256:fbfd5cabd69708c7cb0640dafe0f6b3565bf6a1d3c80da2b528d2e1a7f502826",
+    "group": "2018-09-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.3683215547011189
+  },
+  {
+    "identity": "sha256:fdd0f7cde2212256f9966114a47fc2a544289d883cd965c5a9ced3acd2a23bf1",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3165866228339711
+  },
+  {
+    "identity": "sha256:0aeb2b7abf251b3812d92eb7b04a2ad369ab155abd2397fedbe53b75d7da99d5",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.16052632781267617
+  },
+  {
+    "identity": "sha256:0c97033ea34ce34b720be2d803197945d3ed83810bc3790c264b6c5a00273df1",
+    "group": "2019-04-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.13695502887461414
+  },
+  {
+    "identity": "sha256:29616b9b769ab103fafafba2119ffc6714052d201bebc10d0c75c053e7224d6f",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.3532308682548781
+  },
+  {
+    "identity": "sha256:2b7686079d67f3c490e868f79da97facdd605197bf57d3f44fe6d7836750867b",
+    "group": "2018-06-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1560680756724493
+  },
+  {
+    "identity": "sha256:2dfc6eca38e1a26a9552f8127e2c8a7042fd408e1ca575bfb279aacac1ce4696",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.13608875616171223
+  },
+  {
+    "identity": "sha256:5cb53100673a5b16f2411e39a2d083c05e64b880ce051bd235ca9cbdf5ff66cf",
+    "group": "2019-12-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.12260966322359558
+  },
+  {
+    "identity": "sha256:7dfd1366e9fc94e3cb3cc82709afba8f88b6eebfd0c4e9edeba8ebf2b5ab35e0",
+    "group": "2018-12-20",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.25659574483467423
+  },
+  {
+    "identity": "sha256:8073a1e78f43ea7b607ea71aa330fc523b9813c806256f0bf02ca9a51f1fe9ce",
+    "group": "2018-07-23",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.21232431937816795
+  },
+  {
+    "identity": "sha256:8b95078115dfef5fa3b90389ff713297699c269d50f067b46ad6ba57bd169784",
+    "group": "2019-01-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.18464319022709436
+  },
+  {
+    "identity": "sha256:8eaa607d2d1eee87384c62c96e5e837dd585673d60dc6886eceecad15efab76a",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1617506317293543
+  },
+  {
+    "identity": "sha256:96016db882f06b35f135506c11b4ee24f22563e45046f3df8adca73d42ec378e",
+    "group": "2019-08-01",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.16679962456470074
+  },
+  {
+    "identity": "sha256:a00598da2b07a541a00f8909ba3d52f68197d1a52fe5461cb3106387e8031854",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.3222204819459137
+  },
+  {
+    "identity": "sha256:b74ac8f953d223ffcfc003b900ffffac157adadae17f3e75f7e10aa849f71c26",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.280563762922793
+  },
+  {
+    "identity": "sha256:c350b7c28401ec677ebe727f8890a5d1d110bb50d951662f1f82eac0cfd591aa",
+    "group": "2019-02-27",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1426766252260887
+  },
+  {
+    "identity": "sha256:c5461dddcaf691c4a9ff1ccb04cfb6b351e1ee864180d45391471e486181129a",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.18469661604226978
+  },
+  {
+    "identity": "sha256:c66e39ff927e9a2e38568ccf4b367c0bc43db75255d655a8ddce22058786152c",
+    "group": "2019-07-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2948181446882502
+  },
+  {
+    "identity": "sha256:c93a6cdf9279d9ef1314f39deff341ad53c2f5ebb895ecf538a707af9cf6bda5",
+    "group": "2021-10-06",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.22999668154776304
+  },
+  {
+    "identity": "sha256:de1fc1fefc6e6ec373a37977a39ec5988a4226cc1021135ccb901a4fd95d27c5",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.34406460968780567
+  },
+  {
+    "identity": "sha256:e08b0768dd5a26b9bd7538e3e9f84f5c9641bf016ba645d61bc0094b6d5daa45",
+    "group": "2021-10-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2109129823110455
+  },
+  {
+    "identity": "sha256:ee97f82dd19c58f19d62394b47184e22cb1f7b05a6a77f6208d0c69592646671",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.18261295677089004
+  },
+  {
+    "identity": "sha256:f95c99c6b2db103924d1d924d00cfcb90ad0e750de314a667cdb69d90451c9b5",
+    "group": "2019-01-09",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1813240901405589
+  },
+  {
+    "identity": "sha256:fbfd5cabd69708c7cb0640dafe0f6b3565bf6a1d3c80da2b528d2e1a7f502826",
+    "group": "2018-09-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "U",
+    "score": 0.37507013917186305
+  },
+  {
+    "identity": "sha256:fdd0f7cde2212256f9966114a47fc2a544289d883cd965c5a9ced3acd2a23bf1",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "U",
+    "score": 0.20066835765835336
+  },
+  {
+    "identity": "sha256:0aeb2b7abf251b3812d92eb7b04a2ad369ab155abd2397fedbe53b75d7da99d5",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1532461375981047
+  },
+  {
+    "identity": "sha256:0c97033ea34ce34b720be2d803197945d3ed83810bc3790c264b6c5a00273df1",
+    "group": "2019-04-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1504972228725309
+  },
+  {
+    "identity": "sha256:29616b9b769ab103fafafba2119ffc6714052d201bebc10d0c75c053e7224d6f",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.2669543796387847
+  },
+  {
+    "identity": "sha256:2b7686079d67f3c490e868f79da97facdd605197bf57d3f44fe6d7836750867b",
+    "group": "2018-06-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.16589553519214278
+  },
+  {
+    "identity": "sha256:2dfc6eca38e1a26a9552f8127e2c8a7042fd408e1ca575bfb279aacac1ce4696",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.13161376039472733
+  },
+  {
+    "identity": "sha256:5cb53100673a5b16f2411e39a2d083c05e64b880ce051bd235ca9cbdf5ff66cf",
+    "group": "2019-12-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.08104636218867364
+  },
+  {
+    "identity": "sha256:7dfd1366e9fc94e3cb3cc82709afba8f88b6eebfd0c4e9edeba8ebf2b5ab35e0",
+    "group": "2018-12-20",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.24436982083787034
+  },
+  {
+    "identity": "sha256:8073a1e78f43ea7b607ea71aa330fc523b9813c806256f0bf02ca9a51f1fe9ce",
+    "group": "2018-07-23",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.1796483694512758
+  },
+  {
+    "identity": "sha256:8b95078115dfef5fa3b90389ff713297699c269d50f067b46ad6ba57bd169784",
+    "group": "2019-01-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.1695204658447358
+  },
+  {
+    "identity": "sha256:8eaa607d2d1eee87384c62c96e5e837dd585673d60dc6886eceecad15efab76a",
+    "group": "2019-02-08",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.15429569490991432
+  },
+  {
+    "identity": "sha256:96016db882f06b35f135506c11b4ee24f22563e45046f3df8adca73d42ec378e",
+    "group": "2019-08-01",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.16756229777189502
+  },
+  {
+    "identity": "sha256:a00598da2b07a541a00f8909ba3d52f68197d1a52fe5461cb3106387e8031854",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.3488747130360058
+  },
+  {
+    "identity": "sha256:b74ac8f953d223ffcfc003b900ffffac157adadae17f3e75f7e10aa849f71c26",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.20283401997529615
+  },
+  {
+    "identity": "sha256:c350b7c28401ec677ebe727f8890a5d1d110bb50d951662f1f82eac0cfd591aa",
+    "group": "2019-02-27",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.14685128724496346
+  },
+  {
+    "identity": "sha256:c5461dddcaf691c4a9ff1ccb04cfb6b351e1ee864180d45391471e486181129a",
+    "group": "2019-01-25",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.18737578433227303
+  },
+  {
+    "identity": "sha256:c66e39ff927e9a2e38568ccf4b367c0bc43db75255d655a8ddce22058786152c",
+    "group": "2019-07-02",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.23844714297832076
+  },
+  {
+    "identity": "sha256:c93a6cdf9279d9ef1314f39deff341ad53c2f5ebb895ecf538a707af9cf6bda5",
+    "group": "2021-10-06",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.22588950889163537
+  },
+  {
+    "identity": "sha256:de1fc1fefc6e6ec373a37977a39ec5988a4226cc1021135ccb901a4fd95d27c5",
+    "group": "2018-09-07",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.24293514734732885
+  },
+  {
+    "identity": "sha256:e08b0768dd5a26b9bd7538e3e9f84f5c9641bf016ba645d61bc0094b6d5daa45",
+    "group": "2021-10-04",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.20258936691430662
+  },
+  {
+    "identity": "sha256:ee97f82dd19c58f19d62394b47184e22cb1f7b05a6a77f6208d0c69592646671",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1818006226253318
+  },
+  {
+    "identity": "sha256:f95c99c6b2db103924d1d924d00cfcb90ad0e750de314a667cdb69d90451c9b5",
+    "group": "2019-01-09",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.17428596669637866
+  },
+  {
+    "identity": "sha256:fbfd5cabd69708c7cb0640dafe0f6b3565bf6a1d3c80da2b528d2e1a7f502826",
+    "group": "2018-09-15",
+    "fold": 1,
+    "label": 1,
+    "arm": "W",
+    "score": 0.2485634928950875
+  },
+  {
+    "identity": "sha256:fdd0f7cde2212256f9966114a47fc2a544289d883cd965c5a9ced3acd2a23bf1",
+    "group": "2019-01-31",
+    "fold": 1,
+    "label": 0,
+    "arm": "W",
+    "score": 0.20581677285963337
+  },
+  {
+    "identity": "sha256:0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "group": "2018-10-04",
+    "fold": 2,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.2616902143230818
+  },
+  {
+    "identity": "sha256:1316a22f36a9c1c40d54384ef80cb8c1dc2382caad7b81a58f4ba770990389b0",
+    "group": "2021-07-05",
+    "fold": 2,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.4984008524644676
+  },
+  {
+    "identity": "sha256:29cd4cdc7bf1588285da0caeeee73df2084d88b0acc29d96af5411c9096cd024",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2614143323835117
+  },
+  {
+    "identity": "sha256:4baad38904651c773806e0377160951418f5bac9f443d821131bbb6028da1908",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.45967278902771025
+  },
+  {
+    "identity": "sha256:5091814003eadc88ac6556c38e7f0b0b7cfc0d2d146698bbd2adb00f79aaa71a",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.8997015067832878
+  },
+  {
+    "identity": "sha256:5ed3d087ecffc617bf62e25ef6872c24932e7a45734e824c76bf6773636af383",
+    "group": "2019-03-19",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.30347885128177904
+  },
+  {
+    "identity": "sha256:62e8c11396532140970352b7b612a124b6e78a250863fea72a8c59e1a1db7c6a",
+    "group": "2022-09-06",
+    "fold": 2,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.19971932689460462
+  },
+  {
+    "identity": "sha256:66232c8f83430903a45e8df2f5820f9896ed412eee1338a0262dc1cbf46ca77c",
+    "group": "2019-03-15",
+    "fold": 2,
+    "label": 1,
+    "arm": "Q",
+    "score": 0.28808914804449026
+  },
+  {
+    "identity": "sha256:6b15a978a302b4ee945936cb95ac0f705b8be4a7450a9778ba7cd89d900d8690",
+    "group": "2019-03-06",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.3181376727183026
+  },
+  {
+    "identity": "sha256:6ddeabefb51cccd183f1450aaac6438198d9761e8851abf063da20c414edcfa0",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2865611253553347
+  },
+  {
+    "identity": "sha256:8c0561f9ae5bc4bd8f4b215042fc9fd5cd296e37ec22a315d7ff5dbdaa87df46",
+    "group": "2022-09-11",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.18608388210635673
+  },
+  {
+    "identity": "sha256:93c3e23c28df27357a4d8a90d2b5af18441da342b3cc4dcbde32fee5efe0172a",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.22096968628935582
+  },
+  {
+    "identity": "sha256:be02230a37efe6a7a2e804417cdf32c58c74d32582b7b6075ddd2ceddfa70cb9",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.2553195083253509
+  },
+  {
+    "identity": "sha256:cdd15bd8b8e3ae9a9c3a6e302a6139f0a06f5f86a50db4ef489d9d854dd5f713",
+    "group": "2019-03-05",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.22947026926815167
+  },
+  {
+    "identity": "sha256:dd98d2fe72ac7e44e1ecbaf8d5decb1efd71dc4745dd1a26f0524fe5962f20f5",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.7191512475513945
+  },
+  {
+    "identity": "sha256:e1483d1ce4541c79938dc80ec21b940b2eff048141f081b2648c378573c4983c",
+    "group": "2019-03-25",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.22117333072833564
+  },
+  {
+    "identity": "sha256:f3d95ec03e33d02029c8fe85e6a189e1777de5eabeb17566b1150b1322962ed5",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.4892582488776551
+  },
+  {
+    "identity": "sha256:f9024ec852e9086fc24e16c82c99e73bfdffefc7d8ce5d729ac2dfc81397459f",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "Q",
+    "score": 0.8323723941630011
+  },
+  {
+    "identity": "sha256:0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "group": "2018-10-04",
+    "fold": 2,
+    "label": 1,
+    "arm": "U",
+    "score": 0.2006343522440753
+  },
+  {
+    "identity": "sha256:1316a22f36a9c1c40d54384ef80cb8c1dc2382caad7b81a58f4ba770990389b0",
+    "group": "2021-07-05",
+    "fold": 2,
+    "label": 1,
+    "arm": "U",
+    "score": 0.36977424165755596
+  },
+  {
+    "identity": "sha256:29cd4cdc7bf1588285da0caeeee73df2084d88b0acc29d96af5411c9096cd024",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.19235779895301064
+  },
+  {
+    "identity": "sha256:4baad38904651c773806e0377160951418f5bac9f443d821131bbb6028da1908",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.40754392871755274
+  },
+  {
+    "identity": "sha256:5091814003eadc88ac6556c38e7f0b0b7cfc0d2d146698bbd2adb00f79aaa71a",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 1,
+    "arm": "U",
+    "score": 0.7815602393868134
+  },
+  {
+    "identity": "sha256:5ed3d087ecffc617bf62e25ef6872c24932e7a45734e824c76bf6773636af383",
+    "group": "2019-03-19",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2481374406624097
+  },
+  {
+    "identity": "sha256:62e8c11396532140970352b7b612a124b6e78a250863fea72a8c59e1a1db7c6a",
+    "group": "2022-09-06",
+    "fold": 2,
+    "label": 1,
+    "arm": "U",
+    "score": 0.1332670566710943
+  },
+  {
+    "identity": "sha256:66232c8f83430903a45e8df2f5820f9896ed412eee1338a0262dc1cbf46ca77c",
+    "group": "2019-03-15",
+    "fold": 2,
+    "label": 1,
+    "arm": "U",
+    "score": 0.2275667290675587
+  },
+  {
+    "identity": "sha256:6b15a978a302b4ee945936cb95ac0f705b8be4a7450a9778ba7cd89d900d8690",
+    "group": "2019-03-06",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.26201272166646367
+  },
+  {
+    "identity": "sha256:6ddeabefb51cccd183f1450aaac6438198d9761e8851abf063da20c414edcfa0",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.2111665769275094
+  },
+  {
+    "identity": "sha256:8c0561f9ae5bc4bd8f4b215042fc9fd5cd296e37ec22a315d7ff5dbdaa87df46",
+    "group": "2022-09-11",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1229076471582925
+  },
+  {
+    "identity": "sha256:93c3e23c28df27357a4d8a90d2b5af18441da342b3cc4dcbde32fee5efe0172a",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1686964118987778
+  },
+  {
+    "identity": "sha256:be02230a37efe6a7a2e804417cdf32c58c74d32582b7b6075ddd2ceddfa70cb9",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1980940498986552
+  },
+  {
+    "identity": "sha256:cdd15bd8b8e3ae9a9c3a6e302a6139f0a06f5f86a50db4ef489d9d854dd5f713",
+    "group": "2019-03-05",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.17853677876494756
+  },
+  {
+    "identity": "sha256:dd98d2fe72ac7e44e1ecbaf8d5decb1efd71dc4745dd1a26f0524fe5962f20f5",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.6520621629912257
+  },
+  {
+    "identity": "sha256:e1483d1ce4541c79938dc80ec21b940b2eff048141f081b2648c378573c4983c",
+    "group": "2019-03-25",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.1662221223254547
+  },
+  {
+    "identity": "sha256:f3d95ec03e33d02029c8fe85e6a189e1777de5eabeb17566b1150b1322962ed5",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.42280282456193446
+  },
+  {
+    "identity": "sha256:f9024ec852e9086fc24e16c82c99e73bfdffefc7d8ce5d729ac2dfc81397459f",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "U",
+    "score": 0.7241695469375511
+  },
+  {
+    "identity": "sha256:0283d1c35e5bcfd2344f3f2e76f7bb5d4e2e658fe402806a5b4b1ccc92528ed8",
+    "group": "2018-10-04",
+    "fold": 2,
+    "label": 1,
+    "arm": "W",
+    "score": 0.15562536111022504
+  },
+  {
+    "identity": "sha256:1316a22f36a9c1c40d54384ef80cb8c1dc2382caad7b81a58f4ba770990389b0",
+    "group": "2021-07-05",
+    "fold": 2,
+    "label": 1,
+    "arm": "W",
+    "score": 0.3426129882486719
+  },
+  {
+    "identity": "sha256:29cd4cdc7bf1588285da0caeeee73df2084d88b0acc29d96af5411c9096cd024",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.15833525953620461
+  },
+  {
+    "identity": "sha256:4baad38904651c773806e0377160951418f5bac9f443d821131bbb6028da1908",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.313392930768039
+  },
+  {
+    "identity": "sha256:5091814003eadc88ac6556c38e7f0b0b7cfc0d2d146698bbd2adb00f79aaa71a",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 1,
+    "arm": "W",
+    "score": 0.672043690726563
+  },
+  {
+    "identity": "sha256:5ed3d087ecffc617bf62e25ef6872c24932e7a45734e824c76bf6773636af383",
+    "group": "2019-03-19",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1894178177639197
+  },
+  {
+    "identity": "sha256:62e8c11396532140970352b7b612a124b6e78a250863fea72a8c59e1a1db7c6a",
+    "group": "2022-09-06",
+    "fold": 2,
+    "label": 1,
+    "arm": "W",
+    "score": 0.10583939495315325
+  },
+  {
+    "identity": "sha256:66232c8f83430903a45e8df2f5820f9896ed412eee1338a0262dc1cbf46ca77c",
+    "group": "2019-03-15",
+    "fold": 2,
+    "label": 1,
+    "arm": "W",
+    "score": 0.17737292085509254
+  },
+  {
+    "identity": "sha256:6b15a978a302b4ee945936cb95ac0f705b8be4a7450a9778ba7cd89d900d8690",
+    "group": "2019-03-06",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.20121712268254988
+  },
+  {
+    "identity": "sha256:6ddeabefb51cccd183f1450aaac6438198d9761e8851abf063da20c414edcfa0",
+    "group": "2019-01-30",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.17835932902151452
+  },
+  {
+    "identity": "sha256:8c0561f9ae5bc4bd8f4b215042fc9fd5cd296e37ec22a315d7ff5dbdaa87df46",
+    "group": "2022-09-11",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.09439024987161712
+  },
+  {
+    "identity": "sha256:93c3e23c28df27357a4d8a90d2b5af18441da342b3cc4dcbde32fee5efe0172a",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.12460688200317274
+  },
+  {
+    "identity": "sha256:be02230a37efe6a7a2e804417cdf32c58c74d32582b7b6075ddd2ceddfa70cb9",
+    "group": "2019-02-14",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.1510323371255603
+  },
+  {
+    "identity": "sha256:cdd15bd8b8e3ae9a9c3a6e302a6139f0a06f5f86a50db4ef489d9d854dd5f713",
+    "group": "2019-03-05",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.13050567714765182
+  },
+  {
+    "identity": "sha256:dd98d2fe72ac7e44e1ecbaf8d5decb1efd71dc4745dd1a26f0524fe5962f20f5",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.5290096976777872
+  },
+  {
+    "identity": "sha256:e1483d1ce4541c79938dc80ec21b940b2eff048141f081b2648c378573c4983c",
+    "group": "2019-03-25",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.12453721302230576
+  },
+  {
+    "identity": "sha256:f3d95ec03e33d02029c8fe85e6a189e1777de5eabeb17566b1150b1322962ed5",
+    "group": "2018-09-10",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.3374646358914205
+  },
+  {
+    "identity": "sha256:f9024ec852e9086fc24e16c82c99e73bfdffefc7d8ce5d729ac2dfc81397459f",
+    "group": "2018-07-09",
+    "fold": 2,
+    "label": 0,
+    "arm": "W",
+    "score": 0.6207263373969274
+  }
+]

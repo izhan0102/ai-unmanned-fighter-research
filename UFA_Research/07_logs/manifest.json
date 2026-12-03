@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-03T18:26:34.172819+00:00",
+  "manifest_generated_utc": "2026-12-03T18:36:16.038833+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -36,6 +36,11 @@
       "path": "00_admin\\acquire_external_qualification_v0_1.ps1",
       "bytes": 4324,
       "sha256": "880c04bb336ffc884cc0cbed7e94717cf286588c3b9dc083c2395eba01f443d3"
+    },
+    {
+      "path": "00_admin\\acquire_external_recordings_v1_0.ps1",
+      "bytes": 4219,
+      "sha256": "c52c39a5fb6f8b2a07402681962c2ad60ebcefb4e3c6926ef1e343a3dd51f443"
     },
     {
       "path": "00_admin\\acquire_idfds_content_audit_v0_1.py",
@@ -336,6 +341,11 @@
       "path": "00_admin\\check_external_qualification_and_design_v1_0.py",
       "bytes": 7083,
       "sha256": "8d1181ff0bd455af81afc111377fbb2c3c7db5caef98d8f42f70d7fe044bcc37"
+    },
+    {
+      "path": "00_admin\\check_external_recording_experiment_v1_0.py",
+      "bytes": 11528,
+      "sha256": "031704d5fff90a5c145abf8470a6d083103bb4df2bf2d4a2bf023e75d6f9bf45"
     },
     {
       "path": "00_admin\\check_idfds_content_audit_v0_1.py",
@@ -3253,6 +3263,11 @@
       "sha256": "0b2a445dc658ab5ce8d064236714cc95517f1e303ca489d2f4308f0046d647b1"
     },
     {
+      "path": "03_notes\\part_87_external_recording_results.md",
+      "bytes": 7944,
+      "sha256": "5dd81174ef67fff3092b74debdf9d8a71d61025c99dc738ecfb3eb1e53fcbee5"
+    },
+    {
       "path": "04_data\\aircraft_candidate_audit_v0_1\\directory_summary.json",
       "bytes": 846,
       "sha256": "52e2bb3f9511e8c93b30e43ce225c4d06c25be169d9a174baab81f6ad3966e2c"
@@ -3546,6 +3561,21 @@
       "path": "04_data\\external_recording_design_v1_0\\selection_ledger.json",
       "bytes": 649521,
       "sha256": "f6bf80b430f4f9af213f49e956324d184ddecb822db39a8d9b0022f68d4c23b5"
+    },
+    {
+      "path": "04_data\\external_recording_execution_v1_0\\acquisition.json",
+      "bytes": 33769,
+      "sha256": "6cd8366f79d472cbb48bdda6f9ad47304daf7378e28102f9d3b9a2cac512ddd8"
+    },
+    {
+      "path": "04_data\\external_recording_execution_v1_0\\content_admission.json",
+      "bytes": 47479,
+      "sha256": "163bf8e3bbab2060c034ec49cb234eb4b48efe29274e6d5a5dfb40dbf017a8c0"
+    },
+    {
+      "path": "04_data\\external_recording_execution_v1_0\\feature_records.json",
+      "bytes": 93744,
+      "sha256": "f4c87537a74a6c0e183f1c4d5188e93a709c7c9ec1313f820ada9958cf88170e"
     },
     {
       "path": "04_data\\frozen_stress_v0_1\\candidates.jsonl",
@@ -4256,6 +4286,21 @@
       "path": "05_figures\\elapsed_clock_study_v0_1\\time_interpretation_effects.svg",
       "bytes": 93581,
       "sha256": "e1312dbead3c179c34daa9a67d4bb8365c162213a77b6e06483f5a2080bb99da"
+    },
+    {
+      "path": "05_figures\\external_recording_experiment_v1_0\\caption.md",
+      "bytes": 796,
+      "sha256": "78ee6c8b1d9c7fbb2e980b2ce31742984717ab9355334bf7d3fdc9e7ace7a1cb"
+    },
+    {
+      "path": "05_figures\\external_recording_experiment_v1_0\\external_recording_results.png",
+      "bytes": 143659,
+      "sha256": "306f81e871784a4116f90620bf2d5ac5a74dccb73d3c8c1ce48d65d6ee3cae8b"
+    },
+    {
+      "path": "05_figures\\external_recording_experiment_v1_0\\external_recording_results.svg",
+      "bytes": 29856,
+      "sha256": "7268731cdad3fd7a4e286e7d45710eb8ffd9bbc865303446f3581a654a32e4f0"
     },
     {
       "path": "05_figures\\frozen_stress_v0_1\\frozen_stress_outcomes.png",
@@ -4991,6 +5036,11 @@
       "path": "06_experiments\\plot_elapsed_clock_study_v0_1.py",
       "bytes": 2178,
       "sha256": "9314c1d5c27f1c1e0743b0b9b4660680c8190eb0542b1519d944228fd138f63c"
+    },
+    {
+      "path": "06_experiments\\plot_external_recording_experiment_v1_0.py",
+      "bytes": 4470,
+      "sha256": "932203bfb7ab4dc4681e78f7ecacd047fd0a2e1e344d87796b5d3ab052514bf0"
     },
     {
       "path": "06_experiments\\plot_idfds_content_audit_v0_1.py",
@@ -6081,6 +6131,96 @@
       "path": "06_experiments\\results\\elapsed_clock_study_v0_1\\summary.json",
       "bytes": 2176,
       "sha256": "5f441d743ae9ecf7f4accf15ef1821f6d519bc802c65f51b1db631cb732213a8"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\admission_before_fits.json",
+      "bytes": 24390,
+      "sha256": "e4727e53bfc3263d4b79fd1f0d24996f83df04c742934a3b4addb6d73628e6f1"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\config_before_features.json",
+      "bytes": 1766,
+      "sha256": "9ea484eb2b719e38da5f10dacea465dcaa826c6ad88ce3cc56cca82d2363eb15"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\fixtures_before_real_fits.json",
+      "bytes": 325,
+      "sha256": "c9482c504cd760ee41826af7d9eabfb39f0df9c85fcb6feb58374c7b7e05f1d1"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\fold_metrics.json",
+      "bytes": 1856,
+      "sha256": "f5b96c4cc842e19e47fe00d61c03c98d40611f4c74dbf7658c63d86d9a2a5aa9"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\group_deletion_views.json",
+      "bytes": 11717,
+      "sha256": "c0a470677614725a7904560a1b781a8a8f72f989345591596f4aca5f20fe8033"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_0_Q.json",
+      "bytes": 5384,
+      "sha256": "02e9abd4d8a63ed9377a84dc5519ed97e812b37379b0371ff2f5c035dbe92f09"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_0_U.json",
+      "bytes": 8424,
+      "sha256": "11684d5e1463c5a09d18189d36fc9eb0d5a15feb6421562cd17334a754a9f496"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_0_W.json",
+      "bytes": 5795,
+      "sha256": "a86b8ff9150973ac7ea4b14e334f4c852371f14e672d0fa42ebe957db2a18086"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_1_Q.json",
+      "bytes": 5390,
+      "sha256": "72a8c62b67c445a064cf9db08f72b02b70c0d67fffb9e86fda0fd1289bdcb3c9"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_1_U.json",
+      "bytes": 7743,
+      "sha256": "35aa320e146e517ecfe6f3958499fe61c272919a86370f6dc54761d13750d156"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_1_W.json",
+      "bytes": 5808,
+      "sha256": "816324d9b52782d775aa3277c3bf9f5148538c3e3d80df8aa221528bcc160a28"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_2_Q.json",
+      "bytes": 5884,
+      "sha256": "2881c717d4dbf371cca305cde28ad48bf2e280af9430675d6c9b23848c299796"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_2_U.json",
+      "bytes": 8921,
+      "sha256": "7760ca6e011177649936a5756aa989790983855df82d2500d4d2adc75ebd53b9"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\model_fold_2_W.json",
+      "bytes": 6302,
+      "sha256": "f306e452404744a63e2e5689fbaa8192ed8dfd19fbbe858f75191096027e200b"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\predictions.json",
+      "bytes": 41198,
+      "sha256": "b9fd7f57e105dba0a4ed29b333e2565d8c8e55f09373d599218cb34606f0ef10"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\README.md",
+      "bytes": 2507,
+      "sha256": "5236a8e4fe457a71bd83bc4a11cd63da5479788c60aa2f877e17106ea08584d4"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\result.json",
+      "bytes": 2553,
+      "sha256": "728693a13fdf2997d050f38b126ceec17ec454f2dfd148b92952dff246bde3c0"
+    },
+    {
+      "path": "06_experiments\\results\\external_recording_experiment_v1_0\\verified_completion.json",
+      "bytes": 658,
+      "sha256": "9b912a50e0c8b9b72cfc42a308cfbb1f2152e12fe9bbff3c64dd47c19e8105ea"
     },
     {
       "path": "06_experiments\\results\\frozen_stress_v0_1\\candidate_decisions.jsonl",
@@ -7403,6 +7543,11 @@
       "sha256": "e5bfc8812c012f98b0fe9ffbbc791993674f0e72cfcf5d031b0e4d008b240850"
     },
     {
+      "path": "06_experiments\\run_external_recording_experiment_v1_0.py",
+      "bytes": 12733,
+      "sha256": "4913e05bdff326b0ce7c5baf1d28fe5c90ad6342df74c286526d949106f71c12"
+    },
+    {
       "path": "06_experiments\\run_frozen_stress.py",
       "bytes": 9650,
       "sha256": "28d4e5c507f41e03d584df4a1e64d0ccc49aefb09ff9cf82996881c961ae4a6e"
@@ -8423,6 +8568,16 @@
       "sha256": "3c6b82bcaf4ba71e8bb24a7a73005ac57c83c8b19191167176bcd7a70cc10d66"
     },
     {
+      "path": "07_logs\\part_87_execution_worklog.json",
+      "bytes": 1197,
+      "sha256": "cea6e8138deabd8a98ffd575b029645533e64ced3a20527b2f52131de859a537"
+    },
+    {
+      "path": "07_logs\\part_87_external_execution_checks.json",
+      "bytes": 1104,
+      "sha256": "93a883cb10176d57658983519a470341bcb920563c8622982a64dbc7341b1b00"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -8624,8 +8779,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24612,
-      "sha256": "a47c7b1d14d7368c8e6331b9c2992a054637a51c311ae9e6c8c620c6d5d8fd7e"
+      "bytes": 25208,
+      "sha256": "4f3e1476fd105dd583b4adc70fb55709a33068ac53111942cefda16f22b4ea4f"
     }
   ]
 }

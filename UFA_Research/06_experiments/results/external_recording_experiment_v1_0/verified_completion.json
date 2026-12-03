@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "status": "COMPLETED_AND_SEPARATELY_CHECKED",
+  "task": 9,
+  "branch_closed_under_frozen_stopping_rule": true,
+  "real_fits": 9,
+  "separate_synthetic_fixture_fits": 2,
+  "checker_fits": 0,
+  "original_execution_result_sha256": "728693a13fdf2997d050f38b126ceec17ec454f2dfd148b92952dff246bde3c0",
+  "separate_check_report_sha256": "93a883cb10176d57658983519a470341bcb920563c8622982a64dbc7341b1b00",
+  "primary_AP_U_minus_W": -0.05147223147223142,
+  "consistent_AP_harm_descriptive_only": true,
+  "novelty_established": false,
+  "aircraft_capability_established": false,
+  "no_result_based_redraw_or_tuning": true
+}
