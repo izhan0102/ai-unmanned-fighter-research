@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "certificates": 24640,
+    "plans": 1680
+  },
+  "secondary": {
+    "changes": 22,
+    "mean": 3.027027027027027,
+    "improved": 22,
+    "worse": 0,
+    "losses_to_overlap": 1
+  },
+  "ms": {
+    "32": {
+      "prepare": 0.22060000000000002,
+      "four_bf": 0.2565
+    },
+    "64": {
+      "prepare": 0.46399999999999997,
+      "four_bf": 0.6984999999999999
+    },
+    "128": {
+      "prepare": 1.28175,
+      "four_bf": 1.925
+    },
+    "256": {
+      "prepare": 2.41165,
+      "four_bf": 5.60965
+    },
+    "512": {
+      "prepare": 6.7552,
+      "four_bf": 13.6998
+    }
+  }
+}

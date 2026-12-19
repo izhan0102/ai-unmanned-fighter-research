@@ -1,0 +1,5 @@
+# Post hoc work, 19 December 2026
+
+After the main run, the error-one rule selected by lexicographic ties lost to the overlap heuristic on 22 of 37 realised outcomes. Only 15 files had any guaranteed gain at this error. The theoretical transformation W_e = min(W,W_0+2e) means choosing by exact scores first is minimax for every common e, without looking at answers. Evaluate this fixed alternative at error one, preserve the original results, compare all 37 files and report all losses. No claim of expected optimality.
+
+Add an exact sparse baseline using four Bellman-Ford runs without potential reweighting. Compare against the original scheme interleaved on the same five generated inputs. For independent validation enumerate every pair of queries on small centred menus, recover attaining menus and check a three-bin example outside centring. Test that the existing 23 public reports lack the aligned information required for a direct run, without constructing fictitious observations. No selecting a new outcome after these checks.
