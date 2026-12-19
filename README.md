@@ -1,5 +1,11 @@
 # AI-driven unmanned aircraft research
 
+**Assessing AI Control in Unmanned Fighter Jet Trials: What Can Flight Records Establish?**
+
+[Final manuscript](UFA_Research/09_compilation/aircraft_final/Preprint.pdf) | [Research package](UFA_Research/09_compilation/aircraft_final/Study-final.zip) | [Reproduction instructions](UFA_Research/09_compilation/aircraft_final/README.md) | [Internal review](UFA_Research/09_compilation/aircraft_final/REVIEW.md)
+
+The final manuscript consolidates the earlier drafts and corrects the experimental release rule. It distinguishes fighter trial evidence from proxy timing experiments. Earlier entries below are retained for provenance.
+
 **Which Flight Log Window Should We Request?** | [Updated paper](UFA_Research/09_compilation/aircraft_v3/Preprint.pdf) | [Code and data](UFA_Research/09_compilation/aircraft_v3/README.md) | [Download study](UFA_Research/09_compilation/aircraft_v3/Study-v3.zip)
 
 I derive an exact rule for requesting one additional count from an incomplete flight record and a joint rule under symmetric bounds. I tested both the guarantees and their limits. The archive experiments use artificially masked UAV timing records. Earlier versions follow below.

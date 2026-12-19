@@ -1,0 +1,339 @@
+{
+  "checked": "2026-12-19",
+  "note": "37 entries including all 22 originals. Four background items retired. Dates are issuer or index dates, not inferred event dates. Metadata and claim-level checks only. Indexed material may omit context. Primary copies and prior reading records take precedence over abbreviated citation labels.",
+  "entries": [
+    {
+      "id": "R1",
+      "original": true,
+      "date": "2014-02-05",
+      "url": "https://www.gov.uk/government/news/first-flight-trials-of-taranis-aircraft--4",
+      "metadata": "UK Ministry of Defence — First flight trials of Taranis aircraft",
+      "support": "First two paragraphs after photograph. Test pilot commanded the first flight. Later durations up to an hour excluded.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R2",
+      "original": true,
+      "date": "2021-05-06",
+      "url": "https://www.af.mil/News/Article-Display/Article/2596671/skyborg-autonomy-core-system-has-successful-first-flight/",
+      "metadata": "US Air Force — Skyborg autonomy core system has successful first flight",
+      "support": "Opening two paragraphs. Basic autonomous behaviours and airborne and ground monitoring.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R3",
+      "original": true,
+      "date": "2021-10-29",
+      "url": "https://www.afrl.af.mil/News/Article/2828083/skyborg-demonstrates-unmanned-unmanned-autonomous-teaming-at-orange-flag/",
+      "metadata": "Air Force Research Laboratory — Skyborg demonstrates unmanned-unmanned autonomous teaming at Orange Flag",
+      "support": "Opening account and paragraph on two MQ-20s. Ground monitoring. Multi-hour only.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R4",
+      "original": true,
+      "date": "2023-02-13",
+      "url": "https://www.darpa.mil/news/2023/ace-program-transition",
+      "metadata": "DARPA — ACE program’s AI agents transition from simulation to live flight",
+      "support": "Opening and safety pilot paragraphs. AI controlled a modified fighter with onboard fallback.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R5",
+      "original": true,
+      "date": "2023-08-02",
+      "url": "https://www.afrl.af.mil/News/Article-Display/Article/3480404/afrl-artificial-intelligence-agents-successfully-pilot-xq-58a-valkyrie-uncrewed/",
+      "metadata": "Air Force Research Laboratory — AFRL artificial intelligence agents successfully pilot XQ-58A Valkyrie uncrewed jet aircraft",
+      "support": "Opening and AACO account. ML flight and several test environments. Safety framework alone does not specify a human role.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R6",
+      "original": true,
+      "date": "2023-12-15",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1986788&lang=2&reg=48",
+      "metadata": "Indian Ministry of Defence — DRDO carries out successful flight trial of Autonomous Flying Wing Technology Demonstrator",
+      "support": "Seventh flight and landing paragraphs. Pilot-free autonomous landing. No assertion about human roles elsewhere.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R7",
+      "original": true,
+      "date": "2025-06-11",
+      "url": "https://www.saab.com/newsroom/press-releases/2025/saab-achieves-ai-milestone-with-gripen-e",
+      "metadata": "Saab — Saab achieves AI milestone with Gripen E",
+      "support": "First two paragraphs. Three flights with an AI agent given control and an identified pilot role.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R8",
+      "original": true,
+      "date": "2025-06-16",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-RAAF-Demonstrate-MQ-28-Teaming-with-E-7A-Wedgetail/default.aspx",
+      "metadata": "Boeing — Boeing, RAAF demonstrate MQ-28 teaming with E-7A Wedgetail",
+      "support": "Headline and opening two paragraphs. Two physical aircraft plus one digital participant. A single airborne operator exercised control.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R9",
+      "original": true,
+      "date": "2025-08-27",
+      "url": "https://www.afmc.af.mil/News/Article-Display/Article/4288255/collaborative-combat-aircraft-yfq-42a-takes-to-the-air-for-flight-testing/",
+      "metadata": "US Air Force — Collaborative Combat Aircraft, YFQ-42A takes to the air for flight testing",
+      "support": "Opening two paragraphs and caption. Prototype flight and evaluation objectives. Uncrewed classification from platform description.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R10",
+      "original": false,
+      "date": "2013-06-05",
+      "url": "https://www.nasa.gov/news-release/nasa-experiment-explores-using-thermals-to-extend-uav-endurance/",
+      "metadata": "NASA — NASA Experiment Explores Using Thermals To Extend UAV Endurance",
+      "support": "Launch and endurance paragraphs. Technician handed off to autopilot. Added endurance is not active time. NASA page date only.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R11",
+      "original": false,
+      "date": "2015-04-22",
+      "url": "https://www.navair.navy.mil/node/22191",
+      "metadata": "NAVAIR — Fueled in flight: X-47B first to complete autonomous aerial refueling",
+      "support": "Opening and test paragraphs. Automated positioning by an unmanned aircraft. Pilot analogy is not event supervision.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R12",
+      "original": false,
+      "date": "2019-03-06",
+      "url": "https://www.arnold.af.mil/News/Article-Display/Article/1777757/xq-58a-valkyrie-demonstrator-completes-inaugural-flight/",
+      "metadata": "Air Force Research Laboratory — XQ-58A Valkyrie demonstrator completes inaugural flight",
+      "support": "Opening description and flight-time paragraph. No automated action specified.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R13",
+      "original": false,
+      "date": "2020-06-29",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2020-06-airbus-concludes-attol-with-fully-autonomous-flight-tests?trk=article-ssr-frontend-pulse_little-text-block",
+      "metadata": "Airbus — Airbus concludes ATTOL with fully autonomous flight tests",
+      "support": "Test programme totals and vision-based take-off and landing. ML in project objectives does not attribute flight control to ML. No crew inference from aircraft type.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R14",
+      "original": false,
+      "date": "2021-01-28",
+      "url": "https://www.gov.uk/government/news/swarming-drones-concept-flies-closer-to-reality",
+      "metadata": "Dstl — Swarming drones concept flies closer to reality",
+      "support": "Phase 3, three operators and simultaneous cooperative flight under collaborative autonomy. Trial period is not flight time. Borderline function.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R15",
+      "original": false,
+      "date": "2021-06-29",
+      "url": "https://www.aflcmc.af.mil/News/Article-Display/Article/2675447/skyborg-successfully-integrates-into-orange-flag-large-force-test-event/",
+      "metadata": "AFLCMC — Skyborg Successfully Integrates into Orange Flag Large Force Test Event",
+      "support": "Opening duration and handoff after level flight. Ground monitoring. ACS received control after the test started.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R16",
+      "original": false,
+      "date": "2022-02-08",
+      "url": "https://www.darpa.mil/news/2022/alias-flight",
+      "metadata": "DARPA — ALIAS equipped Black Hawk helicopter completes first uninhabited flight",
+      "support": "First uninhabited flight. Equipment and future objectives do not specify a flight action executed by automation.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R17",
+      "original": false,
+      "date": "2022-07-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1838507&lang=2&noshow=1&reg=48",
+      "metadata": "Indian Ministry of Defence — DRDO conducts successful maiden flight of Autonomous Flying Wing Technology Demonstrator",
+      "support": "Opening flight sequence and UAV description. Autonomous take-off through touchdown without numerical duration.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R18",
+      "original": false,
+      "date": "2022-09-19",
+      "url": "https://www.ga-asi.com/ga-asi-flies-completly-autonomous-uas-flight-using-avenger",
+      "metadata": "GA-ASI — GA-ASI Flies Completely Autonomous UAS Flight Using Avenger MQ-20A",
+      "support": "Opening two paragraphs. Approximate AI-pilot time on the September 12 flight. Total duration not independently stated.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R19",
+      "original": false,
+      "date": "2022-11-02",
+      "url": "https://news.lockheedmartin.com/2022-11-02-Sikorsky-and-DARPAs-Autonomous-Black-Hawk-R-Flies-Logistics-and-Rescue-Missions-Without-Pilots-on-Board",
+      "metadata": "Sikorsky — Sikorsky and DARPA’s Autonomous Black Hawk Flies Logistics and Rescue Missions Without Pilots on Board",
+      "support": "Handoff and ground operator in demonstration narrative. Thirty minutes describes a segment, not a complete test or explicit authority duration.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R20",
+      "original": false,
+      "date": "2023-02-13",
+      "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/vista-x-62-advancing-autonomy-and-changing-face-air-power/",
+      "metadata": "Lockheed Martin — VISTA X-62 Advancing Autonomy and Changing the Face of Air Power",
+      "support": "Opening and December test series paragraphs. AI-piloted time is a campaign lower bound. Matched with R4 and R21 only for sensitivity.",
+      "scope": "Indexed issuer text. Direct page access limited. Scope limited to available text."
+    },
+    {
+      "id": "R21",
+      "original": false,
+      "date": "2023-02-13",
+      "url": "https://www.aftc.af.mil/News/Article/3298484/dod-artificial-intelligence-agents-successfully-pilot-fighter-jet/",
+      "metadata": "Air Force Test Center — DoD artificial intelligence agents successfully pilot fighter jet",
+      "support": "Opening count for December and paragraph on pilots completing tests. Crewed surrogate. No timed handoff.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R22",
+      "original": false,
+      "date": "2023-03-28",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2023-03-airbus-achieves-in-flight-autonomous-guidance-and-control-of-a",
+      "metadata": "Airbus — Airbus achieves in-flight autonomous guidance and control of a drone from a tanker aircraft",
+      "support": "Flight narrative names drones, station transfer and AI guidance. Near-six-hour test with sequential receivers gives no individual duration. Station transfer alone does not specify monitoring.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "R23",
+      "original": false,
+      "date": "2026-04-27",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-U-S--Navy-Achieve-Successful-MQ-25A-Test-Flight/default.aspx",
+      "metadata": "Boeing — Boeing, U.S. Navy Achieve Successful MQ-25A Test Flight",
+      "support": "Opening and two-hour flight paragraph. Pilots issued commands from a ground station. Autonomous phases do not measure uninterrupted authority.",
+      "scope": "Issuer page or release text, relevant passages. No video verification."
+    },
+    {
+      "id": "raf",
+      "original": true,
+      "date": "2024-03-27",
+      "metadata": "UK Ministry of Defence, Royal Air Force Autonomous Collaborative Platform Strategy",
+      "url": "https://www.gov.uk/government/publications/royal-air-force-autonomous-collaborative-platform-strategy",
+      "support": "Policy intent only, removed from v2.",
+      "scope": "Government publication summary"
+    },
+    {
+      "id": "easa",
+      "original": true,
+      "date": "2024-03-06",
+      "metadata": "EASA, Artificial Intelligence Concept Paper Issue 2",
+      "url": "https://www.easa.europa.eu/en/document-library/general-publications/easa-artificial-intelligence-concept-paper-issue-2",
+      "support": "Level 2 oversight concept, not military certification.",
+      "scope": "Publication Date field, page also displays 19 Apr 2024"
+    },
+    {
+      "id": "icarous",
+      "original": true,
+      "date": "2020-12-03",
+      "metadata": "Dutle et al., From Requirements to Autonomous Flight, arXiv:2012.03745",
+      "url": "https://arxiv.org/abs/2012.03745",
+      "support": "Structured requirements and monitoring project.",
+      "scope": "Abstract"
+    },
+    {
+      "id": "nasa",
+      "original": true,
+      "date": "2024-03-05",
+      "metadata": "NASA-STD-7009B, Standard for Models and Simulations",
+      "url": "https://standards.nasa.gov/standard/NASA/NASA-STD-7009",
+      "support": "Model credibility and intended use, removed from v2.",
+      "scope": "NASA standard description"
+    },
+    {
+      "id": "wang",
+      "original": true,
+      "date": "2026-12-14",
+      "metadata": "Wang et al., TriGraph-MT. Aerospace 13(12), 1178. doi:10.3390/aerospace13121178",
+      "url": "https://doi.org/10.3390/aerospace13121178",
+      "support": "ALFA and UAV-SEAD anomaly evaluation. Does not verify the present comparisons.",
+      "scope": "Crossref title/date/number, indexed publisher abstract and prior selected HTML passages"
+    },
+    {
+      "id": "kim",
+      "original": true,
+      "date": "2022-06-30",
+      "metadata": "Kim et al., Towards a Rigorous Evaluation of Time-Series Anomaly Detection. AAAI 36(7), 7194–7201. doi:10.1609/aaai.v36i7.20680",
+      "url": "https://doi.org/10.1609/aaai.v36i7.20680",
+      "support": "Point adjustment can change conclusions.",
+      "scope": "SeoulTech metadata and prior eight-page publisher paper review, Part 89. Direct DOI page not retrieved here."
+    },
+    {
+      "id": "wind",
+      "original": true,
+      "date": "2020-12-11",
+      "metadata": "NASA, Wind Tunnel Testing",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-testing/",
+      "support": "Mach and Reynolds corrections, removed from v2.",
+      "scope": "NASA page, force measurement paragraph"
+    },
+    {
+      "id": "gao",
+      "original": true,
+      "date": "2025-09-03",
+      "metadata": "GAO-25-107632, F-35 Joint Strike Fighter: Actions Needed to Address Late Deliveries and Improve Future Development",
+      "url": "https://files.gao.gov/reports/GAO-25-107632/index.html",
+      "support": "Additional power/cooling needs, removed from v2.",
+      "scope": "Selected report passages, engine and power thermal management"
+    },
+    {
+      "id": "alfa",
+      "original": true,
+      "date": "2020-10-24",
+      "metadata": "Keipour, Mousaei and Scherer, ALFA. arXiv:1907.06268v2",
+      "url": "https://arxiv.org/abs/1907.06268v2",
+      "support": "Status publisher and directional timing claim. Later gap analysis is original.",
+      "scope": "Version record plus prior v2 reading sections 2.2 and 3.3, Part 84"
+    },
+    {
+      "id": "sezgin",
+      "original": true,
+      "date": "2026-09-27",
+      "metadata": "Sezgin, Federated Flight Anomaly Detection with Self-Supervised Forecasting A Flight-Disjoint Evaluation. Software v1. doi:10.5281/zenodo.22995000",
+      "url": "https://doi.org/10.5281/zenodo.22995000",
+      "support": "Preprocessing source, not a reproduction of author metrics.",
+      "scope": "Zenodo record and earlier pinned code inspection, S35"
+    },
+    {
+      "id": "ap",
+      "original": true,
+      "date": "2006",
+      "metadata": "Carterette, Allan and Sitaraman. Minimal Test Collections for Retrieval Evaluation. SIGIR, 268–275. doi:10.1145/1148170.1148219",
+      "url": "https://ciir.cs.umass.edu/pubfiles/ir-475.pdf",
+      "support": "Shared-judgment quadratic AP comparison.",
+      "scope": "Author copy and Webis bibliographic record, prior section 3 reading Part 80"
+    },
+    {
+      "id": "auc",
+      "original": true,
+      "date": "2026-12-01",
+      "metadata": "Li, Certifying Remaining AUC with Selective Verification. arXiv:2612.01729v1",
+      "url": "https://arxiv.org/abs/2612.01729v1",
+      "support": "Paired midrank comparison. No claim of original AUC identity.",
+      "scope": "Version metadata and earlier Appendix D reading Part 80. Pinned v1 despite later version."
+    },
+    {
+      "id": "sead",
+      "original": true,
+      "date": "2026-02-14",
+      "metadata": "Kabaoglu and Sariel, UAV-SEAD. arXiv:2602.13900v1",
+      "url": "https://arxiv.org/abs/2602.13900v1",
+      "support": "Observational source, not physical onset ground truth.",
+      "scope": "Version metadata and earlier selected HTML sections, Part 56"
+    },
+    {
+      "id": "alfus",
+      "original": false,
+      "date": "2007",
+      "metadata": "NIST SP 1011-II-1.0, ALFUS Framework, Volume II. doi:10.6028/NIST.SP.1011-II-1.0",
+      "url": "https://doi.org/10.6028/NIST.SP.1011-II-1.0",
+      "support": "Contextual autonomy and human interaction time.",
+      "scope": "NIST abstract and selected framework text near Figure 2"
+    }
+  ]
+}

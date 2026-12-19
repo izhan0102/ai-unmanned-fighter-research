@@ -1,0 +1,39 @@
+{
+  "zip_members": 68,
+  "zip_sha256": "829058eadebb9b789f1d8ce36fbd90cefe26d47d30b0880961949d6be579167c",
+  "crc_and_bytes": true,
+  "reproduced": [
+    "audit.csv",
+    "audit.json",
+    "inverse.csv",
+    "binary_checks.csv",
+    "small.csv",
+    "files.csv",
+    "candidates.csv",
+    "benchmark.json",
+    "attainment.json",
+    "secondary.csv",
+    "followup.json",
+    "transfer.csv",
+    "transfer.json",
+    "batch.csv",
+    "batch.json",
+    "failure_family.csv"
+  ],
+  "claims_script": true,
+  "excluded": [
+    "environment",
+    "runtime and memory measurements"
+  ],
+  "source": "included derived inputs",
+  "pages": {
+    "Preprint": 14,
+    "Anonymous": 14,
+    "IEEE": 8,
+    "Springer": 17,
+    "ACM": 13,
+    "Elsevier": 21
+  },
+  "plan": "1c12c9c99dcafbdca80538731bfc9e8f1dba2aa4",
+  "limits": "Local reproduction only. No independent peer review or priority claim."
+}

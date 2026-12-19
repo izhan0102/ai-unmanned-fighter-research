@@ -1,0 +1,222 @@
+{
+  "reports": {
+    "ai": [
+      "R4",
+      "R5",
+      "R7",
+      "R18",
+      "R20",
+      "R21",
+      "R22"
+    ],
+    "uncrewed": [
+      "R1",
+      "R2",
+      "R3",
+      "R5",
+      "R6",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R22",
+      "R23"
+    ],
+    "test_minutes": [
+      "R1",
+      "R2",
+      "R5",
+      "R12",
+      "R15",
+      "R16",
+      "R23"
+    ],
+    "active_minutes": [],
+    "qualified": [
+      "R18",
+      "R20"
+    ]
+  },
+  "illustration": {
+    "prior": 90,
+    "window": [
+      15,
+      135
+    ],
+    "width": 30,
+    "choices": 333
+  },
+  "ALFA": {
+    "inverse": {
+      "mean": 0.5405405405405406,
+      "zero": 27,
+      "revealed": 549,
+      "released": 555
+    },
+    "middle3": {
+      "prior": 8.35135135135135,
+      "geometry": 3.6216216216216215,
+      "besttie": 3.189189189189189,
+      "opt": 3.054054054054054,
+      "uniform": 7.018335068865891,
+      "geometry_actual": 1.6486486486486487,
+      "opt_actual": 1.4864864864864864,
+      "strict": 15,
+      "beyond": 3,
+      "losses": 2,
+      "wins": 5,
+      "scores": 4120,
+      "zero": 0
+    },
+    "middle2": {
+      "prior": 2.108108108108108,
+      "geometry": 1.2702702702702702,
+      "besttie": 1.027027027027027,
+      "opt": 0.9459459459459459,
+      "uniform": 1.9844426705348202,
+      "geometry_actual": 1.2162162162162162,
+      "opt_actual": 0.8918918918918919,
+      "strict": 7,
+      "beyond": 2,
+      "losses": 0,
+      "wins": 6,
+      "scores": 4120,
+      "zero": 26
+    },
+    "middle4": {
+      "prior": 4.5675675675675675,
+      "geometry": 1.9189189189189189,
+      "besttie": 1.5945945945945945,
+      "opt": 1.4594594594594594,
+      "uniform": 3.697623708824166,
+      "geometry_actual": 1.7027027027027026,
+      "opt_actual": 1.3783783783783783,
+      "strict": 7,
+      "beyond": 2,
+      "losses": 0,
+      "wins": 6,
+      "scores": 4120,
+      "zero": 26
+    },
+    "first3": {
+      "prior": 7.972972972972973,
+      "geometry": 3.5945945945945947,
+      "besttie": 3.4324324324324325,
+      "opt": 3.3783783783783785,
+      "uniform": 7.1696119379105605,
+      "geometry_actual": 2.324324324324324,
+      "opt_actual": 3.027027027027027,
+      "strict": 7,
+      "beyond": 2,
+      "losses": 11,
+      "wins": 6,
+      "scores": 4120,
+      "zero": 0
+    },
+    "last3": {
+      "prior": 7.405405405405405,
+      "geometry": 3.7837837837837838,
+      "besttie": 3.3783783783783785,
+      "opt": 2.5405405405405403,
+      "uniform": 6.58169103021407,
+      "geometry_actual": 1.7837837837837838,
+      "opt_actual": 2.054054054054054,
+      "strict": 27,
+      "beyond": 18,
+      "losses": 12,
+      "wins": 9,
+      "scores": 4120,
+      "zero": 0
+    }
+  },
+  "SEAD": {
+    "inverse": {
+      "mean": 1.9345794392523366,
+      "zero": 0,
+      "revealed": 3424,
+      "released": 3424
+    },
+    "middle3": {
+      "prior": 15.897196261682243,
+      "geometry": 6.5514018691588785,
+      "besttie": 6.08411214953271,
+      "opt": 5.5607476635514015,
+      "uniform": 13.08892306478962,
+      "geometry_actual": 6.5046728971962615,
+      "opt_actual": 5.542056074766355,
+      "strict": 48,
+      "beyond": 27,
+      "losses": 0,
+      "wins": 47,
+      "scores": 25359,
+      "zero": 0
+    },
+    "middle2": {
+      "prior": 9.280373831775702,
+      "geometry": 4.757009345794392,
+      "besttie": 4.121495327102804,
+      "opt": 3.803738317757009,
+      "uniform": 8.372451595094445,
+      "geometry_actual": 4.719626168224299,
+      "opt_actual": 3.794392523364486,
+      "strict": 69,
+      "beyond": 24,
+      "losses": 0,
+      "wins": 68,
+      "scores": 25359,
+      "zero": 0
+    },
+    "middle4": {
+      "prior": 20.57943925233645,
+      "geometry": 7.570093457943925,
+      "besttie": 6.626168224299065,
+      "opt": 6.018691588785047,
+      "uniform": 15.833313616467526,
+      "geometry_actual": 7.5233644859813085,
+      "opt_actual": 6,
+      "strict": 71,
+      "beyond": 32,
+      "losses": 0,
+      "wins": 71,
+      "scores": 25359,
+      "zero": 0
+    },
+    "first3": {
+      "prior": 14.57943925233645,
+      "geometry": 6.018691588785047,
+      "besttie": 6.018691588785047,
+      "opt": 5.233644859813084,
+      "uniform": 12.986158760203478,
+      "geometry_actual": 5.897196261682243,
+      "opt_actual": 5.224299065420561,
+      "strict": 40,
+      "beyond": 40,
+      "losses": 1,
+      "wins": 38,
+      "scores": 25359,
+      "zero": 0
+    },
+    "last3": {
+      "prior": 14.990654205607477,
+      "geometry": 6.682242990654205,
+      "besttie": 6.682242990654205,
+      "opt": 5.626168224299065,
+      "uniform": 13.305926889861588,
+      "geometry_actual": 6.5233644859813085,
+      "opt_actual": 5.607476635514018,
+      "strict": 61,
+      "beyond": 61,
+      "losses": 1,
+      "wins": 59,
+      "scores": 25359,
+      "zero": 0
+    }
+  }
+}

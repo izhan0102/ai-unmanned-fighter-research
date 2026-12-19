@@ -1,0 +1,298 @@
+\section{Introduction}
+How much of an unmanned fighter jet's flight was controlled by AI? Even reports that give durations in hours can leave this question open. In February 2026 General Atomics described more than four hours of command execution by the YFQ-42A after a ground operator enabled autonomy \cite{general}. Collins Aerospace described a four-hour autonomous flight managed from the ground \cite{collins}. Dividing the first duration by the second would give a fraction above one. That arithmetic signals a mismatch in what was counted. It provides no evidence of a physical contradiction.
+
+I ask a narrower question. During a defined part of one flight, for how many intervals was the aircraft unoccupied while a named AI function held effective control of a specified flight variable? I first identify the missing evidence in public reports. I then ask what a custodian could disclose if it held an aligned record but could release only aggregate counts. Equally long windows can constrain the answer differently.
+
+The contributions are a worked evidence audit, a formula for the best single request under bounded reporting error and a fixed-budget solution under a symmetry condition. I give counterexamples that delimit both measurement design and interpretation. A review of the experimental release mechanism also revealed that widening a count by one on each side can disclose the exact count. I quantify this error and repeat the comparison with a different rule.
+
+Issuer accounts support statements about public reporting. Theorems concern feasible binary records. Experiments on UAV message timing test the algorithms when the hidden answer is known. Neither archive contains the fighter control history needed to estimate actual exposure.
+
+\section{What the aircraft reports establish}
+\subsection{Which aircraft and which function?}
+The US Air Force identifies the YFQ-42A and YFQ-44A as uncrewed fighter prototypes \cite{designation}. The YFQ-42A flight-test announcement establishes that the platform flew \cite{R9}. A later software demonstration supplies a more specific functional claim. Neither a fighter designation nor the word autonomous by itself identifies a learned controller in the active command path. A person on the ground can issue instructions while a separate function controls the aircraft. I therefore distinguish occupancy, human supervision, software engagement and actual authority.
+
+\subsection{Selection and coding}
+The retrospective register comprises 23 English-language issuer accounts of physical tests. Nine were retained from the initial search. A purposive extension on government, agency and manufacturer sites screened one lead from each of 19 targeted queries and added 14 accounts. The other five were a duplicate or contextual material. I included crewed comparisons and other UAVs to examine different configurations. The initial search denominator is unknown. Duration search terms and overlapping events preclude prevalence estimates. The two February accounts above are a separate case check selected during revision and excluded from all register totals.
+
+I coded explicit uncrewed status, a demonstrated software flight function, explicit AI attribution, human involvement, individual test duration and precise function duration. The last field requires a numerical single-flight exposure without explicit approximation or inequality, or timestamps specifying that duration. Precision refers to wording. Indexed issuer passages were used where direct access failed. A missing field records insufficient evidence. Each row includes its URL, date and rationale. There has been no second human coder.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Selected accounts. R identifiers refer to the archived register. Each row states the limit of the inference for that event.}
+\begin{tabular}{@{}p{.28\linewidth}p{.64\linewidth}@{}}
+\toprule
+Platform & Evidence and remaining question\\
+\midrule
+YFQ-42A, R9 \cite{R9} & Prototype flight. How long did a specified AI function hold control?\\
+XQ-58A, R5 \cite{R5} & Three-hour sortie with AI flight activity. Which intervals were under that authority?\\
+X-62A, R4 \cite{R4} & AI flew a modified F-16 with a safety pilot aboard. This does not demonstrate unoccupied flight.\\
+MQ-20, R15 \cite{sky} & A 150-minute test included a handoff after take-off. The clock includes other activity.\\
+MQ-20A, R18 \cite{ga} & Approximately 30 minutes of AI piloting. A matching flight denominator is missing.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Eighteen accounts establish uncrewed status under the report-level rule. Seven attribute flight activity to AI. Only three meet both codes (R5, R18 and R22 \cite{R22}), and only R5 among those three gives an individual test duration. Seven of the 23 give an individual test duration overall. R18 and R20 give qualified exposure information. No row supplies a precise matching pair. These are accounts, not 23 independent sorties or 23 fighter trials.
+
+The X-62A illustrates the risk of merging reports. Lockheed Martin associates over 17 hours of AI piloting with a December series \cite{R20}. The Air Force Test Center reports twelve tests \cite{R21}. If exactly those twelve tests accounted for that time, the average would exceed 85 minutes. Matching identifiers are missing, so the calculation is conditional. The onboard pilot independently rules out using the described crewed event as evidence of unoccupied AI control.
+
+\subsection{A disclosure that would resolve the question}
+For the YFQ-42A case I would first request a shared sortie identifier, flight boundaries on one clock, software version, named control variable and the state that records which source the command arbiter accepted. A mode flag alone may record availability. The February releases do not establish identical boundaries, rounding rules or a common event key. I would retain their qualifiers and decline to turn them into a common set of constraints.
+
+On a matched grid let $U$ be the bins with no occupant and $A$ the bins with verified authority. If only their sizes $u,a$ in $N$ bins are available, the joint count satisfies
+\[
+ \max(0,u+a-N)\le |U\cap A|\le\min(u,a).
+\]
+Placing as many marked bins together or apart as possible attains either end. With verified absence throughout, the answer reduces to $a$. Otherwise request joint counts. Report the denominator, bin size and treatment of transitions. Counting verified full bins of length $\Delta$ gives a lower duration. Each unresolved or mixed bin can add at most $\Delta$ to the upper duration when all remaining bins are verified negative. Irregular samples cannot be converted to time by multiplying by a nominal period.
+
+If a custodian can provide the target count directly, request it. The optimisation below concerns the more restrictive case where only a menu of other windows is available. If neither a suitable history nor overlapping counts exist, the method cannot recover them from prose.
+
+
+\section{Related work and research question}
+Chin, Kossowski and Loh studied inference through range-sum queries \cite{chin}. Auditing asks what answering a query would disclose. Here the reader chooses among permitted requests to minimise uncertainty in a designated sum. Simple temporal networks encode interval constraints on differences \cite{stn}. Incremental reasoning methods update temporal constraints as information arrives \cite{inc}. Johnson's reweighting enables shortest-path calculations with nonnegative reduced costs \cite{johnson}. These are established tools for reasoning about given constraints.
+
+Optimal recovery also studies selection of observations for worst-case estimation \cite{foucart}. Related research considers reconstruction of graph signals \cite{graph} and measurement selection by convex optimisation \cite{boyd}. The narrower issue here is the worst diameter of a scalar interval count after a bounded-error answer that has yet to be observed. I give constructive proofs for integer histories, algorithms, comparison data and failure cases. The targeted literature search does not establish first publication of these results or exclude equivalent formulations.
+
+\section{A graph for incomplete records}
+Let $x_1,\ldots,x_n$ denote binary indicators and $p_i=\sum_{h=1}^{i}x_h$, with $p_0=0$. Window $(i,j)$ covers bins $i+1,\ldots,j$. The archive supplies integer bounds
+\begin{equation}
+ \ell_{ij}\le p_j-p_i\le h_{ij}.
+\end{equation}
+A pair $(i,j)$ corresponds to the zero-based slice $[i,j)$. Each adjacent pair has bounds $[0,1]$. The attribute, aircraft, clock and bin definition must match. To measure simultaneous unoccupied flight and software authority, for example, a bin would have to record their conjunction. Separate marginal counts are insufficient.
+
+Insert an arc $i\to j$ of length $h_{ij}$ and the reverse arc of length $-\ell_{ij}$. A negative cycle certifies inconsistent evidence. Otherwise adjacent arcs ensure finite directed shortest distances $d(u,v)$. The tight interval for $p_v-p_u$ is
+\begin{equation}
+ [-d(v,u),d(u,v)],\quad w(u,v)=d(u,v)+d(v,u),
+\end{equation}
+where $w$ denotes its width. Summing inequalities along paths gives the upper bound. Distances from $u$, translated to set $p_0=0$, satisfy all inequalities and attain it. Distances from $v$ attain the lower bound. Every intermediate integer is feasible because fixing the difference to that value adds opposite arcs without introducing a negative cycle. Integer shortest distances then produce integral prefixes with binary increments.
+
+Fix a target $Y=p_t-p_s$ and a candidate $X=p_j-p_i$. The integer answer $r$ satisfies $|r-X|\le e$ for a known nonnegative integer $e$. For each feasible answer, subtract the smallest possible $Y$ from the largest. Let $R_e(i,j)$ be the maximum of this width over all feasible answers. The analyst chooses a candidate minimising $R_e$. No distribution is placed on histories or errors. A zero width identifies the exact target count.
+
+\section{Selecting one request}
+\subsection{An exact formula}
+\textbf{Theorem 1.} Define $W=w(s,t)$ and
+\begin{equation}
+ K=\min\{w(s,i)+w(t,j),w(s,j)+w(t,i)\}.
+\end{equation}
+With no symmetry assumption on the prior bounds,
+\begin{equation}
+ \boxed{R_e(i,j)=\min\{W,K+2e\}.}
+ \label{eq:one}
+\end{equation}
+
+\textit{Proof.} Fix the target at a feasible integer $y$. Add arcs $s\to t$ of length $y$ and $t\to s$ of length $-y$. A simple shortest path uses at most one new arc. Define
+\begin{align*}
+ a&=d(s,i)+d(j,t), & b&=d(t,i)+d(j,s),\\
+ c&=d(i,s)+d(t,j), & f&=d(i,t)+d(s,j).
+\end{align*}
+The updated reverse and forward distances give the endpoints of the feasible integer interval for $X$.
+\begin{align}
+ L(y)&=\max\{-d(j,i),y-a,-y-b\},\\
+ H(y)&=\min\{d(i,j),y+c,-y+f\}.
+\end{align}
+The possible reports fill $[L(y)-e,H(y)+e]$ on the integer grid.
+
+Two feasible targets $y_0\le y_1$ admit a common answer exactly when their expanded intervals intersect. Write $z=y_1-y_0$. Compare the largest of the lower terms over the two endpoints with the smallest of the upper terms. For the two terms of slope $+1$, the comparison is $y_1-a-e\le y_0+c+e$, or $z\le a+c+2e$. For the two terms of slope $-1$ it gives $z\le b+f+2e$. All other comparisons already hold at a single feasible endpoint because terms with opposite slopes reach their adverse values together, and constant terms do not depend on $y$. These two conditions are therefore necessary and sufficient. Integral endpoints ensure a shared integer answer.
+
+Now $a+c=w(s,i)+w(t,j)$ and $b+f=w(t,i)+w(s,j)$. Take $y_0=-d(t,s)$ and $y_1=y_0+\min(W,K+2e)$. Both targets are feasible and admit a common report. No more distant pair can do so, proving the formula.
+
+\subsection{Computation and a checkable witness}
+Obtain a feasible potential by Bellman--Ford from a virtual source. Reweight the arcs, then run Dijkstra from each of $s$ and $t$ on the graph and its reversal. The potential terms cancel when outward and return distances are added. The resulting two width arrays supply all four terms in $K$.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{One-request algorithm. The last step is optional.}
+\begin{tabular}{@{}lp{.80\linewidth}@{}}
+\toprule
+Step & Operation\\
+\midrule
+1 & Check consistency and compute a feasible potential.\\
+2 & Compute $w(s,\cdot)$ and $w(t,\cdot)$ by four searches.\\
+3 & Scan the menu using (\ref{eq:one}). Minimise $R_e$, breaking ties by $R_0$ and then by endpoints.\\
+4 & For the chosen window use the two targets in the proof. Set $r=\max(L(y_0),L(y_1))-e$. Fix each target separately, add the reported bounds, and extract feasible prefixes.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With $V=n+1$ nodes, $M$ arcs and $Q$ candidates, the potential costs $O(VM)$ in the worst case. The four searches use $O((V+M)\log(V+M))$ time with a lazy binary heap. The menu scan takes $O(Q)$ time. Streaming needs $O(V+M)$ working space. The benchmark additionally stores the scores. Producing the two witness histories uses extra constraint passes for the selected window and is excluded from the scoring times.
+
+\textbf{Corollary.} $R_e=\min(W,R_0+2e)$. Minimising the exact-answer score remains optimal for every common error radius. The converse can fail because large errors can cause several candidates to saturate at $W$. If errors differ by candidate, apply (\ref{eq:one}) with the corresponding radius. The corollary makes no average-case prediction.
+
+\subsection{When window geometry is enough}
+With no prior disclosures beyond binary increments, $w(i,j)=|i-j|$. Matching endpoints in sorted order minimises total absolute distance. For overlapping windows this distance is their symmetric difference in bins. For disjoint windows it is at least the target length, so the cap in (\ref{eq:one}) applies. Thus
+\[
+ R_0(Q)=\min\{|T|,|T\mathbin{\triangle} Q|\},
+\]
+where $T,Q$ denote sets of bins and the triangle counts bins in exactly one set. Minimising symmetric difference is already optimal in this setting. Any advantage over that rule must come from additional information.
+
+Take the reported three-hour scale of R5 as motivation for a hypothetical 180-bin record. No handoffs are inferred. Suppose the middle 90 bins are the target and requests can span 30, 60 or 120 consecutive minutes. There are 333 options. No length is within less than 30 of the target length. The request $[15,135)$ attains this lower bound, leaving worst width 30 instead of 90. If the answer is 30, all 30 can lie outside the target or all inside it (Fig.~\ref{fig:example}). Asking for the complete flight alone leaves worst width 90. Only a more informative prior or menu can improve the single-request optimum here.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{histories.pdf}
+\caption{Two hypothetical histories compatible with the same answer. Teal marks the only positive bins. The target between the dotted lines contains zero in A and 30 in B. No fighter telemetry is plotted.}
+\label{fig:example}
+\end{figure}
+
+
+\section{Choosing several requests together}
+\subsection{An exact result under centring}
+A fixed batch is chosen before seeing any answers. Its integer errors may vary within their individual bounds without any further joint restriction. Suppose each prior interval satisfies
+\begin{equation}
+ \ell_{ij}+h_{ij}=j-i .
+ \label{eq:centre}
+\end{equation}
+Thus the half-filled real prefix $p_i=i/2$ is a common midpoint. This condition will be imposed only in the synthetic batch tests.
+
+\textbf{Theorem 2.} Form an undirected graph with prior edges of lengths $h_{ij}-\ell_{ij}$ and one edge of length $2e_q$ for each chosen request $q$. Under (\ref{eq:centre}), the shortest distance from $s$ to $t$ is the exact worst remaining width for this batch.
+
+\textit{Proof.} Let $z$ be the difference of two feasible prefix histories sharing all reports. The absolute endpoint difference in $z$ on each prior edge is at most its width. On a request edge it is at most $2e_q$. Summing along any path bounds the target separation. This upper bound holds even without centring.
+
+For attainment, take $z_i$ equal to undirected distance from $s$ to $i$. By the triangle inequality it obeys every edge bound. Set
+\begin{equation}
+ p_i^+=(i+z_i)/2,\qquad p_i^-=(i-z_i)/2 .
+\end{equation}
+Centring makes both feasible for the real prior inequalities. Floor every coordinate of each vector. Integer bounds are preserved since $v\le u+h$ for integer $h$ implies $\lfloor v\rfloor\le\lfloor u\rfloor+h$. At each node the two rounded values still differ by $z_i$ because $z_i$ is integral. Translate each vector to start at zero. This changes no increments or target differences. Both vectors now represent binary histories. On each request their counts differ by at most $2e_q$, so their integer report intervals overlap. They can share all reports and attain the shortest distance.
+
+\subsection{Optimal fixed budget}
+Each request costs one unit. For a limit of $k$ requests, make layers zero through $k$. Prior edges stay within each layer. Traversing a candidate in either direction advances one layer at length $2e_q$. Start at $(s,0)$ and allow any terminal layer at $t$. A path uses at most $k$ distinct requests. Conversely, for any fixed subset an ordinary shortest simple path uses each chosen edge at most once and can be lifted into the layered graph. The two optima coincide. Predecessors recover a menu.
+
+For values alone, first compute distances using only prior edges. Initialise each subsequent layer with the previous distances. Relax all candidates from the previous layer into the new layer and run a multi-source shortest-path pass on prior edges. Using a lazy heap gives time $O((k+1)((V+M)\log(V+M)+Q))$ and working space $O(V+M+Q)$ including the menu, apart from storage for the $k+1$ outputs. The separate path-recovery implementation retains layer states. This result does not optimise adaptive sequences.
+
+\subsection{Greedy selection can lose almost all the gain}
+Take $2m$ unconstrained binary bins with $m>1$. The target is the first half count. The three exact measurements available are the total, the second half and the first bin. The total alone and the second half alone each leave worst width $m$. The first bin leaves $m-1$, so a greedy choice starts there. Either remaining measurement still permits separation $m-1$. If the total is measured, compensate changes to the unmeasured first-half bins by opposite changes in the second half. If the second half is measured, the remaining first-half bins are free.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{trap.pdf}
+\caption{The greedy example with $m=4$. The target row is unavailable for request. The one-bin measurement wins alone, but the total and outside count together determine the target.}
+\end{figure}
+
+The total and second half together determine the target by subtraction. Greedy reduction is one versus an optimal reduction of $m$. Their ratio $1/m$ tends to zero. This result concerns the specified greedy rule and equal request costs.
+
+\subsection{A failure without centring}
+Consider three blocks of $m$ bins with counts $a,b,c$ constrained by $a+b+c\le m$. Measure $a+b$ and $b+c$ exactly and target $a$. The two measurement edges identify boundaries 0 with $2m$ and $m$ with $3m$. In the undirected graph the distance between these classes is $m$. Every path must cross a whole block or use the prior shortcut of length $m$. Even tightening all pairwise widths first gives the same result: a window of length $r$ has width $\min(r,m)$.
+
+Histories sharing both answers differ in block counts by $(d,-d,d)$. Orient them so $d\ge0$. The history larger in the first and third blocks has at least $2d$ positives. The true width is therefore at most $\lfloor m/2\rfloor$, attained by $(d,0,d)$ and $(0,d,0)$ at that value of $d$. For $m=1$ the exact width is zero and the graph gives one. The batch code rejects asymmetric inputs rather than returning this upper bound as an optimum.
+
+\section{Evaluation design}
+\subsection{Checks independent of the formula}
+The design record fixes the main synthetic seed at 9317. For each $n=3,\ldots,9$ I generated 40 general instances with intervals containing a sampled binary history and 40 centred instances. Each used $n$ random windows and a random target. Every other nonempty window was tested at $e=0$ and $e=1$. The first check enumerated all binary histories, grouped them by each report they could produce and took the largest target spread. A dense reference implementation closed the directed graph using Floyd--Warshall, enumerated feasible integer reports and recomputed target bounds after each answer.
+
+A separate mixed-integer formulation used two binary vectors $x,x'$ satisfying all prior bounds. For target indicator vector $v$ and candidate indicator $q$ it solved
+\begin{equation}
+ \max v^\top(x-x')\quad\text{subject to}\quad
+ |q^\top(x-x')|\le 2e .
+\end{equation}
+The shared-answer condition is exactly this inequality. SciPy's HiGHS interface solved the first eligible candidate per instance and error. This samples only one candidate per instance and error. For centred instances I also compared budgets zero to two with exhaustive subsets of up to six candidates, including all possible reports for each subset.
+
+After these experiments I evaluated a supplementary centred benchmark using seed 9319, 60 cases at each of 8, 12 and 16 bins, ten distinct candidate windows and a two-request budget. Greedy selection takes the largest immediate reduction, breaking ties by menu order. Uniform choice is the arithmetic mean over the 45 pairs. These larger comparisons use the centred graph to evaluate each subset, not independent enumeration of histories.
+
+\subsection{Aviation records and artificial masking}
+In the earlier 23-account register, seven releases gave numerical test durations and two others provided partial evidence of AI time. Neither a per-bin target nor a common menu of admissible windows was available. I did not assign invented control histories to the aircraft. Instead the following tests use real recorded interval sequences, artificial prior bounds and simulated requests. The earlier machine-learning ranking study is separate and no detector was trained here.
+
+For ALFA \cite{alfa}, each of 37 files contributes an ordered binary vector marking consecutive positive status-message gaps strictly over 200 ms. The 2,166 gaps reflect message spacing, not the delay to the first message. File lengths range from 15 to 256. I used all files. The data and earlier aggregate results were already known.
+
+In the initial experiment on both archives I released counts in eight-position windows at stride four, truncating at the end. Each released range extends one count either side of the truth and is clipped to physical count limits. The target has zero-based endpoints $\lfloor n/4\rfloor$ and $\lfloor 3n/4\rfloor$. Offer every valid start at lengths $\lfloor n/6\rfloor$, $\lfloor n/3\rfloor$ and $\lfloor 2n/3\rfloor$, excluding the target itself. The analyst sees only the bounds when choosing. To assess realised width I return the actual count without perturbation at both error allowances. This tests the consequences of an allowed error, not random measurement noise.
+
+The comparison policies are uniform random selection averaged exactly over the menu, the candidate with the widest feasible count range, and maximum overlap with the target followed by least length outside it. Remaining ties use lexicographic endpoints. The original minimax run also used lexicographic ties. After inspecting the ALFA outcome, I tested choosing the exact-answer minimiser first even when the tolerance is one, as justified by the corollary. I retained both runs.
+
+\subsection{Locked transfer test}
+I committed the second test design to the public repository before computing its timing-query outcomes. The previous UAV-SEAD study \cite{sead} had already established the identities and eligibility of the 107 recordings. No file was replaced. I rechecked the content hashes and used the first 256 strictly increasing timestamps from sensor stream \texttt{sensor\_combined}, instance zero. The first 128 intervals set a within-record median. The following 127 indicators mark intervals strictly above that reference. This administrative definition does not label sensor faults.
+
+The locked primary comparison was the difference in realised width between the two tie rules at error one. Overlap and other policies were secondary. Every recording has equal weight. The same masking rule was used without retuning. The two archives have different binary definitions and lengths, so their effects are reported separately.
+
+\subsection{Auditing the release mechanism}
+A deterministic custodian rule is itself evidence. In the initial experiment a count $v$ in a window of length $L$ produced
+\[
+ [\max(0,v-1),\min(L,v+1)].
+\]
+For $L\ge2$ the output uniquely identifies $v$. The left endpoint reveals it when positive. For a zero left endpoint, right endpoints one and two distinguish zero from one. At length one the output is constant. The original solver used only the inequalities and so was conservative relative to a reader who knew this mechanism. I retained those runs for audit and inverted the release rule for every window.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{inverse.pdf}
+\caption{The same eight-bin window under two rules. Each row is one possible true count. Identical horizontal segments indicate indistinguishable releases. Left, every segment is distinct. Right, three counts share each output.}
+\end{figure}
+
+The replacement groups possible counts into disjoint buckets. For size $b$ publish $[h,\min(L,h+b-1)]$ where $h=b\lfloor v/b\rfloor$. This interval is exactly the inverse image of the released label. A final bucket may be a singleton. Multiple releases may still jointly identify counts. There is no privacy guarantee.
+
+I fixed the review comparisons in a repository commit before running them on these known data. I kept the original stride, menu and target. The main revision uses $b=3$ and one exact answer. The geometric policy minimises symmetric difference, with lexicographically earliest endpoints for ties, as does minimax within its own ties. A stronger comparator takes the best minimax score among \emph{all} geometric minimisers. Strict improvement against this comparator requires leaving that family. It uses the same score and serves to isolate the effect of ties. I also used $b=2,4$ and moved the original target flush to either end at $b=3$, preserving its length. These are descriptive sensitivity checks on reused observations.
+
+
+\section{Results}
+\subsection{Correctness and batch behaviour}
+Across 560 synthetic instances, all 24,640 candidate and tolerance scores matched enumeration and the dense calculation. Only 2,595 scores strictly reduced prior width. All 1,120 mixed-integer comparisons agreed. I reconstructed two feasible histories sharing a report and attaining the stated separation for every one of the 24,640 scores. The 1,680 centred budget values agreed with enumeration, and recovered menus attained those values. The comparison implementations share generated instances. None of these checks is an independent human replication.
+
+In 180 supplementary two-request cases, mean width was 2.578 before requests, 1.891 for uniform pairs, 1.078 for greedy and 0.839 for the optimum. Joint selection strictly beat greedy in 39 cases and tied in 141. I checked the greedy construction for $2\le m\le128$, including direct history enumeration through $m=5$. Enumeration of block counts for $1\le m\le32$ reproduced the asymmetric failure family. These finite checks supplement the proofs.
+
+\subsection{What changed after correcting the release rule}
+With the original rule, 549 of 555 ALFA releases and all 3,424 UAV-SEAD releases revealed their own count. Inverting the rule reduced mean initial target width from 6.378 to 0.541 on ALFA and from 17.832 to 1.935 on UAV-SEAD. Exact local counts need not identify an overlapping target. The target was already identified in 27 of 37 and zero of 107 files respectively after inversion.
+
+The original locked comparison remains informative about the implementation. On ALFA at allowance one, the exact-first tie rule reduced mean realised width from 3.919 to 3.027 under the original inequalities. On UAV-SEAD both rules made identical choices on all 107 files. The primary paired difference was zero. Because the rule was invertible, I withdraw any interpretation of the old widths as unavoidable uncertainty for a reader familiar with the mechanism.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Revised central target, groups of three. Mean widths in counts. Worst is computed before the answer. Actual uses the hidden count. Lower is better within each archive.}
+\label{tab:central}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Policy & ALFA & UAV-SEAD\\
+\midrule
+Initial & 8.351 & 15.897\\
+Uniform, worst &7.018&13.089\\
+Geometry, worst &3.622&6.551\\
+Best geometric tie, worst &3.189&6.084\\
+Minimax, worst &3.054&5.561\\
+\midrule
+Geometry, actual &1.649&6.505\\
+Minimax, actual &1.486&5.542\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The revised comparison in Table~\ref{tab:central} has two interpretations. Against the first geometric minimiser, minimax strictly improved the guarantee in 15 of 37 and 48 of 107 files. Against the best geometric tie this fell to 3 and 27. On ALFA, tie handling alone accounts for 16 of the 21 counts saved in total. On UAV-SEAD, it accounts for 50 of 106. The modest residual gain on ALFA is especially important when deciding whether the extra calculation is worthwhile.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{gains.pdf}
+\caption{Strict improvements over the first geometric minimiser. Labels give target position and bucket size. Teal counts files where no geometric minimiser was optimal. Navy counts files where a different tied option sufficed. Totals use different file counts in the two panels.}
+\label{fig:gains}
+\end{figure}
+
+Across all five designs in Figure~\ref{fig:gains}, 147,395 scores agreed with explicit answer enumeration. Separate paired binary programmes confirmed the two primary policy scores in every central size-three case (288 checks including coincident choices). The design matters. For eight bins, sizes two and four leave a final singleton at count eight, whereas size three groups six through eight. At both sizes two and four the central target was already identified on 26 ALFA files. Larger buckets need not give less information when partitions are not nested.
+
+\subsection{A better guarantee can give a worse answer}
+On the central size-three test the minimax choice improved realised width in five ALFA files and worsened it in two. On UAV-SEAD there were 47 improvements and zero losses. The remaining files tied. In ALFA file 23 all 21 target bins in $[10,31)$ were positive. Geometry chose $[3,31)$, guaranteeing width three but realising zero. Minimax chose $[10,24)$, guaranteeing two and realising two.
+
+Moving the target to the start of the ALFA records reversed the mean realised comparison. Minimax gave 3.027 against 2.324 for geometry, with 11 losses and six wins. At the end the means were 2.054 and 1.784, with 12 losses and nine wins. This is a reason to use the rule only when the largest remaining ambiguity is the relevant objective. Choosing the best expected answer would require additional assumptions about histories and errors.
+
+
+\subsection{Computation time}
+I timed complete menu scoring on one generated instance per size, with one warm-up and three timed runs, seed 9318, on Windows x86-64 with Python 3.13.14, NumPy 2.4.4 and SciPy 1.17.1. The dense implementation uses vectorised updates and converts its matrix to Python lists. Sparse timings include feasibility checks and reweighting. All timed methods returned the same scores. These timings compare particular implementations on a single machine.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{runtime.pdf}
+\caption{Median time for the full menu, including preprocessing. Dense variants share all-pairs closure. The sparse method uses four searches after feasibility processing. Both axes are logarithmic.}
+\label{fig:runtime}
+\end{figure}
+
+At 512 bins and 943 candidates the median sparse time was 6.96 ms. Dense closure with explicit answer enumeration took 199.57 ms and dense closure with the formula took 317.52 ms. The latter was slower despite less scoring work, so the timings cannot isolate an advantage for the formula alone. Separate traced peaks were 333,952 bytes for sparse scoring and 8,066,184 bytes for each dense variant. Traced allocation is not process memory.
+
+A supplementary comparison used the same formula with four direct Bellman--Ford passes instead of reweighting and Dijkstra. Over six interleaved runs at 512 bins the respective medians were 13.70 and 6.76 ms. This smaller difference is more informative about the choice of graph implementation. Dense closure may be reusable when many different targets share one archive. The present comparison assumes one target per run.
+
+\section{Discussion and limitations}
+The single-window result separates what is known now from what can be guaranteed before requesting data. The proof supplies two concrete records consistent with the same answer. These are hypothetical witnesses to ambiguity. Once an actual report arrives the analyst should update the constraints and compute the new interval, which may be narrower than the guarantee.
+
+The results require one aligned binary series and contiguous counts. Missing identities, mixed software versions, systematic clock error and claims phrased as approximate durations cannot be translated into integer inequalities without additional evidence. The model detects inconsistency through a negative cycle but does not identify a minimum set of erroneous reports. It does not handle response refusal or correlated error restrictions. The centred batch algorithm is not used on the asymmetric archive challenges.
+
+Both benchmarks impose restrictions on otherwise observed data. Their results depend on target location, menu design, interval lengths and masking. The 144 files across two archives should not be interpreted as independent aircraft or combined into a population estimate. No attempt is made to transfer a message-spacing result to the performance of an AI pilot. A direct application would require records linking occupancy and authority to the same clock and a custodian able to supply additional approved counts.
+
+\section{Conclusion}
+For one contiguous measurement the worst-case target width is the smaller of its prior width and an endpoint matching cost plus twice the error allowance. Under centring, a budgeted shortest path solves joint selection. The greedy and asymmetric examples show that neither myopic planning nor an unrestricted extension of the batch rule is justified. For unmanned fighter trials, the first priority is a verified link between the flight clock and the source of control. Where only counts are released, understanding the disclosure rule comes before optimisation. The gains beyond geometric tie selection were uneven. The next test is a prospective audit using a naturally restricted, time-aligned archive and independently verified records of authority.
+
+\section*{Reproducibility and disclosure}
+\availability
+
+The accompanying release includes saved computational checks, code, seed records, the original timing runs and audit inputs. This manuscript consolidates earlier reports and reuses their register and timing inputs. The transfer protocol was committed before extraction of its new outcomes. Earlier public-report coding was exploratory and lacks independent human verification. OpenAI Codex assisted with literature screening, derivations, software, experiment execution, analysis and writing. No independent authorship or peer review of the proofs is implied.

@@ -1,6 +1,6 @@
 {
   "archive_origin_date": "2026-11-30",
-  "manifest_generated_utc": "2026-12-19T11:34:08.348891+00:00",
+  "manifest_generated_utc": "2026-12-19T11:51:52.248564+00:00",
   "files": [
     {
       "path": "00_admin\\acquire_alfa_annotation_replay_v0_1.py",
@@ -8748,6 +8748,11 @@
       "sha256": "8a0f118140f4e57a27a80aa2c069175baa2aaa7530214d551c09e52c9ed44d1f"
     },
     {
+      "path": "07_logs\\part_95_checks.json",
+      "bytes": 928,
+      "sha256": "ef022e9033882739f9a3a8fcd45d2bafbb5ab152e861f307671d0464c35aef8c"
+    },
+    {
       "path": "07_logs\\parts_40_41_archive_checks.json",
       "bytes": 480,
       "sha256": "c7d4a32078611f2e580e50a696ef48d6a48e408872ff27c23575a2c50c1175c5"
@@ -9076,6 +9081,351 @@
       "path": "08_reproducibility\\uav_policy_score_replay_v0_1.zip",
       "bytes": 1545781,
       "sha256": "ec90a660dcd51a40fb26355020324a4c9ba4387a9ed9e6e8e2c7498bd6cd5767"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\ACM.pdf",
+      "bytes": 207306,
+      "sha256": "9fda6bac86f833030ed3f7096a6a577fe928b1b70a5be78950c76745d6b17a10"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\ACM.tex",
+      "bytes": 1964,
+      "sha256": "e8ea075591ab8bf90e5996fc500ece863deadcf59fcbe5bade7716db75267b2f"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Anonymous.pdf",
+      "bytes": 176855,
+      "sha256": "c8443eac03f905c0eff8d87a3789b1683a56ca6b33e626b865dbcdf101defee1"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Anonymous.tex",
+      "bytes": 1663,
+      "sha256": "6f8fef9219625db0ebc218f04bf09939a9af15aebf251456bddc06b642bab976"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\attainment.json",
+      "bytes": 192578,
+      "sha256": "ea3e64255075f80773fc851b0a624e4d4c7b6c9e1b6d8279aabed5a7fb9b9335"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\audit.csv",
+      "bytes": 69370,
+      "sha256": "af02491e0cceea82e9e446d2be85462a725461416f9aa42fda74a0ccd7f4da80"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\audit.json",
+      "bytes": 5164,
+      "sha256": "47ca86b58027234ecbbb9997b12f046400ae61bf2b975fb556cd3b875b0160c9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\audit.py",
+      "bytes": 4048,
+      "sha256": "0030601593c6c3f380bf977a503a3c20a90b4a830f60735fb998be07260e41ca"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\batch.csv",
+      "bytes": 4479,
+      "sha256": "fc78c13e62f2c23fd91fa921f694ddc91574433ca38522395fe593b237097857"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\batch.json",
+      "bytes": 198,
+      "sha256": "f052c1e984e48c61ef55cef1c05026dac0a5a2ce8358d76d6159cfaad59c0f38"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\batch_study.py",
+      "bytes": 2712,
+      "sha256": "742bf5816bdebfc9f8d479bb35d41802dad575d5698b4a12a36d8a51ba7244b9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\benchmark.json",
+      "bytes": 1682,
+      "sha256": "06b8c0ce1c92357ce6455f26af318950017bea5e88922b643d40d87157e71ab7"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\benchmark.py",
+      "bytes": 8044,
+      "sha256": "d1104365e8299f6f773bb29de73bc2a8bf8e0ce0d5ffff2ad9f5fe7228f73050"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\binary_checks.csv",
+      "bytes": 7887,
+      "sha256": "702711415b76123eca63598554954888c068af047c636cab6555b5782ad1bcd3"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\body.tex",
+      "bytes": 36397,
+      "sha256": "883b2e7ceddbca13b08d443dbd5efd117a0efc0257a97df823cc652d91313a85"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\candidates.csv",
+      "bytes": 148939,
+      "sha256": "5a970d44d30424b70052a1bbc9c37d1583c9c6ab5010b01a5a27d86632d635c5"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\certificates.py",
+      "bytes": 2389,
+      "sha256": "e9e8917b595f97b23d5c7a90e7bc73fd3b2ea08cf4889142aa1f67899afbdeb6"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\check_claims.py",
+      "bytes": 2846,
+      "sha256": "06723af251b9a4ea0fd46eb8a81316a533aa2a7657c5d7b233d765c3a3a6c7a3"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\direct_timing.csv",
+      "bytes": 1248,
+      "sha256": "e67708870002a52bad431eaad8f19f292d995c5eb4a05a5d614152ec1d576552"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Elsevier.pdf",
+      "bytes": 194039,
+      "sha256": "ab182f3ce75f454f6fc65666009de10847a852a7bf290ec9c793b1d532f64a00"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Elsevier.tex",
+      "bytes": 1978,
+      "sha256": "3b652b972df9b09bf187082f0928a7841d9fb1af2ae50d0b10245c587d6010f9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\extract.py",
+      "bytes": 1404,
+      "sha256": "31907e26ce80ffc94addeda092a5b11e8ffbdd6454d6276966bc78345099302d"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\failure_family.csv",
+      "bytes": 281,
+      "sha256": "4c3c6783adccc52fe5599374ef13cae53521e274c5fb5ce4cb227d3fe541b4ae"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\figures.py",
+      "bytes": 2105,
+      "sha256": "f2941f58b5724810c8db402105544a19dcd82a3b8ccd34fcb7c37fbb3de948e9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\files.csv",
+      "bytes": 7183,
+      "sha256": "8ca4bce9db56b5894d74c94a2796f2099ad25ac8a2253d437fa50f431aa14a52"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\followup.json",
+      "bytes": 635,
+      "sha256": "6bc3fde7fe5f10471271e62bb00971867804b08c577a49bad9f6f15ba8325a52"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\followup.md",
+      "bytes": 1039,
+      "sha256": "be78cff06b69912a53575c70cce58c6f657500facdfcfd1397568fe8804aae36"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\followup.py",
+      "bytes": 4134,
+      "sha256": "1cb1b75f4c7a87f6342f75c16a650c7d6c51d78cb94b22d8f5f69c98730bf8a3"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\formats.py",
+      "bytes": 3898,
+      "sha256": "c3a069631ebf2f6c7d4f892ed1193522e5c292c0f97f1b1b945c17e8cbbcf158"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\gains.pdf",
+      "bytes": 19910,
+      "sha256": "f983d59927fd0dcd58d9f690dfea8f33215e9f275c0cf1fe3a896d5647220fec"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\gains.png",
+      "bytes": 60132,
+      "sha256": "23b5b05d7aa267a26c02f3b26a5cacf5c05a8f9041f314f52a365e2f715eadab"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\gap_records.json",
+      "bytes": 51547,
+      "sha256": "70de87d96daafc2700abaab8fdb29744e1214e57016ecd015c920ab3d8afecd8"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\histories.pdf",
+      "bytes": 15735,
+      "sha256": "0ecbe4644ee0693574742fadd3a6a6fb74312c66b3006bec2ad2d3e29623d64a"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\histories.png",
+      "bytes": 35772,
+      "sha256": "836fa0aeb245412dd32760c40fc8de4d97832828bb21f2050c4a74c5563241f1"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\IEEE.pdf",
+      "bytes": 170382,
+      "sha256": "b8b38c8e343967195f09b3aade82f99c28c6f86efa748ce96f9fef722eb9c0f3"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\IEEE.tex",
+      "bytes": 2068,
+      "sha256": "38a2cfe97f5d05016c37d2c435a49f48ec1b52debcbcb5008d7053ad2c8e1366"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\inverse.csv",
+      "bytes": 2296,
+      "sha256": "c379bfad0475cf84775bbfb5c11e6cf3fd81e62540aecddd9f3d6ee4871ed741"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\inverse.pdf",
+      "bytes": 19232,
+      "sha256": "e4edac10038c635274563f71a395bb41aa984b1d8ff37a1aa14a0de733ed1675"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\inverse.png",
+      "bytes": 47213,
+      "sha256": "fef0bf749840e091f8d2320b181a148a39a75f48aeaa476397d3c14af87ed5bc"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\literature.json",
+      "bytes": 4308,
+      "sha256": "c86702e57de836fb0a0d5c661280988cdb6b96473720604615671d677ce847d1"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Preprint.pdf",
+      "bytes": 177930,
+      "sha256": "d235cb9d5c28f42343568b8b7e568f3a2c8bcc05c36b601d99a558b57945d4b0"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Preprint.tex",
+      "bytes": 1992,
+      "sha256": "4c55884a7953e2685b526646410aaab75f3396ed0dc1e5b4d487bdee146a5c58"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\protocol.md",
+      "bytes": 3046,
+      "sha256": "30ad9886a9e4f7d45d80ad8ebf386a36879f586a2ce6ee613971d0995f8dacab"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\README.md",
+      "bytes": 4830,
+      "sha256": "0dbc73f2c687d1c91916b8f3ab5aaa1236176ed45f5110d26b253c4aa0f85646"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\refs.tex",
+      "bytes": 4722,
+      "sha256": "57764bce870a0d5b01316884c85ef693c8fa3211c1132c71cc9072e0b36b45c7"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\report_references.json",
+      "bytes": 18624,
+      "sha256": "2accf0a6ce4b77d4e3f66ed6819aaeccfd25d1a212fad0dbf60aaecc5f3cdc06"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\report_search.json",
+      "bytes": 10140,
+      "sha256": "36c850f478026d8d0d886b131187c07ebbc86ffe51a515a0de33a68a6d998fbf"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\reports.json",
+      "bytes": 16466,
+      "sha256": "691bb5e4b9e79678468848a2fe0c5fcca3e5701102af0a1e5f9902eff68a9439"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\REVIEW.md",
+      "bytes": 4903,
+      "sha256": "8cb805e96db4216fe6ea8a14c453134344c513d8d915cadee95b9a4b6cb41cb1"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\review_figures.py",
+      "bytes": 2209,
+      "sha256": "01089d6c6d00314d1cb7efb51953484c1a81d9274aed70d05c4c2c2237b10a4b"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\review_plan.md",
+      "bytes": 1886,
+      "sha256": "65ba305376a0d866c2c08993ba0834023a262d87a47fbe0de98dfdc33761caa9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\runtime.pdf",
+      "bytes": 16151,
+      "sha256": "4b1604a020d05458ea76416a48ca2d15f3d436830b2f310f6701d77784d32320"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\runtime.png",
+      "bytes": 90819,
+      "sha256": "a8d12e0bd09a71edc92dc95fa04e74e5b79e659ef60b9122522553ace67f7f79"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\secondary.csv",
+      "bytes": 1032,
+      "sha256": "e9499b0fd86a1da417873486e5c641aa54dce02b1f7181253b1298e799382ee9"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\small.csv",
+      "bytes": 47345,
+      "sha256": "a16a94717e0b18757475dc9fc5df0a035e6ba7ef6718b47813e0188ebbe8d21b"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Springer.pdf",
+      "bytes": 191807,
+      "sha256": "f683ed1653447d722377335733cf09e33413d96a80eed4da2ab35b291a81c4bd"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Springer.tex",
+      "bytes": 1983,
+      "sha256": "0ece41e311057b0afad2a0c99e69b3c99c7a58096045ea349de5e6c5ee698541"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\Study-final.zip",
+      "bytes": 1328738,
+      "sha256": "829058eadebb9b789f1d8ce36fbd90cefe26d47d30b0880961949d6be579167c"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\timing.csv",
+      "bytes": 793,
+      "sha256": "b587d605b58dabd7dd51cb84145ee8fc0b9b3d01c75956d0c3182c3993f19ed3"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\transfer.csv",
+      "bytes": 24377,
+      "sha256": "ad0a4520c71622bebb442da11bfdd9145f2827fb4d144046efe32f798127656d"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\transfer.json",
+      "bytes": 1291,
+      "sha256": "06fe1fa226e4fcf5e4e15a081a840e37a5e76c475d5fdf3783a311a5245b6022"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\transfer.py",
+      "bytes": 2443,
+      "sha256": "a95308f040b1d3a9eac5dedbd660320da9422be20bdb620bb1a0884d69d83d1b"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\transfer_inputs.json",
+      "bytes": 31356,
+      "sha256": "45b863a8076bf88310428eb066de4fcaaf941cfadca1029d8161d875aac6d539"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\transfer_protocol.md",
+      "bytes": 1872,
+      "sha256": "34ad563e1d620a509d32c1b1e147d0dea0745439e5cf08338fb53aa9fc35a985"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\trap.pdf",
+      "bytes": 19243,
+      "sha256": "ea36741ba08273646f2d5d22cbfed775517fcf1cea5390a6db231ada1d206176"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\trap.png",
+      "bytes": 36005,
+      "sha256": "eb233a458d24fbcde4b2e14f5b88d78b3b1452608aca51c041a0f3b0d5cfce07"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\validate.py",
+      "bytes": 1274,
+      "sha256": "0285e57b31cd3c615f7043b5671eb5fa8cebc1a59a8e8b913ad30e4f9aad920f"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\verify.py",
+      "bytes": 1624,
+      "sha256": "165ecf8c12f16f116ef263f90af2ec1c0fe90fb4bee21b35006c86429df66659"
+    },
+    {
+      "path": "09_compilation\\aircraft_final\\windows.py",
+      "bytes": 2685,
+      "sha256": "9e2d04ff53591b5703ef07e5f5f97fa2335b5c1eedce4a9f9569a17be8180f59"
     },
     {
       "path": "09_compilation\\aircraft_v1\\ACM.pdf",
@@ -10019,8 +10369,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 29255,
-      "sha256": "9f7d77e9f20a69ab696eb24d62d0bf18fbadb8d7465f66a2db324d1f1a4a10b6"
+      "bytes": 29832,
+      "sha256": "0c9b56d6bf0db8ab9a3cea94d17d8c55bfca2fbe9fac14f4ef39e9962d96ed6b"
     }
   ]
 }
