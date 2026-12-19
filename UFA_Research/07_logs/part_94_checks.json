@@ -1,0 +1,33 @@
+{
+  "zip_members": 54,
+  "crc_and_bytes": true,
+  "reproduced": [
+    "small.csv",
+    "files.csv",
+    "candidates.csv",
+    "benchmark.json",
+    "attainment.json",
+    "secondary.csv",
+    "followup.json",
+    "transfer.csv",
+    "transfer.json",
+    "batch.csv",
+    "batch.json",
+    "failure_family.csv"
+  ],
+  "excluded": [
+    "environment",
+    "runtime and memory measurements"
+  ],
+  "source": "derived inputs",
+  "pages": {
+    "Preprint": 11,
+    "IEEE": 6,
+    "ACM": 11,
+    "Elsevier": 16,
+    "Springer": 13,
+    "Anonymous": 11
+  },
+  "transfer_design_commit": "9f3c64e81759d1699fd91eb2d9eb9a3ddc9a032a",
+  "limits": "Local reproduction only. No independent review or priority claim."
+}

@@ -1,0 +1,15 @@
+\documentclass[manuscript,nonacm]{acmart}
+\usepackage{amsmath,graphicx,booktabs,url}
+\settopmatter{printacmref=false,printfolios=true}\setcopyright{none}
+\newcommand{\availability}{I am a B.E. student in Computer Science and Engineering at RNS Institute of Technology, Bengaluru, India. I conducted this work independently, without institutional support. The \href{https://github.com/izhan0102/ai-unmanned-fighter-research/tree/main/UFA_Research/09_compilation/aircraft_v3}{research archive} accompanies this paper.}
+\begin{document}
+\emergencystretch=2em
+\title{Which Flight Log Window Should We Request? Exact Minimax Bounds for Uncrewed Aircraft Records}
+\author{Muhammad Izhan}\affiliation{\institution{Independent researcher}\city{Bengaluru}\country{India}}
+\begin{abstract}
+A flight archive may offer counts over selected time windows while withholding the underlying record. Which additional count best constrains a target interval? For binary histories with integer bounds on contiguous sums, I derive the exact worst remaining width for one request with bounded additive error. Four shortest-path searches after feasibility processing suffice to score each candidate in constant additional time. The same choice is optimal at every common error radius. For constraints centred at half the window length, a layered shortest-path algorithm selects an optimal fixed batch. I give counterexamples to extending this batch rule without centring and to relying on greedy selection. The single-request formula matched 24,640 exhaustive scores and 1,120 mixed-integer checks. On artificially masked timing records, the exact choice strictly improved on maximum overlap in 6 of 37 ALFA files and 40 of 107 UAV-SEAD recordings. It tied elsewhere. A secondary tie rule helped on ALFA but changed no choices on the second archive. These experiments measure recoverability of recorded counts, not aircraft performance.
+\end{abstract}
+\maketitle
+\input{body}
+\input{refs}
+\end{document}

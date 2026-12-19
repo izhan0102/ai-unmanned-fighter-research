@@ -1,5 +1,9 @@
 # AI-driven unmanned aircraft research
 
+**Which Flight Log Window Should We Request?** | [Updated paper](UFA_Research/09_compilation/aircraft_v3/Preprint.pdf) | [Code and data](UFA_Research/09_compilation/aircraft_v3/README.md) | [Download study](UFA_Research/09_compilation/aircraft_v3/Study-v3.zip)
+
+I derive an exact rule for requesting one additional count from an incomplete flight record and a joint rule under symmetric bounds. I tested both the guarantees and their limits. The archive experiments use artificially masked UAV timing records. Earlier versions follow below.
+
 **Evidence and Uncertainty in AI-Controlled Uncrewed Aircraft** | [Revised paper](UFA_Research/09_compilation/aircraft_v2/Preprint.pdf) | [Study package](UFA_Research/09_compilation/aircraft_v2/Study-v2.zip) | [Independent review sheet and instructions](UFA_Research/09_compilation/aircraft_v2/Review-v2.zip)
 
 The [23-report revision](UFA_Research/09_compilation/aircraft_v2/README.md) supersedes the initial nine-report draft. It identifies two partial disclosures of AI control time and examines why matching aircraft, functions and time windows matters. Human verification remains open. Earlier entries below preserve the research history.
