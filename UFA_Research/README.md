@@ -1,5 +1,9 @@
 # UFA research workspace
 
+**AI and Unmanned Fighter Aircraft** | [Read the paper](09_compilation/aircraft_v1/Preprint.pdf) | [Download the study](09_compilation/aircraft_v1/Aircraft-study.zip) | [Inspect the evidence](09_compilation/aircraft_v1/reports.json)
+
+The new [aircraft study](09_compilation/aircraft_v1/README.md) examines nine flight reports across five countries. Four describe an uncrewed aircraft carrying out an automated flight function. One explicitly attributes that combination to AI. The paper distinguishes public reporting from aircraft performance and keeps the UAV data examples separate.
+
 **19 December 2026** | [Read the paper](09_compilation/paper_v1/Preprint.pdf) | [Publication kit](09_compilation/paper_v1/Publication-kit.zip) | [Calculations and limits](03_notes/part_91_weight_sensitivity_and_manuscript.md)
 
 Moving five percentage points of evaluation weight between two ALFA sessions can make both AP and ROC AUC favour either training policy, depending on the direction. Every session remains in the analysis. The [six manuscript layouts](09_compilation/paper_v1/README.md) report an exploratory result on offline UAV fault data. No priority, aircraft capability or publication status is claimed.

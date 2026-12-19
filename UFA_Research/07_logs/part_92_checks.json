@@ -1,0 +1,19 @@
+{
+  "pages": {
+    "ACM": 10,
+    "Springer": 13,
+    "Elsevier": 15,
+    "IEEE": 6,
+    "Preprint": 11,
+    "Anonymous": 11
+  },
+  "matched_report_links_per_pdf": 9,
+  "anonymous_identifiers_excluded": true,
+  "inputs_match_originals": 3,
+  "isolated_standard_library_replay": true,
+  "synthetic_examples": 3,
+  "rejected_fixtures": 9,
+  "zip_files": 38,
+  "zip_sha256": "1531a973665a80cd30842b5aa92785f2ed9c2bb0840579bc7b0059c2a6125858",
+  "limits": "One coding process, no aircraft logs for the proposed checker. PDF layout review does not establish venue compliance."
+}

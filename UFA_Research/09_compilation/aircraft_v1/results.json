@@ -1,0 +1,148 @@
+{
+  "report_ids": {
+    "uncrewed": [
+      "R1",
+      "R2",
+      "R3",
+      "R5",
+      "R6",
+      "R8",
+      "R9"
+    ],
+    "function": [
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7"
+    ],
+    "AI": [
+      "R4",
+      "R5",
+      "R7"
+    ],
+    "oversight": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8"
+    ],
+    "minutes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "active_minutes": [],
+    "UF": [
+      "R2",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "UA": [
+      "R5"
+    ],
+    "UFT": [
+      "R2",
+      "R5"
+    ]
+  },
+  "totals": {
+    "uncrewed": 7,
+    "function": 6,
+    "AI": 3,
+    "oversight": 6,
+    "minutes": 3,
+    "active_minutes": 0,
+    "UF": 4,
+    "UA": 1,
+    "UFT": 2
+  },
+  "countries": 5,
+  "omit_one_country": {
+    "Australia": [
+      "R5"
+    ],
+    "India": [
+      "R5"
+    ],
+    "Sweden": [
+      "R5"
+    ],
+    "UK": [
+      "R5"
+    ],
+    "US": []
+  },
+  "test_duration_ceiling_minutes": 310,
+  "illustrations": {
+    "short": [
+      5,
+      5
+    ],
+    "long": [
+      50,
+      50
+    ],
+    "partial": [
+      20,
+      35
+    ]
+  },
+  "timing": {
+    "pooled_above": 1693,
+    "pooled_n": 2166,
+    "median_ms": 492.524432,
+    "equal_file_fraction": 0.8533278957808539,
+    "pooled_fraction": 0.7816251154201292,
+    "files": 37
+  },
+  "intervals_pp": {
+    "-5": {
+      "AP": [
+        -0.12367609460732944,
+        -0.05334286856817954
+      ],
+      "AUC": [
+        -0.4096790623846829,
+        -0.38132965228630583
+      ]
+    },
+    "0": {
+      "AP": [
+        1.4888133669766928,
+        1.5756188559861102
+      ],
+      "AUC": [
+        -0.17692263579658868,
+        -0.1520296906169588
+      ]
+    },
+    "5": {
+      "AP": [
+        3.1013028285607156,
+        3.2045805805403997
+      ],
+      "AUC": [
+        0.05583379079150551,
+        0.07727027105238818
+      ]
+    }
+  },
+  "external_AP_pp": [
+    -11.17521367521367,
+    -2.205849705849694,
+    -2.0606060606060628
+  ],
+  "external_mean_pp": -5.1472231472231424,
+  "sha256": {
+    "reports.json": "689d5f20bd1b76402650aad98286aba34c35b31a4e9e52fc170f6a9ac55b7f8b",
+    "illustrations.json": "8587e29385b0e2bd5e69e873df4d86c7a386ffaa957a75c79b775ea0df8b3234",
+    "fold_metrics.json": "f5b96c4cc842e19e47fe00d61c03c98d40611f4c74dbf7658c63d86d9a2a5aa9",
+    "gap_records.json": "70de87d96daafc2700abaab8fdb29744e1214e57016ecd015c920ab3d8afecd8",
+    "sensitivity.json": "f2ef04ae97d9f8217d2bbc92ae80026c5ca4846f34ba2b4543d9116fa79bfcc3"
+  }
+}

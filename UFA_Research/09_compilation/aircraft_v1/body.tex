@@ -1,0 +1,190 @@
+\section{What flew, and who was in control?}
+
+A fighter can fly under artificial intelligence (AI) control with a pilot in the cockpit. An aircraft with an empty cockpit can be under direct human command. Both descriptions fit recent demonstrations, yet neither alone describes an AI-driven unmanned fighter. In the United States, DARPA reported that AI agents flew a modified F-16 while a safety pilot remained aboard \cite{R4}. In Australia, Boeing reported that one operator in another aircraft controlled two uncrewed MQ-28s alongside a digital participant \cite{R8}. The first account establishes a software role. The second establishes where the human operator sat.
+
+This distinction changes the engineering question. Removing a pilot from an airframe changes where supervision takes place. Assigning a function to software changes who or what can make a particular decision. Demonstrating that the function can execute once says little about its availability across an entire flight. A comparison that treats all three as a single scale of autonomy loses the properties it is meant to measure.
+
+I ask three questions. Which public accounts explicitly connect an uncrewed aircraft to a demonstrated automated flight function? Which also identify AI as the means of control? Can a reader determine how much of a test actually exposed that function to live flight? I examine nine dated accounts from five countries, then propose and test a way to report the missing information. Two public UAV datasets provide separate examples of the consequences of loose definitions of time and evaluation units.
+
+The term \emph{fighter} here refers to the research question, not a classification assigned to every vehicle. The evidence includes modified fighters, collaborative combat aircraft, uncrewed test platforms and a flying-wing technology demonstrator. They answer different parts of the question. The unit of analysis is a published account of a flight event. I make no estimate of a country's readiness or the reliability of a fielded aircraft.
+
+\section{Prior work and engineering context}
+
+The UK Royal Air Force's 2024 Autonomous Collaborative Platform strategy states an intended direction for development \cite{raf}. A strategy serves a different purpose from a report of a completed flight. I use the strategy as context and the UK Ministry of Defence's Taranis account as flight evidence. The same distinction applies when a prototype is described in terms of what a future production aircraft should do.
+
+Aviation research offers more precise ways to describe the division of responsibility. EASA's civil aviation concept paper discusses human oversight in Level 2 applications \cite{easa}. The Monitoring ICAROUS project considers how structured requirements can be connected to monitors for autonomous systems \cite{icarous}. NASA's standard for models and simulations ties credibility to the proposed use of a model and acceptance criteria \cite{nasa}. These sources motivate separate questions about responsibility, observations and model validity. They do not certify any aircraft considered here.
+
+Existing UAV anomaly research also shows why the experimental unit needs to be explicit. Wang et al.\ evaluate forecasting and alarm behaviour on ALFA and UAV-SEAD \cite{wang}. Kim et al.\ show that scoring conventions can strongly affect conclusions in time-series anomaly detection \cite{kim}. I use saved evaluations of training policies to demonstrate a related problem with aggregation. No UAV score is converted into a fighter performance prediction.
+
+\section{Study design}
+\subsection{Selection and scope}
+On 19 December 2026 I searched public agency and manufacturer sites for flight announcements using platform names and terms including first flight, autonomy, flight test, AI and safety pilot. I selected English-language reports of physical flights from 2014 through 2025 to include contrasts between crewed AI trials, uncrewed demonstrations and collaborative prototypes. The sample spans the United Kingdom, United States, India, Sweden and Australia. It deliberately includes two Skyborg tests on different platforms. Reports from the same programme are correlated.
+
+I excluded strategy documents, proposed flights, simulations alone and duplicate syndications from the nine records. When a flight included both physical and digital participants, only physical aircraft counted as flown. I used the release text and captions, excluding embedded video and linked documents. Table~\ref{tab:records} gives the complete set. References link to the primary reports. The accompanying data file gives dates, issuers, locators and coding reasons. This is a purposive comparison, without an exhaustive search denominator, random sampling or independent second coding.
+
+\begin{table}[tb]
+\centering\small
+\caption{Flight accounts in publication order. Years refer to release dates. The final column identifies the observed distinction used in coding.}
+\label{tab:records}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lp{.28\linewidth}p{.52\linewidth}@{}}
+\toprule
+ID & Platform & Evidence in the report\\
+\midrule
+R1 & Taranis, UK \cite{R1} & 2014. Uncrewed first flight under test pilot command.\\
+R2 & UTAP-22, US \cite{R2} & 2021. Skyborg flight behaviours with ground and airborne monitoring.\\
+R3 & MQ-20, US \cite{R3} & 2021. Two aircraft flew autonomously with ground monitoring.\\
+R4 & X-62A, US \cite{R4} & 2023. AI flew a modified fighter with a safety pilot aboard.\\
+R5 & XQ-58A, US \cite{R5} & 2023. A learned agent flew an uncrewed jet during a three-hour sortie.\\
+R6 & Flying wing, India \cite{R6} & 2023. DRDO reported an autonomous landing in a tailless configuration.\\
+R7 & Gripen E, Sweden \cite{R7} & 2025. Control passed to an AI agent. The account identifies a pilot role.\\
+R8 & MQ-28, Australia \cite{R8} & 2025. One airborne operator controlled two real aircraft and a digital participant.\\
+R9 & YFQ-42A, US \cite{R9} & 2025. Prototype flight contributed data to continuing evaluations.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What qualifies as evidence?}
+I recorded six fields per report. A dash in Figure~\ref{fig:reports} means that the criterion was not established in the selected account. It can reflect a contrary statement, an omission or insufficient precision.
+
+\begin{enumerate}
+\item \textbf{No crew.} The report describes the focal platform as unmanned or uncrewed, including a caption or explicit platform description. A remote operator is compatible with this code.
+\item \textbf{Flight function.} An automated system carried out an identified flight behaviour during the event. The presence of software, a general platform designation or an aim to assess autonomy is insufficient.
+\item \textbf{AI.} The account explicitly attributes flight control to AI or machine learning. The word autonomous alone does not qualify.
+\item \textbf{Human role.} The account identifies pilot involvement, operator control or a monitoring station for that event. A monitoring station is evidence of supervision arrangements, without establishing staffing, workload or override authority.
+\item \textbf{Test time.} The account gives a numerical duration for an identified physical flight or test. A flight count, a maximum across a series or the term multi-hour does not qualify.
+\item \textbf{Active time.} The report quantifies how long a specified automated function exercised authority, either directly or by identifiable start and end times.
+\end{enumerate}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{reports.pdf}
+\caption{Evidence in nine public accounts. Shading indicates an explicit report under the stated rule. A blank criterion cannot be used to infer absence of a capability. The columns are not a maturity score.}
+\label{fig:reports}
+\end{figure}
+
+\section{Flight evidence across five countries}
+\subsection{Three different answers to the same question}
+Seven reports identify the focal platform as uncrewed. Six describe an automated flight function. Four meet both conditions, namely the UTAP-22, MQ-20, XQ-58A and Indian flying wing. Requiring explicit AI attribution reduces this intersection to the XQ-58A report alone. The difference between four and one measures the effect of a definition on these reports. It does not establish that the other three aircraft lack machine learning.
+
+Three reports attribute flight control to AI. Two concern the X-62A and Gripen E, which do not satisfy the uncrewed criterion. For the X-62A, the onboard safety pilot is explicit. For Gripen E, Saab identifies a pilot role and a transfer of control to the agent. I do not infer the pilot's precise duties beyond the account. Conversely, the Taranis, MQ-28 and YFQ-42A accounts establish an uncrewed platform without specifying a qualifying automated flight action in the selected text. A different release about the same platform could legitimately receive a different code.
+
+Six accounts identify a human role or monitoring arrangement. If monitoring stations alone are excluded, the count falls to four. If the YFQ-42A platform description is excluded because it describes the broader programme, the uncrewed count falls to six and both intersections remain unchanged. Removing the US reports eliminates the sole explicit uncrewed AI example. Removing any one other country's reports retains it. The sample is too dependent on selection to support country rankings.
+
+\subsection{Flight time and time under authority}
+R1 describes a 15-minute maiden flight and later flights lasting up to an hour. Only the first is an identified duration. R2 describes a 130-minute test. R5 reports a 180-minute sortie. The latter two accounts also identify an automated flight function. The other six do not provide a numerical duration for an individual test under my rule. None of the nine quantifies active time for the named function.
+
+For a physical aircraft $i$ with observation window $T_i$, let $A_i(t)$ be one when the named function holds authority and zero otherwise. Its exposure is
+\begin{equation}
+ E_i=\int_0^{T_i} A_i(t)\,dt,\qquad 0\leq E_i\leq T_i .
+\end{equation}
+A documented execution establishes some activity, but no strictly positive numerical lower limit follows from a narrative without timing resolution or minimum duration. For R2 and R5, 130 and 180 minutes give separate ceilings. Their sum, 310 minutes, is an upper limit on the sum of two unlike exposures. It cannot be entered as 310 minutes under one AI system. In particular, the UTAP-22 account does not meet the explicit AI rule.
+
+This distinction also matters when several aircraft share one operator. Two aircraft participating over the same interval generate two aircraft histories and a single elapsed interval for the operator. A digital participant adds simulated exposure only. Pooling those three quantities would make even a precise clock misleading.
+
+\section{A reporting method that can be tested}
+\subsection{Record transitions and retain unknown time}
+A public release could state the aircraft identifier, software version, function, start and stop times on a specified clock, authority holder, reason for any transition, gaps in observation and whether each participant was physical or simulated. A summary can publish durations without disclosing detailed trajectories. Supervision should remain a separate field since a pilot can monitor an active function without taking over.
+
+Partition each aircraft's observation time into confirmed active minutes $a$, confirmed inactive minutes $b$ and unresolved minutes $u$. Require the intervals to cover the window exactly once, using a start-inclusive, end-exclusive convention. Then
+\begin{equation}
+ T=a+b+u,\qquad E\in[a,a+u].
+\end{equation}
+These bounds are attainable if the unresolved intervals have no further restrictions. Assigning all of them to inactive time reaches the lower limit. Assigning all to active time reaches the upper limit. For a fixed $T$, resolving a minute of unknown time reduces the width by one minute irrespective of which state is recovered.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{examples.pdf}
+\caption{Synthetic logs with identical elapsed duration. Dark green marks confirmed active time, light grey inactive time and orange unknown time. Numbers are minutes. These are arithmetic examples, not flight observations.}
+\label{fig:examples}
+\end{figure}
+
+Figure~\ref{fig:examples} uses three invented one-hour logs. Two complete records yield five and fifty active minutes despite identical flight durations. A third has twenty confirmed active minutes and fifteen missing minutes. Its allowable range is 20 to 35 minutes. An estimate of 20 assumes every missing minute was inactive, and an estimate of 35 assumes the opposite. The range preserves both possibilities without assuming random loss.
+
+I implemented a check for archived interval records. It groups rows by test, aircraft and function, orders them by elapsed seconds and requires a common clock, software version, physical or simulated status and observation window within each group. The checker recovered all three ranges after reversing input order. It rejected nine deliberately malformed examples, including an overlap, an unmarked gap and a change of clock. It cannot detect a consistently incorrect timestamp or a false declaration of authority. No actual fighter log was available for this check.
+
+\subsection{What would permit a reliability statement?}
+For an intervention rate the numerator must specify the event. A planned return to a pilot, a deliberate test abort and an unexpected loss of authority need separate codes. The denominator must cover the same aircraft, version, function and conditions. If an independently complete event ledger records $k$ qualifying interventions and $a>0$, the observed rate per active hour lies in
+\begin{equation}
+ \left[\frac{60k}{a+u},\frac{60k}{a}\right].
+\end{equation}
+This is a bound on a descriptive rate with fixed event count. If missing time can hide events too, the premise fails. With zero observed events the expression cannot establish zero future risk. None of the nine accounts supplies the full inputs for this calculation. That is a limit of the public record used here.
+
+\section{What an aircraft-level evaluation still needs}
+
+\subsection{Airframe, propulsion and energy}
+A flight demonstration concerns one physical configuration. For a simplified steady, level, unaccelerated segment with thrust aligned to the flight path, lift balances weight and thrust balances drag. Using air density $\rho$, speed relative to air $V$, reference area $S$ and lift coefficient $C_L$ gives
+\begin{equation}
+ \tfrac12\rho V^2 S C_L=mg,\qquad F_{\rm thrust}=D .
+\end{equation}
+These equalities provide consistency checks for such a segment. They cannot recover the mass history, drag curve, available thrust, fuel flow or usable endurance from a flight duration. A climb or accelerated segment requires a different force balance. NASA's account of wind-tunnel testing explains why even measured model loads can require corrections for Mach and Reynolds number effects \cite{wind}. A credible performance comparison needs documented test conditions and residuals against measurements from the corresponding configuration.
+
+\subsection{Computing hardware and thermal limits}
+A processor benchmark is incomplete without its power and cooling conditions. For a defined thermal boundary with stored thermal energy $U$, heat generation $P_g$ and outward heat removal $P_r$, conservation of energy gives
+\begin{equation}
+ U(t_1)-U(t_0)=\int_{t_0}^{t_1}(P_g-P_r)\,dt .
+\end{equation}
+A short successful run can occur while stored heat increases. Demonstrating sustained computation requires measured temperatures and workload histories together with explicit limits. The US Government Accountability Office documents power and cooling demands arising from F-35 modernisation \cite{gao}. That crewed programme illustrates the integration problem. Its budgets cannot be transferred to the uncrewed vehicles in this sample.
+
+\subsection{Software, clocks and human supervision}
+A timing claim needs both an origin and an endpoint. A sensor timestamp, a processing completion time and a human acknowledgement refer to different events. If the two endpoint clocks have errors bounded by $\epsilon_1$ and $\epsilon_2$, subtracting their readings can introduce error up to $\epsilon_1+\epsilon_2$ by the triangle inequality. Without clock alignment the observed difference cannot be treated as verified end-to-end delay.
+
+A supervision claim needs its own observations. The MQ-28 demonstration establishes an operator arrangement for that event. It does not quantify operator workload across other conditions. A useful human-factors study would report the task, number of concurrent participants, periods of overlapping demand, missed acknowledgements and the distribution of response times under documented conditions. An average operator-to-aircraft ratio cannot recover those observations.
+
+\subsection{Simulation and physical validation}
+AFRL describes simulation, hardware-in-the-loop work, ground tests and live flights in the XQ-58A development history \cite{R5}. DARPA reports differences between simulation and live results on the X-62A \cite{R4}. The existence of these stages gives no common conversion between simulator hours and flight hours. A reproducible comparison would identify matched conditions, reserve physical records for evaluation, report discrepancies by condition and name the range over which the comparison is applicable. The NASA standard provides a framework for the intended use of such evidence \cite{nasa}. I did not build or validate a fighter simulator.
+
+\section{Two checks using public UAV data}
+The next analyses illustrate measurement problems that a reader can reproduce. The data were collected on other aircraft and do not validate any of the nine flight accounts. The examples were chosen after their original results were known.
+
+\subsection{ALFA: message spacing is not first-event latency}
+ALFA documents a periodic fault-status publisher and a possible delay of up to 0.2 seconds before the first message \cite{alfa}. The available status records permit a different measurement. I compute successive differences among positive status timestamps in each file. Across 37 files from 36 folders there are 2,203 such messages and 2,166 within-file gaps. The pooled median is 492.52 ms. Of the gaps, 1,693 exceed 200 ms.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{gaps.pdf}
+\caption{ALFA intervals between later status messages. Thin lines describe individual files and the dark line pools intervals. The dashed line at 200 ms is a reference for comparison. It is not an observed initial delay.}
+\label{fig:gaps}
+\end{figure}
+
+Pooling individual gaps gives 78.16\% above 200 ms. Giving each file equal weight and averaging its fraction gives 85.33\%, a difference of 7.17 percentage points. The first statistic answers a question about a randomly selected observed gap. The second samples a file first and a gap within that file second. Neither identifies the time between a physical event and the first message. For example, shifting an unobserved event earlier changes that latency without changing any later timestamp. The spacing calculation therefore cannot refute or calibrate the reported initial delay.
+
+\subsection{ALFA: conclusions can change with session weights}
+The archived offline experiment used 52 features from a 10 Hz export based on Sezgin's preprocessing \cite{sezgin}. Forward and backward filling prevent a real-time interpretation. In each of 12 filename-session holdouts, policy U added 2,054 unlabelled training rows as negatives. Policy W used only labelled rows and gave each of the $n_0$ known negatives weight $(n_0+2054)/n_0$. Both policies thus had equal total and positive training weight. They shared labelled-training preprocessing and ridge regression with unit penalty on coefficients, an unpenalised intercept and squared loss normalised by total training weight.
+
+The original 46,967 fixed-label rows were supplemented at evaluation by 144 boundary rows. Within each of 36 four-row bands, a prefix of zeros followed by a suffix of ones was allowed. The symmetric 0.2-second half-width was hypothetical. Both models faced identical labels. The saved session extrema use exhaustive within-session enumeration for average precision (AP) and a positive-count calculation with paired midranks for ROC area (AUC). Related paired comparisons appear in Carterette et al.\ and Li \cite{ap,auc}. For independent choices across sessions and fixed nonnegative weights, sums of weighted minima and maxima give attainable aggregate endpoints.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{weights.pdf}
+\caption{ALFA differences between U and W. Positive transfer moves weight from 2018-09-11-15 to 2018-07-30-16. Horizontal marks span allowed labels and vertical lines denote ties. The metric scales differ.}
+\label{fig:weights}
+\end{figure}
+
+At equal weight, AP favours U by 1.489 to 1.576 percentage points while AUC favours W by 0.152 to 0.177 points. Moving five points of weight between two sessions makes both metrics favour U in one direction and W in the other (Figure~\ref{fig:weights}). The donor loses 60\% of its original weight. The transfer is an exploratory stress test, without a claim that it matches actual use. All twelve sessions remain present. No model is refitted.
+
+\subsection{UAV-SEAD: a different unit of observation}
+A separate experiment used UAV-SEAD \cite{sead}. Content hashes joined aliases before splitting, conflicting or uncategorised labels were quarantined, and connected calendar dates stayed together. Of 113 selected recordings, six failed a minimum of 256 jointly finite samples, all in fold 2. Of the remaining 107, 43 were labelled Normal, 21 carried named anomalies and 43 had no mapped annotation. Only the 64 labelled recordings supplied evaluation outcomes.
+
+The predictors were median, interquartile range, median absolute deviation and 95th percentile absolute deviation for each of gyroscope and acceleration magnitude. The same ridge comparison used the eligible unlabelled training count in each fold in place of 2,054. Whole-recording summaries cannot measure when an event became detectable. Unlike the ALFA comparison, every fold favoured W on AP. The equal-fold difference was $-5.147$ points. Any convex average of these three fixed differences remains negative, although regrouping records could change them.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{external.pdf}
+\caption{UAV-SEAD AP differences for complete recordings. The three held-out sets contain 23, 23 and 18 labelled files. These effects are not pooled with ALFA row-level results.}
+\label{fig:external}
+\end{figure}
+
+\section{Discussion and limitations}
+The most consequential omission for this question is the separation of elapsed time from time under software authority. Even when a test duration and an automated action are both reported, their overlap can be poorly specified. Reporting active, inactive and unresolved time would permit a bounded calculation without requiring public release of detailed flight paths. Reports could further distinguish an onboard pilot, remote operator and monitoring station, and state whether control transitions were planned.
+
+The public accounts are announcements from programme participants. They may omit details held in internal logs, use different terminology or emphasise successful events. Five of the nine concern US programmes. The sample excludes non-English accounts and does not establish current fleet status. The coding has no independent inter-rater estimate. The synthetic logs illustrate arithmetic and do not validate the proposed record format in flight.
+
+The supporting studies have additional limitations. The timing records do not supply physical onset truth. Filename sessions and dates are proxies for dependence. The test populations were curated, the model family is narrow and the analyses are retrospective. A performance difference on an offline ranking task supplies no estimate of control reliability. The proposed reporting fields and calculations are an empirical synthesis. No priority claim is made for the equations, the evaluation techniques or the use of both datasets.
+
+\section{Conclusion}
+A reader can establish that AI has controlled a fighter in flight and that uncrewed aircraft have performed automated functions. Establishing both properties in the same documented event is a stricter question. Four of the nine reports meet the uncrewed and automated-function criteria. Only one explicitly attributes that combination to AI. No account quantifies active authority time. Reporting that duration alongside unresolved time, software identity and human responsibility would let readers distinguish a demonstrated function from a sustained performance claim.
+
+\section*{Data, authorship and disclosure}
+\availability
+The release includes the coded reports, sources, numerical inputs, figure scripts and synthetic examples. The underlying experiment protocols, score checks and admission records are archived separately. The new study reuses saved results without training new models. OpenAI Codex assisted with research design, source selection, coding, calculations, checks and writing. Automated checks are not independent human replication.
