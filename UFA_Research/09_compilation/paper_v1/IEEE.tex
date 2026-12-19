@@ -1,0 +1,16 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage{amsmath,booktabs,graphicx,url}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\availability}{The \href{https://github.com/izhan0102/ai-unmanned-fighter-research}{GitHub research archive} contains the original experiments at commit \texttt{63dc467}. See the paper folder in the current archive for the weight analysis.}
+\begin{document}
+\emergencystretch=2em
+\title{When Session Weights Reverse a UAV Fault Detection Comparison}
+\author{\IEEEauthorblockN{Muhammad Izhan}\IEEEauthorblockA{Independent researcher, Bengaluru, India}}
+\maketitle
+\begin{abstract}
+Should unlabelled UAV telemetry enter training as normal data? I compare this policy with a control that matches total negative weight using only labelled examples. On ALFA, across 12 held-out sessions and every onset placement in a specified sensitivity analysis, inclusion raises mean average precision by 1.489 to 1.576 percentage points but lowers mean ROC AUC by 0.152 to 0.177 points. I compute the smallest redistribution of session weight that can erase each sign. Moving five percentage points between two sessions makes both metrics favour inclusion in one direction and both favour the control in the other, with all observations retained. Weighting by session length preserves the original disagreement. In a separate UAV-SEAD study of 64 labelled recordings, inclusion lowers average precision in all three folds, by 5.147 points on average. These results quantify sensitivity to evaluation choices for fixed models. They do not estimate operational detection performance.
+\end{abstract}
+\begin{IEEEkeywords}UAV, anomaly detection, average precision, sensitivity analysis\end{IEEEkeywords}
+\input{body}
+\input{refs}
+\end{document}

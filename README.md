@@ -1,5 +1,9 @@
 # AI-driven unmanned aircraft research
 
+**19 December 2026** | [Read the paper](UFA_Research/09_compilation/paper_v1/Preprint.pdf) | [Publication kit](UFA_Research/09_compilation/paper_v1/Publication-kit.zip) | [Calculations and limits](UFA_Research/03_notes/part_91_weight_sensitivity_and_manuscript.md)
+
+Moving five percentage points of evaluation weight between two ALFA sessions can make both AP and ROC AUC favour either training policy, depending on the direction. Every session remains in the analysis. The [six manuscript layouts](UFA_Research/09_compilation/paper_v1/README.md) report an exploratory result on offline UAV fault data. No priority, aircraft capability or publication status is claimed.
+
 Portable external replay, 4 December 2026: a [94 KB ZIP](UFA_Research/08_reproducibility/external_recording_replay_v0_1.zip) verifies derived features, nine saved parameter sets, objectives, scores and all 49 declared deletion views using only Python standard-library arithmetic. Isolated replay reproduces AP(U)-AP(W) **-5.1472 percentage points**; specified changed-score, rehashed-feature and existing-output tests fail as required. [Part 90](UFA_Research/03_notes/part_90_portable_external_result_replay.md) records checks and limits. No new model was fitted; raw feature extraction and novelty are not established by this replay.
 
 Literature follow-up, 4 December 2026: the [version 0.2 addendum](UFA_Research/09_compilation/v0_2/literature_addendum.md) records one additional eight-page primary reading, a byte-identical mirror of the earlier four-page note, and a new potentially close 2026 preprint. The original two full-text gaps remain; the new preprint is also unreviewed in full. Retrieval and base-snapshot checks pass. The original compilation and numerical results are preserved; novelty remains unestablished and no model was refitted.

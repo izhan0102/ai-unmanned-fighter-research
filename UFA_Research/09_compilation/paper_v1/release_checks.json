@@ -1,0 +1,19 @@
+{
+  "pages": {
+    "Preprint": 7,
+    "Anonymous": 7,
+    "Elsevier": 11,
+    "Springer": 8,
+    "ACM": 7,
+    "IEEE": 4,
+    "private_correspondence": 7
+  },
+  "exact_replay_isolated": true,
+  "lp_replay_with_installed_scipy": true,
+  "first_lp_isolated_attempt": "SciPy unavailable under -I. Reran from extracted directory with installed user packages.",
+  "sha256_manifest": true,
+  "zip_crc": true,
+  "headline_numbers": true,
+  "anonymous_author_contact_repo_checks": true,
+  "review": "Rendered pages, extracted text and links. No publisher compliance certification."
+}

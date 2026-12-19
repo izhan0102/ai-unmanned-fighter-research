@@ -1,0 +1,142 @@
+\section{Introduction}
+An aircraft log without a fault annotation poses a practical training question. Should the analyst treat it as another example of normal behaviour? Doing so changes both the class balance and the set of sensor observations that the model learns from. An apparent gain can also depend on which recording sessions receive the greatest weight in evaluation.
+
+I examine these choices using public data from ALFA \cite{alfa} and UAV-SEAD \cite{sead}. Consider two analysts who agree on every fitted score, possible fault onset and metric. One gives each session equal weight. The other redistributes some weight between two sessions while retaining every observation. How far apart must their weights be before their conclusions can differ?
+
+The main result is a case in which both directions of agreement are possible. Under equal session weights, average precision (AP) favours including unlabelled rows as negatives and area under the receiver operating characteristic curve (AUC) favours a control. Moving five percentage points of weight in one direction makes both metrics favour inclusion. Moving the same amount in the opposite direction makes both favour the control. Each conclusion holds for every onset assignment in the stated set. These are changes in a weighted average of within-session scores, with no change to a model or its predictions.
+
+A separate study asks whether inclusion helps when the unit is a complete UAV-SEAD recording. Its labels, predictors and grouping differ. I keep the two estimates separate. The contribution is an empirical sensitivity analysis of a training decision, with explicit examples that can be checked from saved scores and endpoints.
+
+\section{Related work}
+The ALFA release documents fault timing in fixed-wing UAV data \cite{alfa}. UAV-SEAD describes observational anomalies in state estimation \cite{sead}. Sezgin's public preprocessing code supplies the basis for the ALFA export used here \cite{sezgin}. Wang et al.\ already evaluate on both datasets with disjoint groups, multivariate forecasting and an alarm policy \cite{wang}. Their task makes the distinction important. A ranking comparison at fixed scores cannot estimate the performance of an alarm with persistence and release rules.
+
+Kim et al.\ show how evaluation conventions such as point adjustment can affect reported anomaly detection performance \cite{kim}. Here no positive interval receives credit from a single hit. Adams and Marlin study learning with imprecise timestamps \cite{adams}. Here labels vary at evaluation and training stays fixed. Carterette et al.\ give a quadratic representation for comparing AP under shared relevance judgments \cite{carterette}. Li gives paired AUC bounds using midranks \cite{li}. Optimising a linear functional under a total variation constraint is also established \cite{tv}. The analysis below uses these ideas to measure how much evaluation weight must move in this particular comparison. The literature review was targeted and cannot establish priority.
+
+\section{Training policies and evaluation}
+\subsection{A control for class balance}
+For each holdout let $n_0$ and $n_1$ count labelled negative and positive training examples. Let $m$ count eligible unlabelled examples. Policy Q uses only labelled examples with unit weights. Policy U adds the $m$ examples with label zero. Policy W retains only labelled examples and gives each negative weight $(n_0+m)/n_0$, leaving each positive at unit weight. Thus U and W have equal positive weight $n_1$ and equal total weight $n_0+n_1+m$. W cannot reproduce the sensor distribution of the added examples.
+
+Within each split I use labelled training medians for imputation and labelled training means and scales for standardisation, shared across policies. With standardised features $z_i$, response $y_i$ and training weight $v_i$, the ridge objective is
+\begin{equation}
+\frac{\sum_i v_i(y_i-a-z_i^\top\beta)^2}{2\sum_i v_i}
++\frac{\|\beta\|_2^2}{2}.
+\end{equation}
+The intercept $a$ is unpenalised. I solve the normal equations and use the fitted values as ranking scores. No alarm threshold is selected. Training weights $v_i$ and the session weights introduced below serve different purposes.
+
+\subsection{ALFA rows and session holdouts}
+The export uses the reviewed preprocessing functions from \cite{sezgin} at 10 Hz. The 52 columns include measured and commanded attitude, airspeed, velocity, inertial readings, battery measurements, radio channels and seven residuals. The archive lists each column. Averaging within 100 ms bins and forward and backward filling make this a retrospective analysis. The model cannot be interpreted as having only information available at the instant of a decision.
+
+One explicitly unlabelled sequence contributes 2,054 rows to U training only. The remaining 46 sequences yield 47,111 rows. Excluding 144 boundary rows gives 46,967 fixed-label rows for the original comparison. I hold out each of 12 filename sessions in turn and fit three policies per split, for 36 fits. A filename session is a grouping proxy. It cannot establish independent physical flights.
+
+\subsection{Shared labels and attainable ranges}
+For the onset analysis I restore the 144 boundary rows to evaluation and keep the fitted models fixed. Each of 36 disjoint four-row bands around a recorded onset permits a zero prefix followed by a positive suffix of length zero through four. Outside the bands the labels are fixed. The symmetric $\pm0.2$ s window is a hypothetical stress test. ALFA describes a possible delay until the first fault message \cite{alfa}, which is directional. Subsequent message gaps cannot measure this unseen initial delay. No physical coverage probability follows from the window.
+
+For each descending tied score block $k$, write $b_k$ for its positives and $P_k,N_k$ for cumulative positives and cumulative rows. With $P$ total positives, AP equals $\sum_k b_kP_k/(P N_k)$. AUC counts positive--negative wins with half credit for ties, divided by the number of such pairs. Both classes are present in all evaluated sessions under the contract. For metric $M$, the session contrast in percentage points (pp) is
+\begin{equation}
+d_s(y)=100\{M(U_s,y)-M(W_s,y)\}.
+\end{equation}
+Here $U_s,W_s$ denote held-out score vectors. Both receive the same candidate labels $y$. Subtracting extrema computed on different labels can exaggerate uncertainty.
+
+Let $l_s$ and $h_s$ be the minimum and maximum of $d_s$. The feasible choices factor across sessions. For nonnegative session weights $w_s$ summing to one, the endpoints are therefore
+\begin{equation}
+L(w)=\sum_s w_s l_s,\qquad H(w)=\sum_s w_s h_s.
+\end{equation}
+One can concatenate the minimising assignments to attain $L$, and likewise for $H$. Interior values need not all be attainable. Different metrics need not attain their extrema at the same labels. A strict sign for each entire range nevertheless holds simultaneously for the same labels.
+
+The AP calculation enumerates all suffix combinations within each session using an integer quadratic representation. There are 18,460 assignments summed across sessions, with 15,625 in the largest. Cost grows as $5^b$ for $b$ bands. For AUC the difference at fixed positive count is the sum of positive-row differences in ascending midranks divided by the positive--negative pair count. A dynamic program retains extreme rank sums for each attainable count after each band, then compares ratios across counts.
+
+\section{How much weight changes the conclusion?}
+\subsection{Distance to a tie}
+I measure movement from equal weights $p_s=1/12$ by total variation $t=\frac12\sum_s|w_s-p_s|$. For an endpoint vector $d$ with positive mean $\bar d$, the smallest possible weighted value for $0\leq t\leq 1/12$ is
+\begin{equation}
+\bar d-t(\max_s d_s-\min_s d_s).
+\end{equation}
+To see this, the total weight removed is $t$ and its contribution is at most $t\max_s d_s$. The same mass must be added back, contributing at least $t\min_s d_s$. Moving mass directly between the extreme sessions attains both limits. The donor has enough mass throughout this range. For a negative mean use $-d$ instead. Provided the resulting distance is within this range and the spread is positive, the first tie occurs at
+\begin{equation}
+t_*=\frac{|\bar d|}{\max_s d_s-\min_s d_s}.
+\end{equation}
+I evaluate this separately for both endpoints. For initially positive AP, a zero lower endpoint first removes guaranteed superiority. A zero upper endpoint makes a strict win impossible at those weights. A transfer just beyond the latter crossing along the same direction gives a strict reversal. The roles of the endpoints swap for initially negative AUC. This analysis was added after inspecting the outcomes.
+
+\subsection{Results under equal weights}
+On the original fixed-label rows, mean AP is 0.76849 for Q, 0.78363 for U and 0.76821 for W. The U minus W mean is $+1.5414$ pp. The median is only $+0.0015$ pp, with six positive sessions, four negative and two ties at tolerance $10^{-12}$ in raw AP. Weighting labelled negatives alone does not reproduce the mean increase.
+
+On the expanded evaluation set, AP favours U throughout the onset range while AUC favours W (Table~\ref{tab:weights}). Four sessions strictly favour U on AP, four favour W, one is tied throughout and three have no strict winner. Omitting session 2018-07-30-16 from aggregation moves the AP range to $[-0.6773,-0.6281]$ pp. All deletion analyses keep the original fits.
+
+\begin{table}[tb]
+\centering\small
+\caption{ALFA session averages of U minus W in pp. Rows use the 47,111-row evaluation set. The two transfers start separately from equal weights.}
+\label{tab:weights}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Weighting & AP range & AUC range\\
+\midrule
+Equal & $[1.489,1.576]$ & $[-0.177,-0.152]$\\
+By row count & $[1.907,2.004]$ & $[-0.145,-0.118]$\\
+July to Sept. & $[-0.124,-0.053]$ & $[-0.410,-0.381]$\\
+Sept. to July & $[3.101,3.205]$ & $[0.056,0.077]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Sharing labels matters more here than imposing temporal order on AUC. Separate marginal extrema give an outer AUC range of $[-0.570,0.242]$ pp. With shared labels but unrestricted order within bands the range is $[-0.17693,-0.15187]$ pp. Adding order reduces width by only 0.6484\% and resolves no additional session sign. The corresponding AP order increment was not measured.
+
+\subsection{A reversal without deleting observations}
+The same two sessions supply the extreme values of both endpoint vectors for both metrics. Session 2018-07-30-16 (July) has AP differences from 25.316 to 25.817 pp. Session 2018-09-11-15 (September) has differences from $-6.933$ to $-6.762$ pp. The lower AP endpoint reaches zero when 4.6165 percentage points of weight move from July to September. The upper reaches zero at 4.8363 points. In the reverse direction, the upper AUC endpoint reaches zero at 3.3151 points and the lower at 3.8006 points.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{transfer.pdf}
+\caption{Signed transfer between the two ALFA sessions. Negative values move weight from July to September. The two curves in each panel bound all allowed labels. Vertical shading marks the interval between zero crossings. The scales differ.}
+\label{fig:transfer}
+\end{figure}
+
+Figure~\ref{fig:transfer} shows why the two directions matter. At equal weights, neither metric can change sign through the allowed labels alone. A five-point transfer changes the two weights from 8.33\% each to 3.33\% and 13.33\%, keeping the other ten unchanged. Both signs then agree in each direction. The donor loses 60\% of its own weight, a substantial change. No claim is made that either extreme represents actual flight frequencies. Weighting each session by its row count preserves the disagreement. This latter calculation averages session metrics and does not rank rows across fitted models.
+
+\section{A separate recording-level test}
+\subsection{Selection and features}
+For UAV-SEAD \cite{sead}, the question is whether a complete file carries a named anomaly. I group aliases by content SHA-256 before splitting. Normal-only identities supply negatives. Mechanical, External Position, Global Position and Altitude supply positives. Any Uncategorized label, conflicting Normal and anomaly labels or invalid metadata excludes the identity. Only identities with no annotated alias qualify as unlabelled. This protects against treating an unannotated copy of a known recording as another training example.
+
+I exclude five pilot identities. A fixed hash order selects files up to 8 MiB each, with budgets of 256 MiB labelled and 128 MiB unlabelled. Connected components of calendar dates shared across aliases stay together. Component caps are 12 labelled and six unlabelled files. The three folds balance labelled class counts by placing larger groups first, with unlabelled-only groups assigned by hash. These dates are proxies for related recordings. The design was frozen before the recording-level fits, after seeing ALFA results and external metadata.
+
+Of 113 selected identities, six fall short of 256 jointly finite samples. All six belong to fold 2, including one Normal, three anomalies and two unlabelled files. There are no replacements. The admitted set has 43 Normal, 21 anomaly and 43 unlabelled recordings. Unlabelled recordings outside the held-out groups contribute only to U, giving $m=31,24,31$ in folds 0, 1 and 2 respectively.
+
+For each strictly time-ordered recording, I compute the Euclidean norms of the three-axis gyroscope and accelerometer vectors from the first sensor-combined stream. For each norm I use its median, interquartile range, median absolute deviation and 95th percentile absolute deviation from the median, with linear quantile interpolation. These eight whole-file summaries discard temporal order. Nine ridge fits use the same policy definitions as above. No ALFA model is transferred.
+
+\begin{table}[tb]
+\centering\small
+\caption{UAV-SEAD held-out recordings. Counts are Normal/anomaly. AP columns are fractions. Differences are U minus W in pp.}
+\label{tab:fold}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Fold & Counts & Q & U & W & $\Delta$AP & $\Delta$AUC\\
+\midrule
+0 & 15/8 & .7938 & .6778 & .7896 & $-11.18$ & $-8.33$\\
+1 & 15/8 & .7647 & .7495 & .7716 & $-2.21$ & $+3.33$\\
+2 & 13/5 & .4982 & .4649 & .4855 & $-2.06$ & $0.00$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Results and interpretation}
+Mean AP falls by 5.1472 pp for U relative to W (Table~\ref{tab:fold}). Constant-score AP equals the positive fraction, 0.3478 in folds 0 and 1 and 0.2778 in fold 2. Since all three AP differences are negative, every convex average of these three fixed fold differences is negative. The same reasoning does not apply to AUC, whose mean difference is $-1.6667$ pp.
+
+Deleting each of 49 selected labelled date groups in turn and recomputing within-fold AP yields mean differences from $-9.2719$ to $-2.9462$ pp. Only 46 deletions remove admitted test records. Three reproduce the baseline. These dependent checks do not represent 49 independent trials. Changing the membership within folds is a different operation from changing their weights.
+
+\section{Discussion}
+An analyst who reports only equal-session AP would miss two features of this example. Most of the mean gain comes from one session, and the ranking changes with the metric. AUC gives credit for ordering positive--negative pairs throughout the ranking. AP weights precision at the ranks where positives enter. The sign disagreement does not by itself identify which mistakes matter in service. That choice requires an operational loss and a target population specified outside this analysis.
+
+The reweighting calculation answers a narrower question than estimating future performance. It gives the minimum change in weights needed to reach an endpoint tie while keeping the empirical sessions and all scores fixed. With at most 3.31 percentage points of movement, neither initial sign can be lost. The five-point examples show that a reversal need not require excluding a session. Analysts can specify the target weighting before comparing policies, publish session effects and show whether plausible weights reach a tie.
+
+Several limits constrain this interpretation. ALFA was inspected during development. The paired onset analysis and the transfer calculation are exploratory. The grouping proxies do not establish independence, and the observed weight changes have no sampling probability attached. The controls match class mass but cannot distinguish unknown health, sensor shift or other recording differences. Resource caps, approximate file labels and concentrated exclusions restrict the second study. Its whole-file task cannot confirm the ALFA onset assumptions. Neither dataset supports a claim here about real-time warning latency, safety or aircraft control.
+
+\section{Conclusion}
+For this ALFA comparison, the direction of a reported benefit survives every allowed onset placement at equal weights yet can reverse without removing a single observation. For the curated UAV-SEAD task, inclusion loses on AP in every fold. The evidence supports reporting the sensitivity of a training-policy comparison to its evaluation population. It supplies no universal reason to label missing annotations as normal.
+
+\section*{Reproducibility and disclosure}
+The archive includes split membership, training protocols, saved scores, endpoint witnesses and checks. The ALFA score replay and UAV-SEAD derived-feature replay do not reconstruct raw telemetry. The AP checks included exhaustive floating-point enumeration and rational evaluation of endpoint witnesses. Separate linear programs using floating-point session exports reproduced all four weight thresholds within $10^{-10}$ percentage points. No new model was fitted for the weight analysis.
+
+\availability
+
+OpenAI Codex assisted with literature searches, research design, code, calculations, validation and manuscript drafting. The checks share source data and are not independent human replication.

@@ -1,0 +1,15 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,booktabs,graphicx,url}
+\usepackage[margin=25mm]{geometry}\usepackage[colorlinks=true,allcolors=teal]{hyperref}\usepackage{xcolor}
+\newcommand{\availability}{The identifying archive link is withheld for anonymous review.}
+\begin{document}
+\emergencystretch=2em
+\title{When Session Weights Reverse \\a UAV Fault Detection Comparison}
+\author{Anonymous manuscript}\date{}
+\maketitle
+\begin{abstract}
+Should unlabelled UAV telemetry enter training as normal data? I compare this policy with a control that matches total negative weight using only labelled examples. On ALFA, across 12 held-out sessions and every onset placement in a specified sensitivity analysis, inclusion raises mean average precision by 1.489 to 1.576 percentage points but lowers mean ROC AUC by 0.152 to 0.177 points. I compute the smallest redistribution of session weight that can erase each sign. Moving five percentage points between two sessions makes both metrics favour inclusion in one direction and both favour the control in the other, with all observations retained. Weighting by session length preserves the original disagreement. In a separate UAV-SEAD study of 64 labelled recordings, inclusion lowers average precision in all three folds, by 5.147 points on average. These results quantify sensitivity to evaluation choices for fixed models. They do not estimate operational detection performance.
+\end{abstract}
+\input{body}
+\input{refs}
+\end{document}
