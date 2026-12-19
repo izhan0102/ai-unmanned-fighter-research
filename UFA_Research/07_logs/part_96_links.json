@@ -1,0 +1,11 @@
+{
+  "visible_and_clickable_pages": {
+    "IEEE": 7,
+    "Preprint": 13,
+    "Elsevier": 19,
+    "Springer": 16,
+    "ACM": 13
+  },
+  "zip_sha256": "f9c2cc778c4511874d2d64cc5c44449b043c13d95a42203929de710db7fdfc81",
+  "unchanged_research_inputs": true
+}

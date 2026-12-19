@@ -13,7 +13,11 @@ for k,cls in dict(Preprint='[11pt,a4paper]{article}',Anonymous='[11pt,a4paper]{a
         out.append(r'\usepackage[margin=25mm]{geometry}\usepackage{xcolor}\definecolor{ink}{HTML}{143B55}\usepackage[colorlinks,allcolors=ink]{hyperref}')
     elif k=='ACM':out.append(r'\settopmatter{printacmref=false,printfolios=true}\setcopyright{none}')
     else:out.append(r'\usepackage[hidelinks]{hyperref}')
-    avail='Identifying details are withheld for review.' if k=='Anonymous' else bio+r' The \href{https://github.com/izhan0102/ai-unmanned-fighter-research/tree/main/UFA_Research/09_compilation/aircraft_final}{research archive} accompanies this paper.'
+    avail='Identifying details are withheld for review.' if k=='Anonymous' else bio+r'\par\noindent\textbf{GitHub research archive}\par\noindent{\footnotesize\url{https://github.com/izhan0102/ai-unmanned-fighter-research/tree/main/UFA_Research/09_compilation/aircraft_final}\par}'
+    if k=='IEEE':
+        link=avail.split(r'\url{')[1].split('}')[0]
+        lines=r'\texttt{https://github.com/izhan0102/}\\\texttt{ai-unmanned-fighter-research/tree/main/}\\\texttt{UFA\_Research/09\_compilation/aircraft\_final}'
+        avail=avail.split(r'\url{')[0]+r'\raggedright\href{'+link+'}{'+lines+r'}\par}'
     out+=[r'\newcommand{\availability}{'+avail+'}',r'\begin{document}',r'\emergencystretch=2em']
     if k=='Elsevier':out.append(r'\makeatletter\let\ps@pprintTitle\ps@plain\makeatother\begin{frontmatter}')
     display=title.replace(': What',r':\\What') if k in ('Preprint','Anonymous') else title
