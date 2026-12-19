@@ -1,5 +1,9 @@
 # AI-driven unmanned aircraft research
 
+**Evidence and Uncertainty in AI-Controlled Uncrewed Aircraft** | [Revised paper](UFA_Research/09_compilation/aircraft_v2/Preprint.pdf) | [Study package](UFA_Research/09_compilation/aircraft_v2/Study-v2.zip) | [Independent review sheet and instructions](UFA_Research/09_compilation/aircraft_v2/Review-v2.zip)
+
+The [23-report revision](UFA_Research/09_compilation/aircraft_v2/README.md) supersedes the initial nine-report draft. It identifies two partial disclosures of AI control time and examines why matching aircraft, functions and time windows matters. Human verification remains open. Earlier entries below preserve the research history.
+
 **AI and Unmanned Fighter Aircraft** | [Read the paper](UFA_Research/09_compilation/aircraft_v1/Preprint.pdf) | [Download the study](UFA_Research/09_compilation/aircraft_v1/Aircraft-study.zip) | [Inspect the evidence](UFA_Research/09_compilation/aircraft_v1/reports.json)
 
 The new [aircraft study](UFA_Research/09_compilation/aircraft_v1/README.md) examines nine flight reports across five countries. Four describe an uncrewed aircraft carrying out an automated flight function. One explicitly attributes that combination to AI. The paper distinguishes public reporting from aircraft performance and keeps the UAV data examples separate.

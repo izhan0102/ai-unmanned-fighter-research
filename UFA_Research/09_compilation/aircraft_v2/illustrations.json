@@ -1,0 +1,58 @@
+{
+  "short": [
+    [
+      0,
+      15,
+      "inactive"
+    ],
+    [
+      15,
+      20,
+      "active"
+    ],
+    [
+      20,
+      60,
+      "inactive"
+    ]
+  ],
+  "long": [
+    [
+      0,
+      5,
+      "inactive"
+    ],
+    [
+      5,
+      55,
+      "active"
+    ],
+    [
+      55,
+      60,
+      "inactive"
+    ]
+  ],
+  "partial": [
+    [
+      0,
+      10,
+      "inactive"
+    ],
+    [
+      10,
+      30,
+      "active"
+    ],
+    [
+      30,
+      45,
+      "unknown"
+    ],
+    [
+      45,
+      60,
+      "inactive"
+    ]
+  ]
+}

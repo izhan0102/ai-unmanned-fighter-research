@@ -1,0 +1,42 @@
+{
+  "illustrations": [
+    {
+      "test": "long",
+      "aircraft": "fictional-1",
+      "function": "example",
+      "medium": "simulated",
+      "lower_s": 3000,
+      "upper_s": 3000,
+      "window_s": 3600
+    },
+    {
+      "test": "partial",
+      "aircraft": "fictional-1",
+      "function": "example",
+      "medium": "simulated",
+      "lower_s": 1200,
+      "upper_s": 2100,
+      "window_s": 3600
+    },
+    {
+      "test": "short",
+      "aircraft": "fictional-1",
+      "function": "example",
+      "medium": "simulated",
+      "lower_s": 300,
+      "upper_s": 300,
+      "window_s": 3600
+    }
+  ],
+  "rejected": {
+    "overlap": "overlap or unmarked gap",
+    "gap": "overlap or unmarked gap",
+    "clock": "inconsistent metadata",
+    "negative": "invalid interval",
+    "version": "inconsistent metadata",
+    "unknown_state": "unrecognised medium or state",
+    "medium": "inconsistent metadata",
+    "empty_identifier": "missing aircraft",
+    "zero_length": "invalid interval"
+  }
+}

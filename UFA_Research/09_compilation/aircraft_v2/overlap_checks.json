@@ -1,0 +1,12 @@
+{
+  "pairs": 87380,
+  "marginal_combinations": 284,
+  "largest_grid": 8,
+  "illustrative_minutes": {
+    "window": 60,
+    "unoccupied": 40,
+    "authority": 30,
+    "minimum": 10,
+    "maximum": 30
+  }
+}

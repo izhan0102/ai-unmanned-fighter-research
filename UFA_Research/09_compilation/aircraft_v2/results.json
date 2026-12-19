@@ -1,0 +1,278 @@
+{
+  "report_ids": {
+    "uncrewed": [
+      "R1",
+      "R2",
+      "R3",
+      "R5",
+      "R6",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R22",
+      "R23"
+    ],
+    "function": [
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R10",
+      "R11",
+      "R13",
+      "R14",
+      "R15",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23"
+    ],
+    "AI": [
+      "R4",
+      "R5",
+      "R7",
+      "R18",
+      "R20",
+      "R21",
+      "R22"
+    ],
+    "oversight": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "R10",
+      "R14",
+      "R15",
+      "R19",
+      "R21",
+      "R23"
+    ],
+    "minutes": [
+      "R1",
+      "R2",
+      "R5",
+      "R12",
+      "R15",
+      "R16",
+      "R23"
+    ],
+    "active_minutes": [],
+    "UF": [
+      "R10",
+      "R11",
+      "R14",
+      "R15",
+      "R17",
+      "R18",
+      "R19",
+      "R2",
+      "R22",
+      "R23",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "UA": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "UFT": [
+      "R15",
+      "R2",
+      "R23",
+      "R5"
+    ]
+  },
+  "totals": {
+    "uncrewed": 18,
+    "function": 18,
+    "AI": 7,
+    "oversight": 12,
+    "minutes": 7,
+    "active_minutes": 0,
+    "UF": 13,
+    "UA": 3,
+    "UFT": 4
+  },
+  "countries": 7,
+  "omit_one_country": {
+    "Australia": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "France": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "India": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "Spain": [
+      "R18",
+      "R5"
+    ],
+    "Sweden": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "UK": [
+      "R18",
+      "R22",
+      "R5"
+    ],
+    "US": [
+      "R22"
+    ]
+  },
+  "strata": {
+    "inherited": {
+      "uncrewed": 7,
+      "function": 6,
+      "AI": 3,
+      "oversight": 6,
+      "minutes": 3,
+      "active_minutes": 0,
+      "UF": 4,
+      "UA": 1,
+      "UFT": 2
+    },
+    "added": {
+      "uncrewed": 11,
+      "function": 12,
+      "AI": 4,
+      "oversight": 6,
+      "minutes": 4,
+      "active_minutes": 0,
+      "UF": 9,
+      "UA": 2,
+      "UFT": 2
+    },
+    "campaign_merge": {
+      "uncrewed": 18,
+      "function": 16,
+      "AI": 5,
+      "oversight": 11,
+      "minutes": 7,
+      "active_minutes": 0,
+      "UF": 13,
+      "UA": 3,
+      "UFT": 4
+    },
+    "exclude_US": {
+      "uncrewed": 6,
+      "function": 6,
+      "AI": 2,
+      "oversight": 4,
+      "minutes": 1,
+      "active_minutes": 0,
+      "UF": 4,
+      "UA": 1,
+      "UFT": 0
+    },
+    "narrow_function": {
+      "uncrewed": 18,
+      "function": 17,
+      "AI": 7,
+      "oversight": 12,
+      "minutes": 7,
+      "active_minutes": 0,
+      "UF": 12,
+      "UA": 3,
+      "UFT": 4
+    }
+  },
+  "loose_E": [
+    "R18",
+    "R20"
+  ],
+  "test_duration_ceiling_minutes": 580,
+  "illustrations": {
+    "short": [
+      5,
+      5
+    ],
+    "long": [
+      50,
+      50
+    ],
+    "partial": [
+      20,
+      35
+    ]
+  },
+  "timing": {
+    "pooled_above": 1693,
+    "pooled_n": 2166,
+    "median_ms": 492.524432,
+    "equal_file_fraction": 0.8533278957808539,
+    "pooled_fraction": 0.7816251154201292,
+    "files": 37
+  },
+  "intervals_pp": {
+    "-5": {
+      "AP": [
+        -0.12367609460732944,
+        -0.05334286856817954
+      ],
+      "AUC": [
+        -0.4096790623846829,
+        -0.38132965228630583
+      ]
+    },
+    "0": {
+      "AP": [
+        1.4888133669766928,
+        1.5756188559861102
+      ],
+      "AUC": [
+        -0.17692263579658868,
+        -0.1520296906169588
+      ]
+    },
+    "5": {
+      "AP": [
+        3.1013028285607156,
+        3.2045805805403997
+      ],
+      "AUC": [
+        0.05583379079150551,
+        0.07727027105238818
+      ]
+    }
+  },
+  "external_AP_pp": [
+    -11.17521367521367,
+    -2.205849705849694,
+    -2.0606060606060628
+  ],
+  "external_mean_pp": -5.1472231472231424,
+  "sha256": {
+    "reports.json": "691bb5e4b9e79678468848a2fe0c5fcca3e5701102af0a1e5f9902eff68a9439",
+    "illustrations.json": "8587e29385b0e2bd5e69e873df4d86c7a386ffaa957a75c79b775ea0df8b3234",
+    "fold_metrics.json": "f5b96c4cc842e19e47fe00d61c03c98d40611f4c74dbf7658c63d86d9a2a5aa9",
+    "gap_records.json": "70de87d96daafc2700abaab8fdb29744e1214e57016ecd015c920ab3d8afecd8",
+    "sensitivity.json": "f2ef04ae97d9f8217d2bbc92ae80026c5ca4846f34ba2b4543d9116fa79bfcc3"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "ACM": 11,
+    "Springer": 14,
+    "Elsevier": 18,
+    "IEEE": 6,
+    "Preprint": 12,
+    "Anonymous": 12
+  },
+  "matched_report_links_per_pdf": 23,
+  "original_reference_entries": 22,
+  "anonymous_identifiers_excluded": true,
+  "inputs_match_originals": 3,
+  "isolated_standard_library_replay": true,
+  "synthetic_examples": 3,
+  "rejected_fixtures": 9,
+  "overlap_pairs": 87380,
+  "agreement_formula_fixtures": 4,
+  "human_second_coding": false,
+  "zip_files": 47,
+  "zip_sha256": "b209a2fb6e6af5a6da3f521e9ff2db067cc32e0caeb306a092194bfcbf8f9c0d",
+  "limits": "No independent classification or priority determination. PDF layout review does not establish venue compliance."
+}

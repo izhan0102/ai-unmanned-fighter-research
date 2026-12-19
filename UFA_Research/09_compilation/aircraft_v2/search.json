@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-19",
+  "scope": "Targeted extension. Q10–28 are 19 candidate searches. One lead per query, selected by relevance, not automatic top-ranked inclusion. Other results uncounted. Q29 onward are checks and exploratory follow-ups outside this screen. Original nine inherited from v1, not reconstructed as prospectively selected.",
+  "queries": [
+    {
+      "id": "Q10",
+      "query": "site:darpa.mil black hawk uninhabited flight 30 minutes ALIAS",
+      "source": "https://www.darpa.mil/news/2022/alias-flight",
+      "decision": "R16"
+    },
+    {
+      "id": "Q11",
+      "query": "site:darpa.mil ALIAS autonomous flight Black Hawk project convergence 2022",
+      "source": "https://www.darpa.mil/news/2022/alias-flight",
+      "decision": "Duplicate ALIAS R16"
+    },
+    {
+      "id": "Q12",
+      "query": "site:airbus.com ATTOL autonomous flight takeoff landing first automatic vision pilots",
+      "source": "https://www.airbus.com/en/newsroom/press-releases/2020-06-airbus-concludes-attol-with-fully-autonomous-flight-tests?trk=article-ssr-frontend-pulse_little-text-block",
+      "decision": "R13"
+    },
+    {
+      "id": "Q13",
+      "query": "site:nasa.gov autonomous soaring minutes UAV thermals flight autopilot",
+      "source": "https://www.nasa.gov/news-release/nasa-experiment-explores-using-thermals-to-extend-uav-endurance/",
+      "decision": "R10"
+    },
+    {
+      "id": "Q14",
+      "query": "site:lockheedmartin.com VISTA AI flew 17 hours flight 2023",
+      "source": "https://investors.lockheedmartin.com/news-releases/news-release-details/vista-x-62-advancing-autonomy-and-changing-face-air-power/",
+      "decision": "R20"
+    },
+    {
+      "id": "Q15",
+      "query": "site:af.mil Skyborg Avenger flight hours June 2021 autonomous",
+      "source": "https://www.aflcmc.af.mil/News/Article-Display/Article/2675447/skyborg-successfully-integrates-into-orange-flag-large-force-test-event/",
+      "decision": "R15"
+    },
+    {
+      "id": "Q16",
+      "query": "site:boeing.com first flight loyal wingman autonomous ground station Australia 2021",
+      "source": "https://investors.boeing.com/investors/news/press-release-details/2021/Boeing-Reports-First-Quarter-Results/default.aspx",
+      "decision": "Financial results summary, not a dedicated flight account"
+    },
+    {
+      "id": "Q17",
+      "query": "site:navy.mil X-47B autonomous first carrier landing minutes 2013",
+      "source": "https://navalaviationnews.navy.mil/Portals/59/Documents/2014_02Summer.pdf?ver=E1-Ary11D2S9xtGs9GuBoA%3D%3D#page=12",
+      "decision": "First hit is a historical digest with multiple events. Secondary link unavailable for text coding."
+    },
+    {
+      "id": "Q18",
+      "query": "site:navy.mil X-47B autonomous aerial refueling flight 2015",
+      "source": "https://www.navair.navy.mil/node/22191",
+      "decision": "R11"
+    },
+    {
+      "id": "Q19",
+      "query": "site:gov.uk autonomous flight aircraft Project Blue Bear swarm demonstration 2021",
+      "source": "https://www.gov.uk/government/news/swarming-drones-concept-flies-closer-to-reality",
+      "decision": "R14"
+    },
+    {
+      "id": "Q20",
+      "query": "site:pib.gov.in autonomous flying wing maiden flight 2022",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1838507&lang=2&noshow=1&reg=48",
+      "decision": "R17"
+    },
+    {
+      "id": "Q21",
+      "query": "site:news.lockheedmartin.com BLACK HAWK autonomous medical mission 2022 flight pilots",
+      "source": "https://news.lockheedmartin.com/2022-11-02-Sikorsky-and-DARPAs-Autonomous-Black-Hawk-R-Flies-Logistics-and-Rescue-Missions-Without-Pilots-on-Board",
+      "decision": "R19"
+    },
+    {
+      "id": "Q22",
+      "query": "site:airbus.com autonomous formation flight A310 MRTT drones 2023 six hours",
+      "source": "https://www.airbus.com/en/newsroom/press-releases/2023-03-airbus-achieves-in-flight-autonomous-guidance-and-control-of-a",
+      "decision": "R22"
+    },
+    {
+      "id": "Q23",
+      "query": "site:ga-asi.com AI pilot flight autonomy minutes control Avenger flight hours",
+      "source": "https://www.ga-asi.com/ga-asi-flies-completly-autonomous-uas-flight-using-avenger",
+      "decision": "R18"
+    },
+    {
+      "id": "Q24",
+      "query": "site:af.mil X-62A AI flew 12 flights 17 hours over December",
+      "source": "https://www.aftc.af.mil/News/Article/3298484/dod-artificial-intelligence-agents-successfully-pilot-fighter-jet/",
+      "decision": "R21"
+    },
+    {
+      "id": "Q25",
+      "query": "site:gov.uk uncrewed aircraft autonomous flight trial naval helicopter Proteus",
+      "source": "https://assets.publishing.service.gov.uk/media/699c18e79f2f510ba1d0ba32/February_2026_Desider.pdf#page=13",
+      "decision": "First hit is a ministry bulletin, not a dedicated event release"
+    },
+    {
+      "id": "Q26",
+      "query": "site:boeing.com MQ-25 first test flight autonomous two hours",
+      "source": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-U-S--Navy-Achieve-Successful-MQ-25A-Test-Flight/default.aspx",
+      "decision": "R23"
+    },
+    {
+      "id": "Q27",
+      "query": "site:shield.ai Hivemind flight F-16 autonomous hours test flight V-BAT",
+      "source": "https://shield.ai/a-new-tempo-for-defense-software/",
+      "decision": "First hit is a software commentary outside primary event scope"
+    },
+    {
+      "id": "Q28",
+      "query": "site:af.mil XQ-58A maiden flight 76 minutes 2019",
+      "source": "https://www.arnold.af.mil/News/Article-Display/Article/1777757/xq-58a-valkyrie-demonstrator-completes-inaugural-flight/",
+      "decision": "R12"
+    },
+    {
+      "id": "Q29",
+      "query": "site:af.mil \"Skyborg autonomy core system has successful first flight\" monitored",
+      "source": "https://www.af.mil/News/Article-Display/Article/2596671/skyborg-autonomy-core-system-has-successful-first-flight/",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q30",
+      "query": "site:afrl.af.mil \"Skyborg Demonstrates Unmanned-Unmanned\" monitored",
+      "source": "https://www.afrl.af.mil/News/Article/2828083/skyborg-demonstrates-unmanned-unmanned-autonomous-teaming-at-orange-flag/",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q31",
+      "query": "site:afrl.af.mil \"Valkyrie uncrewed\" three hour AI flight",
+      "source": "https://www.afrl.af.mil/News/Article-Display/Article/3480404/afrl-artificial-intelligence-agents-successfully-pilot-xq-58a-valkyrie-uncrewed/",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q32",
+      "query": "site:afmc.af.mil \"Collaborative Combat Aircraft, YFQ-42A takes\" flight",
+      "source": "https://www.afmc.af.mil/News/Article-Display/Article/4288255/collaborative-combat-aircraft-yfq-42a-takes-to-the-air-for-flight-testing/",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q33",
+      "query": "site:mdpi.com TriGraph MT UAV SEAD Wang 1178 2026",
+      "source": "https://www.mdpi.com/2226-4310/13/12/1178",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q34",
+      "query": "site:ojs.aaai.org \"Towards a Rigorous Evaluation\" kim",
+      "source": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/36876/39014/40953#page=4",
+      "decision": "Reference check only"
+    },
+    {
+      "id": "Q35",
+      "query": "site:ga-asi.com Avenger AI pilot minutes flight 2023 2024 autonomy \"minutes\"",
+      "source": "https://www.ga-asi.com/ga-asi-flies-completly-autonomous-uas-flight-using-avenger",
+      "decision": "Supplementary discovery outside the 19-query candidate screen. No additional cases selected."
+    },
+    {
+      "id": "Q36",
+      "query": "site:af.mil \"minutes\" Skyborg \"control\" MQ-20 AI pilot minutes flight AI 2024",
+      "source": "https://www.aflcmc.af.mil/News/Article-Display/Article/2675447/skyborg-successfully-integrates-into-orange-flag-large-force-test-event/",
+      "decision": "Supplementary discovery outside the 19-query candidate screen. No additional cases selected."
+    },
+    {
+      "id": "Q37",
+      "query": "site:news.lockheedmartin.com autonomous flight hours minutes 2024 2025 Black Hawk MATRIX flight",
+      "source": "https://news.lockheedmartin.com/2025-05-01-Rain-and-Sikorsky-Test-Advanced-Aerial-Firefighting-Technologies-Using-Autonomous-Black-Hawk-Helicopter?st_source=ai_overview",
+      "decision": "Supplementary discovery outside the 19-query candidate screen. No additional cases selected."
+    },
+    {
+      "id": "Q38",
+      "query": "site:boeing.com MQ-25 T1 first test flight two hours 2019 ground station",
+      "source": "https://www.boeing.com/defense/autonomous-and-unmanned-systems/mq-25-stingray",
+      "decision": "Supplementary discovery outside the 19-query candidate screen. No additional cases selected."
+    },
+    {
+      "id": "Q39",
+      "query": "\"Minimal Test Collections for Retrieval Evaluation\" DOI Carterette 2006",
+      "source": "https://ir.webis.de/anthology/publications/rec%2Bconf%2Bsigir%2BCarteretteAS06",
+      "decision": "Related literature, not event search"
+    },
+    {
+      "id": "Q40",
+      "query": "\"Towards a Rigorous Evaluation of Time-Series Anomaly Detection\" DOI AAAI Kim 2022",
+      "source": "https://pure.seoultech.ac.kr/en/publications/towards-a-rigorous-evaluation-of-time-series-anomaly-detection/",
+      "decision": "Related literature, not event search"
+    },
+    {
+      "id": "Q41",
+      "query": "aircraft autonomy levels measurement autonomy assessment uncrewed aircraft framework ALFUS NIST contextual metrics human independence",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=823618#page=29",
+      "decision": "Related literature, not event search"
+    },
+    {
+      "id": "Q42",
+      "query": "site:nasa.gov autonomous operating time human intervention UAS level of autonomy measurement flight autonomy aviation research hours",
+      "source": "https://www.nasa.gov/reference/10-0-crew-interfaces-vol-2/",
+      "decision": "Related literature, not event search"
+    }
+  ]
+}

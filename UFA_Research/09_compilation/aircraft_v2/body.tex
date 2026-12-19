@@ -1,0 +1,191 @@
+\section{Introduction and research contributions}
+In June 2021 a Skyborg test on an MQ-20 lasted two and a half hours. The operator handed control to the autonomy system after the aircraft had reached steady, level flight \cite{R15}. In September 2022 General Atomics reported that an AI pilot flew an MQ-20A for close to half an hour \cite{R18}. Dividing 30 by 150 would produce a plausible-looking percentage. It would combine two different flights, two different systems of description and two different quantities.
+
+The same problem appears when an AI-controlled fighter and an uncrewed aircraft are treated as interchangeable. An onboard pilot could intervene during AI trials on a modified F-16 \cite{R4}. An operator aboard another aircraft controlled two uncrewed MQ-28s \cite{R8}. The location of the pilot and the function assigned to software must be established separately. Even when both are known, a claim about duration requires evidence that the conditions held together.
+
+I ask what a reader can measure from a public flight account without filling gaps with assumptions. The primary quantity is time under the authority of a specified automated flight function on a particular aircraft. For claims about uncrewed AI operation, the aircraft must also be unoccupied during that time. No assessment of combat performance follows from this definition.
+
+\subsection{Contributions}
+I apply a six-field coding scheme to 23 accounts and retain the exact source and rationale for every row. I compare three descriptions of an overlapping test campaign to examine how much a reader can learn by joining reports. I give bounds on exposure for incomplete histories and show why separate duration totals can remain insufficient. Finally, I use public UAV data to quantify two related errors in interpretation: substituting an observable interval for an unobserved delay, and changing the unit of averaging without changing the stated claim.
+
+\section{Related work and research gap}
+The NIST ALFUS framework relates autonomy to mission complexity, environmental complexity and human independence. It includes human interaction time among the quantities of interest \cite{alfus}. EASA discusses automation under human oversight in civil aviation \cite{easa}. A human can supervise software without holding control, so subtracting human interaction time from total flight time need not recover software authority.
+
+Monitoring ICAROUS connects structured requirements to runtime monitors \cite{icarous}. The question here arises further downstream. A public reader may have only a release describing a trial, with no monitor output. Without a trace or equivalent summary, the reader needs to distinguish a quantified duration from an assertion of activity. Table~\ref{tab:prior} identifies the missing information for this particular use. It makes no claim that prior methods could never collect it.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{What each source contributes to a question about active time.}
+\label{tab:prior}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.26\linewidth}p{.31\linewidth}p{.34\linewidth}@{}}
+\toprule
+Approach & Evidence it supplies & What a reader still needs\\
+\midrule
+ALFUS \cite{alfus} & Context and human interaction metrics & Whether software held control during interaction\\
+EASA \cite{easa} & Description of oversight & Start and end of each control period\\
+ICAROUS \cite{icarous} & Requirement and monitor relationship & Observations from the particular test\\
+UAV benchmarks \cite{wang,kim} & Performance under scoring rules & Matching observation units and label coverage\\
+This study & Reported facts, missing fields and feasible durations & Event logs to narrow or verify the bounds\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Wang et al.\ report anomaly evaluation on ALFA and UAV-SEAD \cite{wang}. Kim et al.\ show how a scoring convention can change apparent detector performance \cite{kim}. The connection to the present study is measurement. A named procedure, metric or duration is interpretable only once the event, observation window and aggregation unit are known. The contribution here is a documented application of that principle. The targeted review does not establish priority for interval bounds or autonomy metrics.
+
+\section{Research methodology}
+\subsection{Selection and unit of analysis}
+The unit is one dated primary account of physical flight. I retained the previous nine accounts \cite{R1,R2,R3,R4,R5,R6,R7,R8,R9} and expanded the search on 19 December 2026. I sought English-language government, research agency and manufacturer reports that described a specific test of an uncrewed platform, flight automation or AI control. Crewed aircraft demonstrating automation were eligible comparison cases. I included fixed-wing and rotary-wing tests. A digital participant alone did not qualify.
+
+The extension used 19 targeted queries on agency and industry sites including DARPA, the US Air Force, NASA, NAVAIR, GOV.UK, India's Press Information Bureau, Airbus, Boeing, Lockheed Martin and General Atomics. Example searches were \texttt{site:af.mil Skyborg Avenger flight hours June 2021 autonomous} and \texttt{site:navy.mil X-47B autonomous aerial refueling flight 2015}. I retained one relevant lead per query for screening. Fourteen led to additions \cite{R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23}. The remaining leads were a duplicate, a financial summary, a historical digest, a ministry bulletin and a software commentary. The archive records queries, links and decisions. The 19 leads are not the total number of search hits. The earlier nine have no comparable screening denominator.
+
+Selection was purposive. Search terms included duration words and platform names, so disclosure frequencies cannot be extrapolated to other programmes. Distinct accounts of overlapping tests were retained to examine differences in wording. The analysis is retrospective and was revised after finding reports that qualified the initial conclusion.
+
+\subsection{Coding rules}
+I read the available issuer text and captions, using indexed primary text when direct access failed. I did not infer facts from linked videos or other accounts. A positive code requires the following evidence.
+\begin{enumerate}
+\item \textbf{U, uncrewed.} The focal aircraft is explicitly described as uncrewed, unmanned, a UAV, a UAS or a drone, or the event is expressly unoccupied. This report-level proxy does not establish an occupancy history.
+\item \textbf{F, flight function.} Software actually executed a stated flight action. Equipment installation and evaluation objectives are insufficient.
+\item \textbf{A, AI attribution.} The account explicitly attributes flight control to AI or machine learning. Vision processing or autonomy alone does not qualify.
+\item \textbf{H, human role.} An operator, pilot or monitoring arrangement is identified in the test. A monitoring station does not establish override authority.
+\item \textbf{T, test duration.} A numerical whole-flight or individual test duration is reported. A single segment, endurance gain or campaign length is insufficient.
+\item \textbf{E, active duration.} A specific function's authority duration on an individual flight is stated numerically without an express approximation or inequality, or follows from explicit timestamps. This is precision of reporting, not instrument accuracy.
+\end{enumerate}
+I separately retain approximations and series-level exposure claims. This distinction was introduced after reading the expanded evidence. A zero means the criterion is not established in that account. It may reflect silence, explicit contrary evidence or a difference in scope. No independent human coding has been completed.
+
+\section{Comparative analysis of public flight reports}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.95\linewidth]{reports.pdf}
+\caption{The 23 accounts. Rows R1--R9 are inherited. Teal denotes a positive criterion. Dashes mean insufficient evidence for that field. Approx.\ and Series retain partial time evidence outside the strict E definition. IDs match the data file.}
+\label{fig:reports}
+\end{figure}
+
+Of the 23 reports, 18 describe uncrewed platforms and 18 describe automated flight functions. Only 13 are in both sets. Seven describe AI flight control. Three identify both an uncrewed aircraft and AI control: the XQ-58A \cite{R5}, MQ-20A \cite{R18} and Airbus DT-25 receivers \cite{R22}. A statement about the system being uncrewed is not a measurement of simultaneous occupancy and authority throughout the flight.
+
+Twelve accounts describe a human role or monitoring arrangement. In the UK Blue Bear test three operators managed a group of drones \cite{R14}. The Indian flying-wing releases describe autonomous flight phases \cite{R6,R17}. The absence of a comparable operator description in those releases cannot establish that nobody supervised the tests.
+
+\subsection{What the duration figures mean}
+Seven accounts give a numerical duration for a flight or individual test. The first UTAP-22 Skyborg test lasted 130 minutes \cite{R2}. The XQ-58A release describes a 180-minute sortie \cite{R5}. Each value is an upper limit on the time a particular function could have held control during that event. The 76-minute maiden flight of the XQ-58A \cite{R12} was a different event. The NASA Cloud Swift report describes an endurance gain, which is a difference from a baseline rather than a duration under authority \cite{R10}.
+
+The additional reports change the interpretation of missing time. General Atomics gives an approximate AI duration for one flight \cite{R18}. Lockheed Martin reports more than 17 hours of AI piloting in connection with a December series \cite{R20}. Neither is a precise per-flight numerator with a matching total time. The correct conclusion is that some exposure information exists but none of these accounts identifies the exact fraction under control by the strict rule.
+
+\subsection{Can three reports reconstruct a campaign?}
+Three accounts describe overlapping X-62A work in December 2022. DARPA identifies an onboard safety pilot \cite{R4}. The Air Force Test Center reports twelve tests from 1 to 16 December \cite{R21}. Lockheed Martin gives the series-level duration \cite{R20}. Suppose the time applied exactly to the twelve tests. The mean would exceed $17(60)/12=85$ minutes per test. The reports do not supply matching flight identifiers or establish that the sets coincide. Thus 85 minutes is a conditional calculation, not an observed campaign mean. Adding more reports supplies new facts without necessarily supplying the link between them.
+
+\section{Proposed evidence-reporting framework}
+\subsection{Authority and unresolved intervals}
+For an aircraft observed over $T$ minutes, let $A(t)$ equal one while the specified function holds authority. Authority is scoped to a function so that simultaneous actions by other systems do not silently change the definition. Let $a,b,u$ be confirmed active, confirmed inactive and unresolved minutes. If the states partition the window,
+\begin{equation}
+ T=a+b+u,\qquad E=\int_0^T A(t)\,dt\in[a,a+u].
+\end{equation}
+Assigning every unresolved interval to one state or the other attains the endpoints when no other restrictions apply. Each minute resolved reduces the width by one minute irrespective of the recovered state.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{examples.pdf}
+\caption{Invented one-hour records. The first two have five and fifty active minutes. The third permits 20 to 35 minutes. The orange period cannot simply be counted as inactive.}
+\label{fig:examples}
+\end{figure}
+
+\subsection{When even complete totals are insufficient}
+Consider a campaign involving optionally piloted aircraft. Count aircraft-minutes, keeping different aircraft and sorties distinct. Let $N$ be total observed aircraft-minutes, $C$ the unoccupied total and $S$ the total under specified AI authority. How many minutes $J$ satisfy both? If only the totals are known, elementary set bounds give
+\begin{equation}
+ \max(0,C+S-N)\le J\le\min(C,S).
+\end{equation}
+The intersection cannot exceed either total. Since the union fits inside $N$, the overlap is at least $C+S-N$. To attain the maximum, place the smaller set inside the larger. To attain the minimum, fill the complement of the first set before using its members. These constructions assume no additional constraints on which observations can overlap.
+
+For example, consider six equal ten-minute sorties, four unoccupied and three under AI authority. Between one and three sorties meet both criteria. Publishing both marginal totals still permits 10 to 30 joint minutes. A paired sortie identifier would resolve this example. In general, time alignment within each sortie is also necessary. Exhaustive enumeration of 87,380 ordered pairs of binary histories on grids of one through eight bins recovered every integer in the bounds for all 284 combinations of grid size and totals. This is an arithmetic check on a known set identity, not empirical validation.
+
+\subsection{What to publish}
+A minimal record identifies test, aircraft, software version, physical or simulated status, function, common clock, start and end, state, supervision and transition reason. An offline checker orders half-open intervals, requires complete coverage and rejects unmarked gaps. It recovered all three examples in Figure~\ref{fig:examples} and rejected nine deliberately malformed inputs. For the joint measure, a separately verified occupancy record must be joined on the same aircraft and time base. The existing checker validates authority intervals only.
+
+If an independently complete ledger records $k$ interventions and $a>0$, the descriptive rate per active hour lies between $60k/(a+u)$ and $60k/a$. The bound is invalid if the missing intervals can hide additional interventions. A release could publish the matched totals and unresolved minutes without publishing trajectories.
+\section{Supporting empirical analysis}
+The flight accounts lack time-aligned authority histories. I therefore use two existing public-data studies to test narrower measurement questions. ALFA exposes how interval definitions change a time summary. UAV-SEAD provides a contrast in which reweighting cannot reverse the observed ranking. The data were collected on other aircraft and do not validate any of the nine flight accounts. The examples were chosen after their original results were known.
+
+\subsection{ALFA: message spacing is not first-event latency}
+ALFA documents a periodic fault-status publisher and a possible delay of up to 0.2 seconds before the first message \cite{alfa}. The available status records permit a different measurement. I compute successive differences among positive status timestamps in each file. Across 37 files from 36 folders there are 2,203 such messages and 2,166 within-file gaps. The pooled median is 492.52 ms. Of the gaps, 1,693 exceed 200 ms.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{gaps.pdf}
+\caption{ALFA intervals between later status messages. Thin lines describe individual files and the dark line pools intervals. The dashed line at 200 ms is a reference for comparison. It is not an observed initial delay.}
+\label{fig:gaps}
+\end{figure}
+
+Pooling individual gaps gives 78.16\% above 200 ms. Giving each file equal weight and averaging its fraction gives 85.33\%, a difference of 7.17 percentage points. The first statistic answers a question about a randomly selected observed gap. The second samples a file first and a gap within that file second. Neither identifies the time between a physical event and the first message. For example, shifting an unobserved event earlier changes that latency without changing any later timestamp. The spacing calculation therefore cannot refute or calibrate the reported initial delay.
+
+\subsection{ALFA: conclusions can change with session weights}
+I used ridge regression as a fixed, inspectable baseline. It permits the same penalty and preprocessing across arms and makes the class-weight control explicit. No search for the best detector was needed to ask whether aggregation changes a fixed comparison. The archived offline experiment used 52 features from a 10 Hz export based on Sezgin's preprocessing \cite{sezgin}. Forward and backward filling prevent a real-time interpretation. In each of 12 filename-session holdouts, policy U added 2,054 unlabelled training rows as negatives. Policy W used only labelled rows and gave each of the $n_0$ known negatives weight $(n_0+2054)/n_0$. Both policies thus had equal total and positive training weight. They shared labelled-training preprocessing and ridge regression with unit penalty on coefficients, an unpenalised intercept and squared loss normalised by total training weight.
+
+The original 46,967 fixed-label rows were supplemented at evaluation by 144 boundary rows. Within each of 36 four-row bands, a prefix of zeros followed by a suffix of ones was allowed. The symmetric 0.2-second half-width was hypothetical. Both models faced identical labels. The saved session extrema use exhaustive within-session enumeration for average precision (AP) and a positive-count calculation with paired midranks for ROC area (AUC). Related paired comparisons appear in Carterette et al.\ and Li \cite{ap,auc}. For independent choices across sessions and fixed nonnegative weights, sums of weighted minima and maxima give attainable aggregate endpoints.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{weights.pdf}
+\caption{ALFA differences between U and W. Positive transfer moves weight from 2018-09-11-15 to 2018-07-30-16. Horizontal marks span allowed labels and vertical lines denote ties. The metric scales differ.}
+\label{fig:weights}
+\end{figure}
+
+AP rewards placing positives near the top by averaging precision as positives enter the ranking. AUC measures the fraction of positive--negative pairs ordered correctly with half credit for ties. Moving one positive above the first few negatives can have a large effect on AP while changing only a few pairs. Losing enough pairs lower down can then reverse the AUC comparison. This is one explanation for how disagreement is possible. It does not identify the cause in these data.
+
+At equal weight, AP favours U by 1.489 to 1.576 percentage points while AUC favours W by 0.152 to 0.177 points. Moving five points of weight between two sessions makes both metrics favour U in one direction and W in the other (Figure~\ref{fig:weights}). I used five points as a round illustrative value beyond both previously computed reversal thresholds, 4.8363 points for AP and 3.8006 for AUC in the opposite direction. For an endpoint vector $d$ over sessions, moving mass $t$ from its maximum to its minimum changes its mean by $-t(\max d-\min d)$. Equating the new mean to zero gives the crossing while the donor has sufficient mass. For a negative mean the direction reverses. This was chosen after examining the data. It is smaller than the original $100/12$ percent weight but removes 60\% of the donor's share. The transfer is an exploratory stress test, without a claim that it matches actual use. All twelve sessions remain present. No model is refitted.
+
+\subsection{UAV-SEAD: a different unit of observation}
+A separate experiment used UAV-SEAD \cite{sead}. Content hashes joined aliases before splitting, conflicting or uncategorised labels were quarantined, and connected calendar dates stayed together. Of 113 selected recordings, six failed a minimum of 256 jointly finite samples, all in fold 2. Of the remaining 107, 43 were labelled Normal, 21 carried named anomalies and 43 had no mapped annotation. Only the 64 labelled recordings supplied evaluation outcomes.
+
+The predictors were median, interquartile range, median absolute deviation and 95th percentile absolute deviation for each of gyroscope and acceleration magnitude. The same ridge comparison used the eligible unlabelled training count in each fold in place of 2,054. Whole-recording summaries cannot measure when an event became detectable. Unlike the ALFA comparison, every fold favoured W on AP. The equal-fold difference was $-5.147$ points. Any convex average of these three fixed differences remains negative, although regrouping records could change them.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{external.pdf}
+\caption{UAV-SEAD AP differences for complete recordings. The three held-out sets contain 23, 23 and 18 labelled files. These effects are not pooled with ALFA row-level results.}
+\label{fig:external}
+\end{figure}
+
+
+\section{Results and sensitivity analysis}
+\begin{table}[!htbp]
+\centering\small
+\caption{Counts under alternative inclusion rules. UF and UA require both criteria in the same account or merged group. Rows overlap.}
+\label{tab:sensitivity}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Selection & Units & UF & A & UA & T\\
+\midrule
+Earlier nine & 9 & 4 & 3 & 1 & 3\\
+Additional releases & 14 & 9 & 4 & 2 & 4\\
+All accounts & 23 & 13 & 7 & 3 & 7\\
+Merge X-62A series & 21 & 13 & 5 & 3 & 7\\
+Exclude US accounts & 8 & 4 & 2 & 1 & 1\\
+Narrow function rule & 23 & 12 & 7 & 3 & 7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Merging R4, R20 and R21 by taking the union of disclosed fields changes the explicit AI count from seven of 23 to five of 21. This removes repeated descriptions for a sensitivity check without assuming identical test membership. The three uncrewed AI cases remain. Removing US accounts leaves one, the Airbus receiver demonstration in Spain. The narrow function rule withholds credit from R14 because collaborative autonomy was described at group level. The overlap of uncrewed and automated accounts drops by one.
+
+The time definition has a separate effect. The strict active-duration count is zero. Admitting approximate individual durations raises it to one. Admitting campaign lower bounds as well raises it to two. Neither addition supplies a matched whole-flight duration in its own account. The lack of a defensible percentage is more robust than a general claim that no duration information exists.
+
+The supporting examples show why both definition and weighting matter. A change in the unit of averaging changes the ALFA gap statistic. It can also reverse an ALFA policy comparison. The same reversal is impossible by reweighting the three fixed UAV-SEAD AP differences because all have the same sign. These are deterministic comparisons on the saved observations. They are not confidence intervals.
+
+\section{Discussion and threats to validity}
+These reports were produced by programme participants for different audiences. A press release can omit information available internally. The screen favoured English-language records, US programmes and searches mentioning duration. Neither the fractions nor the country omissions support a ranking of national capabilities. Related platforms and repeated releases do not constitute independent replications.
+
+The distinction between supervision and authority is especially vulnerable to interpretation. For instance, ground monitoring is coded as a reported human arrangement without a claim about staffing or intervention. Some primary material was accessible only through indexed text. The single coding process could miss context or misread a release. A blank review sheet and an agreement script are supplied. No human agreement statistic has been estimated.
+
+ALFA message clocks are not calibrated physical event clocks. The hypothetical label bands need not cover actual faults. Backward filling rules out an online interpretation. The external recording sample was resource-limited and six exclusions were concentrated in one fold. The ranking analyses are reused from a previous manuscript and are not independent tests of the report coding. No raw fighter authority logs were available. The calculations say nothing about endurance, hardware capacity, operational effectiveness or readiness.
+
+\section{Conclusion and future work}
+A public account can establish that an AI pilot flew, or that an aircraft flew without anyone aboard, while leaving the duration of their overlap unidentified. Seven reports gave total test time and two others gave partial evidence about AI time. None allowed a precise same-flight fraction under the declared rules. Reporting a common aircraft and sortie key, paired durations and unresolved time would make that fraction auditable.
+
+The next empirical test is to compare the same events across public summaries and independently time-stamped authority records. Before that comparison, a second reviewer should code the reports without seeing the initial answers. A prospective study should fix the event list, definitions and treatment of approximations before viewing outcomes.
+
+\section*{Appendix. Reproducibility and disclosure}
+The report register, search decisions, codebook, example records and checks accompany the paper. Web materials were checked on 19 December 2026. The archive records access limitations. The ALFA processed file is Figshare file 24095870. The UAV-SEAD revision begins \texttt{774a336a1d1d}. Full identifiers, feature definitions, software versions and prior experiment paths are in the reproducibility notes. The package recomputes the summaries from saved inputs without new model training.
+
+\availability
+
+OpenAI Codex assisted with research design, retrieval, classification, programming, numerical checks and manuscript preparation. Software checks share the source material and do not constitute independent human review.
